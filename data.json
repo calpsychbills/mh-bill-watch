@@ -552,7 +552,8 @@
    ],
    "rank": 8,
    "role": "Professional association and lobbying group for psychologists",
-   "stance": "for"
+   "stance": "for",
+   "website": "https://www.cpapsych.org/"
   },
   {
    "id": "hart",
@@ -596,7 +597,8 @@
    "positions": [],
    "rank": 14,
    "role": "Senate President pro Tempore (D–Santa Barbara)",
-   "stance": "decide"
+   "stance": "decide",
+   "website": "https://sd21.senate.ca.gov/"
   },
   {
    "id": "newsom",
@@ -656,7 +658,8 @@
    ],
    "rank": 1,
    "role": "State Senator, District 18 (D–San Diego)",
-   "stance": "for"
+   "stance": "for",
+   "website": "https://sd18.senate.ca.gov/"
   },
   {
    "id": "rivas",
@@ -680,7 +683,8 @@
    ],
    "rank": 6,
    "role": "Assemblymember, District 70 (R–Westminster)",
-   "stance": "for"
+   "stance": "for",
+   "website": "https://ad70.asmrc.org/"
   },
   {
    "id": "technet",
