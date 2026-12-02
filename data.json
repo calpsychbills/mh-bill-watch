@@ -327,7 +327,8 @@
     "billing",
     "claims",
     "reimbursement",
-    "insurance"
+    "insurance",
+    "denials"
    ],
    "updatedAt": "2026-12-02"
   },

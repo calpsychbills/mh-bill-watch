@@ -176,6 +176,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color
   <section class="view" id="bills" role="tabpanel" aria-labelledby="t-bills" hidden>
     <div class="tools">
       <input type="search" id="q" placeholder="Search bills, authors, topics" aria-label="Search bills">
+      <select id="topic" aria-label="Filter by topic" style="flex:1 1 200px;width:auto"><option value="">All topics</option></select>
     </div>
     <div class="tools" id="filters" role="group" aria-label="Filter bills">
       <button class="chip" data-f="all" aria-pressed="true">All</button>
@@ -271,6 +272,7 @@ function renderBills(){
     if(f==="vetoed"&&!s.includes("veto"))return false;
     if(f==="active"&&(Number(b.stage)>=7))return false;
     if(f==="high"&&String(b.psychImpactLevel).toLowerCase()!=="high")return false;
+    if(state.topic){const tops=arr(b.topics).map(x=>String(x).toLowerCase());if(!(INTERESTS[state.topic]?.t||[]).some(t=>tops.includes(t)))return false}
     if(q){const hay=[b.number,b.title,b.author,b.overview,arr(b.topics).join(" ")].join(" ").toLowerCase();if(!hay.includes(q))return false}
     return true;
   });
@@ -289,14 +291,27 @@ function renderPeople(){
 }
 
 /* sign-up and personal readout */
-const INTERESTS={ai:{label:"AI & technology",t:["ai","chatbots","clinical decision support"]},ins:{label:"Insurance, parity & billing",t:["parity","insurance","billing","claims","prior authorization","network adequacy"]},for:{label:"Forensic & justice",t:["forensic","diversion","criminal justice"]},lgb:{label:"LGBTQ care",t:["lgbtq","gender-affirming care","sogice","conversion therapy"]},aut:{label:"Autism & developmental",t:["autism","aba","behavioral health treatment"]},per:{label:"Perinatal",t:["perinatal","maternal mental health"]},sco:{label:"Licensing & scope",t:["scope of practice","licensing","consent"]}};
+const INTERESTS={
+ins:{label:"Reimbursement & insurance",t:["parity","insurance","billing","claims","prior authorization","network adequacy","reimbursement","medi-cal","payment rates","denials","nondiscrimination"]},
+ai:{label:"AI, technology & telehealth",t:["ai","chatbots","clinical decision support","telehealth","digital health"]},
+wf:{label:"Workforce, training & supervision",t:["trainees","supervision","workforce","training","psychological associates","loan repayment"]},
+sco:{label:"Licensing & scope of practice",t:["scope of practice","licensing","board of psychology","prescriptive authority","continuing education","consent"]},
+safe:{label:"Clinician safety & labor",t:["clinician safety","workplace violence","labor","retaliation"]},
+for:{label:"Forensic & legal",t:["forensic","diversion","criminal justice","test security","competency","duty to warn","civil liability","statute of limitations","penal code 1001.36"]},
+cri:{label:"Crisis care & serious mental illness",t:["care court","5150","conservatorship","988","crisis","behavioral health services act"]},
+yth:{label:"Youth, schools & families",t:["youth","schools","minors","social media","perinatal","maternal mental health","screening"]},
+eq:{label:"Equity & specific populations",t:["lgbtq","gender-affirming care","sogice","conversion therapy","nondiscrimination","autism","aba","behavioral health treatment","older adults","veterans","disability"]},
+prv:{label:"Privacy & records",t:["privacy","cmia","records","confidentiality","section 1557"]},
+sud:{label:"Substance use & emerging treatments",t:["substance use","psychedelics"]}
+};
+const ALIAS={lgb:"eq",aut:"eq",per:"yth"};
 const ROLES=["Psychologist","Other mental health professional","Student or trainee","Other"];
 const store={get(k){try{return JSON.parse(localStorage.getItem("mhbw."+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("mhbw."+k,JSON.stringify(v))}catch(e){}}};
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 state.profile=store.get("profile");
 state.prevSeen=store.get("lastSeen");
 state.editing=false;
-const forMe=b=>{const p=state.profile;if(!p)return false;const tops=arr(b.topics).map(x=>String(x).toLowerCase());return arr(p.interests).some(k=>(INTERESTS[k]?.t||[]).some(t=>tops.includes(t)))};
+const forMe=b=>{const p=state.profile;if(!p)return false;const tops=arr(b.topics).map(x=>String(x).toLowerCase());return arr(p.interests).map(k=>ALIAS[k]||k).some(k=>(INTERESTS[k]?.t||[]).some(t=>tops.includes(t)))};
 
 function renderMe(){
   const p=state.profile;
@@ -304,7 +319,7 @@ function renderMe(){
     $("#me").innerHTML=`<div class="hello"><h2>Hi ${esc(p.name||"there")}</h2><button class="textbtn" id="editMe">Edit my focus</button></div>`;
     return;
   }
-  const sel=new Set(arr(p?.interests));
+  const sel=new Set(arr(p?.interests).map(k=>ALIAS[k]||k));
   $("#me").innerHTML=`<form class="signup" id="signup">
     <h2>${p?"Update your focus":"Sign up for your readout"}</h2>
     <p>Tell us what you follow. Each time you open the app, you'll see what changed since your last visit, with your topics first.</p>
@@ -380,6 +395,8 @@ document.addEventListener("click",e=>{
   if(p){state.pfilter=p.dataset.p;document.querySelectorAll("#pfilters .chip").forEach(x=>x.setAttribute("aria-pressed",String(x===p)));renderPeople()}
 });
 $("#q").addEventListener("input",e=>{state.q=e.target.value;renderBills()});
+$("#topic").innerHTML+=Object.entries(INTERESTS).map(([k,v])=>`<option value="${k}">${esc(v.label)}</option>`).join("");
+$("#topic").addEventListener("change",e=>{state.topic=e.target.value;renderBills()});
 
 
 /* ---------- Take action ---------- */
