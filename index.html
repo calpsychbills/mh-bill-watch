@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CA MH Bill Watch</title>
+<meta name="description" content="California bills affecting psychologists and mental health care, updated daily.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#3b2457">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MH Bill Watch">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calm and clinical, like a well-kept case file. Quiet, exact, with nothing extra.
+IDEA: a legislative docket folder. Each bill is a tabbed file card that you open to read the brief.
+PICTURE: the working tracker itself, with each bill's seven-step stage rail as the main visual.
+COLOUR and TYPE: white paper, aubergine ink for the main color, and a coral accent for things that need action. Public Sans, the US government typeface.
+LAYOUT: modest header, three plain tabs, then one column of cards that opens in place. On a phone everything stacks in the same order.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141118);--panel:light-dark(#f7f4fa,#1d1823);--line:light-dark(#e4dcec,#2f2838);
+--ink:light-dark(#1d1526,#efe9f5);--mute:light-dark(#5f5470,#b3a8c2);
+--brand:light-dark(#3b2457,#c7a9ec);--brand-soft:light-dark(#ece4f5,#2a2036);
+--accent:light-dark(#c9452a,#ff8a6b);
+--ok:light-dark(#1f6f50,#6fd3a7);--ok-soft:light-dark(#e3f3ec,#173328);
+--no:light-dark(#a3262a,#ff8f8f);--no-soft:light-dark(#f9e5e5,#3a1c1e);
+--wait:light-dark(#8a5a00,#f2c46b);--wait-soft:light-dark(#fbf0d9,#352a14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--brand)}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(4vw,16px)}
+header{border-bottom:1px solid var(--line);padding:22px 0 0}
+.top{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:clamp(26px,4vw,34px);line-height:1.08;margin:0;font-weight:800;color:var(--brand);text-wrap:balance}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
+.btn{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:var(--bg);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn:focus-visible,.tab:focus-visible,.chip:focus-visible,.card>button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+nav.tabs{display:flex;gap:4px;margin-top:18px;overflow-x:auto}
+.tab{font:600 16px "Public Sans",sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);padding:10px 14px;min-height:44px;cursor:pointer;flex:none}
+.tab[aria-selected=true]{color:var(--brand);border-color:var(--brand)}
+main{padding:24px 0 48px}
+.view[hidden]{display:none}
+h2{font-size:22px;line-height:1.2;margin:0 0 6px}
+h3{font-size:17px;margin:0}
+.note{font-size:13px;color:var(--mute)}
+.digest{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.digest .lead{font-size:17px;margin:8px 0 14px}
+.items{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.items li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.items li:first-child{border-top:0}
+.items b{font-weight:700}
+.linkbtn{font:700 14px "Public Sans",sans-serif;color:var(--brand);background:var(--brand-soft);border:0;border-radius:8px;padding:6px 10px;cursor:pointer;white-space:nowrap;min-height:32px}
+.next{margin-top:22px}
+.next ul{margin:8px 0 0;padding-left:20px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 18px}
+.chip{font:600 14px "Public Sans",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}
+input[type=search]{font:16px "Public Sans",sans-serif;flex:1 1 200px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.list{display:grid;gap:12px}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--bg);overflow:hidden}
+.card>button{all:unset;display:block;width:100%;box-sizing:border-box;padding:16px 18px;cursor:pointer}
+.card>button:hover{background:var(--panel)}
+.row1{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.num{font-weight:800;color:var(--brand);white-space:nowrap}
+.pill{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.p-signed{background:var(--ok-soft);color:var(--ok)}.p-vetoed{background:var(--no-soft);color:var(--no)}.p-active{background:var(--wait-soft);color:var(--wait)}
+.imp{margin-left:auto;font-size:13px;color:var(--mute);white-space:nowrap}
+.imp b{color:var(--accent)}
+.title{font-size:17px;font-weight:600;margin:6px 0 10px;line-height:1.35}
+.rail{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.rail i{height:6px;border-radius:3px;background:var(--line)}
+.rail i.on{background:var(--brand)}.rail i.end-no{background:var(--no)}.rail i.end-ok{background:var(--ok)}
+.stagecap{font-size:13px;color:var(--mute);margin-top:6px}
+.body{border-top:1px solid var(--line);padding:4px 18px 18px}
+.body[hidden]{display:none}
+.sec{margin-top:16px}
+.sec h4{font-size:13px;font-weight:700;color:var(--mute);margin:0 0 4px;letter-spacing:.01em}
+.sec p{margin:0}
+.impacts{display:grid;gap:10px}
+.impacts div{border-left:3px solid var(--line);padding:2px 0 2px 12px}
+.impacts div.first{border-color:var(--accent)}
+.impacts h5{margin:0;font-size:14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.cols ul{margin:4px 0 0;padding-left:18px}
+.actions{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.actions li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;background:var(--panel);border-radius:10px;padding:10px 12px}
+.actions li::before{content:"→";color:var(--accent);font-weight:800}
+.src{font-size:14px}
+.src a{display:inline-block;margin-right:12px;overflow-wrap:anywhere}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
+.person{border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.person .role{font-size:14px;color:var(--mute);margin:2px 0 8px}
+.person p{margin:0 0 10px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px;border:0;cursor:pointer;min-height:28px}
+.t-for{background:var(--ok-soft);color:var(--ok)}.t-against{background:var(--no-soft);color:var(--no)}.t-mixed{background:var(--wait-soft);color:var(--wait)}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;color:var(--mute);text-align:center}
+.signup{border:1px solid var(--brand);border-radius:14px;padding:20px;margin-bottom:20px}
+.signup p{margin:4px 0 14px;color:var(--mute)}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label,.field legend{font-weight:600;font-size:15px}
+.field input[type=text]{font:16px "Public Sans",sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+fieldset{border:0;padding:0;margin:0 0 14px}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.hello{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}
+.hello h2{margin:0}
+.textbtn{font:600 14px "Public Sans",sans-serif;background:none;border:0;color:var(--brand);text-decoration:underline;cursor:pointer;min-height:44px}
+.since{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.since h3{margin-bottom:6px}
+.since ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.since li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start}
+.foryou{font-size:12px;font-weight:700;color:var(--accent);margin-left:6px}
+.ioshelp{margin-top:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px}
+header{padding-top:max(22px,env(safe-area-inset-top))!important}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.imp{margin-left:0;width:100%}.top .btn{width:100%}}
+@media(prefers-reduced-motion:no-preference){.body:not([hidden]){animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(-4px)}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>California Mental Health Bill Watch</h1>
+        <p class="sub" id="updated">Bills that affect psychologists and mental health care in California</p>
+      </div>
+      <button class="btn" id="install" hidden>Install app</button>
+    </div>
+    <div class="ioshelp" id="iosHelp" hidden>On iPhone or iPad: tap the <b>Share</b> button in Safari (the square with an arrow), then <b>Add to Home Screen</b>.</div>
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" id="t-week" aria-controls="week">Today</button>
+      <button class="tab" role="tab" id="t-bills" aria-controls="bills">Bills</button>
+      <button class="tab" role="tab" id="t-people" aria-controls="people">Key people</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="view" id="week" role="tabpanel" aria-labelledby="t-week">
+    <div id="me"></div>
+    <div id="since"></div>
+    <div id="digest"><div class="empty">Loading today's readout…</div></div>
+  </section>
+
+  <section class="view" id="bills" role="tabpanel" aria-labelledby="t-bills" hidden>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search bills, authors, topics" aria-label="Search bills">
+    </div>
+    <div class="tools" id="filters" role="group" aria-label="Filter bills">
+      <button class="chip" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" data-f="active">Moving now</button>
+      <button class="chip" data-f="signed">Signed</button>
+      <button class="chip" data-f="vetoed">Vetoed</button>
+      <button class="chip" data-f="high">High impact for psychologists</button>
+    </div>
+    <div class="list" id="billList"><div class="empty">Loading bills…</div></div>
+  </section>
+
+  <section class="view" id="people" role="tabpanel" aria-labelledby="t-people" hidden>
+    <div class="tools" id="pfilters" role="group" aria-label="Filter people">
+      <button class="chip" data-p="all" aria-pressed="true">Everyone</button>
+      <button class="chip" data-p="for">Supporting</button>
+      <button class="chip" data-p="against">Opposing</button>
+      <button class="chip" data-p="decide">Decision-makers</button>
+    </div>
+    <div class="people" id="peopleList"><div class="empty">Loading people…</div></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Impact ratings and suggested actions are Claude's analysis based on public sources. They aren't legal advice. Check each bill's official text on <a href="https://leginfo.legislature.ca.gov/">leginfo.legislature.ca.gov</a>. Claude checks for bill activity and posts a new readout every day. Your sign-up details stay on this device only. Nobody else sees them.</div>
+</footer>
+
+<script>
+{
+const STAGES=["Introduced","Policy committee","Appropriations","Passed first house","Second house","Governor","Final"];
+const state={bills:[],leaders:[],digest:null,meta:null,filter:"all",pfilter:"all",q:"",open:new Set()};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u||""))?esc(u):null;
+const arr=v=>Array.isArray(v)?v:[];
+
+function pill(b){
+  const s=String(b.status||"").toLowerCase();
+  const cls=s.includes("veto")?"p-vetoed":(s.includes("sign")||s.includes("chapter"))?"p-signed":"p-active";
+  return `<span class="pill ${cls}">${esc(b.status||"In progress")}</span>`;
+}
+function rail(b){
+  const n=Math.max(0,Math.min(7,Number(b.stage)||0));
+  const s=String(b.status||"").toLowerCase();
+  let h="";
+  for(let i=1;i<=7;i++){
+    let c=i<=n?"on":"";
+    if(i===7&&n===7)c=s.includes("veto")?"end-no":"end-ok";
+    h+=`<i class="${c}"></i>`;
+  }
+  const label=n===7?(s.includes("veto")?"Vetoed by the Governor":"Signed into law"):(STAGES[n-1]||"Not yet introduced");
+  return `<div class="rail" role="img" aria-label="Stage ${n} of 7: ${esc(label)}">${h}</div><div class="stagecap">Stage ${n} of 7 · ${esc(label)}${b.nextStep?" · Next: "+esc(b.nextStep):""}</div>`;
+}
+function list(items){return arr(items).length?`<ul>${arr(items).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p class="note">None on record.</p>`}
+
+function billCard(b){
+  const open=state.open.has(b.id);
+  const imp=b.psychImpactLevel?`<span class="imp">Psychologist impact: <b>${esc(b.psychImpactLevel)}</b></span>`:"";
+  const src=arr(b.sources).map(s=>{const u=safeUrl(s.url);return u?`<a href="${u}" target="_blank" rel="noopener">${esc(s.label||"Source")}</a>`:""}).join("");
+  return `<article class="card" id="bill-${esc(b.id)}">
+  <button aria-expanded="${open}" data-open="${esc(b.id)}">
+    <div class="row1"><span class="num">${esc(b.number)}</span>${pill(b)}${forMe(b)?'<span class="foryou">For you</span>':""}${imp}</div>
+    <div class="title">${esc(b.title)}</div>
+    ${rail(b)}
+  </button>
+  <div class="body" ${open?"":"hidden"}>
+    <div class="sec"><h4>Overview</h4><p>${esc(b.overview)}</p><p class="note" style="margin-top:6px">Author: ${esc(b.author||"—")} · Session ${esc(b.session||"")}${b.effective?" · Takes effect "+esc(b.effective):""}</p></div>
+    <div class="sec"><h4>Impact</h4><div class="impacts">
+      <div class="first"><h5>Psychologists</h5><p>${esc(b.psychImpact)}</p></div>
+      <div><h5>Other mental health professionals</h5><p>${esc(b.otherMhImpact)}</p></div>
+      <div><h5>Mental health field and patients</h5><p>${esc(b.mhImpact)}</p></div>
+      <div><h5>Health system</h5><p>${esc(b.healthImpact)}</p></div>
+    </div></div>
+    <div class="sec cols">
+      <div><h4>Supporting</h4>${list(b.supporters)}</div>
+      <div><h4>Opposing</h4>${list(b.opponents)}</div>
+    </div>
+    <div class="sec"><h4>Possible actions</h4><ul class="actions">${arr(b.actions).map(a=>`<li><span>${esc(a)}</span></li>`).join("")}</ul></div>
+    ${src?`<div class="sec src"><h4>Sources</h4>${src}</div>`:""}
+  </div>
+</article>`;
+}
+
+function renderBills(){
+  const q=state.q.trim().toLowerCase();
+  const f=state.filter;
+  const rows=state.bills.filter(b=>{
+    const s=String(b.status||"").toLowerCase();
+    if(f==="signed"&&!(s.includes("sign")||s.includes("chapter")))return false;
+    if(f==="vetoed"&&!s.includes("veto"))return false;
+    if(f==="active"&&(Number(b.stage)>=7))return false;
+    if(f==="high"&&String(b.psychImpactLevel).toLowerCase()!=="high")return false;
+    if(q){const hay=[b.number,b.title,b.author,b.overview,arr(b.topics).join(" ")].join(" ").toLowerCase();if(!hay.includes(q))return false}
+    return true;
+  });
+  $("#billList").innerHTML=rows.length?rows.map(billCard).join(""):`<div class="empty">${state.bills.length?"No bills match this filter.":"No bills yet. The weekly update adds them."}</div>`;
+}
+
+function renderPeople(){
+  const f=state.pfilter;
+  const rows=state.leaders.filter(p=>f==="all"||p.stance===f||(f==="decide"&&p.stance==="decide"));
+  $("#peopleList").innerHTML=rows.length?rows.map(p=>`<article class="person">
+    <h3>${esc(p.name)}</h3>
+    <div class="role">${esc(p.role)}</div>
+    <p>${esc(p.dossier)}</p>
+    <div class="tags">${arr(p.positions).map(x=>`<button class="tag ${x.side==="for"?"t-for":x.side==="against"?"t-against":"t-mixed"}" data-goto="${esc(x.billId)}">${esc(x.label)}</button>`).join("")}</div>
+  </article>`).join(""):`<div class="empty">No one listed yet.</div>`;
+}
+
+/* sign-up and personal readout */
+const INTERESTS={ai:{label:"AI & technology",t:["ai","chatbots","clinical decision support"]},ins:{label:"Insurance, parity & billing",t:["parity","insurance","billing","claims","prior authorization","network adequacy"]},for:{label:"Forensic & justice",t:["forensic","diversion","criminal justice"]},lgb:{label:"LGBTQ care",t:["lgbtq","gender-affirming care","sogice","conversion therapy"]},aut:{label:"Autism & developmental",t:["autism","aba","behavioral health treatment"]},per:{label:"Perinatal",t:["perinatal","maternal mental health"]},sco:{label:"Licensing & scope",t:["scope of practice","licensing","consent"]}};
+const ROLES=["Psychologist","Other mental health professional","Student or trainee","Other"];
+const store={get(k){try{return JSON.parse(localStorage.getItem("mhbw."+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("mhbw."+k,JSON.stringify(v))}catch(e){}}};
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+state.profile=store.get("profile");
+state.prevSeen=store.get("lastSeen");
+state.editing=false;
+const forMe=b=>{const p=state.profile;if(!p)return false;const tops=arr(b.topics).map(x=>String(x).toLowerCase());return arr(p.interests).some(k=>(INTERESTS[k]?.t||[]).some(t=>tops.includes(t)))};
+
+function renderMe(){
+  const p=state.profile;
+  if(p&&!state.editing){
+    $("#me").innerHTML=`<div class="hello"><h2>Hi ${esc(p.name||"there")}</h2><button class="textbtn" id="editMe">Edit my focus</button></div>`;
+    return;
+  }
+  const sel=new Set(arr(p?.interests));
+  $("#me").innerHTML=`<form class="signup" id="signup">
+    <h2>${p?"Update your focus":"Sign up for your readout"}</h2>
+    <p>Tell us what you follow. Each time you open the app, you'll see what changed since your last visit, with your topics first.</p>
+    <div class="field"><label for="nm">Your name</label><input type="text" id="nm" autocomplete="name" value="${esc(p?.name||"")}" required></div>
+    <fieldset class="field"><legend>Your role</legend><div class="opts">${ROLES.map(r=>`<button type="button" class="chip" data-role="${esc(r)}" aria-pressed="${(p?.role||"Psychologist")===r}">${esc(r)}</button>`).join("")}</div></fieldset>
+    <fieldset class="field"><legend>Topics you care about</legend><div class="opts">${Object.entries(INTERESTS).map(([k,v])=>`<button type="button" class="chip" data-int="${k}" aria-pressed="${sel.has(k)}">${esc(v.label)}</button>`).join("")}</div></fieldset>
+    <button class="btn" type="submit">${p?"Save":"Sign up"}</button>
+  </form>`;
+}
+function renderSince(){
+  if(!state.profile||!state.bills.length){$("#since").innerHTML="";return}
+  const prev=state.prevSeen;
+  if(!prev){$("#since").innerHTML=`<div class="since"><h3>Welcome</h3><p style="margin:0">Next time you open the app, this box will list every bill that changed since today. Your topics are marked <span class="foryou">For you</span>.</p></div>`;return}
+  const changed=state.bills.filter(b=>String(b.updatedAt||"")>prev).sort((a,b)=>Number(forMe(b))-Number(forMe(a)));
+  $("#since").innerHTML=`<div class="since"><h3>Since your last visit (${esc(prev)})</h3>${changed.length?`<ul>${changed.map(b=>`<li><button class="linkbtn" data-goto="${esc(b.id)}">${esc(b.number)}</button><div><b>${esc(b.title)}</b>${forMe(b)?'<span class="foryou">For you</span>':""}<br><span class="note">${esc(b.changeNote||b.status)}</span></div></li>`).join("")}</ul>`:`<p style="margin:0">No changes to tracked bills since then.</p>`}</div>`;
+}
+document.addEventListener("submit",async e=>{
+  if(e.target.id!=="signup")return;
+  e.preventDefault();
+  const f=e.target;
+  const role=f.querySelector("[data-role][aria-pressed=true]")?.dataset.role||"Other";
+  const interests=[...f.querySelectorAll("[data-int][aria-pressed=true]")].map(x=>x.dataset.int);
+  const p={name:f.querySelector("#nm").value.trim().slice(0,80),role,interests,joined:state.profile?.joined||today()};
+  state.profile=p;state.editing=false;store.set("profile",p);
+  renderMe();renderSince();renderBills();
+});
+document.addEventListener("click",e=>{
+  if(e.target.id==="editMe"){state.editing=true;renderMe();return}
+  const r=e.target.closest("[data-role]");if(r){r.parentElement.querySelectorAll("[data-role]").forEach(x=>x.setAttribute("aria-pressed",String(x===r)));return}
+  const i=e.target.closest("[data-int]");if(i){i.setAttribute("aria-pressed",String(i.getAttribute("aria-pressed")!=="true"))}
+});
+
+function renderDigest(){
+  const d=state.digest;
+  if(!d){$("#digest").innerHTML=`<div class="empty">No readout yet. Claude posts one each day.</div>`;return}
+  $("#digest").innerHTML=`<div class="digest">
+    <p class="note">Claude's daily readout · ${esc(d.dateLabel||d.date)}</p>
+    <h2>${esc(d.headline)}</h2>
+    <p class="lead">${esc(d.summary)}</p>
+    <ul class="items">${arr(d.items).map(it=>`<li><button class="linkbtn" data-goto="${esc(it.billId)}">${esc(it.number)}</button><div><b>${esc(it.title)}</b><br>${esc(it.text)}</div></li>`).join("")}</ul>
+  </div>
+  ${arr(d.next).length?`<div class="next"><h3>Coming up</h3><ul>${arr(d.next).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}`;
+}
+
+function renderMeta(){
+  if(state.meta&&state.meta.updated)$("#updated").textContent="Bills affecting psychologists and mental health care · Updated "+state.meta.updated;
+}
+
+/* tabs */
+const VIEWS=["week","bills","people"];
+function show(v){
+  if(!VIEWS.includes(v))v="week";
+  for(const id of VIEWS){$("#"+id).hidden=id!==v;$("#t-"+id).setAttribute("aria-selected",String(id===v))}
+}
+for(const id of VIEWS)$("#t-"+id).addEventListener("click",()=>{location.hash=id});
+window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+
+function gotoBill(id){
+  if(!id)return;
+  state.open.add(id);state.filter="all";state.q="";$("#q").value="";
+  document.querySelectorAll("#filters .chip").forEach(c=>c.setAttribute("aria-pressed",String(c.dataset.f==="all")));
+  renderBills();location.hash="bills";
+  requestAnimationFrame(()=>{const el=document.getElementById("bill-"+id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})});
+}
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-goto]");if(g){gotoBill(g.dataset.goto);return}
+  const o=e.target.closest("[data-open]");
+  if(o){const id=o.dataset.open;state.open.has(id)?state.open.delete(id):state.open.add(id);renderBills();return}
+  const c=e.target.closest("#filters .chip");
+  if(c){state.filter=c.dataset.f;document.querySelectorAll("#filters .chip").forEach(x=>x.setAttribute("aria-pressed",String(x===c)));renderBills();return}
+  const p=e.target.closest("#pfilters .chip");
+  if(p){state.pfilter=p.dataset.p;document.querySelectorAll("#pfilters .chip").forEach(x=>x.setAttribute("aria-pressed",String(x===p)));renderPeople()}
+});
+$("#q").addEventListener("input",e=>{state.q=e.target.value;renderBills()});
+
+/* data */
+const ORDER={high:0,medium:1,low:2};
+renderMe();
+async function load(){
+  const timer=setTimeout(()=>{if(!state.bills.length)$("#billList").innerHTML=`<div class="empty">Still loading. Check your connection.</div>`},10000);
+  try{
+    const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+    const d=await r.json();
+    clearTimeout(timer);
+    state.bills=arr(d.bills).sort((a,b)=>(ORDER[String(a.psychImpactLevel).toLowerCase()]??3)-(ORDER[String(b.psychImpactLevel).toLowerCase()]??3)||String(a.number).localeCompare(String(b.number)));
+    state.leaders=arr(d.leaders).sort((a,b)=>(Number(a.rank)||99)-(Number(b.rank)||99));
+    state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
+    state.meta={updated:d.updated};
+    renderBills();renderPeople();renderDigest();renderMeta();renderSince();
+    if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
+  }catch(e){
+    clearTimeout(timer);
+    const msg=`<div class="empty">Can't load the latest data. Check your connection and reopen the app.</div>`;
+    if(!state.bills.length){$("#digest").innerHTML=msg;$("#billList").innerHTML=msg;$("#peopleList").innerHTML=msg}
+  }
+}
+load();
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
+
+/* install as an app */
+let deferred=null;
+const ib=$("#install");
+const standalone=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;if(!standalone){ib.hidden=false;ib.textContent="Install app"}});
+ib.addEventListener("click",async()=>{
+  if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;ib.hidden=true;return}
+  $("#iosHelp").hidden=!$("#iosHelp").hidden;
+});
+if(ios&&!standalone){ib.hidden=false;ib.textContent="Add to Home Screen"}
+window.addEventListener("appinstalled",()=>{ib.hidden=true});
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
+}
+</script>
+</body>
+</html>
