@@ -62,6 +62,8 @@ h3{font-size:17px;margin:0}
 .next ul{margin:8px 0 0;padding-left:20px}
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 18px}
 .chip{font:600 14px "Public Sans",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
+.chip:disabled{opacity:.45;cursor:default}
+.chip[aria-pressed=true] .note{color:inherit;opacity:.8}
 .chip[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}
 input[type=search]{font:16px "Public Sans",sans-serif;flex:1 1 200px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .list{display:grid;gap:12px}
@@ -176,15 +178,15 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color
   <section class="view" id="bills" role="tabpanel" aria-labelledby="t-bills" hidden>
     <div class="tools">
       <input type="search" id="q" placeholder="Search bills, authors, topics" aria-label="Search bills">
-      <select id="topic" aria-label="Filter by topic" style="flex:1 1 200px;width:auto"><option value="">All topics</option></select>
     </div>
     <div class="tools" id="filters" role="group" aria-label="Filter bills">
       <button class="chip" data-f="all" aria-pressed="true">All</button>
       <button class="chip" data-f="active">Moving now</button>
       <button class="chip" data-f="signed">Signed</button>
-      <button class="chip" data-f="vetoed">Vetoed</button>
+      <button class="chip" data-f="vetoed">Vetoed or died</button>
       <button class="chip" data-f="high">High impact for psychologists</button>
     </div>
+    <div class="tools" id="topics" role="group" aria-label="Filter by topic"></div>
     <div class="list" id="billList"><div class="empty">Loading bills…</div></div>
   </section>
 
@@ -218,7 +220,7 @@ const arr=v=>Array.isArray(v)?v:[];
 
 function pill(b){
   const s=String(b.status||"").toLowerCase();
-  const cls=s.includes("veto")?"p-vetoed":(s.includes("sign")||s.includes("chapter"))?"p-signed":"p-active";
+  const cls=/veto|died|dead|failed/.test(s)?"p-vetoed":(s.includes("sign")||s.includes("chapter"))?"p-signed":"p-active";
   return `<span class="pill ${cls}">${esc(b.status||"In progress")}</span>`;
 }
 function rail(b){
@@ -227,10 +229,10 @@ function rail(b){
   let h="";
   for(let i=1;i<=7;i++){
     let c=i<=n?"on":"";
-    if(i===7&&n===7)c=s.includes("veto")?"end-no":"end-ok";
+    if(i===7&&n===7)c=/veto|died|dead|failed/.test(s)?"end-no":"end-ok";
     h+=`<i class="${c}"></i>`;
   }
-  const label=n===7?(s.includes("veto")?"Vetoed by the Governor":"Signed into law"):(STAGES[n-1]||"Not yet introduced");
+  const label=n===7?(s.includes("veto")?"Vetoed by the Governor":/died|dead|failed/.test(s)?"Did not pass":"Signed into law"):(STAGES[n-1]||"Not yet introduced");
   return `<div class="rail" role="img" aria-label="Stage ${n} of 7: ${esc(label)}">${h}</div><div class="stagecap">Stage ${n} of 7 · ${esc(label)}${b.nextStep?" · Next: "+esc(b.nextStep):""}</div>`;
 }
 function list(items){return arr(items).length?`<ul>${arr(items).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p class="note">None on record.</p>`}
@@ -264,15 +266,16 @@ function billCard(b){
 }
 
 function renderBills(){
+  if(document.getElementById("topics"))renderTopics();
   const q=state.q.trim().toLowerCase();
   const f=state.filter;
   const rows=state.bills.filter(b=>{
     const s=String(b.status||"").toLowerCase();
     if(f==="signed"&&!(s.includes("sign")||s.includes("chapter")))return false;
-    if(f==="vetoed"&&!s.includes("veto"))return false;
+    if(f==="vetoed"&&!/veto|died|dead|failed/.test(s))return false;
     if(f==="active"&&(Number(b.stage)>=7))return false;
     if(f==="high"&&String(b.psychImpactLevel).toLowerCase()!=="high")return false;
-    if(state.topic){const tops=arr(b.topics).map(x=>String(x).toLowerCase());if(!(INTERESTS[state.topic]?.t||[]).some(t=>tops.includes(t)))return false}
+    if(state.topic==="mine"){if(!forMe(b))return false}else if(state.topic){if(!topicMatch(b,state.topic))return false}
     if(q){const hay=[b.number,b.title,b.author,b.overview,arr(b.topics).join(" ")].join(" ").toLowerCase();if(!hay.includes(q))return false}
     return true;
   });
@@ -309,6 +312,7 @@ const ROLES=["Psychologist","Other mental health professional","Student or train
 const store={get(k){try{return JSON.parse(localStorage.getItem("mhbw."+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("mhbw."+k,JSON.stringify(v))}catch(e){}}};
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 state.profile=store.get("profile");
+state.topic=arr(state.profile&&state.profile.interests).length?"mine":"";
 state.prevSeen=store.get("lastSeen");
 state.editing=false;
 const forMe=b=>{const p=state.profile;if(!p)return false;const tops=arr(b.topics).map(x=>String(x).toLowerCase());return arr(p.interests).map(k=>ALIAS[k]||k).some(k=>(INTERESTS[k]?.t||[]).some(t=>tops.includes(t)))};
@@ -316,7 +320,8 @@ const forMe=b=>{const p=state.profile;if(!p)return false;const tops=arr(b.topics
 function renderMe(){
   const p=state.profile;
   if(p&&!state.editing){
-    $("#me").innerHTML=`<div class="hello"><h2>Hi ${esc(p.name||"there")}</h2><button class="textbtn" id="editMe">Edit my focus</button></div>`;
+    const nMine=state.bills.filter(forMe).length;
+    $("#me").innerHTML=`<div class="hello"><h2>Hi ${esc(p.name||"there")}</h2><div><button class="textbtn" data-mine="1">See my ${nMine} bill${nMine===1?"":"s"}</button> · <button class="textbtn" id="editMe">Edit my focus</button></div></div>`;
     return;
   }
   const sel=new Set(arr(p?.interests).map(k=>ALIAS[k]||k));
@@ -343,11 +348,12 @@ document.addEventListener("submit",async e=>{
   const role=f.querySelector("[data-role][aria-pressed=true]")?.dataset.role||"Other";
   const interests=[...f.querySelectorAll("[data-int][aria-pressed=true]")].map(x=>x.dataset.int);
   const p={name:f.querySelector("#nm").value.trim().slice(0,80),role,interests,joined:state.profile?.joined||today()};
-  state.profile=p;state.editing=false;store.set("profile",p);
+  state.profile=p;state.editing=false;store.set("profile",p);state.topic=p.interests.length?"mine":"";
   renderMe();renderSince();renderBills();
 });
 document.addEventListener("click",e=>{
   if(e.target.id==="editMe"){state.editing=true;renderMe();return}
+  if(e.target.closest("[data-mine]")){state.topic="mine";renderBills();location.hash="bills";return}
   const r=e.target.closest("[data-role]");if(r){r.parentElement.querySelectorAll("[data-role]").forEach(x=>x.setAttribute("aria-pressed",String(x===r)));return}
   const i=e.target.closest("[data-int]");if(i){i.setAttribute("aria-pressed",String(i.getAttribute("aria-pressed")!=="true"))}
 });
@@ -395,8 +401,15 @@ document.addEventListener("click",e=>{
   if(p){state.pfilter=p.dataset.p;document.querySelectorAll("#pfilters .chip").forEach(x=>x.setAttribute("aria-pressed",String(x===p)));renderPeople()}
 });
 $("#q").addEventListener("input",e=>{state.q=e.target.value;renderBills()});
-$("#topic").innerHTML+=Object.entries(INTERESTS).map(([k,v])=>`<option value="${k}">${esc(v.label)}</option>`).join("");
-$("#topic").addEventListener("change",e=>{state.topic=e.target.value;renderBills()});
+function topicMatch(b,k){const tops=arr(b.topics).map(x=>String(x).toLowerCase());return (INTERESTS[k]?.t||[]).some(t=>tops.includes(t))}
+function renderTopics(){
+  const mine=arr(state.profile?.interests).map(k=>ALIAS[k]||k);
+  const chips=[["","All topics",state.bills.length]];
+  if(mine.length)chips.push(["mine","My topics",state.bills.filter(forMe).length]);
+  for(const [k,v] of Object.entries(INTERESTS))chips.push([k,v.label,state.bills.filter(b=>topicMatch(b,k)).length]);
+  $("#topics").innerHTML=chips.map(([k,l,n])=>`<button class="chip" data-topic="${k}" aria-pressed="${(state.topic||"")===k}" ${n?"":"disabled"}>${esc(l)} <span class="note">${n}</span></button>`).join("");
+}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-topic]");if(t){state.topic=t.dataset.topic;renderTopics();renderBills()}});
 
 
 /* ---------- Take action ---------- */
@@ -432,6 +445,7 @@ function stageSteps(b){
   if(n===4)return[{...own,t:"Contact your legislator before the floor vote",d:"Send a short email or call your Assemblymember and Senator's Capitol office and say how you'd like them to vote."},track,{t:"Rally colleagues",d:"Share this bill with your consultation group or local psychological association chapter. A few constituent emails from one district stand out."}];
   if(n===5)return[{...letter,t:"Send your letter to the second house"},own,{t:"Watch for amendments",d:"Bills often change in the second house. Re-read the latest version before each contact and update your position if needed."},cpa];
   if(n===6)return[{t:"Ask the Governor to sign or veto",d:"Send a short message through the Governor's contact page, choosing the topic for pending legislation. Use the draft below with \"Governor\" selected.",u:L.gov,ul:"Governor's contact page"},cpa,{t:"Thank the author",d:"A brief thank-you builds a relationship you can use on future bills."}];
+  if(/died|dead|failed/.test(s))return[{t:"Find out why it stalled",d:"Bills often die over cost or opposition in committee. The bill's sources and committee analyses explain the concerns a new version would need to address."},{t:"Ask the author to reintroduce",d:"Contact "+author.replace(/\s*\(.*\)/,"")+" and say you'd support a new version in the 2027–28 session. Offer your clinical perspective."},cpa,track];
   if(s.includes("veto"))return[{t:"Read the veto message",d:"The Governor's reasons show what a revised bill would need to change. It's linked in the bill's sources."},{t:"Ask the author to reintroduce",d:"Thank "+author.replace(/\s*\(.*\)/,"")+" and say you'd support a revised version that addresses the veto concerns. Offer your clinical perspective."},cpa,track];
   return[{t:"Prepare for implementation",d:"Check the bill's 'Possible actions' for practice changes before the law takes effect."},{t:"Comment on regulations",d:"Agencies such as DMHC, the Department of Insurance or the Board of Psychology may write rules to carry out the law. Watch for public-comment periods."},{t:"Thank the author",d:"A short thank-you note keeps the door open for future issues."},{t:"Tell colleagues",d:"Share what changes and when, so your network is ready."}];
 }
@@ -453,7 +467,7 @@ const POSITIONS={support:"Support",oppose:"Oppose",amend:"Support if amended",th
 const RECIPS={mine:"My legislator",author:"Bill author",chair:"Committee chair",gov:"Governor"};
 function govName(){return today()>="2027-01-04"?"Governor Xavier Becerra":"Governor Gavin Newsom"}
 function defaultPos(b){const s=String(b.status).toLowerCase();if(s.includes("veto"))return"reintro";if(Number(b.stage)>=7)return"thanks";return"support"}
-function stagePhrase(b){const n=Number(b.stage)||1;return({1:"was recently introduced",2:"is pending in policy committee",3:"is pending in the Appropriations Committee",4:"has passed its house of origin",5:"is now before the second house",6:"is on the Governor's desk"})[n]||(String(b.status).toLowerCase().includes("veto")?"was vetoed":"was signed into law")}
+function stagePhrase(b){const n=Number(b.stage)||1;return({1:"was recently introduced",2:"is pending in policy committee",3:"is pending in the Appropriations Committee",4:"has passed its house of origin",5:"is now before the second house",6:"is on the Governor's desk"})[n]||(/veto/.test(String(b.status).toLowerCase())?"was vetoed":/died|dead|failed/.test(String(b.status).toLowerCase())?"did not pass":"was signed into law")}
 function firstSentence(t){const m=String(t||"").match(/^.*?[.!?](\s|$)/);return m?m[0].trim():String(t||"")}
 function draft(b,f){
   const raw=(b.author||"").replace(/\s*\(.*\)/,"");
@@ -495,7 +509,8 @@ function renderAct(){
   sel.innerHTML=state.bills.map(b=>`<option value="${esc(b.id)}" ${b.id===cur?"selected":""}>${esc(b.number)}: ${esc(b.title)}</option>`).join("");
   const b=state.bills.find(x=>x.id===cur);
   const n=Number(b.stage)||1, st=STAGE_INFO[n];
-  const fin=n>=7?(String(b.status).toLowerCase().includes("veto")?"Vetoed. Advocacy now means shaping the next version.":"Signed into law. Advocacy now means implementation and building relationships."):st.why;
+  const outc=/veto/.test(String(b.status).toLowerCase())?"Vetoed":/died|dead|failed/.test(String(b.status).toLowerCase())?"Did not pass":"Signed into law";
+  const fin=n>=7?(outc!=="Signed into law"?outc+". Advocacy now means shaping the next version.":"Signed into law. Advocacy now means implementation and building relationships."):st.why;
   const done=store.get("done_"+b.id)||[];
   const steps=stageSteps(b);
   const pf=actForm(), prof=state.profile||{};
@@ -503,7 +518,7 @@ function renderAct(){
   state.actF=f;
   const link=(u,t)=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`:"";
   $("#actBody").innerHTML=`<div class="act">
-  <div class="act-stage"><p class="note" style="color:inherit;opacity:.8;margin:0">${esc(b.number)} · ${esc(b.status)}</p><h2>${esc(n>=7?(String(b.status).toLowerCase().includes("veto")?"Vetoed":"Signed into law"):st.t)}</h2>${rail(b)}<p>${esc(fin)}</p></div>
+  <div class="act-stage"><p class="note" style="color:inherit;opacity:.8;margin:0">${esc(b.number)} · ${esc(b.status)}</p><h2>${esc(n>=7?outc:st.t)}</h2>${rail(b)}<p>${esc(fin)}</p></div>
   <h3>Do this now</h3>
   <ul class="todo">${steps.map((x,i)=>`<li class="${done.includes(i)?"done":""}"><input type="checkbox" data-done="${i}" ${done.includes(i)?"checked":""} aria-label="Mark done: ${esc(x.t)}"><div><b>${esc(x.t)}</b><p>${esc(x.d)}${link(x.u,x.ul)}${link(x.u2,x.ul2)}</p></div></li>`).join("")}</ul>
   <h3>Write to a decision-maker</h3>
@@ -569,7 +584,7 @@ async function load(){
     state.leaders=arr(d.leaders).sort((a,b)=>(Number(a.rank)||99)-(Number(b.rank)||99));
     state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
     state.meta={updated:d.updated};
-    renderBills();renderPeople();renderDigest();renderMeta();renderSince();if(!document.querySelector(".draft"))renderAct();
+    renderBills();renderPeople();renderDigest();renderMeta();renderSince();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
     if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
   }catch(e){
     clearTimeout(timer);
