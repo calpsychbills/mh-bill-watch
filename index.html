@@ -143,6 +143,10 @@ textarea{min-height:320px;line-height:1.5}
 .contact{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .contact b{display:block}.contact .note{display:block;margin:2px 0 6px}
 .tip{font-size:14px;color:var(--mute);margin:8px 0 0}
+.askwrap{position:fixed;inset:0;background:rgba(20,10,30,.45);display:grid;place-items:center;padding:16px;z-index:20}
+.askwrap[hidden]{display:none}
+.askbox{background:var(--bg);color:var(--ink);border-radius:16px;padding:20px;max-width:560px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.askbox h2{margin:0 0 4px}
 footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color:var(--mute)}
 @media(max-width:600px){.tab{padding:10px 8px;font-size:15px}.imp{margin-left:0;width:100%}.top .btn{width:100%}}
 @media(prefers-reduced-motion:no-preference){.body:not([hidden]){animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(-4px)}}}
@@ -205,6 +209,16 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color
   </section>
 </main>
 
+<div class="askwrap" id="askWrap" hidden>
+  <div class="askbox" role="dialog" aria-modal="true" aria-labelledby="askTitle">
+    <h2 id="askTitle">Ask Claude</h2>
+    <p class="note" id="askBill"></p>
+    <div class="field"><label for="askQ">Your question</label><textarea id="askQ" style="min-height:110px" placeholder="e.g. What does this mean for a solo private practice that bills insurance?"></textarea></div>
+    <div class="opts" id="askIdeas"></div>
+    <div class="row" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="btn" id="askGo">Copy question &amp; open Claude</button><button class="btn ghost" id="askClose">Cancel</button></div>
+    <p class="tip">This opens Claude in a new tab with your question and the bill details filled in, and also copies them so you can paste if needed. A free Claude account works. Don't include patient-identifying details.</p>
+  </div>
+</div>
 <footer>
   <div class="wrap">Impact ratings and suggested actions are Claude's analysis based on public sources. They aren't legal advice. Check each bill's official text on <a href="https://leginfo.legislature.ca.gov/">leginfo.legislature.ca.gov</a>. Claude checks for bill activity and posts a new readout every day. Your sign-up details stay on this device only. Nobody else sees them.</div>
 </footer>
@@ -259,7 +273,7 @@ function billCard(b){
       <div><h4>Supporting</h4>${list(b.supporters)}</div>
       <div><h4>Opposing</h4>${list(b.opponents)}</div>
     </div>
-    <div class="sec"><h4>Possible actions</h4><ul class="actions">${arr(b.actions).map(a=>`<li><span>${esc(a)}</span></li>`).join("")}</ul><button class="btn" style="margin-top:12px" data-act="${esc(b.id)}">Take action on ${esc(b.number)}</button></div>
+    <div class="sec"><h4>Possible actions</h4><ul class="actions">${arr(b.actions).map(a=>`<li><span>${esc(a)}</span></li>`).join("")}</ul><div class="row" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn" data-act="${esc(b.id)}">Take action on ${esc(b.number)}</button><button class="btn ghost" data-ask="${esc(b.id)}">Ask Claude about this bill</button></div></div>
     ${src?`<div class="sec src"><h4>Sources</h4>${src}</div>`:""}
   </div>
 </article>`;
@@ -412,6 +426,40 @@ function renderTopics(){
 document.addEventListener("click",e=>{const t=e.target.closest("[data-topic]");if(t){state.topic=t.dataset.topic;renderTopics();renderBills()}});
 
 
+
+/* ---------- Ask Claude ---------- */
+const ASK_IDEAS=["What does this mean for my practice?","What should I tell my clients about this?","What are the strongest arguments for and against it?","Help me write testimony for a hearing","What could change before it becomes law?"];
+let askId=null;
+function openAsk(id){
+  const b=state.bills.find(x=>x.id===id);if(!b)return;askId=id;
+  $("#askBill").textContent=b.number+": "+b.title+" · "+(b.status||"");
+  $("#askQ").value="";
+  $("#askIdeas").innerHTML=ASK_IDEAS.map(q=>`<button type="button" class="chip" data-idea="${esc(q)}">${esc(q)}</button>`).join("");
+  $("#askWrap").hidden=false;setTimeout(()=>$("#askQ").focus(),50);
+}
+function askPrompt(b,q){
+  const p=state.profile||{};
+  return [`I'm ${p.role?("a "+p.role.toLowerCase()):"a mental health professional"} in California.`,
+  `Question: ${q||"What does this bill mean for psychologists and other mental health professionals, and what should I do about it?"}`,"",
+  `Bill: California ${b.number} (${b.session||""} session): ${b.title}`,`Author: ${b.author||""}`,`Status: ${b.status||""}${b.nextStep?" (next: "+b.nextStep+")":""}`,
+  `Summary: ${b.overview||""}`,`Impact on psychologists (from my tracker): ${b.psychImpact||""}`,
+  `Sources: ${arr(b.sources).map(x=>x.url).join(" ")}`,"",
+  "Please check the current status and text on leginfo.legislature.ca.gov if you can, keep the answer practical and balanced, and note anything you're unsure about. This isn't legal advice."].join("\n");
+}
+document.addEventListener("click",async e=>{
+  const a=e.target.closest("[data-ask]");if(a){openAsk(a.dataset.ask);return}
+  const i=e.target.closest("[data-idea]");if(i){$("#askQ").value=i.dataset.idea;$("#askQ").focus();return}
+  if(e.target.id==="askClose"||e.target.id==="askWrap"){$("#askWrap").hidden=true;return}
+  if(e.target.id==="askGo"){
+    const b=state.bills.find(x=>x.id===askId);if(!b)return;
+    const text=askPrompt(b,$("#askQ").value.trim());
+    try{await navigator.clipboard.writeText(text)}catch(err){}
+    window.open("https://claude.ai/new?q="+encodeURIComponent(text),"_blank","noopener");
+    $("#askWrap").hidden=true;
+  }
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#askWrap").hidden)$("#askWrap").hidden=true});
+
 /* ---------- Take action ---------- */
 const L={
   portal:"https://calegislation.lc.ca.gov/Advocates/",
@@ -539,6 +587,7 @@ function renderAct(){
     <div class="row"><button class="btn" id="dCopy">Copy text</button><a class="btn ghost" style="display:inline-flex;align-items:center;text-decoration:none" href="${L.findrep}" target="_blank" rel="noopener">Find my legislators ↗</a><span class="note" id="dMsg" aria-live="polite"></span></div>
     <p class="tip">Short, personal and specific works best. Legislators' offices count constituent messages, so mention that you live in their district. Never include information that could identify a patient.</p>
   </div>
+  <p style="margin-top:14px"><button class="btn ghost" data-ask="${esc(b.id)}">Ask Claude about ${esc(b.number)}</button></p>
   <h3>People to connect with</h3>
   <div class="contacts">${peopleFor(b).map(p=>`<div class="contact"><b>${esc(p.name)}</b><span class="note">${esc(p.role)}</span>${esc(p.why)}${p.url&&safeUrl(p.url)?`<br><a href="${safeUrl(p.url)}" target="_blank" rel="noopener">Website ↗</a>`:""}</div>`).join("")}</div>
   <h3>Join the mailing lists</h3>
