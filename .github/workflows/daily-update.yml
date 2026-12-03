@@ -1,0 +1,61 @@
+name: Daily update
+
+on:
+  schedule:
+    # GitHub cron is UTC: 13:17 UTC = 5:17 AM PST (6:17 AM during daylight time)
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: data-json
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build prompt
+        id: prompt
+        run: |
+          TODAY=$(TZ=America/Los_Angeles date +%F)
+          LABEL=$(TZ=America/Los_Angeles date "+%A, %b. %-d, %Y")
+          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
+          {
+            echo "text<<PROMPT_EOF"
+            echo "Today is $LABEL ($TODAY, Pacific time)."
+            echo
+            cat .github/prompts/daily-update.md
+            echo "PROMPT_EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Run Claude
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ steps.prompt.outputs.text }}
+          claude_args: |
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*)"
+
+      - name: Validate, commit and push
+        run: |
+          # Only data.json may change; discard anything else Claude touched.
+          git checkout -- . ':!data.json' 2>/dev/null || true
+          git clean -fdq -e data.json
+          python3 -m json.tool data.json > /dev/null
+          if git diff --quiet -- data.json; then
+            echo "No changes to data.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Daily update ${{ steps.prompt.outputs.today }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
