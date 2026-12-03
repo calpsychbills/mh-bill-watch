@@ -1,5 +1,5 @@
 {
- "updated": "Dec. 2, 2026",
+ "updated": "Dec. 3, 2026",
  "bills": [
   {
    "id": "ab1876",
@@ -1273,6 +1273,27 @@
   }
  ],
  "readouts": [
+  {
+   "date": "2026-12-03",
+   "dateLabel": "Thursday, Dec. 3, 2026",
+   "headline": "Quiet before Monday: no bill changes, new session opens Dec. 7",
+   "summary": "No tracked bill changed in the last two days; the 2025–26 session is closed and new bills cannot be filed until the 2027–28 Legislature convenes on Monday, Dec. 7. After that one-day organizational session, lawmakers recess until Jan. 4, when Governor-elect Becerra is sworn in. The main item to watch remains a reintroduced AI-in-psychotherapy bill from Sen. Padilla.",
+   "items": [
+    {
+     "billId": "sb903",
+     "number": "SB 903",
+     "title": "AI in psychotherapy: no new bill yet",
+     "text": "Sen. Padilla has said he will reintroduce the measure in the new session. Bills can be filed starting Dec. 7."
+    }
+   ],
+   "next": [
+    "Dec. 7, 2026: the 2027–28 session convenes, members are sworn in, and new bills can be introduced",
+    "Jan. 1, 2027: most 2026 laws take effect, including AB 1979, AB 2011 and SB 934",
+    "Jan. 4, 2027: the Legislature reconvenes and Governor-elect Becerra is sworn in",
+    "January 2027: new committee chairs are announced and budget talks begin",
+    "February 2027: deadline to introduce bills"
+   ]
+  },
   {
    "date": "2026-12-02",
    "dateLabel": "Wednesday, Dec. 2, 2026",
