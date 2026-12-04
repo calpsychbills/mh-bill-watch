@@ -12,16 +12,24 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch samples
         run: |
-          mkdir -p out
+          mkdir -p out w
           B=https://downloads.leginfo.legislature.ca.gov
-          curl -sSf -m 120 -o out/pubinfo_Readme.pdf $B/pubinfo_Readme.pdf
-          curl -sSf -m 120 -o out/daily_Wed.zip $B/pubinfo_daily_Wed.zip
-          curl -sSf -m 120 -o out/daily_Tue.zip $B/pubinfo_daily_Tue.zip || true
-          curl -sS -m 60 $B/ | grep -o 'href="[^"]*"' > out/index.txt
-          unzip -l out/daily_Wed.zip | head -80
+          curl -sSf -m 120 -o out/pubinfo_load.zip $B/pubinfo_load.zip
+          curl -sSf -m 900 -o w/p.zip $B/pubinfo_2025.zip
+          cd w
+          unzip -l p.zip | grep -v '_[0-9]*\.lob$' > ../out/listing.txt
+          unzip -l p.zip | grep -c '\.lob$' >> ../out/listing.txt
+          unzip -q p.zip '*.dat'
+          for f in *.dat; do echo "== $f $(wc -l < $f)"; head -c 1500 $f; echo; done > ../out/heads.txt
+          unzip -q p.zip 'BILL_VERSION_TBL_1.lob' 'BILL_VERSION_TBL_2.lob' 'BILL_ANALYSIS_TBL_1.lob' || true
+          head -c 20000 BILL_VERSION_TBL_1.lob > ../out/ver1.lob || true
+          head -c 3000 BILL_ANALYSIS_TBL_1.lob > ../out/an1.lob || true
+          grep -P '\tSB\t0*903\t|SB903' BILL_HISTORY_TBL.dat | head -40 > ../out/sb903_hist.txt || true
+          grep 'SB903' BILL_TBL.dat > ../out/sb903_bill.txt || true
+          grep 'SB903' BILL_VERSION_TBL.dat | head > ../out/sb903_ver.txt || true
       - name: Publish results branch
         run: |
-          cd out
+          cd $GITHUB_WORKSPACE/out
           git init -q -b tracker-results
           git config user.name ci; git config user.email ci@users.noreply.github.com
           git add -A; git commit -qm "results $GITHUB_RUN_ID"
