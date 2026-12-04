@@ -6,9 +6,6 @@ on:
   schedule:
     # GitHub cron is UTC: 13:17 UTC = 5:17 AM PST (6:17 AM during daylight time)
     - cron: "17 13 * * *"
-  push:
-    branches: [main]
-    paths: [".github/workflows/daily-update.yml"]
   workflow_dispatch:
     inputs:
       max_candidates:
