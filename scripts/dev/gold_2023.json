@@ -1,0 +1,403 @@
+{
+ "AB 941": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "AB 1991": {
+  "sources": [
+   "bbs",
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "AB 2270": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "AB 2566": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "AB 2581": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "AB 2862": {
+  "sources": [
+   "bbs",
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "SB 11": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "SB 26": {
+  "sources": [
+   "bbs",
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 238": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "SB 294": {
+  "sources": [
+   "bbs",
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "SB 402": {
+  "sources": [
+   "bbs",
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 513": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "SB 766": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "SB 1024": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "SB 1067": {
+  "sources": [
+   "bbs",
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "SB 1526": {
+  "sources": [
+   "bbs",
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "AB 232": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "AB 665": {
+  "sources": [
+   "bbs",
+   "bop",
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1451": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "SB 372": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "admin"
+ },
+ "SB 373": {
+  "sources": [
+   "bbs",
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "SB 509": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "core"
+ },
+ "SB 525": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "admin"
+ },
+ "SB 544": {
+  "sources": [
+   "bbs",
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "SB 887": {
+  "sources": [
+   "bbs"
+  ],
+  "tier": "admin"
+ },
+ "AB 236": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "SB 999": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "SB 1120": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "SB 1451": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "AB 2703": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "SB 1012": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "AB 2282": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "AB 2051": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "AB 282": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "core"
+ },
+ "SB 815": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "SB 802": {
+  "sources": [
+   "bop"
+  ],
+  "tier": "admin"
+ },
+ "AB 1470": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1907": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2119": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2154": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2352": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2411": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2479": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 2711": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 2995": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 997": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "SB 1043": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 1082": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 1184": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 1238": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 1397": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 33": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 283": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 289": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 349": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 459": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 512": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 839": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 845": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1437": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 43": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 232": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 282": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 873": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 1360": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ }
+}

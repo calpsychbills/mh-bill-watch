@@ -1,0 +1,635 @@
+{
+ "AB 82": {
+  "sources": [
+   "board",
+   "cpa"
+  ],
+  "tier": "core"
+ },
+ "AB 257": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 277": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 282": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 346": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 427": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 479": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 489": {
+  "sources": [
+   "board",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 667": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 742": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 1558": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 1568": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 1598": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 1767": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 1775": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 1811": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 1979": {
+  "sources": [
+   "board",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 1988": {
+  "sources": [
+   "board",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 2011": {
+  "sources": [
+   "board",
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 2140": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 2164": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 2259": {
+  "sources": [
+   "board",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 2352": {
+  "sources": [
+   "board",
+   "cbhpc",
+   "cpa"
+  ],
+  "tier": "core"
+ },
+ "AB 2366": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 2511": {
+  "sources": [
+   "board",
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 2551": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 2575": {
+  "sources": [
+   "board",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 160": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 402": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "SB 470": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 497": {
+  "sources": [
+   "board",
+   "cpa"
+  ],
+  "tier": "core"
+ },
+ "SB 579": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "SB 641": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 744": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 775": {
+  "sources": [
+   "board",
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 903": {
+  "sources": [
+   "board",
+   "cbhpc",
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 934": {
+  "sources": [
+   "board",
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 993": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "SB 1146": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 1159": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 1248": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 1391": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "SB 1445": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 81": {
+  "sources": [
+   "board"
+  ],
+  "tier": "core"
+ },
+ "AB 985": {
+  "sources": [
+   "board"
+  ],
+  "tier": "admin"
+ },
+ "AB 46": {
+  "sources": [
+   "cbhpc",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 96": {
+  "sources": [
+   "cbhpc",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 669": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1328": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 1540": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1556": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1586": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 1626": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1825": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1932": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1970": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2003": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2093": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2150": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 2161": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 2201": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 2343": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 2460": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 28": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 35": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 490": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 812": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 936": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "SB 989": {
+  "sources": [
+   "cbhpc",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 1016": {
+  "sources": [
+   "cbhpc",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 1202": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "SB 1401": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SCR 145": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1267": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1579": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 331": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 1221": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1899": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "SB 926": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 73": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 255": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 339": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "AB 384": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 416": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AB 1037": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "ACR 23": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "AJR 3": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "SB 319": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "admin"
+ },
+ "SB 530": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 531": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 820": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 823": {
+  "sources": [
+   "cbhpc"
+  ],
+  "tier": "core"
+ },
+ "SB 895": {
+  "sources": [
+   "cpa"
+  ],
+  "tier": "admin"
+ },
+ "SB 1049": {
+  "sources": [
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 2233": {
+  "sources": [
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 1876": {
+  "sources": [
+   "cpa",
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 626": {
+  "sources": [
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 1119": {
+  "sources": [
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 1709": {
+  "sources": [
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "SB 1242": {
+  "sources": [
+   "tracked"
+  ],
+  "tier": "core"
+ },
+ "AB 1103": {
+  "sources": [
+   "tracked"
+  ],
+  "tier": "core"
+ }
+}

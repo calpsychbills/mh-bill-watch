@@ -14,12 +14,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q pypdf
-      - name: Gold lists
-        run: python3 scripts/dev/fetch_gold.py out/gold
       - name: Build 2025-26 corpus
         run: |
-          curl -sSf -m 900 -o /tmp/p.zip https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
-          cd scripts && python3 build_corpus.py /tmp/p.zip $GITHUB_WORKSPACE/out/corpus_2025.jsonl.gz --all-versions --max-body 60000
+          curl -sSf -m 900 -o /tmp/p.zip https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip
+          cd scripts && python3 build_corpus.py /tmp/p.zip $GITHUB_WORKSPACE/out/corpus_2023.jsonl.gz --all-versions --max-body 60000
           ls -la $GITHUB_WORKSPACE/out
       - name: Publish results branch
         run: |
