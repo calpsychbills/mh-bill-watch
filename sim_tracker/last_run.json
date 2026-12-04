@@ -1,0 +1,21 @@
+{
+ "amended": [],
+ "candidates_in_task": 0,
+ "candidates_pending": 0,
+ "date": "2026-12-03",
+ "measures_in_file": 5065,
+ "needs_claude": false,
+ "sessions": [
+  "20252026"
+ ],
+ "tracked_changes": [
+  {
+   "amended": false,
+   "billId": "sb1016",
+   "notes": [],
+   "number": "SB 1016",
+   "stage": 7,
+   "status": "Died"
+  }
+ ]
+}

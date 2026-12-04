@@ -1,0 +1,356 @@
+{
+ "tracked": {
+  "202520260AB1103": {
+   "hearings": [
+    "2025-04-29 Asm Health",
+    "2025-05-14 Asm Appropriations",
+    "2025-06-25 Sen Health",
+    "2025-07-08 Sen Judiciary"
+   ],
+   "history_len": 30,
+   "last_action": [
+    "2025-10-10",
+    "Chaptered by Secretary of State - Chapter 571, Statutes of 2025."
+   ],
+   "version": "20250AB110390CHP"
+  },
+  "202520260AB1709": {
+   "hearings": [
+    "2026-04-16 Asm Privacy and Consumer Protection",
+    "2026-04-21 Asm Judiciary",
+    "2026-05-13 Asm Appropriations",
+    "2026-05-14 Asm Appropriations",
+    "2026-06-22 Sen Privacy, Digital Technologies, and Consumer Protection",
+    "2026-06-30 Sen Judiciary",
+    "2026-08-03 Sen Appropriations",
+    "2026-08-13 Sen Appropriations"
+   ],
+   "history_len": 33,
+   "last_action": [
+    "2026-09-10",
+    "Chaptered by Secretary of State - Chapter 183, Statutes of 2026."
+   ],
+   "version": "20250AB170991CHP"
+  },
+  "202520260AB1876": {
+   "hearings": [
+    "2026-03-17 Asm Health",
+    "2026-04-14 Asm Judiciary",
+    "2026-04-29 Asm Appropriations",
+    "2026-06-03 Sen Health",
+    "2026-06-23 Sen Judiciary"
+   ],
+   "history_len": 21,
+   "last_action": [
+    "2026-09-30",
+    "Chaptered by Secretary of State - Chapter 903, Statutes of 2026."
+   ],
+   "version": "20250AB187697CHP"
+  },
+  "202520260AB1979": {
+   "hearings": [
+    "2026-04-07 Asm Health",
+    "2026-04-21 Asm Privacy and Consumer Protection",
+    "2026-04-21 Asm Privacy and Consumer Protection",
+    "2026-05-13 Asm Appropriations",
+    "2026-05-14 Asm Appropriations",
+    "2026-06-15 Sen Privacy, Digital Technologies, and Consumer Protection",
+    "2026-07-01 Sen Health",
+    "2026-08-03 Sen Appropriations",
+    "2026-08-13 Sen Appropriations"
+   ],
+   "history_len": 37,
+   "last_action": [
+    "2026-09-30",
+    "Chaptered by Secretary of State - Chapter 854, Statutes of 2026."
+   ],
+   "version": "20250AB197989CHP"
+  },
+  "202520260AB1988": {
+   "hearings": [
+    "2026-04-16 Asm Privacy and Consumer Protection",
+    "2026-04-21 Asm Health",
+    "2026-05-06 Asm Appropriations",
+    "2026-05-14 Asm Appropriations",
+    "2026-06-22 Sen Privacy, Digital Technologies, and Consumer Protection"
+   ],
+   "history_len": 18,
+   "last_action": [
+    "2026-06-26",
+    "In committee: Set,  final hearing. Hearing canceled at the request of author."
+   ],
+   "version": "20250AB198898AMD"
+  },
+  "202520260AB2011": {
+   "hearings": [
+    "2026-03-24 Asm Health",
+    "2026-04-08 Asm Appropriations",
+    "2026-06-10 Sen Health",
+    "2026-06-22 Sen Appropriations",
+    "2026-08-13 Sen Appropriations"
+   ],
+   "history_len": 21,
+   "last_action": [
+    "2026-09-30",
+    "Chaptered by Secretary of State - Chapter 915, Statutes of 2026."
+   ],
+   "version": "20250AB201195CHP"
+  },
+  "202520260AB2233": {
+   "hearings": [
+    "2026-03-24 Asm Health",
+    "2026-04-08 Asm Appropriations",
+    "2026-06-03 Sen Health"
+   ],
+   "history_len": 21,
+   "last_action": [
+    "2026-09-27",
+    "Chaptered by Secretary of State - Chapter 591, Statutes of 2026."
+   ],
+   "version": "20250AB223395CHP"
+  },
+  "202520260AB2259": {
+   "hearings": [
+    "2026-03-24 Asm Public Safety",
+    "2026-04-22 Asm Appropriations",
+    "2026-05-14 Asm Appropriations"
+   ],
+   "history_len": 6,
+   "last_action": [
+    "2026-05-14",
+    "In committee:  Held under submission."
+   ],
+   "version": "20250AB225999INT"
+  },
+  "202520260AB2511": {
+   "hearings": [
+    "2026-04-08 Asm Labor and Employment",
+    "2026-04-21 Asm Health",
+    "2026-05-06 Asm Appropriations",
+    "2026-05-14 Asm Appropriations"
+   ],
+   "history_len": 9,
+   "last_action": [
+    "2026-05-14",
+    "In committee:  Held under submission."
+   ],
+   "version": "20250AB251199INT"
+  },
+  "202520260AB2575": {
+   "hearings": [
+    "2026-04-07 Asm Health",
+    "2026-04-08 Asm Labor and Employment",
+    "2026-04-21 Asm Privacy and Consumer Protection",
+    "2026-05-13 Asm Appropriations",
+    "2026-05-14 Asm Appropriations",
+    "2026-06-17 Sen Health",
+    "2026-06-24 Sen Labor, Public Employment and Retirement",
+    "2026-06-29 Sen Privacy, Digital Technologies, and Consumer Protection",
+    "2026-08-03 Sen Appropriations",
+    "2026-08-13 Sen Appropriations"
+   ],
+   "history_len": 43,
+   "last_action": [
+    "2026-09-30",
+    "Vetoed by Governor."
+   ],
+   "version": "20250AB257589ENR"
+  },
+  "202520260AB46": {
+   "hearings": [
+    "2025-04-29 Asm Public Safety",
+    "2025-05-14 Asm Appropriations",
+    "2025-07-08 Sen Public Safety",
+    "2026-03-17 Sen Public Safety",
+    "2026-05-11 Sen Appropriations",
+    "2026-05-14 Sen Appropriations"
+   ],
+   "history_len": 34,
+   "last_action": [
+    "2026-06-29",
+    "Chaptered by Secretary of State - Chapter 18, Statutes of 2026."
+   ],
+   "version": "20250AB4692CHP"
+  },
+  "202520260AB489": {
+   "hearings": [
+    "2025-04-01 Asm Business and Professions",
+    "2025-04-22 Asm Privacy and Consumer Protection",
+    "2025-05-07 Asm Appropriations",
+    "2025-05-23 Asm Appropriations",
+    "2025-06-23 Sen Business, Professions and Economic Development",
+    "2025-07-15 Sen Judiciary",
+    "2025-08-18 Sen Appropriations",
+    "2025-08-29 Sen Appropriations"
+   ],
+   "history_len": 28,
+   "last_action": [
+    "2025-10-11",
+    "Chaptered by Secretary of State - Chapter 615, Statutes of 2025."
+   ],
+   "version": "20250AB48994CHP"
+  },
+  "202520260AB96": {
+   "hearings": [
+    "2026-01-13 Asm Health",
+    "2026-01-22 Asm Appropriations",
+    "2026-06-03 Sen Health"
+   ],
+   "history_len": 22,
+   "last_action": [
+    "2026-09-27",
+    "Chaptered by Secretary of State - Chapter 497, Statutes of 2026."
+   ],
+   "version": "20250AB9695CHP"
+  },
+  "202520260SB1016": {
+   "hearings": [
+    "2026-04-21 Sen Judiciary",
+    "2026-05-11 Sen Appropriations",
+    "2026-05-14 Sen Appropriations",
+    "2026-06-16 Asm Judiciary",
+    "2026-06-30 Asm Health",
+    "2026-08-05 Asm Appropriations",
+    "2026-08-13 Asm Appropriations"
+   ],
+   "history_len": 24,
+   "last_action": [
+    "2026-08-13",
+    "August  13 hearing: Held in committee and under submission."
+   ],
+   "version": "20250SB101694AMD"
+  },
+  "202520260SB1049": {
+   "hearings": [
+    "2026-03-25 Sen Health",
+    "2026-04-13 Sen Appropriations",
+    "2026-05-14 Sen Appropriations",
+    "2026-06-23 Asm Health",
+    "2026-08-05 Asm Appropriations",
+    "2026-08-13 Asm Appropriations"
+   ],
+   "history_len": 27,
+   "last_action": [
+    "2026-09-30",
+    "Chaptered by Secretary of State.  Chapter 1001, Statutes of 2026."
+   ],
+   "version": "20250SB104995CHP"
+  },
+  "202520260SB1119": {
+   "hearings": [
+    "2026-04-20 Sen Privacy, Digital Technologies, and Consumer Protection",
+    "2026-04-21 Sen Judiciary",
+    "2026-05-11 Sen Appropriations",
+    "2026-05-14 Sen Appropriations",
+    "2026-06-16 Asm Judiciary",
+    "2026-07-01 Asm Privacy and Consumer Protection",
+    "2026-08-05 Asm Appropriations",
+    "2026-08-13 Asm Appropriations"
+   ],
+   "history_len": 41,
+   "last_action": [
+    "2026-09-10",
+    "Chaptered by Secretary of State.  Chapter 190, Statutes of 2026."
+   ],
+   "version": "20250SB111992CHP"
+  },
+  "202520260SB1242": {
+   "hearings": [
+    "2026-04-28 Sen Judiciary",
+    "2026-06-30 Asm Judiciary",
+    "2026-08-05 Asm Appropriations",
+    "2026-08-13 Asm Appropriations"
+   ],
+   "history_len": 23,
+   "last_action": [
+    "2026-09-27",
+    "Chaptered by Secretary of State.  Chapter 687, Statutes of 2026."
+   ],
+   "version": "20250SB124294CHP"
+  },
+  "202520260SB626": {
+   "hearings": [
+    "2025-04-30 Sen Health",
+    "2025-05-19 Sen Appropriations",
+    "2025-05-23 Sen Appropriations",
+    "2025-07-15 Asm Health",
+    "2025-08-20 Asm Appropriations"
+   ],
+   "history_len": 37,
+   "last_action": [
+    "2026-09-30",
+    "Chaptered by Secretary of State.  Chapter 973, Statutes of 2026."
+   ],
+   "version": "20250SB62693CHP"
+  },
+  "202520260SB775": {
+   "hearings": [
+    "2025-04-28 Sen Business, Professions and Economic Development",
+    "2025-05-12 Sen Appropriations",
+    "2025-05-23 Sen Appropriations",
+    "2025-07-08 Asm Business and Professions",
+    "2025-08-20 Asm Appropriations",
+    "2025-08-29 Asm Appropriations"
+   ],
+   "history_len": 31,
+   "last_action": [
+    "2025-10-13",
+    "Chaptered by Secretary of State.  Chapter 787, Statutes of 2025."
+   ],
+   "version": "20250SB77592CHP"
+  },
+  "202520260SB903": {
+   "hearings": [
+    "2026-04-13 Sen Business, Professions and Economic Development",
+    "2026-04-20 Sen Privacy, Digital Technologies, and Consumer Protection",
+    "2026-05-04 Sen Appropriations",
+    "2026-05-14 Sen Appropriations",
+    "2026-06-16 Asm Business and Professions",
+    "2026-07-01 Asm Privacy and Consumer Protection",
+    "2026-08-05 Asm Appropriations",
+    "2026-08-13 Asm Appropriations"
+   ],
+   "history_len": 34,
+   "last_action": [
+    "2026-09-30",
+    "In Senate. Consideration of Governor's veto pending."
+   ],
+   "version": "20250SB90394ENR"
+  },
+  "202520260SB934": {
+   "hearings": [
+    "2026-04-07 Sen Judiciary",
+    "2026-04-20 Sen Appropriations",
+    "2026-05-14 Sen Appropriations",
+    "2026-06-09 Asm Judiciary",
+    "2026-08-05 Asm Appropriations",
+    "2026-08-13 Asm Appropriations"
+   ],
+   "history_len": 30,
+   "last_action": [
+    "2026-09-26",
+    "Chaptered by Secretary of State.  Chapter 469, Statutes of 2026."
+   ],
+   "version": "20250SB93493CHP"
+  },
+  "202520260SB989": {
+   "hearings": [
+    "2026-04-15 Sen Health",
+    "2026-04-21 Sen Judiciary",
+    "2026-05-04 Sen Appropriations",
+    "2026-05-14 Sen Appropriations",
+    "2026-06-16 Asm Health",
+    "2026-06-23 Asm Judiciary",
+    "2026-08-05 Asm Appropriations",
+    "2026-08-13 Asm Appropriations"
+   ],
+   "history_len": 33,
+   "last_action": [
+    "2026-09-27",
+    "Chaptered by Secretary of State.  Chapter 667, Statutes of 2026."
+   ],
+   "version": "20250SB98993CHP"
+  }
+ },
+ "triage": {}
+}

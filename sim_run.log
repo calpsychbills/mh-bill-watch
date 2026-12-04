@@ -1,0 +1,37 @@
+reading official data ...
+5065 measures in file; sessions ['20252026']
+{
+ "date": "2026-12-03",
+ "measures_in_file": 5065,
+ "sessions": [
+  "20252026"
+ ],
+ "amended": [],
+ "candidates_pending": 0,
+ "candidates_in_task": 0,
+ "needs_claude": false
+}
+1 tracked-bill updates applied
+	Command being timed: "env BILLWATCH_ROOT=/tmp/sim python3 scripts/tracker.py run --zip /tmp/p.zip --today 2026-12-03 --github-output out/sim_gho.txt"
+	User time (seconds): 123.15
+	System time (seconds): 0.72
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:03.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 555180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 317966
+	Voluntary context switches: 3
+	Involuntary context switches: 935
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
