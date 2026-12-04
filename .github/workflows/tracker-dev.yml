@@ -8,12 +8,16 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Probe
+      - name: Fetch samples
         run: |
-          set -x
-          curl -sS -m 60 https://downloads.leginfo.legislature.ca.gov/ | head -c 6000 || true
-          echo
-          curl -sSI -m 60 https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip || true
-          curl -sSI -m 60 https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Wed.zip || true
-          curl -sS -m 60 -o /tmp/p.html -w "%{http_code} %{size_download}\n" "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB16" || true
-          curl -sS -m 60 -o /tmp/o.json -w "%{http_code}\n" "https://v3.openstates.org/bills?jurisdiction=ca" || true; head -c 300 /tmp/o.json
+          mkdir -p out
+          B=https://downloads.leginfo.legislature.ca.gov
+          curl -sSf -m 120 -o out/pubinfo_Readme.pdf $B/pubinfo_Readme.pdf
+          curl -sSf -m 120 -o out/daily_Wed.zip $B/pubinfo_daily_Wed.zip
+          curl -sSf -m 120 -o out/daily_Tue.zip $B/pubinfo_daily_Tue.zip || true
+          curl -sS -m 60 $B/ | grep -o 'href="[^"]*"' > out/index.txt
+          unzip -l out/daily_Wed.zip | head -80
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe
+          path: out/
