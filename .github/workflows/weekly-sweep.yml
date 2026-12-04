@@ -1,0 +1,57 @@
+name: Weekly research sweep
+
+# Claude searches news and public sources for what official data can't show:
+# announced-but-unfiled bills, guidance, committee chairs, positions, leaders.
+on:
+  schedule:
+    # Sundays 14:43 UTC = 6:43 AM PST (7:43 AM during daylight time)
+    - cron: "43 14 * * 0"
+  workflow_dispatch:
+
+concurrency:
+  group: data-json
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build prompt
+        id: prompt
+        run: |
+          {
+            echo "text<<PROMPT_EOF"
+            echo "Today is $(TZ=America/Los_Angeles date "+%A, %b. %-d, %Y") ($(TZ=America/Los_Angeles date +%F), Pacific time)."
+            echo
+            cat .github/prompts/weekly-sweep.md
+            echo "PROMPT_EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Run Claude
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ steps.prompt.outputs.text }}
+          claude_args: |
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*)"
+            --max-turns 80
+
+      - name: Validate, commit and push
+        run: |
+          git checkout -- . ':!data.json' 2>/dev/null || true
+          git clean -fdq -e data.json
+          python3 -m json.tool data.json > /dev/null
+          if git diff --quiet -- data.json; then echo "No changes to data.json."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Weekly sweep $(TZ=America/Los_Angeles date +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main

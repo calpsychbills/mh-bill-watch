@@ -10,6 +10,12 @@ An installable web app that tracks California legislation affecting psychologist
 - **Mac / Windows:** open in Chrome or Edge → click the install icon in the address bar
 
 ## How it stays current
-Claude updates `data.json` every morning with new bills, status changes, impact analysis and a daily readout. The app loads the latest data every time it opens.
+The app loads `data.json` every time it opens. Three GitHub Actions keep it current:
+
+- **Daily update** (every morning, free unless there's new work): `scripts/tracker.py` downloads the Legislature's official bulk data ([downloads.leginfo.legislature.ca.gov](https://downloads.leginfo.legislature.ca.gov/)) and updates status, stage, hearings and final actions for every tracked bill. It also scores every bill in the session with `scripts/matcher.py` (code sections amended plus mental-health terms in the subject, digest and text, across all versions) and queues likely-relevant ones. Claude runs only when there is judgment work: deciding which queued bills to add (writing their analysis), or updating the analysis of tracked bills whose text was amended. Decisions are remembered in `tracker/state.json`, so a bill is reviewed once unless it is later amended into something more relevant.
+- **Weekly research sweep** (Sundays): Claude searches news and public sources for what official data can't show, such as announced bills not yet filed, guidance and regulations, committee chairs, supporters and opponents, and the leaders list.
+- **Recall test** (run by hand): checks the matcher against bills independently tracked in 2025–26 and 2023–24 by the Board of Psychology, the Board of Behavioral Sciences, the California Behavioral Health Planning Council and the California Psychological Association. Last result: 100% of core mental-health bills caught in both sessions (67/67 and 46/46).
+
+Claude steps need an `ANTHROPIC_API_KEY` repository secret. Prompts live in `.github/prompts/`.
 
 Impact ratings and suggested actions are analysis based on public sources, not legal advice.

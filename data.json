@@ -806,7 +806,7 @@
    "title": "CARE Court to conservatorship pathway",
    "author": "Sen. Catherine Blakespear (D–Encinitas)",
    "session": "2025–26",
-   "status": "Vetoed",
+   "status": "Died",
    "stage": 7,
    "nextStep": "Could return in 2027–28",
    "psychImpactLevel": "Medium",
@@ -816,7 +816,7 @@
     "crisis",
     "5150"
    ],
-   "overview": "This bill would have created a formal path for people too ill to take part in voluntary CARE Court to be referred for a court-ordered evaluation and possible conservatorship. It was vetoed in 2026. A related bill, SB 28, also died.",
+   "overview": "This bill would have created a formal path for people too ill to take part in voluntary CARE Court to be referred for a court-ordered evaluation and possible conservatorship. It was held in the Assembly Appropriations Committee on Aug. 13, 2026, and died without reaching the Governor. A related bill, SB 28, also died.",
    "psychImpact": "Psychologists doing court-ordered evaluations would have had a larger role. The debate over linking voluntary and involuntary care will continue.",
    "otherMhImpact": "County and inpatient clinicians would have seen more conservatorship referrals.",
    "mhImpact": "Supporters wanted a bridge for the sickest people. Disability-rights advocates have opposed linking CARE Court to involuntary treatment.",
@@ -832,12 +832,16 @@
    ],
    "sources": [
     {
+     "label": "Bill history (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1016"
+    },
+    {
      "label": "CalMatters",
      "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/"
     }
    ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "updatedAt": "2026-12-03",
+   "changeNote": "Corrected: the bill was held in Assembly Appropriations on Aug. 13, 2026; it was not vetoed."
   },
   {
    "id": "ab96",

@@ -1,0 +1,26 @@
+name: Recall test
+
+# Re-check that the matcher still catches the bills independent trackers cared about.
+# Run by hand after changing scripts/matcher.py. No API key needed.
+on:
+  workflow_dispatch:
+    inputs:
+      session:
+        description: "Session start year with a gold list in scripts/dev (2025 or 2023)"
+        default: "2025"
+
+jobs:
+  recall:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build corpus and measure recall
+        run: |
+          Y="${{ inputs.session }}"
+          curl -sSf -m 900 -o /tmp/p.zip "https://downloads.leginfo.legislature.ca.gov/pubinfo_${Y}.zip"
+          cd scripts && python3 build_corpus.py /tmp/p.zip /tmp/corpus.jsonl.gz --all-versions --max-body 60000
+          python3 dev/recall_test.py /tmp/corpus.jsonl.gz "dev/gold_${Y}.json" --show-misses --sample-flagged 25 | tee -a "$GITHUB_STEP_SUMMARY"

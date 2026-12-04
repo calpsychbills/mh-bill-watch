@@ -1,10 +1,16 @@
 name: Daily update
 
+# Python reads the Legislature's official data every day (free). Claude runs only when
+# there is judgment work: new candidate bills to triage, or tracked bills that were amended.
 on:
   schedule:
     # GitHub cron is UTC: 13:17 UTC = 5:17 AM PST (6:17 AM during daylight time)
     - cron: "17 13 * * *"
   workflow_dispatch:
+    inputs:
+      max_candidates:
+        description: "Most candidate bills to send to Claude in one run"
+        default: "40"
 
 concurrency:
   group: data-json
@@ -13,28 +19,39 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     permissions:
       contents: write
       id-token: write
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build prompt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download official legislative data
+        run: python3 scripts/tracker.py fetch --dest /tmp/pubinfo.zip
+
+      - name: Update tracked bills and find candidates
+        id: track
+        run: python3 scripts/tracker.py run --zip /tmp/pubinfo.zip --max-candidates "${{ inputs.max_candidates || 40 }}"
+
+      - name: Build Claude prompt
+        if: steps.track.outputs.needs_claude == 'true'
         id: prompt
         run: |
-          TODAY=$(TZ=America/Los_Angeles date +%F)
-          LABEL=$(TZ=America/Los_Angeles date "+%A, %b. %-d, %Y")
-          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
           {
             echo "text<<PROMPT_EOF"
-            echo "Today is $LABEL ($TODAY, Pacific time)."
+            echo "Today is $(TZ=America/Los_Angeles date "+%A, %b. %-d, %Y") ($(TZ=America/Los_Angeles date +%F), Pacific time)."
             echo
-            cat .github/prompts/daily-update.md
+            cat .github/prompts/triage.md
             echo "PROMPT_EOF"
           } >> "$GITHUB_OUTPUT"
 
-      - name: Run Claude
+      - name: Claude triage and analysis
+        if: steps.track.outputs.needs_claude == 'true'
+        continue-on-error: true   # Python's updates are still committed if this step fails
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -42,20 +59,22 @@ jobs:
           prompt: ${{ steps.prompt.outputs.text }}
           claude_args: |
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*)"
+            --max-turns 60
 
-      - name: Validate, commit and push
+      - name: Record decisions and validate
         run: |
-          # Only data.json may change; discard anything else Claude touched.
-          git checkout -- . ':!data.json' 2>/dev/null || true
-          git clean -fdq -e data.json
+          # Only data.json and tracker/ may change; discard anything else.
+          git checkout -- . ':!data.json' ':!tracker' 2>/dev/null || true
+          git clean -fdq -e data.json -e tracker
+          python3 scripts/tracker.py finalize
           python3 -m json.tool data.json > /dev/null
-          if git diff --quiet -- data.json; then
-            echo "No changes to data.json."
-            exit 0
-          fi
+
+      - name: Commit and push
+        run: |
+          git add data.json tracker
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          git commit -m "Daily update ${{ steps.prompt.outputs.today }}"
+          git commit -m "Daily update $(TZ=America/Los_Angeles date +%F)"
           git pull --rebase origin main
           git push origin HEAD:main
