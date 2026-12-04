@@ -125,6 +125,7 @@ PHRASES = [
     (r"(?:mental health|pretrial) diversion", 6, "diversion"),
     (r"not guilty by reason of insanity", 6, "forensic"),
     (r"state hospital", 3, "crisis"),
+    (r"short-term residential therapeutic|residential (?:treatment|therapeutic)|seclusion|(?:behavioral|physical|mechanical) restraint", 4, "youth"),
     (r"psychiatric (?:health facility|hospital|bed|residential)", 5, "crisis"),
     (r"psychotherapist|therapist", 4, "confidentiality"),
     (r"duty to warn|tarasoff", 6, "duty to warn"),

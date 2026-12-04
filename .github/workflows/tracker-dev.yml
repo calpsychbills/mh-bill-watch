@@ -13,13 +13,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q pypdf
-      - name: Build 2025-26 corpus
+      - name: Integration test on real zips
         run: |
           mkdir -p out
-          curl -sSf -m 900 -o /tmp/p.zip https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip
-          cd scripts && python3 build_corpus.py /tmp/p.zip $GITHUB_WORKSPACE/out/corpus_2023.jsonl.gz --all-versions --max-body 60000
-          ls -la $GITHUB_WORKSPACE/out
+          python3 scripts/tracker.py fetch --dest /tmp/daily.zip 2>&1 | tee out/fetch.log
+          unzip -l /tmp/daily.zip | tail -3 >> out/fetch.log
+          # current daily file (live path)
+          cp data.json /tmp/live_data.json
+          mkdir -p /tmp/live && cp data.json /tmp/live/
+          BILLWATCH_ROOT=/tmp/live python3 scripts/tracker.py run --zip /tmp/daily.zip --github-output out/live_gho.txt 2>&1 | tee out/live_run.log
+          cp -r /tmp/live/tracker out/live_tracker || true
+          # full 2025-26 file, as of a mid-session date, to exercise every code path
+          curl -sSf -m 900 -o /tmp/p.zip https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+          mkdir -p /tmp/sim && cp data.json /tmp/sim/
+          /usr/bin/time -v env BILLWATCH_ROOT=/tmp/sim python3 scripts/tracker.py run --zip /tmp/p.zip --today 2026-12-03 --github-output out/sim_gho.txt 2>&1 | tail -40 | tee out/sim_run.log
+          cp /tmp/sim/data.json out/sim_data.json; cp -r /tmp/sim/tracker out/sim_tracker
       - name: Publish results branch
         run: |
           cd $GITHUB_WORKSPACE/out
