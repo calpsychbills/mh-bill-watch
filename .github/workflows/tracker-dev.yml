@@ -5,28 +5,22 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch samples
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pypdf
+      - name: Gold lists
+        run: python3 scripts/dev/fetch_gold.py out/gold
+      - name: Build 2025-26 corpus
         run: |
-          mkdir -p out w
-          B=https://downloads.leginfo.legislature.ca.gov
-          curl -sSf -m 120 -o out/pubinfo_load.zip $B/pubinfo_load.zip
-          curl -sSf -m 900 -o w/p.zip $B/pubinfo_2025.zip
-          cd w
-          unzip -l p.zip | grep -v '_[0-9]*\.lob$' > ../out/listing.txt
-          unzip -l p.zip | grep -c '\.lob$' >> ../out/listing.txt
-          unzip -q p.zip '*.dat'
-          for f in *.dat; do echo "== $f $(wc -l < $f)"; head -c 1500 $f; echo; done > ../out/heads.txt
-          unzip -q p.zip 'BILL_VERSION_TBL_1.lob' 'BILL_VERSION_TBL_2.lob' 'BILL_ANALYSIS_TBL_1.lob' || true
-          head -c 20000 BILL_VERSION_TBL_1.lob > ../out/ver1.lob || true
-          head -c 3000 BILL_ANALYSIS_TBL_1.lob > ../out/an1.lob || true
-          grep -P '\tSB\t0*903\t|SB903' BILL_HISTORY_TBL.dat | head -40 > ../out/sb903_hist.txt || true
-          grep 'SB903' BILL_TBL.dat > ../out/sb903_bill.txt || true
-          grep 'SB903' BILL_VERSION_TBL.dat | head > ../out/sb903_ver.txt || true
+          curl -sSf -m 900 -o /tmp/p.zip https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+          cd scripts && python3 build_corpus.py /tmp/p.zip $GITHUB_WORKSPACE/out/corpus_2025.jsonl.gz --all-versions --max-body 60000
+          ls -la $GITHUB_WORKSPACE/out
       - name: Publish results branch
         run: |
           cd $GITHUB_WORKSPACE/out
