@@ -16,6 +16,7 @@ jobs:
       - run: pip install -q pypdf
       - name: Build 2025-26 corpus
         run: |
+          mkdir -p out
           curl -sSf -m 900 -o /tmp/p.zip https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip
           cd scripts && python3 build_corpus.py /tmp/p.zip $GITHUB_WORKSPACE/out/corpus_2023.jsonl.gz --all-versions --max-body 60000
           ls -la $GITHUB_WORKSPACE/out
