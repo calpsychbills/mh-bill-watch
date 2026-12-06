@@ -1,5 +1,5 @@
 {
- "updated": "Dec. 5, 2026",
+ "updated": "Dec. 6, 2026",
  "bills": [
   {
    "id": "ab1876",
@@ -1300,6 +1300,34 @@
   }
  ],
  "readouts": [
+  {
+   "date": "2026-12-06",
+   "dateLabel": "Sunday, Dec. 6, 2026",
+   "headline": "No changes; the new Legislature convenes tomorrow",
+   "summary": "No tracked bill changed in the last two days, and no new mental health bills have been filed yet. The 2027–28 Legislature convenes at noon Monday, Dec. 7, and bill introduction opens then. Watch for an early AI-in-psychotherapy bill from Sen. Padilla and for reintroduced versions of bills that died or were vetoed in 2026.",
+   "items": [
+    {
+     "billId": "sb903",
+     "number": "SB 903",
+     "title": "AI in psychotherapy: no new bill yet",
+     "text": "Sen. Padilla has said he will reintroduce the vetoed measure. No bill had been filed as of today; filing opens Dec. 7."
+    },
+    {
+     "billId": "ab2575",
+     "number": "AB 2575",
+     "title": "Vetoed in 2026; could return",
+     "text": "Watch for a reintroduced version once bill introduction opens Monday."
+    }
+   ],
+   "next": [
+    "Dec. 7, 2026: the 2027–28 session convenes at noon, members are sworn in, and new bills can be introduced",
+    "Jan. 1, 2027: most 2026 laws take effect, including AB 1979, AB 2011 and SB 934",
+    "Jan. 4, 2027: the Legislature reconvenes and Governor-elect Becerra is sworn in",
+    "Jan. 10, 2027: the governor's proposed 2027–28 budget is due",
+    "January 2027: new committee chairs are announced",
+    "February 2027: deadline to introduce bills"
+   ]
+  },
   {
    "date": "2026-12-05",
    "dateLabel": "Saturday, Dec. 5, 2026",
