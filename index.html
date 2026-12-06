@@ -441,15 +441,29 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-topic]");i
 
 
 /* ---------- News ---------- */
-state.news={};state.newsUpdated="";state.newsId="__all";
+state.news={};state.newsCur={};state.newsUpdated="";state.newsId="__all";
 const RAW="https://raw.githubusercontent.com/calpsychbills/mh-bill-watch/main/news.json";
-async function loadNews(){
-  for(const u of [RAW+"?t="+Date.now(),"news.json?t="+Date.now()]){
-    try{const r=await fetch(u,{cache:"no-store"});if(!r.ok)continue;const d=await r.json();state.news=d.bills||{};state.newsUpdated=d.updated||"";renderNews();renderBills();return}catch(e){}
+async function getJSON(name){
+  for(const u of [RAW.replace("news.json",name)+"?t="+Date.now(),name+"?t="+Date.now()]){
+    try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}
   }
-  renderNews();
+  return null;
 }
-const newsFor=id=>arr(state.news[id]);
+async function loadNews(){
+  const [auto,cur]=await Promise.all([getJSON("news.json"),getJSON("news_curated.json")]);
+  if(auto){state.news=auto.bills||{};state.newsUpdated=auto.updated||""}
+  state.newsCur=(cur&&cur.bills)||{};
+  renderNews();renderBills();
+}
+function newsFor(id){
+  const seen=new Set(),out=[];
+  for(const a of [...arr(state.news&&state.news[id]),...arr(state.newsCur&&state.newsCur[id]).map(x=>({...x,claude:true}))]){
+    const k=String(a.url||"")+"|"+String(a.title||"").toLowerCase().slice(0,80);
+    if(!a.title||seen.has(k)||[...seen].some(s=>s.split("|")[1]===String(a.title).toLowerCase().slice(0,80)))continue;
+    seen.add(k);out.push(a);
+  }
+  return out.sort((x,y)=>String(y.date||"").localeCompare(String(x.date||"")));
+}
 function ago(d){if(!d)return"";const days=Math.round((new Date(today())-new Date(d))/864e5);return days<=0?"Today":days===1?"Yesterday":days<31?days+" days ago":new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
 function gnLink(b){return "https://news.google.com/search?q="+encodeURIComponent('"'+b.number+'" California')}
 function renderNews(){
@@ -458,8 +472,8 @@ function renderNews(){
   const total=state.bills.reduce((n,b)=>n+newsFor(b.id).length,0);
   const opts=[`<option value="__all">All tracked bills: latest news (${total})</option>`].concat(state.bills.slice().sort((a,b)=>newsFor(b.id).length-newsFor(a.id).length).map(b=>`<option value="${esc(b.id)}">${esc(b.number)}: ${esc(b.title)} (${newsFor(b.id).length})</option>`));
   sel.innerHTML=opts.join("");sel.value=state.newsId;if(!sel.value){state.newsId="__all";sel.value="__all"}
-  const item=(a,b)=>{const u=safeUrl(a.url);return `<li><div class="meta"><span>${esc(a.source||"News")}</span><span>·</span><span>${esc(ago(a.date))}</span>${b?`<button class="linkbtn" data-goto="${esc(b.id)}">${esc(b.number)}</button>`:""}</div>${u?`<a class="ttl ext" href="${u}" target="_blank" rel="noopener">${esc(a.title)}</a>`:`<span class="ttl">${esc(a.title)}</span>`}</li>`};
-  const upd=state.newsUpdated?`<p class="note">News checked automatically each morning. Last checked ${esc(state.newsUpdated)}. Articles link to the original publishers, and some may require a subscription.</p>`:`<p class="note">News is gathered automatically each morning. The first collection may still be running.</p>`;
+  const item=(a,b)=>{const u=safeUrl(a.url);return `<li><div class="meta"><span>${esc(a.source||"News")}</span>${a.date?`<span>·</span><span>${esc(ago(a.date))}</span>`:""}${a.claude?`<span class="note" title="Found by Claude's weekly research">· found by Claude</span>`:""}${b?`<button class="linkbtn" data-goto="${esc(b.id)}">${esc(b.number)}</button>`:""}</div>${u?`<a class="ttl ext" href="${u}" target="_blank" rel="noopener">${esc(a.title)}</a>`:`<span class="ttl">${esc(a.title)}</span>`}</li>`};
+  const upd=state.newsUpdated?`<p class="note">Headlines naming each bill are collected automatically every morning (last checked ${esc(state.newsUpdated)}), and Claude adds other coverage it finds each week. Articles link to the original publishers, and some may require a subscription.</p>`:`<p class="note">News is gathered automatically each morning. The first collection may still be running.</p>`;
   if(state.newsId==="__all"){
     const all=[];for(const b of state.bills)for(const a of newsFor(b.id))all.push([a,b]);
     all.sort((x,y)=>String(y[0].date).localeCompare(String(x[0].date)));

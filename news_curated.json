@@ -1,0 +1,116 @@
+{
+ "about": "Articles found by Claude's weekly research sweep that don't name the bill in their headline, so the daily headline collector misses them. Public links only.",
+ "updated": "2026-12-05",
+ "bills": {
+  "sb903": [
+   {
+    "title": "Newsom Approves 3 Health Care AI Bills, Vetoes 2",
+    "source": "California Health Care Foundation",
+    "url": "https://chcf.org/blog/2026/10/08/newsom-approves-3-health-care-ai-bills-vetoes-2",
+    "date": "2026-10-08"
+   },
+   {
+    "title": "AI in Psychotherapy: An Evolving Regulatory Landscape",
+    "source": "Sheppard Mullin",
+    "url": "https://www.sheppard.com/insights/blogs/ai-in-psychotherapy-an-evolving-regulatory-landscape",
+    "date": ""
+   },
+   {
+    "title": "California Legislature Moves to Ban Dangerous AI Therapy Bots",
+    "source": "Sen. Steve Padilla (press release)",
+    "url": "https://sd18.senate.ca.gov/node/418",
+    "date": ""
+   },
+   {
+    "title": "California State Senate Approves Legislation to Protect Against Dangerous AI Therapy Products",
+    "source": "Sen. Steve Padilla (press release)",
+    "url": "https://sd18.senate.ca.gov/node/404",
+    "date": ""
+   }
+  ],
+  "ab1979": [
+   {
+    "title": "Newsom Approves 3 Health Care AI Bills, Vetoes 2",
+    "source": "California Health Care Foundation",
+    "url": "https://chcf.org/blog/2026/10/08/newsom-approves-3-health-care-ai-bills-vetoes-2",
+    "date": "2026-10-08"
+   }
+  ],
+  "ab2575": [
+   {
+    "title": "Newsom Approves 3 Health Care AI Bills, Vetoes 2",
+    "source": "California Health Care Foundation",
+    "url": "https://chcf.org/blog/2026/10/08/newsom-approves-3-health-care-ai-bills-vetoes-2",
+    "date": "2026-10-08"
+   }
+  ],
+  "sb989": [
+   {
+    "title": "New laws make incremental tweaks to California's mental health court, while bigger changes nixed",
+    "source": "CalMatters",
+    "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/",
+    "date": "2026-09-29"
+   }
+  ],
+  "sb1242": [
+   {
+    "title": "New laws make incremental tweaks to California's mental health court, while bigger changes nixed",
+    "source": "CalMatters",
+    "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/",
+    "date": "2026-09-29"
+   }
+  ],
+  "sb1016": [
+   {
+    "title": "New laws make incremental tweaks to California's mental health court, while bigger changes nixed",
+    "source": "CalMatters",
+    "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/",
+    "date": "2026-09-29"
+   }
+  ],
+  "ab2011": [
+   {
+    "title": "California 2026 Legislative Activity Adds Mental Health Parity, Hearing Aid, and Pharmacy Requirements",
+    "source": "NFP",
+    "url": "https://www.nfp.com/insights/california-2026-legislative-activity/",
+    "date": "2026-11-10"
+   },
+   {
+    "title": "California Health Benefits Legislative Summary: 2026 Year-End Update",
+    "source": "Keenan",
+    "url": "https://www.keenan.com/knowledge-center/news-and-insights/briefings/california-health-benefits-legislative-summary-2026-year-end-update/",
+    "date": ""
+   }
+  ],
+  "ab2233": [
+   {
+    "title": "California 2026 Legislative Activity Adds Mental Health Parity, Hearing Aid, and Pharmacy Requirements",
+    "source": "NFP",
+    "url": "https://www.nfp.com/insights/california-2026-legislative-activity/",
+    "date": "2026-11-10"
+   }
+  ],
+  "ab1876": [
+   {
+    "title": "California Health Benefits Legislative Summary: 2026 Year-End Update",
+    "source": "Keenan",
+    "url": "https://www.keenan.com/knowledge-center/news-and-insights/briefings/california-health-benefits-legislative-summary-2026-year-end-update/",
+    "date": ""
+   }
+  ],
+  "ab1103": [
+   {
+    "title": "Newsom signs bill expanding mental health options for veterans",
+    "source": "KPBS",
+    "url": "https://www.kpbs.org/news/2026/09/22/newsom-signs-bill-expanding-mental-health-options-for-veterans",
+    "date": "2026-09-22"
+   },
+   {
+    "title": "California Governor Newsom Signs AB 1103 to Accelerate Psychedelic Research for Veterans and Mental Health Innovation",
+    "source": "Veterans Exploring Treatment Solutions",
+    "url": "https://vetsolutions.org/news/california-governor-newsom-signs-ab-1103-to-accelerate-psychedelic-research-for-veterans-and-mental-health-innovation/",
+    "date": ""
+   }
+  ]
+ }
+}
