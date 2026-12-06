@@ -26,13 +26,16 @@ GENERIC = [r"mental", r"health", r"psych", r"therap", r"behavioral", r"counsel",
            r"parity", r"\bAI\b", r"artificial intelligence", r"chatbot", r"CARE Court", r"conservator",
            r"autism", r"\bABA\b", r"perinatal", r"maternal", r"postpartum", r"LGBTQ", r"gender", r"conversion",
            r"diversion", r"peer support", r"psychedel", r"veteran", r"social media", r"suicide", r"crisis",
-           r"patient", r"clinician", r"medi-cal", r"licens", r"prison", r"incarcerat"]
+           r"patient", r"clinician", r"medi-cal", r"licens", r"prison", r"incarcerat", r"teen", r"\bkids\b", r"youth",
+           r"online", r"platform", r"transgender", r"detransition", r"nondiscrimination", r"Adam's Law", r"\bDA\b",
+           r"district attorney", r"defendant", r"health plan", r"\bclaims?\b", r"machine", r"tech"]
 STOP = {"health", "care", "services", "california", "state", "bill", "with", "from", "their", "about", "children",
         "safety", "coverage", "board", "program"}
 
 def relevance(bill):
     words = [w for w in re.findall(r"[A-Za-z][A-Za-z'-]{4,}", bill.get("title", "")) if w.lower() not in STOP]
-    pats = GENERIC + [re.escape(w) for w in words] + [re.escape(t) for t in bill.get("topics", []) if len(t) > 3]
+    extra = re.findall(r"[A-Za-z][A-Za-z'-]{3,}", (bill.get("newsKeywords") or "") + " " + (bill.get("aka") or ""))
+    pats = GENERIC + [re.escape(w) for w in words + extra] + [re.escape(t) for t in bill.get("topics", []) if len(t) > 3]
     return re.compile("|".join(pats), re.I)
 
 def keywords(bill):
@@ -42,7 +45,7 @@ def keywords(bill):
 def session_start(session):
     m = re.match(r"(\d{4})", session or "")
     year = int(m.group(1)) if m else datetime.now().year - 1
-    return datetime(year - 1, 7, 1, tzinfo=timezone.utc)  # allow pre-introduction coverage
+    return datetime(year - 1, 12, 1, tzinfo=timezone.utc)  # session bills are introduced from December on
 
 def search(query):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
@@ -86,12 +89,14 @@ def main():
         if b.get("aka"):
             queries.append(f'"{b["aka"]}" California')
         found = {}
+        failed = False
         for qi, q in enumerate(queries):
             try:
                 items = search(q)
             except Exception as e:
                 print("search failed:", q, e)
                 items = []
+                failed = True
             for a in items:
                 if not a["url"] or (a["date"] and a["date"] < start):
                     continue
@@ -100,14 +105,14 @@ def main():
                     continue
                 # The plain bill-number search can match an unrelated bill with the same number from
                 # another year. The keyword search already ties the result to this bill's subject.
-                if qi == 0 and not (rel.search(a["text"]) or named):
+                if not (rel.search(a["text"]) or named):
                     continue
                 key = a["title"].lower()[:90]
                 if key not in found:
                     found[key] = a
             time.sleep(1.5)
         arts = sorted(found.values(), key=lambda a: a["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)[:MAX_PER_BILL]
-        if not arts and old.get(b["id"]):
+        if not arts and failed and old.get(b["id"]):
             result[b["id"]] = old[b["id"]]  # keep last good results if a search fails
             continue
         result[b["id"]] = [{"title": a["title"], "url": a["url"], "source": a["source"],
