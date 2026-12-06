@@ -48,6 +48,19 @@ def session_start(session):
     return datetime(year - 1, 12, 1, tzinfo=timezone.utc)  # session bills are introduced from December on
 
 def search(query):
+    """Search Google News with retries; Google throttles bursts of requests."""
+    last = None
+    for wait in (0, 8, 25, 60):
+        if wait:
+            time.sleep(wait)
+        try:
+            return _search(query)
+        except Exception as e:
+            last = e
+            print("  retry after error:", query, e)
+    raise last
+
+def _search(query):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"})
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -76,6 +89,7 @@ def main():
     except Exception:
         old = {}
     result = {}
+    log = {}
     for b in data.get("bills", []):
         rx = variants(b.get("number"))
         if not rx:
@@ -89,14 +103,14 @@ def main():
         if b.get("aka"):
             queries.append(f'"{b["aka"]}" California')
         found = {}
-        failed = False
+        failed = 0
         for qi, q in enumerate(queries):
             try:
                 items = search(q)
             except Exception as e:
                 print("search failed:", q, e)
                 items = []
-                failed = True
+                failed += 1
             for a in items:
                 if not a["url"] or (a["date"] and a["date"] < start):
                     continue
@@ -110,15 +124,26 @@ def main():
                 key = a["title"].lower()[:90]
                 if key not in found:
                     found[key] = a
-            time.sleep(1.5)
+            time.sleep(4)
+        # Keep earlier articles (Google only returns recent items, and searches sometimes fail),
+        # dropping any from before this bill's session. They already passed the subject check when found.
+        for o in old.get(b["id"], []):
+            try:
+                od = datetime.strptime(o.get("date", ""), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+            except Exception:
+                od = None
+            if od and od < start:
+                continue
+            t = o.get("title", "")
+            key = t.lower()[:90]
+            if key not in found:
+                found[key] = {"title": t, "url": o.get("url", ""), "source": o.get("source", ""), "date": od}
         arts = sorted(found.values(), key=lambda a: a["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)[:MAX_PER_BILL]
-        if not arts and failed and old.get(b["id"]):
-            result[b["id"]] = old[b["id"]]  # keep last good results if a search fails
-            continue
         result[b["id"]] = [{"title": a["title"], "url": a["url"], "source": a["source"],
                             "date": a["date"].strftime("%Y-%m-%d") if a["date"] else ""} for a in arts]
-        print(f'{b["number"]}: {len(result[b["id"]])} articles')
-    out = {"updated": datetime.now(timezone(timedelta(hours=-8))).strftime("%Y-%m-%d %H:%M PT"), "bills": result}
+        log[b["id"]] = {"articles": len(arts), "searches": len(queries), "failed": failed}
+        print(f'{b["number"]}: {len(result[b["id"]])} articles ({failed} failed searches)')
+    out = {"updated": datetime.now(timezone(timedelta(hours=-8))).strftime("%Y-%m-%d %H:%M PT"), "bills": result, "log": log}
     json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
