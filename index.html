@@ -147,8 +147,15 @@ textarea{min-height:320px;line-height:1.5}
 .askwrap[hidden]{display:none}
 .askbox{background:var(--bg);color:var(--ink);border-radius:16px;padding:20px;max-width:560px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 10px 40px rgba(0,0,0,.3)}
 .askbox h2{margin:0 0 4px}
+.news{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.news li{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.news a.ttl{font-weight:600;font-size:17px;line-height:1.35;text-decoration:none;color:var(--ink)}
+.news a.ttl:hover{text-decoration:underline}
+.news .meta{font-size:14px;color:var(--mute);margin-bottom:4px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.news .ext::after{content:" ↗";color:var(--mute)}
+.newsfoot{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
 footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color:var(--mute)}
-@media(max-width:600px){.tab{padding:10px 8px;font-size:15px}.imp{margin-left:0;width:100%}.top .btn{width:100%}}
+@media(max-width:600px){.tab{padding:10px 7px;font-size:14.5px}.imp{margin-left:0;width:100%}.top .btn{width:100%}}
 @media(prefers-reduced-motion:no-preference){.body:not([hidden]){animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(-4px)}}}
 </style>
 </head>
@@ -167,6 +174,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color
       <button class="tab" role="tab" id="t-week" aria-controls="week">Today</button>
       <button class="tab" role="tab" id="t-bills" aria-controls="bills">Bills</button>
       <button class="tab" role="tab" id="t-people" aria-controls="people">Key people</button>
+      <button class="tab" role="tab" id="t-news" aria-controls="news">News</button>
       <button class="tab" role="tab" id="t-act" aria-controls="act">Take action</button>
     </nav>
   </div>
@@ -202,6 +210,10 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color
       <button class="chip" data-p="decide">Decision-makers</button>
     </div>
     <div class="people" id="peopleList"><div class="empty">Loading people…</div></div>
+  </section>
+  <section class="view" id="news" role="tabpanel" aria-labelledby="t-news" hidden>
+    <div class="field"><label for="newsBill">Choose a bill</label><select id="newsBill"></select></div>
+    <div id="newsBody"><div class="empty">Loading news…</div></div>
   </section>
   <section class="view" id="act" role="tabpanel" aria-labelledby="t-act" hidden>
     <div class="field"><label for="actBill">Choose a bill</label><select id="actBill"></select></div>
@@ -273,7 +285,7 @@ function billCard(b){
       <div><h4>Supporting</h4>${list(b.supporters)}</div>
       <div><h4>Opposing</h4>${list(b.opponents)}</div>
     </div>
-    <div class="sec"><h4>Possible actions</h4><ul class="actions">${arr(b.actions).map(a=>`<li><span>${esc(a)}</span></li>`).join("")}</ul><div class="row" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn" data-act="${esc(b.id)}">Take action on ${esc(b.number)}</button><button class="btn ghost" data-ask="${esc(b.id)}">Ask Claude about this bill</button></div></div>
+    <div class="sec"><h4>Possible actions</h4><ul class="actions">${arr(b.actions).map(a=>`<li><span>${esc(a)}</span></li>`).join("")}</ul><div class="row" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn" data-act="${esc(b.id)}">Take action on ${esc(b.number)}</button><button class="btn ghost" data-ask="${esc(b.id)}">Ask Claude about this bill</button>${newsFor(b.id).length?`<button class="btn ghost" data-news="${esc(b.id)}">News (${newsFor(b.id).length})</button>`:""}</div></div>
     ${src?`<div class="sec src"><h4>Sources</h4>${src}</div>`:""}
   </div>
 </article>`;
@@ -389,7 +401,7 @@ function renderMeta(){
 }
 
 /* tabs */
-const VIEWS=["week","bills","people","act"];
+const VIEWS=["week","bills","people","news","act"];
 function show(v){
   if(!VIEWS.includes(v))v="week";
   for(const id of VIEWS){$("#"+id).hidden=id!==v;$("#t-"+id).setAttribute("aria-selected",String(id===v))}
@@ -427,6 +439,46 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-topic]");i
 
 
 
+
+/* ---------- News ---------- */
+state.news={};state.newsUpdated="";state.newsId="__all";
+const RAW="https://raw.githubusercontent.com/calpsychbills/mh-bill-watch/main/news.json";
+async function loadNews(){
+  for(const u of [RAW+"?t="+Date.now(),"news.json?t="+Date.now()]){
+    try{const r=await fetch(u,{cache:"no-store"});if(!r.ok)continue;const d=await r.json();state.news=d.bills||{};state.newsUpdated=d.updated||"";renderNews();renderBills();return}catch(e){}
+  }
+  renderNews();
+}
+const newsFor=id=>arr(state.news[id]);
+function ago(d){if(!d)return"";const days=Math.round((new Date(today())-new Date(d))/864e5);return days<=0?"Today":days===1?"Yesterday":days<31?days+" days ago":new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
+function gnLink(b){return "https://news.google.com/search?q="+encodeURIComponent('"'+b.number+'" California')}
+function renderNews(){
+  const sel=$("#newsBill");if(!sel)return;
+  if(!state.bills.length){$("#newsBody").innerHTML=`<div class="empty">Loading…</div>`;return}
+  const total=state.bills.reduce((n,b)=>n+newsFor(b.id).length,0);
+  const opts=[`<option value="__all">All tracked bills: latest news (${total})</option>`].concat(state.bills.slice().sort((a,b)=>newsFor(b.id).length-newsFor(a.id).length).map(b=>`<option value="${esc(b.id)}">${esc(b.number)}: ${esc(b.title)} (${newsFor(b.id).length})</option>`));
+  sel.innerHTML=opts.join("");sel.value=state.newsId;if(!sel.value){state.newsId="__all";sel.value="__all"}
+  const item=(a,b)=>{const u=safeUrl(a.url);return `<li><div class="meta"><span>${esc(a.source||"News")}</span><span>·</span><span>${esc(ago(a.date))}</span>${b?`<button class="linkbtn" data-goto="${esc(b.id)}">${esc(b.number)}</button>`:""}</div>${u?`<a class="ttl ext" href="${u}" target="_blank" rel="noopener">${esc(a.title)}</a>`:`<span class="ttl">${esc(a.title)}</span>`}</li>`};
+  const upd=state.newsUpdated?`<p class="note">News checked automatically each morning. Last checked ${esc(state.newsUpdated)}. Articles link to the original publishers, and some may require a subscription.</p>`:`<p class="note">News is gathered automatically each morning. The first collection may still be running.</p>`;
+  if(state.newsId==="__all"){
+    const all=[];for(const b of state.bills)for(const a of newsFor(b.id))all.push([a,b]);
+    all.sort((x,y)=>String(y[0].date).localeCompare(String(x[0].date)));
+    $("#newsBody").innerHTML=upd+(all.length?`<ul class="news">${all.slice(0,30).map(([a,b])=>item(a,b)).join("")}</ul>`:`<div class="empty">No news articles yet.</div>`);
+    return;
+  }
+  const b=state.bills.find(x=>x.id===state.newsId);if(!b)return;
+  const list=newsFor(b.id);
+  $("#newsBody").innerHTML=`<p style="margin:0 0 12px">${pill(b)} <span class="note">${esc(b.nextStep||"")}</span></p>`+upd+
+   (list.length?`<ul class="news">${list.map(a=>item(a)).join("")}</ul>`:`<div class="empty">No news articles mention ${esc(b.number)} yet. That's common for bills early in the process or with little press coverage.</div>`)+
+   `<div class="newsfoot"><a class="btn ghost" style="display:inline-flex;align-items:center;text-decoration:none" href="${gnLink(b)}" target="_blank" rel="noopener">Search more coverage ↗</a><button class="btn ghost" data-asknews="${esc(b.id)}">Ask Claude about the news</button><button class="btn ghost" data-goto="${esc(b.id)}">Open bill</button></div>`;
+}
+document.addEventListener("change",e=>{if(e.target.id==="newsBill"){state.newsId=e.target.value;renderNews()}});
+document.addEventListener("click",e=>{
+  const n=e.target.closest("[data-news]");if(n){state.newsId=n.dataset.news;renderNews();location.hash="news";window.scrollTo(0,0);return}
+  const k=e.target.closest("[data-asknews]");if(k){openAsk(k.dataset.asknews);$("#askQ").value="What does recent news coverage say about this bill, and what does it mean for psychologists? Please read the linked articles if you can.";}
+});
+loadNews();
+
 /* ---------- Ask Claude ---------- */
 const ASK_IDEAS=["What does this mean for my practice?","What should I tell my clients about this?","What are the strongest arguments for and against it?","Help me write testimony for a hearing","What could change before it becomes law?"];
 let askId=null;
@@ -443,7 +495,7 @@ function askPrompt(b,q){
   `Question: ${q||"What does this bill mean for psychologists and other mental health professionals, and what should I do about it?"}`,"",
   `Bill: California ${b.number} (${b.session||""} session): ${b.title}`,`Author: ${b.author||""}`,`Status: ${b.status||""}${b.nextStep?" (next: "+b.nextStep+")":""}`,
   `Summary: ${b.overview||""}`,`Impact on psychologists (from my tracker): ${b.psychImpact||""}`,
-  `Sources: ${arr(b.sources).map(x=>x.url).join(" ")}`,"",
+  `Sources: ${arr(b.sources).map(x=>x.url).join(" ")}`,...(newsFor(b.id).length?["Recent news: "+newsFor(b.id).slice(0,5).map(a=>a.title+" ("+a.source+", "+a.date+") "+a.url).join(" | ")]:[]),"",
   "Please check the current status and text on leginfo.legislature.ca.gov if you can, keep the answer practical and balanced, and note anything you're unsure about. This isn't legal advice."].join("\n");
 }
 document.addEventListener("click",async e=>{
@@ -633,7 +685,7 @@ async function load(){
     state.leaders=arr(d.leaders).sort((a,b)=>(Number(a.rank)||99)-(Number(b.rank)||99));
     state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
     state.meta={updated:d.updated};
-    renderBills();renderPeople();renderDigest();renderMeta();renderSince();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
+    renderBills();renderPeople();renderDigest();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
     if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
   }catch(e){
     clearTimeout(timer);

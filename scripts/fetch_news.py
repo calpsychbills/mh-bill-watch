@@ -1,0 +1,95 @@
+"""Collect recent news articles for each tracked bill.
+
+Runs on GitHub Actions every morning. Reads data.json, searches Google News
+(RSS) for each bill, keeps articles that actually mention that bill, and
+writes news.json for the app's News tab. Standard library only.
+"""
+import json, re, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+
+MAX_PER_BILL = 10
+UA = "Mozilla/5.0 (compatible; CA-MH-Bill-Watch/1.0; +https://calpsychbills.github.io/mh-bill-watch/)"
+
+def variants(number):
+    """'SB 903' -> regex matching 'SB 903', 'SB903', 'S.B. 903', 'Senate Bill 903'."""
+    m = re.match(r"\s*(AB|SB)\s*(\d+)", number or "", re.I)
+    if not m:
+        return None
+    kind, num = m.group(1).upper(), m.group(2)
+    word = "Assembly" if kind == "AB" else "Senate"
+    k1, k2 = kind[0], kind[1]
+    return re.compile(rf"\b({k1}\.?\s?{k2}\.?\s?-?{num}|{word}\s+Bill\s+(No\.?\s*)?{num})\b", re.I)
+
+def session_start(session):
+    m = re.match(r"(\d{4})", session or "")
+    year = int(m.group(1)) if m else datetime.now().year - 1
+    return datetime(year - 1, 7, 1, tzinfo=timezone.utc)  # allow pre-introduction coverage
+
+def search(query):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        root = ET.fromstring(r.read())
+    out = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        desc = re.sub(r"<[^>]+>", " ", it.findtext("description") or "")
+        src_el = it.find("source")
+        source = (src_el.text or "").strip() if src_el is not None else ""
+        try:
+            date = parsedate_to_datetime(it.findtext("pubDate"))
+        except Exception:
+            date = None
+        if source and title.endswith(" - " + source):
+            title = title[: -len(" - " + source)]
+        out.append({"title": title, "url": link, "source": source, "date": date, "text": title + " " + desc})
+    return out
+
+def main():
+    data = json.load(open("data.json", encoding="utf-8"))
+    try:
+        old = json.load(open("news.json", encoding="utf-8")).get("bills", {})
+    except Exception:
+        old = {}
+    result = {}
+    for b in data.get("bills", []):
+        rx = variants(b.get("number"))
+        if not rx:
+            continue
+        start = session_start(b.get("session"))
+        queries = [f'"{b["number"]}" California']
+        if b.get("aka"):
+            queries.append(f'"{b["aka"]}" California')
+        found = {}
+        for q in queries:
+            try:
+                items = search(q)
+            except Exception as e:
+                print("search failed:", q, e)
+                items = []
+            for a in items:
+                if not a["url"] or (a["date"] and a["date"] < start):
+                    continue
+                named = bool(b.get("aka")) and b["aka"].lower() in a["text"].lower()
+                if not (rx.search(a["text"]) or named):
+                    continue
+                key = a["title"].lower()[:90]
+                if key not in found:
+                    found[key] = a
+            time.sleep(1.5)
+        arts = sorted(found.values(), key=lambda a: a["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)[:MAX_PER_BILL]
+        if not arts and old.get(b["id"]):
+            result[b["id"]] = old[b["id"]]  # keep last good results if a search fails
+            continue
+        result[b["id"]] = [{"title": a["title"], "url": a["url"], "source": a["source"],
+                            "date": a["date"].strftime("%Y-%m-%d") if a["date"] else ""} for a in arts]
+        print(f'{b["number"]}: {len(result[b["id"]])} articles')
+    out = {"updated": datetime.now(timezone(timedelta(hours=-8))).strftime("%Y-%m-%d %H:%M PT"), "bills": result}
+    json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+if __name__ == "__main__":
+    main()
