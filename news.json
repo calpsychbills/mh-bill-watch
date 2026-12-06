@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 21:14 PT",
+ "updated": "2026-12-05 21:17 PT",
  "bills": {
   "ab1876": [
    {
@@ -7,12 +7,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVWx0MDM1cE9IdFBTWHZqU3ZDMkE2U0k3U2pNYXhXN0xGY1JFNmM2ZUlVWGQ1bGNmeFQ4cmdONHFvZXVvM0JNSXhOeVYzUnBuWlBaU1ZTaUR4bjk2X1ZQZ3U2Uks0eDZGTGNOUGtSM2VmMExwN09YMVU5MzcxSGotOVdSUFRQbHFEMEtwMW1FUUNyaDFFMXVRTFhmY3VsaU96U0t1ejJ5NWtPX3VxZVBINl80Um1DQ2t4QjZuRDVrR2tlcHl1TkFseEpuMlU3d0htYi1CRHJn?oc=5",
     "source": "California Family Council",
     "date": "2026-06-22"
-   },
-   {
-    "title": "AB 1876 passes the assembly, now it's heading to the senate",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLXI3NHRrQUE2NE5sMUFIWWQ4OGhYcHhIZklONDVJR0tUQ2w1ajlIdUUyOTM2dWdmbW1UNGFzZ2djalM4OGxOZkNXX0djdy1jVWxUQmpETWYyVG9FbXA4bWRRbWVrRXFWVTJYLTl3SXFrQmNDaWFnZUJDRU9kTzFTejY1OHZqUWsxY0N6WmNlYzZlWmNpekZNSUtB?oc=5",
-    "source": "KSBY News",
-    "date": "2026-06-19"
    }
   ],
   "ab1979": [
@@ -29,14 +23,7 @@
     "date": "2026-10-05"
    }
   ],
-  "ab2011": [
-   {
-    "title": "Review of AB 2011 Reveals Challenges in Housing Construction",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWmgwNTF6Qk1aNzRsa0NReWdVZS1Qem9sOG1sMUhoNnpUc191Qk1YTUpXUnJmQm05c0k0QlZGZkNLQ3dSQzhRc1lybWRObGgtUWR2S0dXVjk5d3gzSW1VLTYzYmczd25wLV9GT2tPZEIzaDVZVlozYVpLUVNtUUp1dUN3?oc=5",
-    "source": "State Affairs Pro",
-    "date": "2026-02-26"
-   }
-  ],
+  "ab2011": [],
   "ab2233": [
    {
     "title": "California ABA Hours Law AB 2233: No Weekly Caps",
@@ -85,14 +72,7 @@
     "date": "2026-03-12"
    }
   ],
-  "sb1049": [
-   {
-    "title": "SB 1049 Allows Students to Leave Campus For Religious Activity Starting September 1, 2026",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGFJdkF2MWhDTlY1MTJSRXFZZ2R0NUxaODg1X2p4WHFHcFhoU0JmZGtaZEV4TlVqVVhqZUFnWE1BQWhYdEYyTG5vVG9wOEIyYnpNLUk4dDhxOU9LVGFVVVprY3R0OTFMbHZZQ0JDcXd5bTk4NFpIQklERnJlVlExOW4zLWN5ZzBUZzZIczhLUlRmYkM0ZFNXcXk4US0xTm9tSVhCRW5fOXVCV2lvaHBfa1FiVGpKVGJlRlA3M3ZuR2k?oc=5",
-    "source": "KSST Radio",
-    "date": "2026-08-27"
-   }
-  ],
+  "sb1049": [],
   "sb626": [
    {
     "title": "CA SB 626: New perinatal mental health law signed",
@@ -183,6 +163,12 @@
   ],
   "ab1709": [
    {
+    "title": "California Raises the Bar on Children’s Online Safety: What SB 1119, AB 2246 and AB 1709 Mean for Businesses",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMFdoZFIxNzIwUmFtSzFqVjZvTzFKQ0NkRXZoazdkYkxIYVRzR1k5R21QRkZxaDdlZ05mVjdTNkZiT0tfUlBBUWZlZGdJc0RrYUFxSGx2d2hnRndhVHI1OFNJMG5FYmpuMEJYT0cyZGc4d1dKWU5JYjNZVVNXSW0xekVJSkFtcXJvQ0hSTlIyOWhkNE5mZ1hQNFYwWnBOY0JJeG01d2MxTGlhSk5EUjVIZXFzaDF0QXdYMmR0dDRPQnk4eWV4REszZENOemxGak4yR1BDdWg1Q3lxZUI4ZVk2YWo5Yw?oc=5",
+    "source": "Law.com",
+    "date": "2026-12-02"
+   },
+   {
     "title": "California Social Media Law Lawsuit: AB 1709",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzdCajQ0TWhUN1JIMGN1SzBvQnMtWGh0YWs3MGszWGlOU1pFZVZvUy1nTTFZZHRzTWhTUFlnc0FadDBqNnB1dkl6VmsxVnJZNUcxVWlOckd4RkU3S1dIRFFWbXdhZF93TmJncmNJRVRWVXBUYUd1SnVTVXpUSGl0cmsxNA?oc=5",
     "source": "NeoTeo",
@@ -201,16 +187,22 @@
     "date": "2026-11-07"
    },
    {
+    "title": "AB 1709: 3 Tech Giants Sue California [2026]",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDZQZGd3aWtielBrMWk3dElvQXJXNVhOZXVEXzdfUnR6UC1vbzVWd1pvT2JEcTNCRTBNRUFYaEY4WDFXWmxDMEtYbmpua0VZbUNoLUJZMlNwSFBCeUJpN0JvZk41MnBodTMzQ0ZfY013eERBb2ItN1ZpRDdVWmlqS1dXa2dhVXptQzBDUA?oc=5",
+    "source": "shattered.io",
+    "date": "2026-11-06"
+   },
+   {
     "title": "AB 1709, Meta, Google and TikTok sue California over the law on minors",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVdwVm1jNGNrWFdmdHhrLVpKQ2xWcm5wV2pfUWlyVHRzRU1tMVY3VEhzcV9jVnhEZElrcjRxZFlnanFKeVluaWUwQjZyeFJxX1dIODNzc1dQdlJlV0tRdzlqeUdLLW1EeFRINkVaQXVxek5YX1RzU3FiQ09mbUNkbG5UQ1FMTE10NXlBRDl0MlJ1ZHhMczJr?oc=5",
     "source": "Meteora Web",
     "date": "2026-11-06"
    },
    {
-    "title": "EFF to Governor Newsom: Veto California’s AB 1709",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkRmazEtRkRVZ1AzU0ptZFpoMmZCVVl0TW9qR1JsRVJodVJsak01VVRxZ1NqanlPM0VYN1B3X2NsUmxvYW9JdjN2d3JfOU9uQUR5ZkV3YlN0ZU14ZzZ1TUNfVDU5c21xVWlnWGR4Z2FuT3hMRVNGbTRoc0xaQXNBWlYyMA?oc=5",
-    "source": "Electronic Frontier Foundation",
-    "date": "2026-08-31"
+    "title": "Big Tech Companies Repeat Same Losing Arguments in New Challenge to California’s AB 1709",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWY5djhnMFBTY1J1SFgtQmV0eXYxa2tiX2hPUm1BRnpGZXhnMlUwYy1KYXhZaG9QX3FMOEhHdVU3MW5CeVNHNGE0Q0tjQUg2b3dzQmhUMEFmYUlNVTlIaWhRQnIyNVo1NlFDVnZmOEdtdlJHN05aR2ZvUXZ4YWdwTHNkQmFMQlpCdTNlR1B2Sk1HYmJlSUp2RFRxVkw1RXN4XzFLd2VKemI?oc=5",
+    "source": "EPIC – Electronic Privacy Information Center",
+    "date": "2026-11-05"
    },
    {
     "title": "Amending AB 1709 Doesn’t Fix It: California’s Social Media Ban Still Threatens Free Speech and Privacy",
@@ -219,10 +211,10 @@
     "date": "2026-07-31"
    },
    {
-    "title": "Contact your Lawmakers: Support Access to Affirming Spaces and Oppose AB 1709",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhYQ2txX3VUdDJES2luenc2MWNPdl80VFdLMGFiSWNXdFlkVEZQakZQVHBrdGZiYTNKWHVhUDhuVVNzZTFxZWMtZGFMWUVaZTZRZERYaVZzdmE2MTdZSDVFOV8yR1FiZlpfMlZyY1p1ZExoYmlLZGlPZWdNWGd2NUZnSHVqVVVzNDVqbWtEY3JsZ09HVW12OWtmNUNnakpGS20zcURQUk5BNWo1NEdR?oc=5",
-    "source": "actionnetwork.org",
-    "date": "2026-07-13"
+    "title": "AB 1709 leaves parents and kids exposed where it matters most",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzB3QWNPSVo1UUFQWVAybHNJTEVKaVM4QnpOemtOeFVqT0pjRHpHbk1zMTdJU0hRWER6N1RSVFMxcnRyUEp6TldYUEk2d3BFdTFvTFNyWFhuU3ZaanFZTEx5U21iM3dOQUFnWVFJeFVQY3NQMlBZWlZrV2tnbjNBV3VZeEVlTXRKdEtfdWF1ZWV6dw?oc=5",
+    "source": "Capitol Weekly",
+    "date": "2026-07-04"
    },
    {
     "title": "California Assembly Bill 1709 would violate the First Amendment and undermine parental choice",
@@ -232,30 +224,10 @@
    }
   ],
   "ab1988": [],
-  "sb989": [
-   {
-    "title": "California’s Senate Bill 989 tackles hidden homicides: Implications for law enforcement",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajFRTjNMX0NCdjhOMjRPa25ya2Y1bDZKTVpVLUtObkMwdHBEUXdyMDFVVldfa0dXY3lZU3E1VkNqNnphVHJRa2owYnE1ZEhtWHB2eGstZjRpbXp0RlBGNU1JZk9STlJPZU81V3FSLTBETVpWb0ZkNmxreVJPeVFyelpKbFdTX2NGQS1tZHB2QjdWY3U2T2FDUGdlaE9BU2tBMjZ5dDh5cUhxXzdJUF9Cemk5ZnZlRzZoaFhiUFFKRWNadw?oc=5",
-    "source": "Police1",
-    "date": "2024-11-26"
-   }
-  ],
+  "sb989": [],
   "sb1242": [],
   "sb1016": [],
-  "ab96": [
-   {
-    "title": "CDFW News | 10 Years of AB 96 in Action: Ivory and Rhino Horn Ban Gave CDFW the Might to Fight Wildlife Trafficking in California, Around the World",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbG56TzFmalppSEx5dG55dlk4elVnb2FVUHlWN2NXV3Z0YXlEblk2cF9wb3F2dXFwM0VIZzA4ejd4dkhFYmV4NWNBU2pWdUgyb1NuVkY1SXkyek1YWjdPZy03WHkxNVo2Q1lDSW5WU1hVWUNYcWxpckZaNFJ1djBjVDNFekd5eV9jcGV6YXJGR0FiTzdfeXZXWVB6SVJrU055LUxnTU1RZFZpNDBXaTRxdHlHcWNaVjdMYTJqX20yQU9oVGp3NTVFSDJUcG9kQ1pBSk5NMVpTdk0yekJNdFhLdmVFcmI1X0FUVG54dzVvdF9ETzdQeW9mc21lZWNHcDA?oc=5",
-    "source": "California Department of Fish and Wildlife (.gov)",
-    "date": "2026-10-02"
-   },
-   {
-    "title": "CDFW Celebrates 10 Years of Combating Wildlife Trafficking with Assembly Bill 96",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVBxcGFreFlyRUtWSmNENmNmTDM3Vm5jMVRCY2NqQmhsWUdpLWNVQ3o1QzAxUFcyZVp3Z214SzdpLXdQT0p1TGRDWGhuUHNLXzI3bVZSUmJrRWFlanBLOXI3MzNXLXl0TEwyMjFGMG5SZUF1MnZpTHVpbHZ5WE9XZUtydHN6bjBXYWpuRU9RWWt5QVdLczlTMGlod2Z2c3NHc29sVVEzR0pyNUw4b0NJTWtRN09sOGcySjZ3?oc=5",
-    "source": "SierraDailyNews.com",
-    "date": "2026-05-14"
-   }
-  ],
+  "ab96": [],
   "ab2511": [],
   "ab1103": [],
   "ab2259": []
