@@ -47,7 +47,8 @@
     "Section 1557",
     "insurance"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "nondiscrimination"
   },
   {
    "id": "ab1979",
@@ -95,7 +96,8 @@
     "CMIA",
     "chatbots"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "artificial intelligence"
   },
   {
    "id": "ab2011",
@@ -145,7 +147,8 @@
     "insurance",
     "network adequacy"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "mental health parity"
   },
   {
    "id": "ab2233",
@@ -191,7 +194,8 @@
     "behavioral health treatment",
     "insurance"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "autism"
   },
   {
    "id": "ab2575",
@@ -235,7 +239,8 @@
     "labor",
     "retaliation"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "artificial intelligence"
   },
   {
    "id": "ab46",
@@ -284,7 +289,8 @@
     "criminal justice",
     "Penal Code 1001.36"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "mental health diversion"
   },
   {
    "id": "sb1049",
@@ -330,7 +336,8 @@
     "insurance",
     "denials"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "claims"
   },
   {
    "id": "sb626",
@@ -369,7 +376,8 @@
     "perinatal",
     "screening"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "perinatal"
   },
   {
    "id": "sb903",
@@ -425,7 +433,8 @@
     "consent",
     "scope of practice"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "AI therapy"
   },
   {
    "id": "sb934",
@@ -477,7 +486,8 @@
     "LGBTQ",
     "statute of limitations"
    ],
-   "updatedAt": "2026-12-02"
+   "updatedAt": "2026-12-02",
+   "newsKeywords": "conversion therapy"
   },
   {
    "id": "ab489",
@@ -526,7 +536,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "artificial intelligence licensed"
   },
   {
    "id": "sb775",
@@ -574,7 +585,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "Board of Psychology"
   },
   {
    "id": "sb1119",
@@ -623,7 +635,8 @@
    ],
    "updatedAt": "2026-12-02",
    "changeNote": "Added to the tracker from the 2025–26 session.",
-   "aka": "Adam's Law"
+   "aka": "Adam's Law",
+   "newsKeywords": "chatbots"
   },
   {
    "id": "ab1709",
@@ -665,7 +678,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "social media"
   },
   {
    "id": "ab1988",
@@ -709,7 +723,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "chatbots"
   },
   {
    "id": "sb989",
@@ -753,7 +768,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "CARE Court"
   },
   {
    "id": "sb1242",
@@ -799,7 +815,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "CARE Court"
   },
   {
    "id": "sb1016",
@@ -842,7 +859,8 @@
     }
    ],
    "updatedAt": "2026-12-03",
-   "changeNote": "Corrected: the bill was held in Assembly Appropriations on Aug. 13, 2026; it was not vetoed."
+   "changeNote": "Corrected: the bill was held in Assembly Appropriations on Aug. 13, 2026; it was not vetoed.",
+   "newsKeywords": "CARE Court"
   },
   {
    "id": "ab96",
@@ -886,7 +904,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "peer support"
   },
   {
    "id": "ab2511",
@@ -931,7 +950,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "comparable worth"
   },
   {
    "id": "ab1103",
@@ -977,7 +997,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "psychedelic research"
   },
   {
    "id": "ab2259",
@@ -1016,7 +1037,8 @@
     }
    ],
    "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session."
+   "changeNote": "Added to the tracker from the 2025–26 session.",
+   "newsKeywords": "prison mental health"
   }
  ],
  "leaders": [
