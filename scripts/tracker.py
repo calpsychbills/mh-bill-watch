@@ -439,10 +439,12 @@ def cmd_finalize(a):
             ok += 1
     # new bills Claude added are now tracked: baseline them on the next run
     save_json(STATE, state)
+    # Keep the task file (it is committed with tracker/) when nobody worked on it, so the
+    # claude.ai scheduled task can pick it up later; clear it once decisions were recorded.
     if os.path.exists(DECISIONS):
         os.remove(DECISIONS)
-    if os.path.exists(TASK):
-        os.remove(TASK)
+        if os.path.exists(TASK):
+            os.remove(TASK)
     # schema sanity
     req = ["id", "number", "title", "status", "stage", "topics", "sources"]
     bad = [b.get("id") for b in data["bills"] if any(k not in b for k in req)]
