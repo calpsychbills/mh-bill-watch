@@ -1331,6 +1331,214 @@
    "updatedAt": "2026-12-08",
    "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
    "leginfoId": "202720280AB25"
+  },
+  {
+   "id": "ab7",
+   "number": "AB 7",
+   "title": "Medi-Cal: repeal premiums and dental exclusion for some immigrants",
+   "author": "Asm. Celeste Rodriguez",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "medi-cal",
+    "insurance"
+   ],
+   "overview": "Under current law, starting no sooner than July 1, 2027, certain adult Medi-Cal enrollees who lack satisfactory immigration status must pay a monthly premium to keep full-scope coverage, and some lose dental coverage. After up to 90 days of nonpayment, they keep only emergency and pregnancy-related services. AB 7 would repeal both the premium and the dental exclusion. It is an urgency bill, so it would take effect immediately with a two-thirds vote.",
+   "psychImpact": "If you see Medi-Cal patients, some of them could lose outpatient mental health coverage under current law if they can't pay the premium, because coverage would drop to emergency and pregnancy-related services. AB 7 would keep their full-scope coverage, including mental health care, in place.",
+   "otherMhImpact": "Community clinics and county behavioral health providers that serve immigrant families would see the same effect on continuity of care.",
+   "mhImpact": "Repealing the premiums would keep thousands of low-income immigrant adults in full-scope Medi-Cal, preserving their access to ongoing mental health treatment rather than emergency-only care.",
+   "healthImpact": "Would increase state Medi-Cal costs relative to current law; counties would handle eligibility changes.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If your Medi-Cal patients could be affected, note how losing coverage would interrupt their treatment and share it with the author's office.",
+    "Watch for the budget debate in January, where the premium policy will also be discussed."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB7"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB7"
+  },
+  {
+   "id": "ab15",
+   "number": "AB 15",
+   "title": "Office of Youth Homelessness Prevention",
+   "author": "Asm. Caloza",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "youth"
+   ],
+   "overview": "AB 15 would create an Office of Youth Homelessness Prevention within the California Interagency Council on Homelessness, with the goal of reducing youth homelessness to \"functional zero.\" The office would write a framework with measurable goals by Jan. 15, 2029, publish a progress dashboard, consult youth and other stakeholders twice a year, and report to the Legislature every three years. It depends on funding from the Legislature.",
+   "psychImpact": "Psychologists who serve homeless or unstably housed youth, including in schools, foster care and community clinics, could see more coordinated state planning, and the office's framework is likely to touch on behavioral health services.",
+   "otherMhImpact": "Youth-serving therapists, school counselors and residential program staff may have a role in the office's stakeholder consultations.",
+   "mhImpact": "Homeless youth have high rates of depression, trauma and suicide risk; coordinated prevention could reduce the conditions that drive those problems.",
+   "healthImpact": "Subject to appropriation; creates a new state office and fund.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work with homeless youth, share what services keep them housed with the author's office.",
+    "Watch for amendments that spell out behavioral health in the framework."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB15"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB15"
+  },
+  {
+   "id": "sb23",
+   "number": "SB 23",
+   "title": "Sexually violent predators: conditional release placement",
+   "author": "Sen. Valladares",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "forensic",
+    "criminal justice"
+   ],
+   "overview": "SB 23, the Sexually Violent Predator Accountability, Fairness, and Enforcement Act, would require the Department of State Hospitals to make sure its vendors consider public safety when placing a person on conditional release from SVP commitment, and to approve a placement before any employee or vendor signs a lease or rental agreement. It is an urgency bill.",
+   "psychImpact": "Forensic psychologists who do SVP evaluations or provide conditional release treatment could see slower or harder placements, which can delay court-ordered release into outpatient treatment.",
+   "otherMhImpact": "Conditional release program clinicians would be most affected.",
+   "mhImpact": "Placement delays affect whether people a court has found ready for supervised community treatment can actually begin it.",
+   "healthImpact": "Adds an approval step for the Department of State Hospitals and its vendors.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work in SVP evaluation or conditional release treatment, watch how added approval steps could affect release timelines.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB23"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB23"
+  },
+  {
+   "id": "ab5",
+   "number": "AB 5",
+   "title": "Sexually violent predators: placement near home",
+   "author": "Asm. Hughes",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "forensic",
+    "criminal justice"
+   ],
+   "overview": "AB 5 would require that a person on conditional release from sexually violent predator commitment be placed no more than 10 miles from their permanent home and principal residence within their home county. Current law requires placement in the county of domicile unless extraordinary circumstances exist.",
+   "psychImpact": "Forensic psychologists and conditional release treatment providers could face fewer available placements, which may affect how quickly court-ordered outpatient treatment can begin.",
+   "otherMhImpact": "Conditional release program clinicians would be most affected.",
+   "mhImpact": "Tighter placement limits could delay supervised community treatment for people a court has ordered released.",
+   "healthImpact": "Narrows the Department of State Hospitals' placement options.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work in conditional release treatment, watch how a 10-mile limit could affect placements in your area.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB5"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB5"
+  },
+  {
+   "id": "ab44",
+   "number": "AB 44",
+   "title": "Workplace AI tools: advance notice to workers",
+   "author": "Asm. Schultz",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "labor"
+   ],
+   "overview": "AB 44 is an intent bill. It says the Legislature intends to require that workers in every industry get advance notice of the AI-powered tools their employers deploy.",
+   "psychImpact": "Psychologists employed by health systems, clinics or telehealth platforms could gain the right to know in advance when AI tools, such as scribes, productivity monitoring or triage systems, are introduced into their work.",
+   "otherMhImpact": "Employed therapists and counselors would have the same right to advance notice.",
+   "mhImpact": "Advance notice would help clinicians evaluate AI tools before they affect patient care.",
+   "healthImpact": "Employers, including health care employers, would need notice procedures.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you are employed, note which AI tools were introduced at your workplace without notice.",
+    "Watch for amendments that add operative language."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB44"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB44"
+  },
+  {
+   "id": "ab28",
+   "number": "AB 28",
+   "title": "Affordable health care coverage",
+   "author": "Asm. Bonta",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "insurance"
+   ],
+   "overview": "AB 28 is an intent bill. It says the Legislature intends to increase access to affordable health care coverage, in the context of Covered California, the state's health insurance marketplace, and its financial assistance program for low- and middle-income people.",
+   "psychImpact": "Coverage affordability affects whether patients can keep paying for therapy and assessment. The bill has no operative language yet, so its effect on mental health care is unknown.",
+   "otherMhImpact": "The same applies to all mental health providers whose patients buy coverage through Covered California.",
+   "mhImpact": "Affordable coverage helps people stay in ongoing mental health treatment rather than dropping care when premiums rise.",
+   "healthImpact": "Depends on details still to come; could involve state subsidy funding.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments with specifics.",
+    "Note the author chairs the Assembly Health Committee, which hears most mental health coverage bills."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB28"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB28"
   }
  ],
  "leaders": [
@@ -1351,6 +1559,11 @@
     {
      "billId": "ab1979",
      "label": "AB 1979 · author",
+     "side": "for"
+    },
+    {
+     "billId": "ab28",
+     "label": "AB 28 · author",
      "side": "for"
     }
    ],
@@ -1600,8 +1813,8 @@
   {
    "date": "2026-12-08",
    "dateLabel": "Tuesday, Dec. 8, 2026",
-   "headline": "First 2027–28 bills filed; eight added to the tracker",
-   "summary": "The new Legislature filed its first 102 bills on Dec. 7. All 28 flagged as possibly related to mental health were reviewed today, and 8 were added, including SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, SB 8 and SB 30 on AI consent and data, and AB 25 on using workers' data to train AI. No AI-in-psychotherapy bill has been filed yet.",
+   "headline": "First 2027–28 bills filed; 14 added to the tracker",
+   "summary": "The new Legislature filed its first 102 bills on Dec. 7. All 28 flagged as possibly related to mental health were reviewed, and 14 were added, including SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, AB 7 on Medi-Cal premiums, and SB 8, SB 30 and AB 25 on AI and personal data. No AI-in-psychotherapy bill has been filed yet.",
    "items": [
     {
      "billId": "ab2",
@@ -1614,6 +1827,12 @@
      "number": "SB 1",
      "title": "CARE Act and LPS Act coordination",
      "text": "Intent bill to improve CARE Court and coordinate it with LPS holds and conservatorship."
+    },
+    {
+     "billId": "ab7",
+     "number": "AB 7",
+     "title": "Medi-Cal: repeal premiums and dental exclusion for some immigrants",
+     "text": "Would keep full-scope Medi-Cal, including mental health care, for immigrant adults who can't pay new premiums."
     },
     {
      "billId": "sb8",
@@ -1632,12 +1851,6 @@
      "number": "AB 20",
      "title": "988 Lifeline: tribal crisis hotline (press 4)",
      "text": "Would add a press-4 tribal crisis option to 988."
-    },
-    {
-     "billId": "ab25",
-     "number": "AB 25",
-     "title": "Worker data: no sale, no AI training to replace workers",
-     "text": "Intent bill to stop employers from selling workers' data or using it to train AI that replaces them."
     }
    ],
    "next": [

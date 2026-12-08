@@ -26,9 +26,9 @@
    "version": "20270AB1499INT"
   },
   "202720280AB15": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 15",
-   "reason": "youth homelessness office; MH in passing",
+   "reason": "reconsidered under broader standard; user review",
    "score": 8.5,
    "since": "2026-12-08",
    "version": "20270AB1599INT"
@@ -82,9 +82,9 @@
    "version": "20270AB2599INT"
   },
   "202720280AB28": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 28",
-   "reason": "intent bill on coverage affordability; no MH provision",
+   "reason": "reconsidered under broader standard; user review",
    "score": 6.0,
    "since": "2026-12-08",
    "version": "20270AB2899INT"
@@ -98,25 +98,25 @@
    "version": "20270AB3099INT"
   },
   "202720280AB44": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 44",
-   "reason": "workplace AI notice; general employment",
+   "reason": "reconsidered under broader standard; user review",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB4499INT"
   },
   "202720280AB5": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 5",
-   "reason": "SVP placement distance; no clinical practice change",
+   "reason": "reconsidered under broader standard; user review",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB599INT"
   },
   "202720280AB7": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 7",
-   "reason": "general Medi-Cal eligibility; MH only in passing",
+   "reason": "reconsidered under broader standard; user review",
    "score": 12.8,
    "since": "2026-12-08",
    "version": "20270AB799INT"
@@ -170,9 +170,9 @@
    "version": "20270SB2199INT"
   },
   "202720280SB23": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 23",
-   "reason": "SVP housing placement logistics; no clinical practice change",
+   "reason": "reconsidered under broader standard; user review",
    "score": 25.0,
    "since": "2026-12-08",
    "version": "20270SB2399INT"
