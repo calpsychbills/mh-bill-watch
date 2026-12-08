@@ -1039,6 +1039,188 @@
    "updatedAt": "2026-12-02",
    "changeNote": "Added to the tracker from the 2025–26 session.",
    "newsKeywords": "prison mental health"
+  },
+  {
+   "id": "sb1",
+   "number": "SB 1",
+   "title": "CARE Act and LPS Act coordination",
+   "author": "Sen. Blakespear",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "care court",
+    "5150",
+    "conservatorship",
+    "crisis"
+   ],
+   "overview": "SB 1 is an intent bill: it says the Legislature intends to improve how the CARE Act works, strengthen access to behavioral health evaluation and treatment, improve continuity of care, and better coordinate CARE Court with the Lanterman-Petris-Short (LPS) Act, which governs 5150 holds and conservatorship. It has no operative language yet; details are expected in later amendments.",
+   "psychImpact": "Psychologists who do CARE Court or LPS evaluations, or who treat people with psychotic disorders in county or community settings, may see changes to evaluation pathways, referral handoffs between CARE and LPS, and continuity-of-care duties. The substance is not written yet, so this is a bill to watch rather than act on.",
+   "otherMhImpact": "County behavioral health staff, MFTs, LCSWs and psychiatric teams who carry CARE agreements or LPS cases would be most affected by any coordination rules.",
+   "mhImpact": "The bill aims to improve care for adults with severe mental illness who move between voluntary CARE Court plans and involuntary LPS treatment, a gap that families and providers have described since CARE Court began.",
+   "healthImpact": "County behavioral health agencies and courts would likely carry new coordination duties once the bill is fleshed out.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that add operative language, likely in spring 2027.",
+    "If you do CARE or LPS work, note practical gaps between the two systems that the author's office could address.",
+    "Sign up for the bill's notifications on leginfo."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB1"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB1"
+  },
+  {
+   "id": "ab20",
+   "number": "AB 20",
+   "title": "988 Lifeline: tribal crisis hotline (press 4)",
+   "author": "Asm. Ramos",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "988",
+    "crisis"
+   ],
+   "overview": "AB 20 would require the California Health and Human Services Agency to ask the federal Substance Abuse and Mental Health Services Administration (SAMHSA), by July 1, 2028, to let California add a \"press 4\" option to 988 that routes callers to a specialized tribal crisis line based in California. Once approved, the state would contract with one or more organizations that specialize in culturally competent tribal crisis services, and the Office of Emergency Services would make sure the phone technology is in place.",
+   "psychImpact": "Mainly relevant if you serve Native American patients or work with tribal health programs: it would add a culturally specific crisis option to which you could refer patients. It does not change psychologists' practice duties.",
+   "otherMhImpact": "Crisis counselors and tribal behavioral health programs could gain a funded, state-level role in 988.",
+   "mhImpact": "American Indian and Alaska Native Californians, who face high suicide rates, would gain a 988 option staffed by crisis counselors trained in tribal cultural practices.",
+   "healthImpact": "Uses the existing 988 surcharge-funded system; requires federal approval before it can operate.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you serve tribal communities, share how a specialized crisis line would help your patients with the author's office.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB20"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB20"
+  },
+  {
+   "id": "ab2",
+   "number": "AB 2",
+   "title": "Medi-Cal telehealth: patient-initiated messages and audio-only rules",
+   "author": "Asm. Aguiar-Curry",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "telehealth",
+    "medi-cal",
+    "digital health",
+    "reimbursement"
+   ],
+   "overview": "AB 2 changes Medi-Cal telehealth rules in three ways. It broadens \"asynchronous store and forward\" to include messages a patient starts directly, such as through a phone app. It lets providers start a new patient relationship through store-and-forward when the visit is for sensitive services, an exception that now covers only audio-only visits. And it removes the option for a patient to start care by audio-only simply by attesting they lack access to video; a patient could still request audio-only.",
+   "psychImpact": "If you see Medi-Cal patients by telehealth, this could change how you begin care with new patients. Sensitive services under existing law include mental health care, so patient-initiated asynchronous messaging could become a covered way to open a relationship. At the same time, new patients who cannot use video would need to request audio-only rather than attest to lacking video, which may affect access for some low-income patients.",
+   "otherMhImpact": "MFTs, LCSWs and other Medi-Cal telehealth providers would face the same changes to new-patient rules and new options for app-based care.",
+   "mhImpact": "The bill could make it easier for Medi-Cal patients to reach behavioral health care through apps and messages, while changing how patients without video access start audio-only care.",
+   "healthImpact": "Requires federal approval; the Department of Health Care Services would need to update telehealth policy and billing guidance.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Review whether patient-initiated messaging would help your Medi-Cal practice and share examples with the author's office.",
+    "Watch how the audio-only change could affect patients without video access.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB2"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB2"
+  },
+  {
+   "id": "sb8",
+   "number": "SB 8",
+   "title": "Agentic AI: consent before recording or transcribing",
+   "author": "Sen. Cabaldon",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "privacy",
+    "consent"
+   ],
+   "overview": "SB 8 would require developers of \"agentic\" AI, systems that act on a user's behalf, to build in certain safeguards, including barring the AI from recording or transcribing conversations or video with a person without express prior consent. State agencies could not buy or use agentic AI that does not comply. It is written as an urgency bill, so it would take effect immediately if passed with a two-thirds vote.",
+   "psychImpact": "This could matter if you use AI tools that join sessions, take notes or act for you, such as AI scribes. Whether those tools count as agentic AI depends on definitions not shown in the digest. It overlaps with the consent-to-recording issues raised in the vetoed SB 903.",
+   "otherMhImpact": "Any clinician using AI note-taking or assistant tools would be affected in the same way.",
+   "mhImpact": "Patients would gain a statutory requirement that they consent before an agentic AI records or transcribes them.",
+   "healthImpact": "Health systems using AI assistants may need to confirm their vendors' compliance.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Check whether your AI documentation tools already get patient consent before recording.",
+    "Watch for the bill's definition of agentic AI as it moves forward."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB8"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB8"
+  },
+  {
+   "id": "ab16",
+   "number": "AB 16",
+   "title": "Youth survivors of gun violence: mental health pilot",
+   "author": "Asm. Elhawary",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "youth",
+    "confidentiality"
+   ],
+   "overview": "AB 16 is an intent bill. It would create a pilot program run by the Department of Health Care Services to fund grants for mental health and counseling services for youth survivors of gun violence, with a dedicated fund, protections for participants' personal information and mental health records, and steps to lower barriers to care.",
+   "psychImpact": "Psychologists who treat trauma in children and adolescents, especially in community clinics, could become providers or grantees under the pilot. Details on eligibility and funding have not been written yet.",
+   "otherMhImpact": "Community mental health and school-based counseling programs may be eligible for grants.",
+   "mhImpact": "Young people who survive gun violence would get more access to counseling and trauma care, with confidentiality protections.",
+   "healthImpact": "Would need an appropriation; the Department of Health Care Services would administer the grants.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments with the program's details.",
+    "If you treat youth trauma, share what barriers keep survivors from care with the author's office."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB16"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB16"
   }
  ],
  "leaders": [
@@ -1303,9 +1485,40 @@
   {
    "date": "2026-12-08",
    "dateLabel": "Tuesday, Dec. 8, 2026",
-   "headline": "No new action on tracked bills",
-   "summary": "Official legislative records show no new action on tracked bills since the last update. New bills are being reviewed for the tracker.",
-   "items": [],
+   "headline": "First 2027–28 bills filed; five added to the tracker",
+   "summary": "The new Legislature filed its first 102 bills on Dec. 7. Today 20 flagged bills were reviewed and 5 were added: SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, SB 8 on consent for AI recording, AB 20 on a tribal 988 line, and AB 16 on youth gun-violence survivors. Eight more flagged bills are queued for tomorrow; no AI-in-psychotherapy bill has been filed yet.",
+   "items": [
+    {
+     "billId": "ab2",
+     "number": "AB 2",
+     "title": "Medi-Cal telehealth: patient-initiated messages and audio-only rules",
+     "text": "Changes Medi-Cal telehealth rules for starting care with new patients, including for mental health services."
+    },
+    {
+     "billId": "sb1",
+     "number": "SB 1",
+     "title": "CARE Act and LPS Act coordination",
+     "text": "Intent bill to improve CARE Court and coordinate it with LPS holds and conservatorship."
+    },
+    {
+     "billId": "sb8",
+     "number": "SB 8",
+     "title": "Agentic AI: consent before recording or transcribing",
+     "text": "Requires consent before agentic AI records or transcribes conversations; may reach AI scribes."
+    },
+    {
+     "billId": "ab20",
+     "number": "AB 20",
+     "title": "988 Lifeline: tribal crisis hotline (press 4)",
+     "text": "Would add a press-4 tribal crisis option to 988."
+    },
+    {
+     "billId": "ab16",
+     "number": "AB 16",
+     "title": "Youth survivors of gun violence: mental health pilot",
+     "text": "Intent bill for grants funding counseling for youth survivors of gun violence."
+    }
+   ],
    "next": [
     "Jan. 1, 2027: most 2026 laws take effect, including AB 1979, AB 2011 and SB 934",
     "Jan. 4, 2027: the Legislature reconvenes and Governor-elect Becerra is sworn in",
