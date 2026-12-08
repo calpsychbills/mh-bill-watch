@@ -1539,6 +1539,479 @@
    "updatedAt": "2026-12-08",
    "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
    "leginfoId": "202720280AB28"
+  },
+  {
+   "id": "ab1",
+   "number": "AB 1",
+   "title": "ASSURE Act: frontier AI safety standards",
+   "author": "Asm. Bauer-Kahan",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "AB 1 would revise California's Transparency in Frontier Artificial Intelligence Act and rename it the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act. It changes what frontier AI developers must report, limits transparency reports to large developers, and requires large developers to publish each year, starting Feb. 1, 2028, the share of their AI research spending devoted to evaluating or reducing catastrophic risks. It adds further safety steps before new frontier models are deployed.",
+   "psychImpact": "The effect on psychologists is indirect: it governs the companies that build the large AI models behind many chatbots, scribes and clinical tools. Stronger safety and transparency rules for those models could shape the tools that reach practice.",
+   "otherMhImpact": "Same indirect effect for all clinicians who use AI-based tools.",
+   "mhImpact": "Safety and transparency rules for the most powerful AI models affect the reliability of AI tools that patients increasingly use for emotional support.",
+   "healthImpact": "Applies to AI developers, not health care entities directly.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that touch health care or clinical AI tools.",
+    "Follow how the bill defines catastrophic risk and whether mental health harms are considered."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB1"
+  },
+  {
+   "id": "ab13",
+   "number": "AB 13",
+   "title": "Classroom AI guidance (placeholder)",
+   "author": "Asm. Ransom",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "schools"
+   ],
+   "overview": "AB 13 makes only nonsubstantive changes to the law that created a state working group on artificial intelligence in schools, which was to issue guidance and a model policy on safe and effective AI use and report to the Legislature by Jan. 1, 2027. It is a placeholder that is likely to be amended later with real content.",
+   "psychImpact": "No direct effect yet. If amended, it could shape how schools use AI tools with students, including tools touching student wellbeing, which matters to school psychologists.",
+   "otherMhImpact": "School counselors and school-based clinicians would have the same interest.",
+   "mhImpact": "Rules for AI in classrooms may affect students' privacy and wellbeing.",
+   "healthImpact": "Applies to schools.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that add substance.",
+    "School psychologists may want to review the working group's report."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB13"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB13"
+  },
+  {
+   "id": "ab9",
+   "number": "AB 9",
+   "title": "Maternity coverage for gestational carriers",
+   "author": "Asm. Zbur",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "insurance",
+    "perinatal"
+   ],
+   "overview": "For plans and policies issued or renewed on or after Jan. 1, 2028, AB 9 would bar health plans and insurers that cover maternity services from seeking reimbursement for those services because the enrollee is acting as a gestational carrier (surrogate).",
+   "psychImpact": "Limited direct effect on psychologists. Clinicians who do psychological evaluations or counseling for gestational carriers and intended parents may see fewer coverage disputes affecting their clients.",
+   "otherMhImpact": "Perinatal mental health providers may see the same benefit.",
+   "mhImpact": "Gestational carriers would be protected from insurers clawing back maternity costs, reducing financial stress during and after pregnancy.",
+   "healthImpact": "Health plans and insurers could not seek reimbursement for maternity care on this basis.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you evaluate or counsel gestational carriers, note any coverage problems clients have faced."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB9"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB9"
+  },
+  {
+   "id": "ab14",
+   "number": "AB 14",
+   "title": "Pregnancy as a reason to enroll in or change health plans",
+   "author": "Asm. Celeste Rodriguez",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "insurance",
+    "perinatal",
+    "maternal mental health"
+   ],
+   "overview": "AB 14 would make pregnancy a triggering event that lets a person enroll in or change their health plan or insurance policy outside the usual enrollment period.",
+   "psychImpact": "Indirect but useful: pregnant patients could switch to a plan with better perinatal mental health coverage or with their current psychologist in network, which supports continuity of care.",
+   "otherMhImpact": "Perinatal and maternal mental health providers would benefit most.",
+   "mhImpact": "Pregnant people could get coverage, or better coverage, when they need it, including mental health care during pregnancy and after birth.",
+   "healthImpact": "Health plans and insurers would have to allow special enrollment on pregnancy.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you treat perinatal patients, note coverage gaps that a mid-year plan change could solve."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB14"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB14"
+  },
+  {
+   "id": "sb13",
+   "number": "SB 13",
+   "title": "Independent oversight of frontier AI developers",
+   "author": "Sen. McNerney",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "SB 13 would have the Government Operations Agency set outcome, practice and security standards for developing and deploying frontier AI models, and contracting rules between developers and independent verification organizations. Frontier developers would have to submit to ongoing oversight by such an organization, which would report confidentially to the agency. A senior official of the developer would certify each report under penalty of perjury, and the Attorney General could seek civil penalties.",
+   "psychImpact": "Indirect: it regulates the developers of the largest AI models, which underlie many tools clinicians and patients use.",
+   "otherMhImpact": "Same indirect effect for all clinicians.",
+   "mhImpact": "Independent oversight could reduce risks from powerful AI systems that patients use.",
+   "healthImpact": "Applies to AI developers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that touch health care or clinical AI tools."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB13"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB13"
+  },
+  {
+   "id": "sb6",
+   "number": "SB 6",
+   "title": "Felony for developing uncontrollable AI",
+   "author": "Sen. Cabaldon",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "SB 6 would make it a felony to develop an AI model or system that the person knows, or reasonably should know, could be or could become incapable of human control. It is an urgency bill, so it would take effect immediately if passed with a two-thirds vote.",
+   "psychImpact": "Indirect: it targets AI developers, not clinical use. It reflects legislative concern about AI safety, the broader context for bills on AI in therapy.",
+   "otherMhImpact": "Same indirect effect.",
+   "mhImpact": "Addresses the safety of advanced AI systems generally.",
+   "healthImpact": "Applies to AI developers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that touch health care or clinical AI tools."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB6"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB6"
+  },
+  {
+   "id": "sb27",
+   "number": "SB 27",
+   "title": "Monthly reports from the largest AI developers",
+   "author": "Sen. Becker",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "Starting by May 5, 2027, SB 27 would require very large frontier AI developers to publish monthly frontier visibility reports, including an assessment of their most capable model, employee surveys on how AI changed their research productivity, and how much computing power they used and for what.",
+   "psychImpact": "Indirect: more public information about the most capable AI models could help the field judge tools built on them.",
+   "otherMhImpact": "Same indirect effect.",
+   "mhImpact": "More transparency about powerful AI systems.",
+   "healthImpact": "Applies to the largest AI developers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that touch health care or clinical AI tools."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB27"
+  },
+  {
+   "id": "ab21",
+   "number": "AB 21",
+   "title": "Fees to fund AI auditors",
+   "author": "Asm. Papan",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "AB 21 is an intent bill. It would require entities audited by independent verification organizations or registered AI auditors to pay a uniform assessment into a fund that supports accrediting and overseeing those auditors.",
+   "psychImpact": "Indirect for now. If AI audits come to cover health care AI, this would affect how that oversight is funded.",
+   "otherMhImpact": "Same indirect effect.",
+   "mhImpact": "Funding for AI audits supports oversight of AI systems.",
+   "healthImpact": "Could apply to health care entities if they become subject to AI audits.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that define who must pay."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB21"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB21"
+  },
+  {
+   "id": "ab24",
+   "number": "AB 24",
+   "title": "AI actions treated as the developer's acts in AG lawsuits",
+   "author": "Asm. Krell",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "civil liability"
+   ],
+   "overview": "In civil cases brought by the Attorney General, AB 24 would treat any action taken by an AI model or agent as the intentional act of its developer, with exceptions. It would not create a defense for others who used or modified the model.",
+   "psychImpact": "Relevant to AI therapy and companion chatbots: if a chatbot causes harm, the Attorney General could hold the developer responsible as if it acted intentionally. Clinicians who use or modify AI tools would not be shielded by this rule.",
+   "otherMhImpact": "Same for other clinicians using AI tools.",
+   "mhImpact": "Gives the state a clearer path to hold AI developers accountable for harms, including to vulnerable users.",
+   "healthImpact": "Health systems that deploy AI would not gain a defense from it.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch how it applies to AI mental health apps and chatbots."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB24"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB24"
+  },
+  {
+   "id": "ab30",
+   "number": "AB 30",
+   "title": "CalCompute public AI computing at UC",
+   "author": "Asm. Bauer-Kahan",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "AB 30 would let the University of California create CalCompute, a public cloud computing cluster for safe and equitable AI research, funded by an annual charge on large frontier AI developers proportional to their revenue or AI research spending.",
+   "psychImpact": "Indirect: public computing could support academic research, including research on AI in mental health, outside commercial labs.",
+   "otherMhImpact": "Same indirect effect for researchers.",
+   "mhImpact": "Could support public-interest AI research.",
+   "healthImpact": "Applies to UC and AI developers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Researchers may want to watch eligibility for CalCompute access."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB30"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB30"
+  },
+  {
+   "id": "sb11",
+   "number": "SB 11",
+   "title": "Pause on self-improving frontier AI",
+   "author": "Sen. McNerney",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "SB 11 would require California-based frontier AI developers to pause automated processes in which a model modifies itself or trains its successor without documented human evaluation and approval before each step, with exceptions for safety research and federal defense contracts. The pause would last until the state certifies that developers can monitor and control such systems. It also involves research and development tax credits.",
+   "psychImpact": "Indirect: it governs AI development, not clinical use.",
+   "otherMhImpact": "Same indirect effect.",
+   "mhImpact": "Addresses the safety of the most advanced AI development.",
+   "healthImpact": "Applies to AI developers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that touch health care or clinical AI tools."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB11"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB11"
+  },
+  {
+   "id": "sb21",
+   "number": "SB 21",
+   "title": "Safety review before large businesses use AI",
+   "author": "Sen. Sakakihara",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "digital health"
+   ],
+   "overview": "SB 21 would bar businesses with more than $25 million in annual revenue from using an AI model commercially unless it has passed a qualifying safety review by an independent verification organization. The state would set the standards by regulation, compliance would phase in by business size, and the Attorney General would enforce it. It is an urgency bill.",
+   "psychImpact": "This one could reach health care directly: large health systems, health plans and EHR and practice-software vendors over the revenue threshold could not use AI models, including AI scribes or triage tools, unless the models passed review. Psychologists working in those settings could see tools paused or changed.",
+   "otherMhImpact": "Clinicians in large health systems would face the same changes.",
+   "mhImpact": "Safety review could reduce risks from AI used in patient care by large companies, though it may slow adoption.",
+   "healthImpact": "Large health systems and plans would need to verify that their AI models passed review.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If your organization uses AI tools, ask whether the vendor expects to need a safety review.",
+    "Watch the revenue threshold and how 'commercial use' is defined."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB21"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB21"
+  },
+  {
+   "id": "sb28",
+   "number": "SB 28",
+   "title": "Whistleblower protections at AI companies",
+   "author": "Sen. Smallwood-Cuevas",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "retaliation"
+   ],
+   "overview": "SB 28 would expand whistleblower protections at frontier AI developers to cover contractors, subcontractors and independent evaluators, count loss of control of a model as a critical safety incident even without injury, and protect disclosures to independent verification organizations, the Legislature and the Office of Emergency Services.",
+   "psychImpact": "Indirect: it protects people who report AI safety dangers, which can include risks to users' mental health.",
+   "otherMhImpact": "Same indirect effect.",
+   "mhImpact": "Makes it safer to report AI dangers to public health and safety.",
+   "healthImpact": "Applies to AI developers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that touch health care or clinical AI tools."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB28"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB28"
+  },
+  {
+   "id": "sb29",
+   "number": "SB 29",
+   "title": "AI is not a person",
+   "author": "Sen. Padilla",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai"
+   ],
+   "overview": "SB 29 would state in law that an artificial intelligence is not a natural or legal person, and that no law may treat an AI as having consciousness, self-awareness or similar traits of a living being. It is from Sen. Padilla, who also wrote the vetoed AI-in-psychotherapy bill, SB 903.",
+   "psychImpact": "Relevant to the AI-therapy debate: it supports the position that an AI cannot be a licensed professional or stand in for one, in line with Padilla's stated view that AI can be a tool but not the professional.",
+   "otherMhImpact": "Same for other licensed mental health professionals.",
+   "mhImpact": "Clarifies that AI systems are tools, which affects how claims of AI 'therapists' are understood.",
+   "healthImpact": "No direct duties on health entities.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch whether Sen. Padilla also introduces a revised AI-in-therapy bill.",
+    "Note its connection to SB 903 when contacting his office."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB29"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB29"
   }
  ],
  "leaders": [
@@ -1726,6 +2199,11 @@
      "billId": "sb30",
      "label": "SB 30 · author",
      "side": "for"
+    },
+    {
+     "billId": "sb29",
+     "label": "SB 29 · author",
+     "side": "for"
     }
    ],
    "rank": 1,
@@ -1813,8 +2291,8 @@
   {
    "date": "2026-12-08",
    "dateLabel": "Tuesday, Dec. 8, 2026",
-   "headline": "First 2027–28 bills filed; 14 added to the tracker",
-   "summary": "The new Legislature filed its first 102 bills on Dec. 7. All 28 flagged as possibly related to mental health were reviewed, and 14 were added, including SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, AB 7 on Medi-Cal premiums, and SB 8, SB 30 and AB 25 on AI and personal data. No AI-in-psychotherapy bill has been filed yet.",
+   "headline": "First 2027–28 bills filed; all 28 flagged bills added",
+   "summary": "The new Legislature filed 102 measures on Dec. 7, including 87 bills. All 28 bills flagged as possibly related to mental health are now on the tracker, including SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, AB 7 on Medi-Cal premiums, and AI bills such as SB 8, SB 21, SB 29 and SB 30. The other 59 bills are being reviewed, and no AI-in-psychotherapy bill has been filed yet.",
    "items": [
     {
      "billId": "ab2",

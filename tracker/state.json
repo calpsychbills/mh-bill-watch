@@ -129,9 +129,9 @@
  },
  "triage": {
   "202720280AB1": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 1",
-   "reason": "frontier AI safety; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 10.0,
    "since": "2026-12-08",
    "version": "20270AB199INT"
@@ -158,17 +158,17 @@
    "version": "20270AB1299INT"
   },
   "202720280AB13": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 13",
-   "reason": "nonsubstantive school AI spot bill",
+   "reason": "user: add all 28 flagged bills",
    "score": 10.0,
    "since": "2026-12-08",
    "version": "20270AB1399INT"
   },
   "202720280AB14": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 14",
-   "reason": "enrollment triggering event; not MH-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 11.5,
    "since": "2026-12-08",
    "version": "20270AB1499INT"
@@ -227,9 +227,9 @@
    "version": "20270AB2099INT"
   },
   "202720280AB21": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 21",
-   "reason": "AI auditor rules; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB2199INT"
@@ -249,9 +249,9 @@
    "version": "20270AB2399INT"
   },
   "202720280AB24": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 24",
-   "reason": "AI developer liability in AG actions; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB2499INT"
@@ -301,9 +301,9 @@
    "version": "20270AB399INT"
   },
   "202720280AB30": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 30",
-   "reason": "CalCompute; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB3099INT"
@@ -501,9 +501,9 @@
    "version": "20270AB899INT"
   },
   "202720280AB9": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 9",
-   "reason": "maternity coverage for gestational carriers; not MH",
+   "reason": "user: add all 28 flagged bills",
    "score": 9.0,
    "since": "2026-12-08",
    "version": "20270AB999INT"
@@ -524,9 +524,9 @@
    "version": "20270SB1099INT"
   },
   "202720280SB11": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 11",
-   "reason": "frontier AI moratorium; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB1199INT"
@@ -540,9 +540,9 @@
    "version": "20270SB1299INT"
   },
   "202720280SB13": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 13",
-   "reason": "frontier AI oversight; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 8.5,
    "since": "2026-12-08",
    "version": "20270SB1399INT"
@@ -604,9 +604,9 @@
    "version": "20270SB2099INT"
   },
   "202720280SB21": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 21",
-   "reason": "commercial AI safety review; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB2199INT"
@@ -648,25 +648,25 @@
    "version": "20270SB2699INT"
   },
   "202720280SB27": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 27",
-   "reason": "frontier AI reporting; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.5,
    "since": "2026-12-08",
    "version": "20270SB2799INT"
   },
   "202720280SB28": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 28",
-   "reason": "AI whistleblower protections; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB2899INT"
   },
   "202720280SB29": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 29",
-   "reason": "AI personhood; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB2999INT"
@@ -736,9 +736,9 @@
    "version": "20270SB599INT"
   },
   "202720280SB6": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 6",
-   "reason": "AI criminal liability; not health-specific",
+   "reason": "user: add all 28 flagged bills",
    "score": 8.5,
    "since": "2026-12-08",
    "version": "20270SB699INT"
