@@ -414,7 +414,7 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending):
                       f"- status: {status} (stage {stage}) · matcher score {score} ({m.band}) · suggested topics: {', '.join(sorted(m.topics)) or '-'}",
                       f"- why flagged: {'; '.join(m.reasons[:5])}",
                       f"- official page: {LEGINFO}{lid}", "",
-                      "> " + ((r.get("digest") or "")[:2500] or "(no digest)"), ""]
+                      "> " + ((r.get("digest") or "")[:20000] or "(no digest)"), ""]
     with open(TASK, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 

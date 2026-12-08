@@ -193,7 +193,7 @@ COMMITTEE_HINTS = [
 ]
 
 LOC_WEIGHT = {"subject": 3.0, "old_subjects": 3.0, "digest": 1.5, "old_digests": 1.5, "body": 0.5}
-THRESHOLD = 0.0            # TEMP Dec. 8: pass every bill for a full manual review (normally 6.0)
+THRESHOLD = 0.0            # every bill is passed to Claude for review (user decision, Dec. 8, 2026)
 CORE_THRESHOLD = 14.0      # "likely relevant" band for the report / triage
 
 

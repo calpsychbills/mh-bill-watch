@@ -10,7 +10,7 @@ on:
     inputs:
       max_candidates:
         description: "Most candidate bills to send to Claude in one run"
-        default: "40"
+        default: "1000"
 
 concurrency:
   group: data-json
@@ -35,7 +35,7 @@ jobs:
 
       - name: Update tracked bills and find candidates
         id: track
-        run: python3 scripts/tracker.py run --zip /tmp/pubinfo.zip --max-candidates "${{ inputs.max_candidates || 40 }}"
+        run: python3 scripts/tracker.py run --zip /tmp/pubinfo.zip --max-candidates "${{ inputs.max_candidates || 1000 }}"
 
       - name: Build Claude prompt
         if: steps.track.outputs.needs_claude == 'true'
