@@ -3,9 +3,8 @@ name: Weekly research sweep
 # Claude searches news and public sources for what official data can't show:
 # announced-but-unfiled bills, guidance, committee chairs, positions, leaders.
 on:
-  schedule:
-    # Sundays 14:43 UTC = 6:43 AM PST (7:43 AM during daylight time)
-    - cron: "43 14 * * 0"
+  # Schedule turned off Dec. 8, 2026: it needs a paid API key. The claude.ai scheduled task
+  # does this weekly research on Sundays instead. It can still be run by hand.
   workflow_dispatch:
 
 concurrency:

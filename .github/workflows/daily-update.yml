@@ -23,6 +23,10 @@ jobs:
     permissions:
       contents: write
       id-token: write
+    env:
+      # No API key is configured (it costs extra). Without one, the Claude steps are skipped and the
+      # claude.ai scheduled task does the review later each morning from tracker/claude_task.md.
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,7 +42,7 @@ jobs:
         run: python3 scripts/tracker.py run --zip /tmp/pubinfo.zip --max-candidates "${{ inputs.max_candidates || 1000 }}"
 
       - name: Build Claude prompt
-        if: steps.track.outputs.needs_claude == 'true'
+        if: steps.track.outputs.needs_claude == 'true' && env.HAS_KEY == 'true'
         id: prompt
         run: |
           {
@@ -50,7 +54,7 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       - name: Claude triage and analysis
-        if: steps.track.outputs.needs_claude == 'true'
+        if: steps.track.outputs.needs_claude == 'true' && env.HAS_KEY == 'true'
         continue-on-error: true   # Python's updates are still committed if this step fails
         uses: anthropics/claude-code-action@v1
         with:
