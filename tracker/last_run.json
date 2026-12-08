@@ -1,10 +1,12 @@
 {
  "amended": [],
- "candidates_in_task": 0,
- "candidates_pending": 0,
- "date": "2026-12-07",
- "measures_in_file": 0,
- "needs_claude": false,
- "sessions": [],
+ "candidates_in_task": 28,
+ "candidates_pending": 28,
+ "date": "2026-12-08",
+ "measures_in_file": 102,
+ "needs_claude": true,
+ "sessions": [
+  "20272028"
+ ],
  "tracked_changes": []
 }
