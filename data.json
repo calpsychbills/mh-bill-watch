@@ -1221,6 +1221,43 @@
    "updatedAt": "2026-12-08",
    "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
    "leginfoId": "202720280AB16"
+  },
+  {
+   "id": "sb30",
+   "number": "SB 30",
+   "title": "Consumer privacy: consent before personal data trains AI",
+   "author": "Sen. Padilla",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "privacy",
+    "ai",
+    "consent"
+   ],
+   "overview": "SB 30 would give Californians the right not to have their personal information used or transferred to train an artificial intelligence system. Businesses could do so only with the consumer's consent and a clear disclosure of how the data will be used. The California Privacy Protection Agency would write the rules. It comes from Sen. Padilla, who also wrote the vetoed AI-in-psychotherapy bill, SB 903.",
+   "psychImpact": "The direct effect on most psychologists is likely small, because health information already covered by the Confidentiality of Medical Information Act (CMIA) is largely exempt from the consumer privacy law this bill amends. It matters more for patients' data held by businesses outside the CMIA, and for questions about whether AI vendors, including scribe tools, may train their models on what they collect.",
+   "otherMhImpact": "Clinicians who recommend wellness or self-help apps could point patients to a new right to refuse AI training on their data.",
+   "mhImpact": "People who share sensitive information with apps and online services would have to consent before that information is used to train AI systems.",
+   "healthImpact": "Businesses outside the CMIA's scope would need consent flows before using consumer data for AI training.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Ask your AI documentation and practice-software vendors whether they train models on client data, and under what consent.",
+    "Watch whether amendments extend similar protections to medical information covered by the CMIA.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB30"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB30"
   }
  ],
  "leaders": [
@@ -1398,6 +1435,11 @@
      "billId": "sb903",
      "label": "SB 903 · author",
      "side": "for"
+    },
+    {
+     "billId": "sb30",
+     "label": "SB 30 · author",
+     "side": "for"
     }
    ],
    "rank": 1,
@@ -1485,8 +1527,8 @@
   {
    "date": "2026-12-08",
    "dateLabel": "Tuesday, Dec. 8, 2026",
-   "headline": "First 2027–28 bills filed; five added to the tracker",
-   "summary": "The new Legislature filed its first 102 bills on Dec. 7. Today 20 flagged bills were reviewed and 5 were added: SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, SB 8 on consent for AI recording, AB 20 on a tribal 988 line, and AB 16 on youth gun-violence survivors. Eight more flagged bills are queued for tomorrow; no AI-in-psychotherapy bill has been filed yet.",
+   "headline": "First 2027–28 bills filed; six added to the tracker",
+   "summary": "The new Legislature filed its first 102 bills on Dec. 7. All 28 flagged as possibly related to mental health were reviewed today, and 6 were added: SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, SB 8 and SB 30 on AI consent and data, AB 20 on a tribal 988 line, and AB 16 on youth gun-violence survivors. No AI-in-psychotherapy bill has been filed yet.",
    "items": [
     {
      "billId": "ab2",
@@ -1505,6 +1547,12 @@
      "number": "SB 8",
      "title": "Agentic AI: consent before recording or transcribing",
      "text": "Requires consent before agentic AI records or transcribes conversations; may reach AI scribes."
+    },
+    {
+     "billId": "sb30",
+     "number": "SB 30",
+     "title": "Consumer privacy: consent before personal data trains AI",
+     "text": "Sen. Padilla would require consent before personal information is used to train AI."
     },
     {
      "billId": "ab20",

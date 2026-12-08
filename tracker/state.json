@@ -82,8 +82,9 @@
    "version": "20270AB2599INT"
   },
   "202720280AB28": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 28",
+   "reason": "intent bill on coverage affordability; no MH provision",
    "score": 6.0,
    "since": "2026-12-08",
    "version": "20270AB2899INT"
@@ -97,15 +98,17 @@
    "version": "20270AB3099INT"
   },
   "202720280AB44": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 44",
+   "reason": "workplace AI notice; general employment",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB4499INT"
   },
   "202720280AB5": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 5",
+   "reason": "SVP placement distance; no clinical practice change",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB599INT"
@@ -135,8 +138,9 @@
    "version": "20270SB199INT"
   },
   "202720280SB11": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 11",
+   "reason": "frontier AI moratorium; not health-specific",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB1199INT"
@@ -158,8 +162,9 @@
    "version": "20270SB1399INT"
   },
   "202720280SB21": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 21",
+   "reason": "commercial AI safety review; not health-specific",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB2199INT"
@@ -181,22 +186,25 @@
    "version": "20270SB2799INT"
   },
   "202720280SB28": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 28",
+   "reason": "AI whistleblower protections; not health-specific",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB2899INT"
   },
   "202720280SB29": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 29",
+   "reason": "AI personhood; not health-specific",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB2999INT"
   },
   "202720280SB30": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 30",
+   "reason": "consent before personal data trains AI; Padilla",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270SB3099INT"
