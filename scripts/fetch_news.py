@@ -38,6 +38,21 @@ def relevance(bill):
     pats = GENERIC + [re.escape(w) for w in words + extra] + [re.escape(t) for t in bill.get("topics", []) if len(t) > 3]
     return re.compile("|".join(pats), re.I)
 
+CA_SOURCES = re.compile(r"CalMatters|Los Angeles Times|LA Times|San Francisco Chronicle|SF Chronicle|Sacramento Bee|"
+    r"KQED|LAist|CapRadio|San Diego Union|Mercury News|Orange County Register|Fresno Bee|Press Democrat|"
+    r"Politico.*California|California|Calif|Sacramento|Bay Area|Los Angeles|San Diego|San Jose|Oakland|Fresno|"
+    r"Daily News|EdSource|KCRA|KPBS|ABC7|NBC Bay Area|Courthouse News", re.I)
+CA_TEXT = re.compile(r"California|\bCalif\b|Sacramento|Newsom|Becerra|Golden State|Assemblymember|"
+    r"Asm\.|state Sen\.|state Senator|Assembly Bill|Senate Bill", re.I)
+
+def in_california(bill, a):
+    """Low bill numbers (AB 1, SB 5) are reused by other states every year, so a new article must
+    show it is about California: the text, the outlet, or the author's name."""
+    if CA_TEXT.search(a["text"]) or CA_SOURCES.search(a.get("source") or ""):
+        return True
+    m = re.search(r"(?:Asm\.|Sen\.)\s+(?:\w+\s+)?([A-Z][\w'-]+)(?:\s*\(|$)", bill.get("author") or "")
+    return bool(m and re.search(r"\b" + re.escape(m.group(1)) + r"\b", a["text"]))
+
 def keywords(bill):
     words = [w for w in re.findall(r"[A-Za-z][A-Za-z'-]{3,}", bill.get("title", "")) if w.lower() not in STOP]
     return " ".join(words[:2])
@@ -120,6 +135,8 @@ def main():
                 # The plain bill-number search can match an unrelated bill with the same number from
                 # another year. The keyword search already ties the result to this bill's subject.
                 if not (rel.search(a["text"]) or named):
+                    continue
+                if not (named or in_california(b, a)):
                     continue
                 key = a["title"].lower()[:90]
                 if key not in found:
