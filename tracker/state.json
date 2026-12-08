@@ -74,9 +74,9 @@
    "version": "20270AB2499INT"
   },
   "202720280AB25": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "AB 25",
-   "reason": "workplace AI surveillance; general employment",
+   "reason": "reconsidered: AI trained on clinicians' work; user review",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB2599INT"
@@ -146,9 +146,9 @@
    "version": "20270SB1199INT"
   },
   "202720280SB12": {
-   "decision": "exclude",
+   "decision": "include",
    "measure": "SB 12",
-   "reason": "intent bill on immigration agents in hospitals; MH only in passing",
+   "reason": "reconsidered: psychiatric hospitals and CMIA; user review",
    "score": 21.0,
    "since": "2026-12-08",
    "version": "20270SB1299INT"

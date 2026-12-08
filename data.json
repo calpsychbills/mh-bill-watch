@@ -1258,6 +1258,79 @@
    "updatedAt": "2026-12-08",
    "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
    "leginfoId": "202720280SB30"
+  },
+  {
+   "id": "sb12",
+   "number": "SB 12",
+   "title": "Hospital patients and immigration enforcement",
+   "author": "Sen. Menjivar",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "privacy",
+    "cmia",
+    "confidentiality"
+   ],
+   "overview": "SB 12 is an intent bill: it says the Legislature intends to protect hospital patients who arrive accompanied by an immigration enforcement agent. The hospitals covered by the existing law it cites include general acute care and acute psychiatric hospitals. The Confidentiality of Medical Information Act already treats immigration status as medical information. The bill has no operative language yet.",
+   "psychImpact": "Psychologists who work in hospitals, including psychiatric hospitals, may see new rules on what agents can be present for and what patient information can be shared. Details have not been written yet.",
+   "otherMhImpact": "Psychiatric hospital staff and hospital social workers would likely be most affected by any new procedures.",
+   "mhImpact": "Patients brought to hospitals, including psychiatric hospitals, in the company of immigration agents could gain protections for their privacy and care.",
+   "healthImpact": "Hospitals may need new policies on immigration agents' presence and on sharing patient information.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that add specific protections.",
+    "If you work in a hospital, review your facility's current policy on law enforcement access to patients and records."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB12"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280SB12"
+  },
+  {
+   "id": "ab25",
+   "number": "AB 25",
+   "title": "Worker data: no sale, no AI training to replace workers",
+   "author": "Asm. Ward",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "labor",
+    "privacy"
+   ],
+   "overview": "AB 25 is an intent bill. It says the Legislature intends to bar employers from selling workers' data for profit, or using workers' personal information or data to train AI systems in ways that eliminate their jobs or substantially change their pay. It builds on existing law that already limits AI workplace surveillance, including emotion recognition, and regulates employers' automated decision systems starting July 1, 2027.",
+   "psychImpact": "This matters mainly to psychologists employed by health systems, group practices or telehealth platforms: it could limit an employer's ability to use clinicians' work, potentially including notes or recorded sessions, to train AI that replaces or devalues clinical jobs. Specifics, including how it would interact with patient privacy law, are not written yet.",
+   "otherMhImpact": "Employed therapists, counselors and crisis workers, especially on platforms that build AI products, would have the same stake.",
+   "mhImpact": "Limits on training AI with workers' data could slow efforts to replace human mental health workers with AI systems built from their own work.",
+   "healthImpact": "Health employers and digital health companies could face limits on using staff data for AI development.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you are employed, ask whether your employer or platform uses clinician work products to train AI.",
+    "Watch for amendments that define covered worker data.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB25"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
+   "leginfoId": "202720280AB25"
   }
  ],
  "leaders": [
@@ -1527,8 +1600,8 @@
   {
    "date": "2026-12-08",
    "dateLabel": "Tuesday, Dec. 8, 2026",
-   "headline": "First 2027–28 bills filed; six added to the tracker",
-   "summary": "The new Legislature filed its first 102 bills on Dec. 7. All 28 flagged as possibly related to mental health were reviewed today, and 6 were added: SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, SB 8 and SB 30 on AI consent and data, AB 20 on a tribal 988 line, and AB 16 on youth gun-violence survivors. No AI-in-psychotherapy bill has been filed yet.",
+   "headline": "First 2027–28 bills filed; eight added to the tracker",
+   "summary": "The new Legislature filed its first 102 bills on Dec. 7. All 28 flagged as possibly related to mental health were reviewed today, and 8 were added, including SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, SB 8 and SB 30 on AI consent and data, and AB 25 on using workers' data to train AI. No AI-in-psychotherapy bill has been filed yet.",
    "items": [
     {
      "billId": "ab2",
@@ -1561,10 +1634,10 @@
      "text": "Would add a press-4 tribal crisis option to 988."
     },
     {
-     "billId": "ab16",
-     "number": "AB 16",
-     "title": "Youth survivors of gun violence: mental health pilot",
-     "text": "Intent bill for grants funding counseling for youth survivors of gun violence."
+     "billId": "ab25",
+     "number": "AB 25",
+     "title": "Worker data: no sale, no AI training to replace workers",
+     "text": "Intent bill to stop employers from selling workers' data or using it to train AI that replaces them."
     }
    ],
    "next": [
