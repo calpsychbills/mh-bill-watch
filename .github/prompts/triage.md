@@ -2,6 +2,8 @@ You maintain the data for "California Mental Health Bill Watch" (https://calpsyc
 
 A Python tracker has already run today. It read the Legislature's official data, applied every status, stage, hearing and final-action change to data.json, and wrote today's readout skeleton. It needs your judgment only for the work listed in tracker/claude_task.md. Read that file first, then read data.json.
 
+Past sessions: data.json also has "pastSessions" ([{session, label, bills:[{id, number, title, author, status, outcome, summary, topics, sources, leginfoId}]}]), shown in the app's Past sessions tab. It is an archive of earlier sessions' bills and their outcomes. Do not add current bills to it and do not edit it except to correct an outcome. "bills" holds only the current session.
+
 Decide which candidate bills to include by following tracker/inclusion_rules.md. Read it before deciding anything; its calibration examples are the site owner's own decisions.
 
 What you may change:

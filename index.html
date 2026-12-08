@@ -166,11 +166,16 @@ textarea{min-height:320px;line-height:1.5}
 .news .meta{font-size:14px;color:var(--mute);margin-bottom:4px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .news .ext::after{content:" ↗";color:var(--mute)}
 .newsfoot{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.psess{margin:0 0 26px}.psess h2{margin-bottom:10px}
+.prow{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.prow.hl{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.prow .title{margin:6px 0 4px}.prow .out{font-weight:600;margin:0 0 6px}.prow p{margin:0}
+.prow .src{margin-top:8px}
 footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color:var(--mute)}
 @media(max-width:600px){header{padding-top:12px}.sub{font-size:13px;margin-top:2px}
 nav.tabs{gap:0;padding-top:4px;overflow:visible}
 .tab{flex:1 1 0;flex-direction:column;gap:3px;padding:6px 2px 7px;font-size:11.5px;line-height:1.15;text-align:center}
-.tab svg{width:22px;height:22px}.imp{margin-left:0;width:100%}.top .btn{width:100%}}
+.tab svg{width:22px;height:22px}.lgonly{display:none}.imp{margin-left:0;width:100%}.top .btn{width:100%}}
 @media(prefers-reduced-motion:no-preference){.body:not([hidden]){animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(-4px)}}}
 </style>
 </head>
@@ -210,6 +215,7 @@ w.addEventListener("click",done);setTimeout(done,1600)})();
       <button class="tab" role="tab" id="t-people" aria-controls="people"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 4.8a3.2 3.2 0 0 1 0 6.4M17.5 14.7c2.1.6 3.5 2.5 3.5 5.3"/></svg><span>Key people</span></button>
       <button class="tab" role="tab" id="t-news" aria-controls="news"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="15" height="16" rx="2"/><path d="M18 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-4 0M7 8h7M7 12h7M7 16h4"/></svg><span>News</span></button>
       <button class="tab" role="tab" id="t-act" aria-controls="act"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h3l6 4V5L7 9H4a1 1 0 0 0-1 1z"/><path d="M17 9a4 4 0 0 1 0 6M19.5 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Take action</span></button>
+      <button class="tab" role="tab" id="t-past" aria-controls="past"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg><span>Past<span class="lgonly"> sessions</span></span></button>
     </nav>
   </div>
 </div>
@@ -252,6 +258,17 @@ w.addEventListener("click",done);setTimeout(done,1600)})();
   <section class="view" id="act" role="tabpanel" aria-labelledby="t-act" hidden>
     <div class="field"><label for="actBill">Choose a bill</label><select id="actBill"></select></div>
     <div id="actBody"><div class="empty">Loading…</div></div>
+  </section>
+  <section class="view" id="past" role="tabpanel" aria-labelledby="t-past" hidden>
+    <p class="note" style="margin:0 0 14px">Bills from earlier sessions and how they ended. For what's moving now, see the Bills tab.</p>
+    <div class="tools"><input type="search" id="pq" placeholder="Search past bills" aria-label="Search past bills"></div>
+    <div class="tools" id="pastFilters" role="group" aria-label="Filter past bills">
+      <button class="chip" data-pf="all" aria-pressed="true">All</button>
+      <button class="chip" data-pf="signed">Became law</button>
+      <button class="chip" data-pf="vetoed">Vetoed</button>
+      <button class="chip" data-pf="died">Died</button>
+    </div>
+    <div id="pastList"><div class="empty">Loading…</div></div>
   </section>
 </main>
 
@@ -439,7 +456,7 @@ function renderMeta(){
 }
 
 /* tabs */
-const VIEWS=["week","bills","people","news","act"];
+const VIEWS=["week","bills","people","news","act","past"];
 function show(v){
   if(!VIEWS.includes(v))v="week";
   for(const id of VIEWS){$("#"+id).hidden=id!==v;$("#t-"+id).setAttribute("aria-selected",String(id===v))}
@@ -450,6 +467,7 @@ show(location.hash.slice(1));
 
 function gotoBill(id){
   if(!id)return;
+  if(!state.bills.some(b=>b.id===id)&&pastBills().some(b=>b.id===id)){gotoPast(id);return}
   state.open.add(id);state.filter="all";state.q="";$("#q").value="";
   document.querySelectorAll("#filters .chip").forEach(c=>c.setAttribute("aria-pressed",String(c.dataset.f==="all")));
   renderBills();location.hash="bills";
@@ -724,6 +742,29 @@ document.addEventListener("click",async e=>{
   if(e.target.id==="dCopy"){const t=$("#dOut");try{await navigator.clipboard.writeText(t.value);$("#dMsg").textContent="Copied. Paste it into your email."}catch(err){t.select();$("#dMsg").textContent="Press Ctrl+C or Cmd+C to copy."}}
 });
 
+/* past sessions */
+const pastBills=()=>arr(state.past).flatMap(x=>arr(x.bills));
+function pastKind(b){const s=String(b.status||"").toLowerCase();return s.includes("veto")?"vetoed":/died|dead|failed/.test(s)?"died":(s.includes("sign")||s.includes("chapter"))?"signed":"other"}
+function renderPast(){
+  const q=String(state.pq||"").trim().toLowerCase(),f=state.pf||"all";
+  const html=arr(state.past).map(sess=>{
+    const rows=arr(sess.bills).filter(b=>(f==="all"||pastKind(b)===f)&&(!q||[b.number,b.title,b.author,b.summary,b.outcome,arr(b.topics).join(" ")].join(" ").toLowerCase().includes(q)));
+    if(!rows.length)return "";
+    const n=k=>arr(sess.bills).filter(b=>pastKind(b)===k).length;
+    return `<section class="psess"><h2>${esc(sess.label||sess.session)}</h2><p class="note" style="margin:0 0 12px">${n("signed")} became law · ${n("vetoed")} vetoed · ${n("died")} died</p>${rows.map(b=>{
+      const src=arr(b.sources).map(s=>{const u=safeUrl(s.url);return u?`<a href="${u}" target="_blank" rel="noopener">${esc(s.label||"Source")}</a>`:""}).join("");
+      return `<article class="prow" id="past-${esc(b.id)}"><div class="row1"><span class="num">${esc(b.number)}</span>${pill(b)}</div><div class="title">${esc(b.title)}</div><p class="out">${esc(b.outcome)}</p><p>${esc(b.summary)}</p><p class="note" style="margin-top:6px">${esc(b.author||"")}</p>${src?`<div class="src">${src}</div>`:""}</article>`}).join("")}</section>`}).join("");
+  $("#pastList").innerHTML=html||`<div class="empty">${pastBills().length?"No past bills match.":"No past sessions yet."}</div>`;
+}
+function gotoPast(id){
+  state.pf="all";state.pq="";$("#pq").value="";
+  document.querySelectorAll("#pastFilters .chip").forEach(c=>c.setAttribute("aria-pressed",String(c.dataset.pf==="all")));
+  renderPast();location.hash="past";
+  requestAnimationFrame(()=>{const el=document.getElementById("past-"+id);if(el){el.classList.add("hl");el.scrollIntoView({behavior:"smooth",block:"start"});setTimeout(()=>el.classList.remove("hl"),2500)}});
+}
+document.addEventListener("click",e=>{const c=e.target.closest("#pastFilters .chip");if(c){state.pf=c.dataset.pf;document.querySelectorAll("#pastFilters .chip").forEach(x=>x.setAttribute("aria-pressed",String(x===c)));renderPast()}});
+$("#pq").addEventListener("input",e=>{state.pq=e.target.value;renderPast()});
+
 /* data */
 const ORDER={high:0,medium:1,low:2};
 renderMe();
@@ -737,7 +778,8 @@ async function load(){
     state.leaders=arr(d.leaders).sort((a,b)=>(Number(a.rank)||99)-(Number(b.rank)||99));
     state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
     state.meta={updated:d.updated};
-    renderBills();renderPeople();renderDigest();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
+    state.past=arr(d.pastSessions);
+    renderBills();renderPeople();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
     if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
   }catch(e){
     clearTimeout(timer);

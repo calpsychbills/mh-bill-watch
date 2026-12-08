@@ -29,3 +29,5 @@ Each run:
 6. Make sure data.json and news_curated.json are valid JSON (python3 -m json.tool data.json; python3 -m json.tool news_curated.json).
 
 Rules: this is a PUBLIC website, so use only public information. Never mention internal association deliberations, staff recommendations, or private individuals' names or contact details. Be accurate and politically neutral. Present supporters' and opponents' arguments fairly. Never invent bill numbers, votes, quotes or positions: if something isn't verified, leave it out. Impact ratings are your analysis; keep them grounded in the bill text.
+
+Past sessions: data.json also has "pastSessions" ([{session, label, bills:[{id, number, title, author, status, outcome, summary, topics, sources, leginfoId}]}]), shown in the app's Past sessions tab. It is an archive of earlier sessions' bills and their outcomes. Do not add current bills to it and do not edit it except to correct an outcome. "bills" holds only the current session.

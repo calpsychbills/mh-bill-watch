@@ -2,1045 +2,6 @@
  "updated": "Dec. 8, 2026",
  "bills": [
   {
-   "id": "ab1876",
-   "actions": [
-    "If a plan denies a referral you made on a categorical basis, cite AB 1876 in the appeal.",
-    "Watch for plan coverage-document updates in 2027."
-   ],
-   "author": "Asm. Dawn Addis (D)",
-   "changeNote": "Signed Sept. 30.",
-   "healthImpact": "Plans must add nondiscrimination and grievance information to their coverage documents and remove categorical exclusions.",
-   "mhImpact": "It keeps state protections in place even if federal rules are rolled back.",
-   "nextStep": "Plans update coverage documents",
-   "number": "AB 1876",
-   "opponents": [
-    "California Family Council",
-    "California Catholic Conference",
-    "Concerned Women for America",
-    "Several gender-critical advocacy groups"
-   ],
-   "otherMhImpact": "Therapists who serve LGBTQ and disabled clients gain clearer grounds to appeal coverage. The impact on your daily practice is modest.",
-   "overview": "This law writes federal Affordable Care Act Section 1557 nondiscrimination protections into state law for health plans and insurers. It covers race, color, national origin, age, disability and sex, with sex defined to include sexual orientation and gender identity. It bars blanket exclusions of gender-affirming care, though coverage can still be denied for legitimate reasons such as medical necessity. It was signed Sept. 30, 2026 (Chapter 903).",
-   "psychImpact": "This matters if you do assessments or write letters supporting gender-affirming care, or treat patients whose coverage depends on these protections. Blanket plan exclusions that once blocked referrals are no longer allowed.",
-   "psychImpactLevel": "Medium",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1876"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "California Psychological Association",
-    "Equality California (co-sponsor)",
-    "Planned Parenthood Affiliates of California (co-sponsor)",
-    "California LGBTQ Health and Human Services Network (co-sponsor)",
-    "Health Access California",
-    "Disability Rights California"
-   ],
-   "title": "Health care coverage: nondiscrimination",
-   "topics": [
-    "nondiscrimination",
-    "gender-affirming care",
-    "Section 1557",
-    "insurance"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "nondiscrimination"
-  },
-  {
-   "id": "ab1979",
-   "actions": [
-    "If you're employed, ask your organization how it will comply with AB 1979 before Jan. 1, 2027.",
-    "Make sure any AI risk or triage tool you use lets you document an override.",
-    "If you consult for digital mental health companies, check whether their chatbot handles data in a way that complies with CMIA."
-   ],
-   "author": "Asm. Mia Bonta (D–Oakland)",
-   "changeNote": "Signed. Takes effect Jan. 1, 2027.",
-   "effective": "Jan. 1, 2027",
-   "healthImpact": "Covered facilities need protocols for escalating and overriding AI output, and documentation showing that clinicians kept control. The bill was sponsored by the California Nurses Association.",
-   "mhImpact": "It keeps a licensed human responsible for care decisions and extends medical-privacy protection to data entered into health chatbots.",
-   "nextStep": "Compliance starts Jan. 1, 2027",
-   "number": "AB 1979",
-   "opponents": [
-    "Some health-industry and tech groups raised concerns during amendments"
-   ],
-   "otherMhImpact": "It applies the same way to LMFTs, LCSWs and other licensed staff in covered settings. The Board of Behavioral Sciences supported it.",
-   "overview": "This law bars health facilities, clinics, physician offices and group practices from using AI to independently perform clinical functions that state law reserves for licensed professionals. When an AI clinical decision-support system informs care, these settings must take reasonable steps to make sure a licensed provider keeps independent judgment. Health chatbots offered directly to consumers also come under the state's medical privacy law (CMIA). It was signed Sept. 30, 2026 (Chapter 854).",
-   "psychImpact": "This matters if you work in a hospital, clinic or group practice that uses AI scoring, triage or risk tools. Your employer must preserve your ability to override them, and an AI can't stand in for your licensed judgment. Solo private practices are less directly affected.",
-   "psychImpactLevel": "Medium",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "Holland & Knight summary",
-     "url": "https://www.hklaw.com/en/insights/publications/2026/10/keeping-humans-in-the-loop-california-sets-new-ground-rules"
-    },
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1979"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "California Nurses Association (sponsor)",
-    "Board of Behavioral Sciences",
-    "Labor and patient-safety groups"
-   ],
-   "title": "Health care services: artificial intelligence",
-   "topics": [
-    "AI",
-    "clinical decision support",
-    "CMIA",
-    "chatbots"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "artificial intelligence"
-  },
-  {
-   "id": "ab2011",
-   "actions": [
-    "Keep a log of prior-auth denials and session caps for mental health compared with medical services. It's your evidence for a parity complaint.",
-    "Learn how to file a complaint with DMHC (Help Center) or the Department of Insurance for patients denied care.",
-    "Watch for regulator guidance in 2027, and comment through CPA if it's issued."
-   ],
-   "author": "Asm. Gregg Hart (D–Santa Barbara)",
-   "changeNote": "Signed Sept. 30. Regulators will issue guidance.",
-   "healthImpact": "Health plans and insurers take on new data-collection and reporting duties, and DMHC and the Department of Insurance gain enforcement tools.",
-   "mhImpact": "It's a significant access gain for patients, and lets parity violations be identified and stopped.",
-   "nextStep": "Regulators (DMHC and the Department of Insurance) issue guidance",
-   "number": "AB 2011",
-   "opponents": [
-    "Health plan and insurer trade groups raised cost and administrative concerns"
-   ],
-   "otherMhImpact": "It helps every outpatient therapist and substance use provider who deals with commercial plans.",
-   "overview": "This law writes into state law the 2024 federal mental health parity rules on 'nonquantitative treatment limitations' (NQTLs), such as prior authorization and network standards. It does this because federal enforcement of those rules was paused. Plans must collect data and complete written comparative analyses, and regulators can bar a limitation that fails parity. It was signed Sept. 30, 2026 (Chapter 915).",
-   "psychImpact": "This one directly affects reimbursement and access. Prior-authorization, medical-necessity and network rules for psychotherapy and testing now have to be no more restrictive than the rules for medical care. You get stronger grounds to challenge denials and burdensome reauthorization.",
-   "psychImpactLevel": "High",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "BBS analysis",
-     "url": "https://www.bbs.ca.gov/pdf/agen_notice/2026/20260507_item28_f.pdf"
-    },
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2011"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "California Psychological Association",
-    "Board of Behavioral Sciences",
-    "Steinberg Institute",
-    "The Kennedy Forum",
-    "California State Association of Psychiatrists",
-    "Insurance Commissioner Ricardo Lara"
-   ],
-   "title": "Mental health parity: nonquantitative treatment limitations",
-   "topics": [
-    "parity",
-    "prior authorization",
-    "insurance",
-    "network adequacy"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "mental health parity"
-  },
-  {
-   "id": "ab2233",
-   "actions": [
-    "If you write autism treatment plans, tell families that authorized hours can now be used flexibly within each six-month period.",
-    "Flag any weekly-cap denials to the plan and to DMHC."
-   ],
-   "author": "Asm. Tri Ta (R–Westminster)",
-   "changeNote": "Signed Sept. 27.",
-   "healthImpact": "Plans can't run weekly utilization caps inside the authorization period.",
-   "mhImpact": "Families lose fewer authorized hours because of scheduling disruptions.",
-   "nextStep": "Plans adjust how they authorize hours",
-   "number": "AB 2233",
-   "opponents": [
-    "No major organized opposition reported"
-   ],
-   "otherMhImpact": "The main impact is on BCBAs and qualified autism service providers and their behavioral technicians.",
-   "overview": "Health plans can no longer restrict how authorized autism behavioral health treatment hours are used within a six-month authorization period. That includes weekly caps that make unused hours expire. This bipartisan bill passed the Assembly's final vote 76-0 and was signed Sept. 27, 2026 (Chapter 591).",
-   "psychImpact": "This matters for psychologists who diagnose autism or supervise behavioral treatment. Families can use authorized hours flexibly, which affects treatment planning and progress reporting.",
-   "psychImpactLevel": "Low",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "Asm. Ta release",
-     "url": "https://ad70.asmrc.org/?p=5195"
-    },
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2233"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "California Psychological Association",
-    "Autism Business Association",
-    "Autism advocacy groups"
-   ],
-   "title": "Behavioral health treatment plans (autism)",
-   "topics": [
-    "autism",
-    "ABA",
-    "behavioral health treatment",
-    "insurance"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "autism"
-  },
-  {
-   "id": "ab2575",
-   "actions": [
-    "Watch for a revised version in 2027 if you work for a large health system.",
-    "Learn what AB 1979 already guarantees employed clinicians."
-   ],
-   "author": "Asm. Liz Ortega (D)",
-   "changeNote": "Vetoed Sept. 30.",
-   "healthImpact": "Employers avoided a new Labor Commissioner enforcement route. Developer accountability provisions also did not become law.",
-   "mhImpact": "After the veto, AB 1979 remains the main protection for clinical judgment.",
-   "nextStep": "Could return in 2027–28",
-   "number": "AB 2575",
-   "opponents": [
-    "California Association of Health Plans",
-    "California Association of Health Facilities",
-    "Biocom California",
-    "Association of California Life & Health Insurance Companies"
-   ],
-   "otherMhImpact": "It would have protected employed clinical staff more broadly, which is relevant to county and hospital behavioral health workers.",
-   "overview": "This bill would have added requirements for clinical decision-support AI and protected clinicians from employer retaliation for using their own discretion over AI recommendations. Gov. Newsom vetoed it on Sept. 30, 2026. He said its anti-retaliation provisions would put the Labor Commissioner in the position of judging the standard of patient care.",
-   "psychImpact": "This had limited direct effect on most psychologists. It mattered mainly for employed psychologists in large systems who might be pressured to follow AI recommendations.",
-   "psychImpactLevel": "Low",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "WilmerHale veto summary",
-     "url": "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20261002-california-finalizes-next-wave-of-state-ai-and-privacy-regulation"
-    }
-   ],
-   "stage": 7,
-   "status": "Vetoed",
-   "supporters": [
-    "California Nurses Association (sponsor)",
-    "California Federation of Labor Unions (sponsor)"
-   ],
-   "title": "Health care services: artificial intelligence (clinician protections)",
-   "topics": [
-    "AI",
-    "clinical decision support",
-    "labor",
-    "retaliation"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "artificial intelligence"
-  },
-  {
-   "id": "ab46",
-   "actions": [
-    "If you do forensic evaluations, update your report template to address the five-year diagnosis or treatment requirement.",
-    "Watch for appellate decisions that interpret the new public-safety standard."
-   ],
-   "author": "Asm. Stephanie Nguyen (D–Elk Grove)",
-   "changeNote": "Signed June 29.",
-   "healthImpact": "Counties may see shifts in jail mental health caseloads and in diversion program funding needs.",
-   "mhImpact": "Supporters say it closes loopholes for high-risk defendants. Behavioral health groups worry it will shrink access to community treatment for people charged with crimes.",
-   "nextStep": "Courts apply the new standard",
-   "number": "AB 46",
-   "opponents": [
-    "County Behavioral Health Directors Association",
-    "California Behavioral Health Planning Council",
-    "Some justice reform groups"
-   ],
-   "otherMhImpact": "County clinicians and treatment providers in diversion programs may see fewer people eligible and more documentation work.",
-   "overview": "This law changes California's pretrial mental health diversion program (Penal Code 1001.36). Judges have more discretion to deny diversion on public-safety grounds, defendants need a qualifying diagnosis or treatment within the five years before the offense, and documentation requirements are stronger. District attorneys sponsored it, and the County Behavioral Health Directors Association opposed it. It was signed June 29, 2026 (Chapter 18).",
-   "psychImpact": "This matters most for forensic psychologists. Diversion evaluations now need documented diagnosis or treatment history within five years, and a stronger record for courts weighing public safety. Expect more scrutiny of your reports and possibly fewer referrals.",
-   "psychImpactLevel": "Medium",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "Governor's release",
-     "url": "https://www.gov.ca.gov/2026/06/29/governor-newsom-signs-bipartisan-measure-giving-judges-stronger-tools-to-protect-public-safety-preserve-access-to-mental-health-treatment/"
-    },
-    {
-     "label": "CalMatters",
-     "url": "https://calmatters.org/justice/2026/06/mental-health-diversion-new-law/"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "Sacramento County District Attorney (sponsor)",
-    "Riverside County DA",
-    "Orange County DA",
-    "Other DA offices"
-   ],
-   "title": "Mental health diversion",
-   "topics": [
-    "forensic",
-    "diversion",
-    "criminal justice",
-    "Penal Code 1001.36"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "mental health diversion"
-  },
-  {
-   "id": "sb1049",
-   "actions": [
-    "Update your billing procedures so corrected claims go out within 90 days of a denial or overpayment notice.",
-    "Keep copies of denial notices as proof of the date the 90-day window started."
-   ],
-   "author": "Sen. Akilah Weber Pierson (D–San Diego)",
-   "changeNote": "Signed Sept. 30. Adds a 90-day window to fix denied claims.",
-   "healthImpact": "Plans and insurers must accept corrected claims within the 90-day window. Plan trade groups opposed the bill.",
-   "mhImpact": "Indirect: fewer clawbacks lower the financial risk of staying in-network, which supports patient access.",
-   "nextStep": "DMHC and the Department of Insurance may issue guidance",
-   "number": "SB 1049",
-   "opponents": [
-    "California Association of Health Plans",
-    "Association of California Life & Health Insurance Companies"
-   ],
-   "otherMhImpact": "It applies the same way to every in-network therapist who bills commercial plans.",
-   "overview": "When a plan denies a claim or claims an overpayment because of a fixable defect, providers now get at least 90 days to submit a corrected claim, and a timely corrected claim can't be rejected for missing another filing deadline. Disputes go to the plan's existing provider dispute process. It was signed Sept. 30, 2026 (Chapter 1001).",
-   "psychImpact": "This is a practical billing win. Psychologists who bill insurance, especially small practices with no billing staff, can't lose payment over a coding or paperwork error they're able to fix.",
-   "psychImpactLevel": "Medium",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb1049"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "ACOG District IX (sponsor)",
-    "California Medical Association (co-source)",
-    "California Psychological Association",
-    "California Hospital Association",
-    "California Primary Care Association"
-   ],
-   "title": "Health care claims reimbursement (corrected claims)",
-   "topics": [
-    "billing",
-    "claims",
-    "reimbursement",
-    "insurance",
-    "denials"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "claims"
-  },
-  {
-   "id": "sb626",
-   "actions": [
-    "If you treat perinatal patients, contact local OB/GYN practices to set up referral pathways.",
-    "Consider perinatal mental health training (for example, Postpartum Support International)."
-   ],
-   "author": "Sens. Sabrina Cervantes and Lola Smallwood-Cuevas (D)",
-   "changeNote": "Signed this fall.",
-   "healthImpact": "OB and primary care practices take on screening workflows.",
-   "mhImpact": "Postpartum depression, anxiety and psychosis are likely to be caught earlier.",
-   "nextStep": "Providers carry out the expanded screening",
-   "number": "SB 626",
-   "opponents": [
-    "No major organized opposition reported"
-   ],
-   "otherMhImpact": "Expect more demand for perinatal-trained therapists across all license types.",
-   "overview": "This law requires health care providers to consistently screen, or offer to screen, for mental health conditions during pregnancy and after birth. It also updates the definition of maternal mental health conditions to match the American College of Obstetricians and Gynecologists. It was signed in fall 2026.",
-   "psychImpact": "More screening means more referrals. This is a growth opportunity for psychologists who specialize in perinatal care, and a reason to build referral ties with OB practices.",
-   "psychImpactLevel": "Low",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "FOX 5 San Diego",
-     "url": "https://fox5sandiego.com/news/health/california-perinatal-mental-health-law/"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "Maternal mental health advocates"
-   ],
-   "title": "Perinatal and postpartum mental health screening",
-   "topics": [
-    "maternal mental health",
-    "perinatal",
-    "screening"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "perinatal"
-  },
-  {
-   "id": "sb903",
-   "actions": [
-    "Watch for a new AI-in-psychotherapy bill once the 2027–28 session opens on Dec. 7, 2026. The bill introduction window runs into February.",
-    "Tell CPA's government affairs team which AI tools you use in practice, so a narrower bill reflects real clinical workflows.",
-    "Contact Sen. Padilla's office (SD 18) to support reintroduction or suggest narrower language.",
-    "Before any new law arrives, review the consent language for AI scribes and recording tools in your own practice."
-   ],
-   "author": "Sen. Steve Padilla (D–San Diego)",
-   "changeNote": "Vetoed Sept. 30. The Governor invited a narrower bill, so watch for reintroduction.",
-   "healthImpact": "Behavioral health organizations and digital mental health companies would need consent workflows and records that comply with California's medical privacy law (CMIA). The AI-in-health-care rules that did pass this year (AB 1979) still apply.",
-   "mhImpact": "Patients would be protected from chatbots being marketed as therapy and would get a say in how AI handles their session data. Opponents said the bill could slow AI intake tools that help people reach care faster during workforce shortages.",
-   "nextStep": "Likely to come back in a narrower form in the 2027–28 session",
-   "number": "SB 903",
-   "opponents": [
-    "TechNet",
-    "California Chamber of Commerce",
-    "Other tech-industry groups"
-   ],
-   "otherMhImpact": "LMFTs, LCSWs, LPCCs and psychiatric nurse practitioners would face the same AI-use and consent rules. CAMFT and the California Behavioral Health Association were co-sponsors.",
-   "overview": "This bill would have barred companies from offering or advertising psychotherapy delivered by AI chatbots. It also would have limited licensed clinicians to using AI only for administrative or supporting tasks, and required patient notice and consent before AI recorded or transcribed sessions or screened patients. It passed the Senate 39-0. Gov. Newsom vetoed it on Sept. 30, 2026, calling it overly broad, but said he was open to a narrower version.",
-   "psychImpact": "This is the bill that most directly affects psychologists. It was co-sponsored by the California Psychological Association. A version passed in 2027 could change how you use AI note-takers, intake and screening tools, and session-recording software. You would likely need written patient consent and to keep clinical decisions under your own review. It would also limit 'AI therapist' products that compete with licensed care.",
-   "psychImpactLevel": "High",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "Veto analysis (Sheppard Mullin)",
-     "url": "https://www.sheppard.com/insights/blogs/ai-in-psychotherapy-an-evolving-regulatory-landscape"
-    },
-    {
-     "label": "Sen. Padilla press release",
-     "url": "https://sd18.senate.ca.gov/node/418"
-    },
-    {
-     "label": "Assembly Privacy Committee analysis",
-     "url": "https://apcp.assembly.ca.gov/media/1218"
-    }
-   ],
-   "stage": 7,
-   "status": "Vetoed",
-   "supporters": [
-    "California Psychological Association (co-sponsor)",
-    "California Association of Marriage and Family Therapists (co-sponsor)",
-    "California Behavioral Health Association (co-sponsor)",
-    "National Union of Healthcare Workers (co-sponsor)"
-   ],
-   "title": "Mental health professionals: artificial intelligence",
-   "topics": [
-    "AI",
-    "chatbots",
-    "psychotherapy",
-    "consent",
-    "scope of practice"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "AI therapy"
-  },
-  {
-   "id": "sb934",
-   "actions": [
-    "Review your informed consent and documentation for gender-identity work with minors.",
-    "Ask your malpractice carrier whether the new civil deadlines change your coverage or risk guidance.",
-    "Watch for Board of Psychology guidance on enforcement."
-   ],
-   "author": "Sen. Scott Wiener (D–San Francisco)",
-   "changeNote": "Signed Sept. 26. The author leaves for Congress in January.",
-   "healthImpact": "County behavioral health departments and employers may face new liability exposure, and malpractice carriers may update their guidance.",
-   "mhImpact": "Supporters say it protects LGBTQ patients from harmful practices. Some counties raised concerns that the broad wording could create liability around treatment for gender dysphoria.",
-   "nextStep": "New civil filing deadlines take effect",
-   "number": "SB 934",
-   "opponents": [
-    "California Family Council",
-    "Some counties raised liability concerns"
-   ],
-   "otherMhImpact": "It applies the same way to all licensed mental health providers, including LMFTs, LCSWs, LPCCs, trainees and associates. Licensing boards enforce it.",
-   "overview": "This law updates California's ban on conversion therapy for minors after the U.S. Supreme Court's March 2026 decision in Chiles v. Salazar. It expands the definition to cover sexual orientation or gender identity change efforts by licensed mental health providers, 'in either direction'. It also sets longer, discovery-based deadlines for civil suits over these practices and revives some older claims. It was signed Sept. 26, 2026 (Chapter 469).",
-   "psychImpact": "This directly affects practice standards and liability. Psychologists working with minors on gender identity or sexual orientation should make sure their records clearly show affirming, exploratory, non-directive care. The new civil deadlines extend how long you could be exposed to a claim.",
-   "psychImpactLevel": "High",
-   "session": "2025–26",
-   "sources": [
-    {
-     "label": "Governor's signing release",
-     "url": "https://www.gov.ca.gov/2026/09/26/governor-newsom-signs-legislation-protecting-the-lgbtq-community-pushing-back-on-attacks-by-the-trump-administration/"
-    },
-    {
-     "label": "Senate Judiciary analysis",
-     "url": "https://sjud.senate.ca.gov/media/2052"
-    }
-   ],
-   "stage": 7,
-   "status": "Signed into law",
-   "supporters": [
-    "Equality California (sponsor)",
-    "Lambda Legal (sponsor)",
-    "National Center for LGBTQ Rights (sponsor)",
-    "The Trevor Project (sponsor)",
-    "California Psychological Association",
-    "Board of Behavioral Sciences"
-   ],
-   "title": "Sexual orientation or gender identity change efforts",
-   "topics": [
-    "conversion therapy",
-    "SOGICE",
-    "civil liability",
-    "LGBTQ",
-    "statute of limitations"
-   ],
-   "updatedAt": "2026-12-02",
-   "newsKeywords": "conversion therapy"
-  },
-  {
-   "id": "ab489",
-   "number": "AB 489",
-   "title": "Health care professions: AI can't pose as a licensed professional",
-   "author": "Asm. Mia Bonta (D–Oakland)",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "effective": "Jan. 1, 2026",
-   "nextStep": "In effect; enforced by licensing boards",
-   "psychImpactLevel": "High",
-   "topics": [
-    "AI",
-    "chatbots",
-    "licensing",
-    "scope of practice"
-   ],
-   "overview": "Makes it unlawful to use AI to provide health information, advice or services while representing, or letting people believe, that a licensed professional is providing them. It extends existing title protections, such as 'psychologist' or 'therapist', to AI systems and their advertising. Violations fall under the relevant licensing board. Signed Oct. 11, 2025 (Chapter 615).",
-   "psychImpact": "Protects the 'psychologist' title and the meaning of licensed care. An AI app can't call itself a therapist or psychologist or imply that one is providing care. The Board of Psychology can act on violations involving its titles.",
-   "otherMhImpact": "Gives the same title protection to LMFTs, LCSWs, LPCCs and other licensed providers.",
-   "mhImpact": "Consumers are less likely to mistake an AI chatbot for licensed mental health care.",
-   "healthImpact": "AI and digital health companies must review their marketing and in-app language for terms that imply licensure.",
-   "supporters": [
-    "SEIU California (sponsor)",
-    "California Medical Association (sponsor)",
-    "Board of Behavioral Sciences",
-    "Medical Board of California",
-    "California Nurses Association"
-   ],
-   "opponents": [
-    "No major organized opposition reported"
-   ],
-   "actions": [
-    "Report AI products that call themselves a therapist or psychologist to the Board of Psychology.",
-    "Use this law, together with the vetoed SB 903, as a reference point when commenting on 2027 AI-in-therapy bills."
-   ],
-   "sources": [
-    {
-     "label": "Board of Psychology advisory",
-     "url": "https://psychology.ca.gov/laws_regs/ab489_advisory.pdf"
-    },
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab489"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "artificial intelligence licensed"
-  },
-  {
-   "id": "sb775",
-   "number": "SB 775",
-   "title": "Board of Psychology and Board of Behavioral Sciences (sunset bill)",
-   "author": "Sen. Angelique Ashby (D–Sacramento)",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "effective": "Jan. 1, 2026",
-   "nextStep": "In effect; watch for Board regulations",
-   "psychImpactLevel": "High",
-   "topics": [
-    "licensing",
-    "board of psychology",
-    "telehealth",
-    "psychological associates",
-    "scope of practice"
-   ],
-   "overview": "This is the sunset bill that keeps the Board of Psychology and the Board of Behavioral Sciences running until Jan. 1, 2030, and updates the Psychology Licensing Law. Out-of-state or Canadian psychologists can now treat existing clients temporarily in California for up to 30 consecutive days a year, if they meet conditions and notify the Board. A psychologist license that isn't renewed within three years now becomes void. Signed Oct. 13, 2025 (Chapter 787).",
-   "psychImpact": "This directly changes the rules of your license. Let a license lapse for three years and you must reapply as a new applicant. Clients traveling to California can be seen by their out-of-state psychologist for up to 30 consecutive days under set conditions. The law also broadens which degrees qualify for psychological testing technician registration and updates registration rules for psychological associates.",
-   "otherMhImpact": "It also serves as the sunset bill for the Board of Behavioral Sciences, which licenses LMFTs, LCSWs and LPCCs.",
-   "mhImpact": "It keeps oversight of mental health licensing in place and makes short-term continuity of care easier for clients who travel to or move to California.",
-   "healthImpact": "Board oversight continues through 2030, when the next sunset review will reopen the practice acts.",
-   "supporters": [
-    "California Psychological Association",
-    "Board of Behavioral Sciences (sponsor of specified provisions)"
-   ],
-   "opponents": [
-    "No major organized opposition reported"
-   ],
-   "actions": [
-    "Check your renewal date. An unrenewed license now becomes void after three years.",
-    "If you treat clients who relocate, review the new 30-day temporary practice rules.",
-    "Watch for the next sunset review, which will be the main chance to update the practice act before 2030."
-   ],
-   "sources": [
-    {
-     "label": "Board of Psychology: temporary practice",
-     "url": "https://psychology.ca.gov/laws_regs/sb775/bpc2912_out_of_state_practice.html"
-    },
-    {
-     "label": "Board of Psychology: void after 3 years",
-     "url": "https://psychology.ca.gov/laws_regs/sb775/bpc2986_revoked_renewal_3_years.html"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "Board of Psychology"
-  },
-  {
-   "id": "sb1119",
-   "number": "SB 1119",
-   "title": "Companion chatbots: children's safety (\"Adam's Law\")",
-   "author": "Sen. Steve Padilla (D–San Diego), with Asms. Buffy Wicks and Rebecca Bauer-Kahan",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "nextStep": "Companies build compliance programs",
-   "psychImpactLevel": "Medium",
-   "topics": [
-    "AI",
-    "chatbots",
-    "youth",
-    "minors",
-    "crisis"
-   ],
-   "overview": "Named after Adam Raine, this law sets child-safety requirements for companion chatbots, including crisis protocols when a child expresses suicidal ideation and parental controls. Operators must assess and document the risks their products pose to children. Children who are harmed by violations can sue. It builds on SB 243 (2025), California's first companion-chatbot law. Signed Sept. 10, 2026.",
-   "psychImpact": "Psychologists who treat children and teens should know that companion chatbots must now detect crisis statements and point minors to human help. Ask about chatbot use in assessment and treatment planning.",
-   "otherMhImpact": "School-based and youth clinicians may see more referrals generated by chatbot crisis protocols.",
-   "mhImpact": "It sets the nation's strongest safety rules for children using AI companions, a growing source of concern for youth mental health.",
-   "healthImpact": "Crisis lines and youth services may see referrals from chatbot platforms.",
-   "supporters": [
-    "Common Sense Media",
-    "The Raine family",
-    "Transparency Coalition.AI",
-    "Children Now and Encode (urged stronger provisions)"
-   ],
-   "opponents": [
-    "Some tech industry groups raised concerns during negotiations"
-   ],
-   "actions": [
-    "Add questions about AI companion use to youth intake.",
-    "Watch for state guidance on chatbot crisis-referral standards."
-   ],
-   "sources": [
-    {
-     "label": "Governor's signing release",
-     "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"
-    },
-    {
-     "label": "Assembly Privacy analysis",
-     "url": "https://apcp.assembly.ca.gov/media/1209"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "aka": "Adam's Law",
-   "newsKeywords": "chatbots"
-  },
-  {
-   "id": "ab1709",
-   "number": "AB 1709",
-   "title": "Social media: no addictive features for kids under 16",
-   "author": "Asm. Josh Lowenthal (D–Long Beach)",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "nextStep": "Platforms implement the restrictions",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "youth",
-    "social media",
-    "minors"
-   ],
-   "overview": "This law bars social media platforms from offering addictive engagement features, such as algorithmic feeds, infinite scroll, autoplay and notifications, to users under 16. It passed the Legislature without a no vote and was signed Sept. 10, 2026, as part of a 13-bill child online safety package.",
-   "psychImpact": "This is relevant to psychologists who treat adolescents for anxiety, depression or problematic technology use. It may give families leverage and change how teens use these platforms.",
-   "otherMhImpact": "School-based and family therapists can point families to the new protections.",
-   "mhImpact": "Supporters cite the teen mental health crisis. Critics say it could cut young people, especially marginalized youth, off from online communities and information.",
-   "healthImpact": "It is part of California's broader push on youth digital wellness, alongside a new digital wellness curriculum in schools.",
-   "supporters": [
-    "Common Sense Media",
-    "Organization for Social Media Safety",
-    "Youth mental health advocates"
-   ],
-   "opponents": [
-    "Tech industry groups",
-    "Some free-speech advocates"
-   ],
-   "actions": [
-    "Share the new protections with families of teen clients.",
-    "Watch for court challenges, which are common for social media laws."
-   ],
-   "sources": [
-    {
-     "label": "CalMatters",
-     "url": "https://calmatters.org/economy/technology/2026/09/california-enacts-laws-restricting-chatbots-protecting-kids-online"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "social media"
-  },
-  {
-   "id": "ab1988",
-   "number": "AB 1988",
-   "title": "Companion chatbots: crisis interruption pauses",
-   "author": "Asm. Gail Pellerin (D–Santa Cruz)",
-   "session": "2025–26",
-   "status": "Died",
-   "stage": 7,
-   "nextStep": "Could be reintroduced in 2027–28",
-   "psychImpactLevel": "Medium",
-   "topics": [
-    "AI",
-    "chatbots",
-    "crisis"
-   ],
-   "overview": "This bill would have required companion chatbots to detect 'credible crisis expressions' such as suicidal statements, warn the user, and pause the conversation after a second statement until a human moderator reviewed it, while pointing the user to crisis services. It passed the Assembly, but its final Senate hearing was canceled at the author's request in June 2026, and the bill died.",
-   "psychImpact": "This is clinically relevant to suicide risk. It would have created a structured, human-in-the-loop crisis response in AI companions. A revised version may return.",
-   "otherMhImpact": "Crisis counselors and lines would have received more direct referrals.",
-   "mhImpact": "Supporters said it would treat suicidal statements with the urgency they deserve and direct people to trained humans.",
-   "healthImpact": "Some of its goals were addressed for minors in SB 1119.",
-   "supporters": [
-    "Didi Hirsch Mental Health Services (sponsor)",
-    "Board of Behavioral Sciences"
-   ],
-   "opponents": [
-    "Tech industry concerns about feasibility and cost"
-   ],
-   "actions": [
-    "Watch for a 2027 version and give clinical input on crisis-detection standards.",
-    "Contact Didi Hirsch if you want to join a coalition."
-   ],
-   "sources": [
-    {
-     "label": "Assembly Privacy analysis",
-     "url": "https://apcp.assembly.ca.gov/media/1106"
-    },
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1988"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "chatbots"
-  },
-  {
-   "id": "sb989",
-   "number": "SB 989",
-   "title": "CARE Court: first-responder referrals",
-   "author": "Sens. Catherine Blakespear and Tom Umberg (D)",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "nextStep": "DHCS develops the referral form",
-   "psychImpactLevel": "Medium",
-   "topics": [
-    "care court",
-    "crisis"
-   ],
-   "overview": "This law lets firefighters, EMTs and other first responders ask a county behavioral health agency to review someone for CARE Court and file the petition, instead of filing in court themselves. It also provides for a clinical evaluation of whether the person meets CARE criteria. Signed Sept. 27, 2026 (Chapter 667).",
-   "psychImpact": "This matters for psychologists in county behavioral health or forensic roles, who may be asked to do CARE eligibility evaluations as referrals grow.",
-   "otherMhImpact": "County clinicians will handle more CARE referrals and petitions.",
-   "mhImpact": "More people with untreated psychotic disorders may be connected to court-supervised treatment and housing. Disability-rights groups remain wary of CARE Court's coercive aspects.",
-   "healthImpact": "Counties take on more review and petition work.",
-   "supporters": [
-    "California Professional Firefighters (sponsor)",
-    "NAMI California",
-    "California Hospital Association"
-   ],
-   "opponents": [
-    "Some disability-rights advocates have broad concerns about CARE Court"
-   ],
-   "actions": [
-    "If you work for a county, ask how CARE evaluation referrals will be assigned.",
-    "Watch DHCS implementation guidance."
-   ],
-   "sources": [
-    {
-     "label": "CalMatters",
-     "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/"
-    },
-    {
-     "label": "CHA bill tracker",
-     "url": "https://calhospital.org/?p=184089"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "CARE Court"
-  },
-  {
-   "id": "sb1242",
-   "number": "SB 1242",
-   "title": "CARE Court: family involvement",
-   "author": "Sen. Steven Choi (R–Irvine)",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "effective": "Jan. 1, 2027",
-   "nextStep": "Takes effect Jan. 1, 2027",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "care court",
-    "crisis",
-    "confidentiality"
-   ],
-   "overview": "This law lets family members who started a CARE Court case share information about their loved one's condition, treatment history, housing and safety. It keeps confidentiality protections, so protected information isn't disclosed back to the petitioner without the person's consent. It was narrowed before passage and passed both houses unanimously.",
-   "psychImpact": "This is relevant to confidentiality practice in CARE cases. Family-provided history may appear in records, but your disclosures remain governed by consent rules.",
-   "otherMhImpact": "County CARE teams will see more family input.",
-   "mhImpact": "Families gain a voice in the process while the person's privacy is preserved.",
-   "healthImpact": "This is a minor procedural change for courts and counties.",
-   "supporters": [
-    "Conference of California Bar Associations (sponsor)",
-    "NAMI California",
-    "Treatment Advocacy Center",
-    "California State Association of Psychiatrists"
-   ],
-   "opponents": [
-    "Some civil-liberties advocates (bill narrowed in response)"
-   ],
-   "actions": [
-    "If you contribute to CARE cases, review how family-provided information will be handled starting Jan. 1."
-   ],
-   "sources": [
-    {
-     "label": "Sen. Choi release",
-     "url": "https://sr37.senate.ca.gov/content/senator-chois-care-court-bill-heads-governor"
-    },
-    {
-     "label": "CalMatters",
-     "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "CARE Court"
-  },
-  {
-   "id": "sb1016",
-   "number": "SB 1016",
-   "title": "CARE Court to conservatorship pathway",
-   "author": "Sen. Catherine Blakespear (D–Encinitas)",
-   "session": "2025–26",
-   "status": "Died",
-   "stage": 7,
-   "nextStep": "Could return in 2027–28",
-   "psychImpactLevel": "Medium",
-   "topics": [
-    "care court",
-    "conservatorship",
-    "crisis",
-    "5150"
-   ],
-   "overview": "This bill would have created a formal path for people too ill to take part in voluntary CARE Court to be referred for a court-ordered evaluation and possible conservatorship. It was held in the Assembly Appropriations Committee on Aug. 13, 2026, and died without reaching the Governor. A related bill, SB 28, also died.",
-   "psychImpact": "Psychologists doing court-ordered evaluations would have had a larger role. The debate over linking voluntary and involuntary care will continue.",
-   "otherMhImpact": "County and inpatient clinicians would have seen more conservatorship referrals.",
-   "mhImpact": "Supporters wanted a bridge for the sickest people. Disability-rights advocates have opposed linking CARE Court to involuntary treatment.",
-   "healthImpact": "It would have increased demand for inpatient beds.",
-   "supporters": [
-    "Family and treatment advocates"
-   ],
-   "opponents": [
-    "Disability-rights advocates and public defenders, who opposed linking CARE Court to coercive treatment in related bills such as SB 28"
-   ],
-   "actions": [
-    "Watch for a 2027 version, and offer forensic or clinical expertise on evaluation standards."
-   ],
-   "sources": [
-    {
-     "label": "Bill history (leginfo)",
-     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1016"
-    },
-    {
-     "label": "CalMatters",
-     "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/"
-    }
-   ],
-   "updatedAt": "2026-12-03",
-   "changeNote": "Corrected: the bill was held in Assembly Appropriations on Aug. 13, 2026; it was not vetoed.",
-   "newsKeywords": "CARE Court"
-  },
-  {
-   "id": "ab96",
-   "number": "AB 96",
-   "title": "Peer support specialist certification",
-   "author": "Asm. Corey Jackson (D–Moreno Valley)",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "nextStep": "DHCS updates certification rules",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "workforce",
-    "medi-cal",
-    "training"
-   ],
-   "overview": "This law removes the high school diploma or GED requirement for certification as a Medi-Cal peer support specialist, and treats certified peer support specialists as community health workers. Signed Sept. 27, 2026 (Chapter 497).",
-   "psychImpact": "Psychologists who supervise or work with peer specialists in Medi-Cal settings may see the peer workforce grow.",
-   "otherMhImpact": "This expands the peer workforce in county and community programs.",
-   "mhImpact": "It lowers barriers for people with lived experience to become certified peers, which supporters link to better engagement and fewer hospital stays.",
-   "healthImpact": "It expands Medi-Cal's billable peer workforce.",
-   "supporters": [
-    "County Behavioral Health Directors Association (sponsor)",
-    "California Behavioral Health Planning Council",
-    "Behavioral Health Services Oversight and Accountability Commission"
-   ],
-   "opponents": [
-    "No major organized opposition reported"
-   ],
-   "actions": [
-    "If you run a team, consider adding or expanding peer roles."
-   ],
-   "sources": [
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab96"
-    },
-    {
-     "label": "Governor's update 9/27",
-     "url": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "peer support"
-  },
-  {
-   "id": "ab2511",
-   "number": "AB 2511",
-   "title": "Behavioral health provider comparable worth study",
-   "author": "Asm. Patrick Ahrens (D)",
-   "session": "2025–26",
-   "status": "Died",
-   "stage": 7,
-   "nextStep": "Held in Appropriations; could return",
-   "psychImpactLevel": "High",
-   "topics": [
-    "payment rates",
-    "reimbursement",
-    "workforce",
-    "parity"
-   ],
-   "overview": "This bill would have had the Department of Industrial Relations study whether behavioral health providers are paid comparably to medical-surgical providers in similar roles, with health plans supplying data. It was held under submission in Assembly Appropriations on May 14, 2026, and died.",
-   "psychImpact": "This is closely tied to reimbursement fairness. A comparable-worth study would have produced the state data needed to argue for payment floors or benchmark rates for therapy.",
-   "otherMhImpact": "It applied to all behavioral health providers, including therapists and counselors.",
-   "mhImpact": "Low reimbursement drives clinicians out of insurance networks, which limits patient access.",
-   "healthImpact": "Health plans would have had to supply payment data.",
-   "supporters": [
-    "National Union of Healthcare Workers (sponsor)",
-    "Board of Behavioral Sciences (support if amended)"
-   ],
-   "opponents": [
-    "Health plan groups raised cost and data concerns"
-   ],
-   "actions": [
-    "Watch for a 2027 payment-equity or payment-floor bill.",
-    "Share examples of your reimbursement rates compared with medical rates with your association."
-   ],
-   "sources": [
-    {
-     "label": "BBS analysis",
-     "url": "https://bbs.ca.gov/pdf/agen_notice/2026/20260417_pa_item16.pdf"
-    },
-    {
-     "label": "Bill page (Digital Democracy)",
-     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2511"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "comparable worth"
-  },
-  {
-   "id": "ab1103",
-   "number": "AB 1103",
-   "title": "Faster approval of psychedelic research",
-   "author": "Asm. Christopher Ward (D–San Diego)",
-   "session": "2025–26",
-   "status": "Signed into law",
-   "stage": 7,
-   "effective": "Jan. 1, 2026",
-   "nextStep": "In effect until Jan. 1, 2028",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "psychedelics",
-    "veterans",
-    "substance use"
-   ],
-   "overview": "This law speeds up California approval of FDA-cleared research studies of psychedelics for conditions such as PTSD, depression and substance use disorders by allowing smaller review panels. It is effective from 2026 to 2028. A separate 2026 budget bill (AB 113) included $4.7 million for psychedelic research for veterans, from Sen. Brian Jones's SB 1224.",
-   "psychImpact": "This matters for psychologists in research settings or who treat PTSD in veterans. More California-based clinical trials may become available as referral options.",
-   "otherMhImpact": "Trauma-focused clinicians may see trial opportunities for clients.",
-   "mhImpact": "It speeds up research into new treatments for treatment-resistant PTSD and depression.",
-   "healthImpact": "It doesn't legalize psychedelic therapy. Broader legalization bills have repeatedly failed or been vetoed.",
-   "supporters": [
-    "Veterans Exploring Treatment Solutions (sponsor)",
-    "Drug Policy Alliance",
-    "Veterans groups"
-   ],
-   "opponents": [
-    "No major organized opposition reported"
-   ],
-   "actions": [
-    "Watch for clinical trials recruiting in California that may suit clients.",
-    "Follow 2027 bills on supervised psychedelic therapy."
-   ],
-   "sources": [
-    {
-     "label": "VETS announcement",
-     "url": "https://vetsolutions.org/news/california-governor-newsom-signs-ab-1103-to-accelerate-psychedelic-research-for-veterans-and-mental-health-innovation/"
-    },
-    {
-     "label": "KPBS on veterans funding",
-     "url": "https://www.kpbs.org/news/2026/09/22/newsom-signs-bill-expanding-mental-health-options-for-veterans"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "psychedelic research"
-  },
-  {
-   "id": "ab2259",
-   "number": "AB 2259",
-   "title": "Prisons: mental health",
-   "author": "Asm. Rhodesia Ransom (D–Tracy)",
-   "session": "2025–26",
-   "status": "Died",
-   "stage": 7,
-   "nextStep": "Could return in 2027–28",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "forensic",
-    "criminal justice"
-   ],
-   "overview": "This bill addressed mental health care in state prisons. It died in the Legislature in 2026.",
-   "psychImpact": "This is relevant to correctional and forensic psychologists. Watch for a revised version.",
-   "otherMhImpact": "Correctional LMFTs and social workers would be affected by future versions.",
-   "mhImpact": "Mental health care for incarcerated people remains a recurring legislative issue.",
-   "healthImpact": "CDCR would be affected by future versions.",
-   "supporters": [
-    "Anti-Recidivism Coalition (sponsor)",
-    "Mental Health America of California (sponsor)",
-    "California Association of Marriage and Family Therapists (sponsor)"
-   ],
-   "opponents": [
-    "Not reported"
-   ],
-   "actions": [
-    "If you work in corrections, follow the sponsors for 2027 plans."
-   ],
-   "sources": [
-    {
-     "label": "BBS 2026 bill list",
-     "url": "https://www.bbs.ca.gov/pdf/publications/bills_through_legislature_2026.pdf"
-    }
-   ],
-   "updatedAt": "2026-12-02",
-   "changeNote": "Added to the tracker from the 2025–26 session.",
-   "newsKeywords": "prison mental health"
-  },
-  {
    "id": "sb1",
    "number": "SB 1",
    "title": "CARE Act and LPS Act coordination",
@@ -3048,11 +2009,6 @@
    "name": "Asm. Mia Bonta",
    "positions": [
     {
-     "billId": "ab1979",
-     "label": "AB 1979 · author",
-     "side": "for"
-    },
-    {
      "billId": "ab28",
      "label": "AB 28 · author",
      "side": "for"
@@ -3066,18 +2022,7 @@
    "id": "cfc",
    "dossier": "This group opposed SB 934 (the conversion-therapy update) and AB 1876 (health coverage nondiscrimination, including gender-affirming care), and scores legislators on these votes. It argues these laws limit parental and counseling choice. It is the most visible organized opposition on LGBTQ-related mental health bills.",
    "name": "California Family Council",
-   "positions": [
-    {
-     "billId": "sb934",
-     "label": "SB 934 · opposed",
-     "side": "against"
-    },
-    {
-     "billId": "ab1876",
-     "label": "AB 1876 · opposed",
-     "side": "against"
-    }
-   ],
+   "positions": [],
    "rank": 11,
    "role": "Socially conservative advocacy group",
    "stance": "against"
@@ -3086,64 +2031,17 @@
    "id": "cpa",
    "dossier": "CPA is the profession's main voice in Sacramento. In 2026 it co-sponsored SB 903 and lobbied for AB 2011, AB 1876, AB 2233, SB 1049 and SB 934, most of which became law. Its lobbyist testified at multiple hearings. Working through CPA is the most effective way for an individual psychologist to influence 2027 bills.",
    "name": "California Psychological Association (Scott Parker, CEO)",
-   "positions": [
-    {
-     "billId": "sb903",
-     "label": "SB 903 · co-sponsor",
-     "side": "for"
-    },
-    {
-     "billId": "ab2011",
-     "label": "AB 2011",
-     "side": "for"
-    },
-    {
-     "billId": "sb1049",
-     "label": "SB 1049",
-     "side": "for"
-    },
-    {
-     "billId": "sb934",
-     "label": "SB 934",
-     "side": "for"
-    }
-   ],
+   "positions": [],
    "rank": 8,
    "role": "Professional association and lobbying group for psychologists",
    "stance": "for",
    "website": "https://www.cpapsych.org/"
   },
   {
-   "id": "hart",
-   "dossier": "Hart wrote AB 2011, which writes the 2024 federal mental health parity rules on prior authorization and other 'nonquantitative' limits into California law after federal enforcement was paused. It passed with support from CPA, the Steinberg Institute, the Kennedy Forum and the Insurance Commissioner, and was signed Sept. 30, 2026. He is a natural ally on reimbursement and access issues.",
-   "name": "Asm. Gregg Hart",
-   "positions": [
-    {
-     "billId": "ab2011",
-     "label": "AB 2011 · author",
-     "side": "for"
-    }
-   ],
-   "rank": 4,
-   "role": "Assemblymember (D–Santa Barbara)",
-   "stance": "for"
-  },
-  {
    "id": "healthplans",
    "dossier": "This trade group, together with the Association of California Life & Health Insurance Companies, opposed SB 1049 (corrected-claim deadlines) and has raised cost and administrative concerns about parity and coverage mandates. It is the main counterweight on reimbursement bills that matter to psychologists' practices.",
    "name": "California Association of Health Plans",
-   "positions": [
-    {
-     "billId": "sb1049",
-     "label": "SB 1049 · opposed",
-     "side": "against"
-    },
-    {
-     "billId": "ab2575",
-     "label": "AB 2575 · opposed",
-     "side": "against"
-    }
-   ],
+   "positions": [],
    "rank": 10,
    "role": "Health plan trade association",
    "stance": "against"
@@ -3162,57 +2060,16 @@
    "id": "newsom",
    "dossier": "In his final bill-signing season, Newsom signed most of the mental health and parity bills on this list. He vetoed SB 903 and AB 2575 on Sept. 30, 2026, calling SB 903 overly broad while saying he was open to a narrower AI-therapy bill. His veto messages set the starting point for 2027 negotiations.",
    "name": "Gov. Gavin Newsom",
-   "positions": [
-    {
-     "billId": "sb903",
-     "label": "SB 903 · vetoed",
-     "side": "against"
-    },
-    {
-     "billId": "ab2575",
-     "label": "AB 2575 · vetoed",
-     "side": "against"
-    },
-    {
-     "billId": "ab2011",
-     "label": "AB 2011 · signed",
-     "side": "for"
-    },
-    {
-     "billId": "ab1979",
-     "label": "AB 1979 · signed",
-     "side": "for"
-    }
-   ],
+   "positions": [],
    "rank": 12,
    "role": "Governor of California (term ends January 2027)",
    "stance": "decide"
-  },
-  {
-   "id": "nguyen",
-   "dossier": "Nguyen wrote AB 46, sponsored by district attorneys, which gives judges more discretion to deny pretrial mental health diversion and tightens diagnosis requirements. She describes it as the result of three years of work balancing public safety with treatment. The County Behavioral Health Directors Association opposed it. This makes her a key contact for forensic psychologists on any future diversion changes.",
-   "name": "Asm. Stephanie Nguyen",
-   "positions": [
-    {
-     "billId": "ab46",
-     "label": "AB 46 · author",
-     "side": "mixed"
-    }
-   ],
-   "rank": 7,
-   "role": "Assemblymember (D–Elk Grove)",
-   "stance": "mixed"
   },
   {
    "id": "padilla",
    "dossier": "Padilla is the Legislature's leading voice on AI chatbot safety. He wrote SB 243 (2025), California's first-in-the-nation chatbot safeguards law, and SB 903, the AI-in-psychotherapy bill co-sponsored by the California Psychological Association, which passed the Senate 39-0 before Newsom's veto. His stated position is that AI can be a tool for licensed professionals but can't be the professional itself. He is the most likely author of a narrower AI-therapy bill in 2027.",
    "name": "Sen. Steve Padilla",
    "positions": [
-    {
-     "billId": "sb903",
-     "label": "SB 903 · author",
-     "side": "for"
-    },
     {
      "billId": "sb30",
      "label": "SB 30 · author",
@@ -3239,32 +2096,10 @@
    "stance": "decide"
   },
   {
-   "id": "ta",
-   "dossier": "Ta is a Republican who has led bipartisan autism-coverage bills. He wrote AB 951 (2025), which ended repeated autism re-diagnosis requirements, and AB 2233 (2026), which stops plans from capping authorized treatment hours week by week. AB 2233 passed the Assembly's final vote 76-0. He is a useful cross-party contact on coverage for developmental and behavioral health.",
-   "name": "Asm. Tri Ta",
-   "positions": [
-    {
-     "billId": "ab2233",
-     "label": "AB 2233 · author",
-     "side": "for"
-    }
-   ],
-   "rank": 6,
-   "role": "Assemblymember, District 70 (R–Westminster)",
-   "stance": "for",
-   "website": "https://ad70.asmrc.org/"
-  },
-  {
    "id": "technet",
    "dossier": "TechNet led industry opposition to SB 903. It argued that requiring clinician sign-off on AI intake and screening tools would create a bottleneck when every California county faces a behavioral health workforce shortage. The California Chamber of Commerce also opposed the bill. Expect TechNet to push for a narrower, disclosure-based approach to any 2027 AI-therapy bill.",
    "name": "TechNet (Robert Boykin, California Executive Director)",
-   "positions": [
-    {
-     "billId": "sb903",
-     "label": "SB 903 · opposed",
-     "side": "against"
-    }
-   ],
+   "positions": [],
    "rank": 9,
    "role": "Technology industry trade group",
    "stance": "against"
@@ -3273,35 +2108,9 @@
    "id": "weberpierson",
    "dossier": "A physician who chairs the Senate Health Committee, Weber Pierson is the Senate counterpart to Bonta. She sets the agenda for mental health coverage and workforce bills. She wrote SB 1049, now law, which gives providers 90 days to fix and resubmit denied claims. CPA supported it and health plan trade groups opposed it. Her committee heard both AB 2011 (parity) and AB 2233 (autism treatment hours).",
    "name": "Sen. Akilah Weber Pierson, M.D.",
-   "positions": [
-    {
-     "billId": "sb1049",
-     "label": "SB 1049 · author",
-     "side": "for"
-    },
-    {
-     "billId": "ab2011",
-     "label": "AB 2011 · committee chair",
-     "side": "mixed"
-    }
-   ],
+   "positions": [],
    "rank": 3,
    "role": "State Senator (D–San Diego); Chair, Senate Health Committee",
-   "stance": "for"
-  },
-  {
-   "id": "wiener",
-   "dossier": "Wiener wrote SB 934, now law, which updates California's conversion-therapy ban to cover gender identity change efforts and extends civil filing deadlines, responding to the Supreme Court's Chiles v. Salazar ruling. He won the race to succeed Nancy Pelosi in Congress and will be sworn in Jan. 3, 2027, so he leaves the state Senate. Someone else will need to carry any follow-up legislation.",
-   "name": "Sen. Scott Wiener",
-   "positions": [
-    {
-     "billId": "sb934",
-     "label": "SB 934 · author",
-     "side": "for"
-    }
-   ],
-   "rank": 5,
-   "role": "State Senator (D–San Francisco); U.S. Representative-elect, CA-11",
    "stance": "for"
   }
  ],
@@ -3310,7 +2119,7 @@
    "date": "2026-12-08",
    "dateLabel": "Tuesday, Dec. 8, 2026",
    "headline": "Broader inclusion rules: 57 new bills now tracked",
-   "summary": "Bill Watch now follows written inclusion rules based on the site owner's own decisions, reading mental health broadly: care, AI and technology, the legal system, and people's safety, rights and basic security. Of the 87 bills filed Dec. 7, 57 are now tracked, including housing, immigration, child welfare and every AI-governance bill; three earlier additions on insurance mechanics and AI computing were removed. No AI-in-psychotherapy bill has been filed yet.",
+   "summary": "Bill Watch now follows written inclusion rules based on the site owner's own decisions, reading mental health broadly: care, AI and technology, the legal system, and people's safety, rights and basic security. Of the 87 bills filed Dec. 7, 57 are now tracked, including housing, immigration, child welfare and every AI-governance bill; three earlier additions on insurance mechanics and AI computing were removed. No AI-in-psychotherapy bill has been filed yet. Last session's bills and their outcomes now live in a new Past sessions tab.",
    "items": [
     {
      "billId": "ab2",
@@ -3520,6 +2329,539 @@
     "Jan. 1, 2027: most 2026 laws take effect, including AB 1979, AB 2011 and SB 934",
     "Jan. 3, 2027: Sen. Wiener leaves for Congress",
     "January 2027: Governor-elect Becerra takes office, and new committee chairs are announced"
+   ]
+  }
+ ],
+ "pastSessions": [
+  {
+   "session": "2025–26",
+   "label": "2025–26 Regular Session",
+   "bills": [
+    {
+     "id": "ab46",
+     "number": "AB 46",
+     "title": "Mental health diversion",
+     "author": "Asm. Stephanie Nguyen (D–Elk Grove)",
+     "status": "Signed into law",
+     "outcome": "Signed June 29, 2026 (Chapter 18).",
+     "summary": "This law changes California's pretrial mental health diversion program (Penal Code 1001.36). Judges have more discretion to deny diversion on public-safety grounds, defendants need a qualifying diagnosis or treatment within the five years before the offense, and documentation requirements are stronger.",
+     "topics": [
+      "forensic",
+      "diversion",
+      "criminal justice",
+      "Penal Code 1001.36"
+     ],
+     "sources": [
+      {
+       "label": "Governor's release",
+       "url": "https://www.gov.ca.gov/2026/06/29/governor-newsom-signs-bipartisan-measure-giving-judges-stronger-tools-to-protect-public-safety-preserve-access-to-mental-health-treatment/"
+      },
+      {
+       "label": "CalMatters",
+       "url": "https://calmatters.org/justice/2026/06/mental-health-diversion-new-law/"
+      }
+     ]
+    },
+    {
+     "id": "ab96",
+     "number": "AB 96",
+     "title": "Peer support specialist certification",
+     "author": "Asm. Corey Jackson (D–Moreno Valley)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 27, 2026 (Chapter 497).",
+     "summary": "This law removes the high school diploma or GED requirement for certification as a Medi-Cal peer support specialist, and treats certified peer support specialists as community health workers.",
+     "topics": [
+      "workforce",
+      "medi-cal",
+      "training"
+     ],
+     "sources": [
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab96"
+      },
+      {
+       "label": "Governor's update 9/27",
+       "url": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/"
+      }
+     ]
+    },
+    {
+     "id": "ab489",
+     "number": "AB 489",
+     "title": "Health care professions: AI can't pose as a licensed professional",
+     "author": "Asm. Mia Bonta (D–Oakland)",
+     "status": "Signed into law",
+     "outcome": "Signed Oct. 11, 2025 (Chapter 615). In effect since Jan. 1, 2026.",
+     "summary": "Makes it unlawful to use AI to provide health information, advice or services while representing, or letting people believe, that a licensed professional is providing them. It extends existing title protections, such as 'psychologist' or 'therapist', to AI systems and their advertising.",
+     "topics": [
+      "AI",
+      "chatbots",
+      "licensing",
+      "scope of practice"
+     ],
+     "sources": [
+      {
+       "label": "Board of Psychology advisory",
+       "url": "https://psychology.ca.gov/laws_regs/ab489_advisory.pdf"
+      },
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab489"
+      }
+     ]
+    },
+    {
+     "id": "ab1103",
+     "number": "AB 1103",
+     "title": "Faster approval of psychedelic research",
+     "author": "Asm. Christopher Ward (D–San Diego)",
+     "status": "Signed into law",
+     "outcome": "Signed. In effect since Jan. 1, 2026.",
+     "summary": "This law speeds up California approval of FDA-cleared research studies of psychedelics for conditions such as PTSD, depression and substance use disorders by allowing smaller review panels. It is effective from 2026 to 2028.",
+     "topics": [
+      "psychedelics",
+      "veterans",
+      "substance use"
+     ],
+     "sources": [
+      {
+       "label": "VETS announcement",
+       "url": "https://vetsolutions.org/news/california-governor-newsom-signs-ab-1103-to-accelerate-psychedelic-research-for-veterans-and-mental-health-innovation/"
+      },
+      {
+       "label": "KPBS on veterans funding",
+       "url": "https://www.kpbs.org/news/2026/09/22/newsom-signs-bill-expanding-mental-health-options-for-veterans"
+      }
+     ]
+    },
+    {
+     "id": "ab1709",
+     "number": "AB 1709",
+     "title": "Social media: no addictive features for kids under 16",
+     "author": "Asm. Josh Lowenthal (D–Long Beach)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 10, 2026.",
+     "summary": "This law bars social media platforms from offering addictive engagement features, such as algorithmic feeds, infinite scroll, autoplay and notifications, to users under 16.",
+     "topics": [
+      "youth",
+      "social media",
+      "minors"
+     ],
+     "sources": [
+      {
+       "label": "CalMatters",
+       "url": "https://calmatters.org/economy/technology/2026/09/california-enacts-laws-restricting-chatbots-protecting-kids-online"
+      }
+     ]
+    },
+    {
+     "id": "ab1876",
+     "number": "AB 1876",
+     "title": "Health care coverage: nondiscrimination",
+     "author": "Asm. Dawn Addis (D)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 30, 2026 (Chapter 903).",
+     "summary": "This law writes federal Affordable Care Act Section 1557 nondiscrimination protections into state law for health plans and insurers. It covers race, color, national origin, age, disability and sex, with sex defined to include sexual orientation and gender identity.",
+     "topics": [
+      "nondiscrimination",
+      "gender-affirming care",
+      "Section 1557",
+      "insurance"
+     ],
+     "sources": [
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1876"
+      }
+     ]
+    },
+    {
+     "id": "ab1979",
+     "number": "AB 1979",
+     "title": "Health care services: artificial intelligence",
+     "author": "Asm. Mia Bonta (D–Oakland)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 30, 2026 (Chapter 854). Takes effect Jan. 1, 2027.",
+     "summary": "This law bars health facilities, clinics, physician offices and group practices from using AI to independently perform clinical functions that state law reserves for licensed professionals. When an AI clinical decision-support system informs care, these settings must take reasonable steps to make sure a licensed provider keeps independent judgment.",
+     "topics": [
+      "AI",
+      "clinical decision support",
+      "CMIA",
+      "chatbots"
+     ],
+     "sources": [
+      {
+       "label": "Holland & Knight summary",
+       "url": "https://www.hklaw.com/en/insights/publications/2026/10/keeping-humans-in-the-loop-california-sets-new-ground-rules"
+      },
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1979"
+      }
+     ]
+    },
+    {
+     "id": "ab1988",
+     "number": "AB 1988",
+     "title": "Companion chatbots: crisis interruption pauses",
+     "author": "Asm. Gail Pellerin (D–Santa Cruz)",
+     "status": "Died",
+     "outcome": "Died without becoming law.",
+     "summary": "This bill would have required companion chatbots to detect 'credible crisis expressions' such as suicidal statements, warn the user, and pause the conversation after a second statement until a human moderator reviewed it, while pointing the user to crisis services. It passed the Assembly, but its final Senate hearing was canceled at the author's request in June 2026, and the bill died.",
+     "topics": [
+      "AI",
+      "chatbots",
+      "crisis"
+     ],
+     "sources": [
+      {
+       "label": "Assembly Privacy analysis",
+       "url": "https://apcp.assembly.ca.gov/media/1106"
+      },
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1988"
+      }
+     ]
+    },
+    {
+     "id": "ab2011",
+     "number": "AB 2011",
+     "title": "Mental health parity: nonquantitative treatment limitations",
+     "author": "Asm. Gregg Hart (D–Santa Barbara)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 30, 2026 (Chapter 915).",
+     "summary": "This law writes into state law the 2024 federal mental health parity rules on 'nonquantitative treatment limitations' (NQTLs), such as prior authorization and network standards. It does this because federal enforcement of those rules was paused.",
+     "topics": [
+      "parity",
+      "prior authorization",
+      "insurance",
+      "network adequacy"
+     ],
+     "sources": [
+      {
+       "label": "BBS analysis",
+       "url": "https://www.bbs.ca.gov/pdf/agen_notice/2026/20260507_item28_f.pdf"
+      },
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2011"
+      }
+     ]
+    },
+    {
+     "id": "ab2233",
+     "number": "AB 2233",
+     "title": "Behavioral health treatment plans (autism)",
+     "author": "Asm. Tri Ta (R–Westminster)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 27, 2026 (Chapter 591).",
+     "summary": "Health plans can no longer restrict how authorized autism behavioral health treatment hours are used within a six-month authorization period. That includes weekly caps that make unused hours expire.",
+     "topics": [
+      "autism",
+      "ABA",
+      "behavioral health treatment",
+      "insurance"
+     ],
+     "sources": [
+      {
+       "label": "Asm. Ta release",
+       "url": "https://ad70.asmrc.org/?p=5195"
+      },
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2233"
+      }
+     ]
+    },
+    {
+     "id": "ab2259",
+     "number": "AB 2259",
+     "title": "Prisons: mental health",
+     "author": "Asm. Rhodesia Ransom (D–Tracy)",
+     "status": "Died",
+     "outcome": "Died without becoming law.",
+     "summary": "This bill addressed mental health care in state prisons. It died in the Legislature in 2026.",
+     "topics": [
+      "forensic",
+      "criminal justice"
+     ],
+     "sources": [
+      {
+       "label": "BBS 2026 bill list",
+       "url": "https://www.bbs.ca.gov/pdf/publications/bills_through_legislature_2026.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ab2511",
+     "number": "AB 2511",
+     "title": "Behavioral health provider comparable worth study",
+     "author": "Asm. Patrick Ahrens (D)",
+     "status": "Died",
+     "outcome": "Died without becoming law.",
+     "summary": "This bill would have had the Department of Industrial Relations study whether behavioral health providers are paid comparably to medical-surgical providers in similar roles, with health plans supplying data. It was held under submission in Assembly Appropriations on May 14, 2026, and died.",
+     "topics": [
+      "payment rates",
+      "reimbursement",
+      "workforce",
+      "parity"
+     ],
+     "sources": [
+      {
+       "label": "BBS analysis",
+       "url": "https://bbs.ca.gov/pdf/agen_notice/2026/20260417_pa_item16.pdf"
+      },
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2511"
+      }
+     ]
+    },
+    {
+     "id": "ab2575",
+     "number": "AB 2575",
+     "title": "Health care services: artificial intelligence (clinician protections)",
+     "author": "Asm. Liz Ortega (D)",
+     "status": "Vetoed",
+     "outcome": "Vetoed Sept. 30, 2026.",
+     "summary": "This bill would have added requirements for clinical decision-support AI and protected clinicians from employer retaliation for using their own discretion over AI recommendations. Gov.",
+     "topics": [
+      "AI",
+      "clinical decision support",
+      "labor",
+      "retaliation"
+     ],
+     "sources": [
+      {
+       "label": "WilmerHale veto summary",
+       "url": "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20261002-california-finalizes-next-wave-of-state-ai-and-privacy-regulation"
+      }
+     ]
+    },
+    {
+     "id": "sb626",
+     "number": "SB 626",
+     "title": "Perinatal and postpartum mental health screening",
+     "author": "Sens. Sabrina Cervantes and Lola Smallwood-Cuevas (D)",
+     "status": "Signed into law",
+     "outcome": "Signed.",
+     "summary": "This law requires health care providers to consistently screen, or offer to screen, for mental health conditions during pregnancy and after birth. It also updates the definition of maternal mental health conditions to match the American College of Obstetricians and Gynecologists.",
+     "topics": [
+      "maternal mental health",
+      "perinatal",
+      "screening"
+     ],
+     "sources": [
+      {
+       "label": "FOX 5 San Diego",
+       "url": "https://fox5sandiego.com/news/health/california-perinatal-mental-health-law/"
+      }
+     ]
+    },
+    {
+     "id": "sb775",
+     "number": "SB 775",
+     "title": "Board of Psychology and Board of Behavioral Sciences (sunset bill)",
+     "author": "Sen. Angelique Ashby (D–Sacramento)",
+     "status": "Signed into law",
+     "outcome": "Signed Oct. 13, 2025 (Chapter 787). In effect since Jan. 1, 2026.",
+     "summary": "This is the sunset bill that keeps the Board of Psychology and the Board of Behavioral Sciences running until Jan. 1, 2030, and updates the Psychology Licensing Law. Out-of-state or Canadian psychologists can now treat existing clients temporarily in California for up to 30 consecutive days a year, if they meet conditions and notify the Board.",
+     "topics": [
+      "licensing",
+      "board of psychology",
+      "telehealth",
+      "psychological associates",
+      "scope of practice"
+     ],
+     "sources": [
+      {
+       "label": "Board of Psychology: temporary practice",
+       "url": "https://psychology.ca.gov/laws_regs/sb775/bpc2912_out_of_state_practice.html"
+      },
+      {
+       "label": "Board of Psychology: void after 3 years",
+       "url": "https://psychology.ca.gov/laws_regs/sb775/bpc2986_revoked_renewal_3_years.html"
+      }
+     ]
+    },
+    {
+     "id": "sb903",
+     "number": "SB 903",
+     "title": "Mental health professionals: artificial intelligence",
+     "author": "Sen. Steve Padilla (D–San Diego)",
+     "status": "Vetoed",
+     "outcome": "Vetoed Sept. 30, 2026.",
+     "summary": "This bill would have barred companies from offering or advertising psychotherapy delivered by AI chatbots. It also would have limited licensed clinicians to using AI only for administrative or supporting tasks, and required patient notice and consent before AI recorded or transcribed sessions or screened patients.",
+     "topics": [
+      "AI",
+      "chatbots",
+      "psychotherapy",
+      "consent",
+      "scope of practice"
+     ],
+     "sources": [
+      {
+       "label": "Veto analysis (Sheppard Mullin)",
+       "url": "https://www.sheppard.com/insights/blogs/ai-in-psychotherapy-an-evolving-regulatory-landscape"
+      },
+      {
+       "label": "Sen. Padilla press release",
+       "url": "https://sd18.senate.ca.gov/node/418"
+      },
+      {
+       "label": "Assembly Privacy Committee analysis",
+       "url": "https://apcp.assembly.ca.gov/media/1218"
+      }
+     ]
+    },
+    {
+     "id": "sb934",
+     "number": "SB 934",
+     "title": "Sexual orientation or gender identity change efforts",
+     "author": "Sen. Scott Wiener (D–San Francisco)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 26, 2026 (Chapter 469).",
+     "summary": "This law updates California's ban on conversion therapy for minors after the U.S. Supreme Court's March 2026 decision in Chiles v.",
+     "topics": [
+      "conversion therapy",
+      "SOGICE",
+      "civil liability",
+      "LGBTQ",
+      "statute of limitations"
+     ],
+     "sources": [
+      {
+       "label": "Governor's signing release",
+       "url": "https://www.gov.ca.gov/2026/09/26/governor-newsom-signs-legislation-protecting-the-lgbtq-community-pushing-back-on-attacks-by-the-trump-administration/"
+      },
+      {
+       "label": "Senate Judiciary analysis",
+       "url": "https://sjud.senate.ca.gov/media/2052"
+      }
+     ]
+    },
+    {
+     "id": "sb989",
+     "number": "SB 989",
+     "title": "CARE Court: first-responder referrals",
+     "author": "Sens. Catherine Blakespear and Tom Umberg (D)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 27, 2026 (Chapter 667).",
+     "summary": "This law lets firefighters, EMTs and other first responders ask a county behavioral health agency to review someone for CARE Court and file the petition, instead of filing in court themselves. It also provides for a clinical evaluation of whether the person meets CARE criteria.",
+     "topics": [
+      "care court",
+      "crisis"
+     ],
+     "sources": [
+      {
+       "label": "CalMatters",
+       "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/"
+      },
+      {
+       "label": "CHA bill tracker",
+       "url": "https://calhospital.org/?p=184089"
+      }
+     ]
+    },
+    {
+     "id": "sb1016",
+     "number": "SB 1016",
+     "title": "CARE Court to conservatorship pathway",
+     "author": "Sen. Catherine Blakespear (D–Encinitas)",
+     "status": "Died",
+     "outcome": "Died. Held in Assembly Appropriations on Aug. 13, 2026.",
+     "summary": "This bill would have created a formal path for people too ill to take part in voluntary CARE Court to be referred for a court-ordered evaluation and possible conservatorship. It was held in the Assembly Appropriations Committee on Aug. 13, 2026, and died without reaching the Governor.",
+     "topics": [
+      "care court",
+      "conservatorship",
+      "crisis",
+      "5150"
+     ],
+     "sources": [
+      {
+       "label": "Bill history (leginfo)",
+       "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1016"
+      },
+      {
+       "label": "CalMatters",
+       "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/"
+      }
+     ]
+    },
+    {
+     "id": "sb1049",
+     "number": "SB 1049",
+     "title": "Health care claims reimbursement (corrected claims)",
+     "author": "Sen. Akilah Weber Pierson (D–San Diego)",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 30, 2026 (Chapter 1001).",
+     "summary": "When a plan denies a claim or claims an overpayment because of a fixable defect, providers now get at least 90 days to submit a corrected claim, and a timely corrected claim can't be rejected for missing another filing deadline. Disputes go to the plan's existing provider dispute process.",
+     "topics": [
+      "billing",
+      "claims",
+      "reimbursement",
+      "insurance",
+      "denials"
+     ],
+     "sources": [
+      {
+       "label": "Bill page (Digital Democracy)",
+       "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb1049"
+      }
+     ]
+    },
+    {
+     "id": "sb1119",
+     "number": "SB 1119",
+     "title": "Companion chatbots: children's safety (\"Adam's Law\")",
+     "author": "Sen. Steve Padilla (D–San Diego), with Asms. Buffy Wicks and Rebecca Bauer-Kahan",
+     "status": "Signed into law",
+     "outcome": "Signed Sept. 10, 2026.",
+     "summary": "Named after Adam Raine, this law sets child-safety requirements for companion chatbots, including crisis protocols when a child expresses suicidal ideation and parental controls. Operators must assess and document the risks their products pose to children.",
+     "topics": [
+      "AI",
+      "chatbots",
+      "youth",
+      "minors",
+      "crisis"
+     ],
+     "sources": [
+      {
+       "label": "Governor's signing release",
+       "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"
+      },
+      {
+       "label": "Assembly Privacy analysis",
+       "url": "https://apcp.assembly.ca.gov/media/1209"
+      }
+     ]
+    },
+    {
+     "id": "sb1242",
+     "number": "SB 1242",
+     "title": "CARE Court: family involvement",
+     "author": "Sen. Steven Choi (R–Irvine)",
+     "status": "Signed into law",
+     "outcome": "Signed. Takes effect Jan. 1, 2027.",
+     "summary": "This law lets family members who started a CARE Court case share information about their loved one's condition, treatment history, housing and safety. It keeps confidentiality protections, so protected information isn't disclosed back to the petitioner without the person's consent.",
+     "topics": [
+      "care court",
+      "crisis",
+      "confidentiality"
+     ],
+     "sources": [
+      {
+       "label": "Sen. Choi release",
+       "url": "https://sr37.senate.ca.gov/content/senator-chois-care-court-bill-heads-governor"
+      },
+      {
+       "label": "CalMatters",
+       "url": "https://calmatters.org/housing/homelessness/2026/09/care-court-bills-vetoes-2026/"
+      }
+     ]
+    }
    ]
   }
  ]
