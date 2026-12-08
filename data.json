@@ -1090,7 +1090,8 @@
    "psychImpactLevel": "Low",
    "topics": [
     "988",
-    "crisis"
+    "crisis",
+    "native communities"
    ],
    "overview": "AB 20 would require the California Health and Human Services Agency to ask the federal Substance Abuse and Mental Health Services Administration (SAMHSA), by July 1, 2028, to let California add a \"press 4\" option to 988 that routes callers to a specialized tribal crisis line based in California. Once approved, the state would contract with one or more organizations that specialize in culturally competent tribal crisis services, and the Office of Emergency Services would make sure the phone technology is in place.",
    "psychImpact": "Mainly relevant if you serve Native American patients or work with tribal health programs: it would add a culturally specific crisis option to which you could refer patients. It does not change psychologists' practice duties.",
@@ -1272,7 +1273,8 @@
    "topics": [
     "privacy",
     "cmia",
-    "confidentiality"
+    "confidentiality",
+    "immigration"
    ],
    "overview": "SB 12 is an intent bill: it says the Legislature intends to protect hospital patients who arrive accompanied by an immigration enforcement agent. The hospitals covered by the existing law it cites include general acute care and acute psychiatric hospitals. The Confidentiality of Medical Information Act already treats immigration status as medical information. The bill has no operative language yet.",
    "psychImpact": "Psychologists who work in hospitals, including psychiatric hospitals, may see new rules on what agents can be present for and what patient information can be shared. Details have not been written yet.",
@@ -1344,7 +1346,8 @@
    "psychImpactLevel": "Low",
    "topics": [
     "medi-cal",
-    "insurance"
+    "insurance",
+    "immigration"
    ],
    "overview": "Under current law, starting no sooner than July 1, 2027, certain adult Medi-Cal enrollees who lack satisfactory immigration status must pay a monthly premium to keep full-scope coverage, and some lose dental coverage. After up to 90 days of nonpayment, they keep only emergency and pregnancy-related services. AB 7 would repeal both the premium and the dental exclusion. It is an urgency bill, so it would take effect immediately with a two-thirds vote.",
    "psychImpact": "If you see Medi-Cal patients, some of them could lose outpatient mental health coverage under current law if they can't pay the premium, because coverage would drop to emergency and pregnancy-related services. AB 7 would keep their full-scope coverage, including mental health care, in place.",
@@ -1378,7 +1381,8 @@
    "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
    "psychImpactLevel": "Low",
    "topics": [
-    "youth"
+    "youth",
+    "homelessness"
    ],
    "overview": "AB 15 would create an Office of Youth Homelessness Prevention within the California Interagency Council on Homelessness, with the goal of reducing youth homelessness to \"functional zero.\" The office would write a framework with measurable goals by Jan. 15, 2029, publish a progress dashboard, consult youth and other stakeholders twice a year, and report to the Legislature every three years. It depends on funding from the Legislature.",
    "psychImpact": "Psychologists who serve homeless or unstably housed youth, including in schools, foster care and community clinics, could see more coordinated state planning, and the office's framework is likely to touch on behavioral health services.",
@@ -1610,75 +1614,6 @@
    "leginfoId": "202720280AB13"
   },
   {
-   "id": "ab9",
-   "number": "AB 9",
-   "title": "Maternity coverage for gestational carriers",
-   "author": "Asm. Zbur",
-   "session": "2027–28",
-   "status": "Introduced",
-   "stage": 1,
-   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "insurance",
-    "perinatal"
-   ],
-   "overview": "For plans and policies issued or renewed on or after Jan. 1, 2028, AB 9 would bar health plans and insurers that cover maternity services from seeking reimbursement for those services because the enrollee is acting as a gestational carrier (surrogate).",
-   "psychImpact": "Limited direct effect on psychologists. Clinicians who do psychological evaluations or counseling for gestational carriers and intended parents may see fewer coverage disputes affecting their clients.",
-   "otherMhImpact": "Perinatal mental health providers may see the same benefit.",
-   "mhImpact": "Gestational carriers would be protected from insurers clawing back maternity costs, reducing financial stress during and after pregnancy.",
-   "healthImpact": "Health plans and insurers could not seek reimbursement for maternity care on this basis.",
-   "supporters": [],
-   "opponents": [],
-   "actions": [
-    "If you evaluate or counsel gestational carriers, note any coverage problems clients have faced."
-   ],
-   "sources": [
-    {
-     "label": "Bill page (leginfo)",
-     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB9"
-    }
-   ],
-   "updatedAt": "2026-12-08",
-   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
-   "leginfoId": "202720280AB9"
-  },
-  {
-   "id": "ab14",
-   "number": "AB 14",
-   "title": "Pregnancy as a reason to enroll in or change health plans",
-   "author": "Asm. Celeste Rodriguez",
-   "session": "2027–28",
-   "status": "Introduced",
-   "stage": 1,
-   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "insurance",
-    "perinatal",
-    "maternal mental health"
-   ],
-   "overview": "AB 14 would make pregnancy a triggering event that lets a person enroll in or change their health plan or insurance policy outside the usual enrollment period.",
-   "psychImpact": "Indirect but useful: pregnant patients could switch to a plan with better perinatal mental health coverage or with their current psychologist in network, which supports continuity of care.",
-   "otherMhImpact": "Perinatal and maternal mental health providers would benefit most.",
-   "mhImpact": "Pregnant people could get coverage, or better coverage, when they need it, including mental health care during pregnancy and after birth.",
-   "healthImpact": "Health plans and insurers would have to allow special enrollment on pregnancy.",
-   "supporters": [],
-   "opponents": [],
-   "actions": [
-    "If you treat perinatal patients, note coverage gaps that a mid-year plan change could solve."
-   ],
-   "sources": [
-    {
-     "label": "Bill page (leginfo)",
-     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB14"
-    }
-   ],
-   "updatedAt": "2026-12-08",
-   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
-   "leginfoId": "202720280AB14"
-  },
-  {
    "id": "sb13",
    "number": "SB 13",
    "title": "Independent oversight of frontier AI developers",
@@ -1845,39 +1780,6 @@
    "leginfoId": "202720280AB24"
   },
   {
-   "id": "ab30",
-   "number": "AB 30",
-   "title": "CalCompute public AI computing at UC",
-   "author": "Asm. Bauer-Kahan",
-   "session": "2027–28",
-   "status": "Introduced",
-   "stage": 1,
-   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
-   "psychImpactLevel": "Low",
-   "topics": [
-    "ai"
-   ],
-   "overview": "AB 30 would let the University of California create CalCompute, a public cloud computing cluster for safe and equitable AI research, funded by an annual charge on large frontier AI developers proportional to their revenue or AI research spending.",
-   "psychImpact": "Indirect: public computing could support academic research, including research on AI in mental health, outside commercial labs.",
-   "otherMhImpact": "Same indirect effect for researchers.",
-   "mhImpact": "Could support public-interest AI research.",
-   "healthImpact": "Applies to UC and AI developers.",
-   "supporters": [],
-   "opponents": [],
-   "actions": [
-    "Researchers may want to watch eligibility for CalCompute access."
-   ],
-   "sources": [
-    {
-     "label": "Bill page (leginfo)",
-     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB30"
-    }
-   ],
-   "updatedAt": "2026-12-08",
-   "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
-   "leginfoId": "202720280AB30"
-  },
-  {
    "id": "sb11",
    "number": "SB 11",
    "title": "Pause on self-improving frontier AI",
@@ -2012,6 +1914,1122 @@
    "updatedAt": "2026-12-08",
    "changeNote": "Introduced Dec. 7, 2026; added to the tracker.",
    "leginfoId": "202720280SB29"
+  },
+  {
+   "id": "ab22",
+   "number": "AB 22",
+   "title": "Licensed Physicians from Mexico Program: renewable licenses",
+   "author": "Asm. Alvarez",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "workforce",
+    "licensing"
+   ],
+   "overview": "AB 22 would make renewable the three-year California licenses issued to physicians from Mexico under a program that places them in underserved communities. Today those licenses cannot be renewed. It is an urgency bill, so it would take effect immediately if passed with a two-thirds vote.",
+   "psychImpact": "Indirect: it keeps primary care physicians in underserved, largely Spanish-speaking areas, where they are often the first to spot depression or anxiety and refer to psychologists.",
+   "otherMhImpact": "Same indirect effect for therapists who rely on primary care referrals in those communities.",
+   "mhImpact": "Patients in underserved communities would keep access to physicians who share their language and culture, which supports earlier identification of mental health needs.",
+   "healthImpact": "Helps retain physicians in shortage areas without new costs to the state.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you practice in an underserved area, note how language-concordant primary care affects your referrals.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB22"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB22"
+  },
+  {
+   "id": "sb4",
+   "number": "SB 4",
+   "title": "Medi-Cal: full coverage regardless of immigration status",
+   "author": "Sen. Gonzalez",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "medi-cal",
+    "insurance",
+    "immigration"
+   ],
+   "overview": "Under current law, adults without satisfactory immigration status who applied for Medi-Cal, or lost coverage, on or after Jan. 1, 2026 can get only emergency and pregnancy-related care. SB 4 would restore their eligibility for full-scope Medi-Cal, subject to premiums and some dental limits.",
+   "psychImpact": "Full-scope Medi-Cal includes outpatient mental health services. Psychologists who see Medi-Cal patients, or work in county and community clinics, would keep immigrant adults on their caseloads instead of losing them to an emergency-only benefit.",
+   "otherMhImpact": "Same effect for therapists, county behavioral health programs and community clinics that serve immigrant families.",
+   "mhImpact": "Immigrant adults, who face high stress around enforcement and family separation, would regain coverage for ongoing mental health and substance use care.",
+   "healthImpact": "Increases Medi-Cal costs and county eligibility work; supporters argue it reduces costlier emergency care.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you serve immigrant patients, document how loss of full-scope coverage has affected their care.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB4"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB4"
+  },
+  {
+   "id": "ab37",
+   "number": "AB 37",
+   "title": "Commission on Middle Eastern and North African American Affairs",
+   "author": "Asm. Harabedian",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "civil rights",
+    "nondiscrimination"
+   ],
+   "overview": "AB 37 would create a 15-member state commission for Middle Eastern and North African (MENA) American communities. It would advise the Governor, Legislature and agencies on disparities and access to state services, hold at least four regional community forums a year, run a youth advisory council, and report yearly on MENA equity and demographic data.",
+   "psychImpact": "Relevant to psychologists who serve MENA communities, whose mental health needs are often invisible in state data because they have been counted as white. Better data can support culturally specific services.",
+   "otherMhImpact": "Same for therapists and community organizations serving MENA clients.",
+   "mhImpact": "MENA Californians would gain a state body to raise disparities, including in access to culturally appropriate health and mental health services.",
+   "healthImpact": "Agencies would have to respond to commission recommendations within 90 days and share data.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you serve MENA communities, consider offering input at the commission's regional forums if it is created.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB37"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB37"
+  },
+  {
+   "id": "sb20",
+   "number": "SB 20",
+   "title": "Lifetime sex offender registration when the victim was under 14",
+   "author": "Sen. Duarte",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "forensic",
+    "criminal justice",
+    "minors"
+   ],
+   "overview": "SB 20 would require anyone convicted of specified sex offenses against a victim under 14 to register as a sex offender for life, regardless of the tier that current law would assign.",
+   "psychImpact": "Matters for forensic psychologists who do sex offender risk assessments and treatment. Lifetime registration removes the later petition to end registration, where risk evaluations and treatment completion now carry weight.",
+   "otherMhImpact": "Affects clinicians who provide sex-offender-specific treatment, since it reduces the incentive tied to treatment completion.",
+   "mhImpact": "Supporters say it protects children; critics argue that tier-based registration better reflects individual risk and that lifelong registration can hinder reintegration.",
+   "healthImpact": "Adds long-term registration workload for law enforcement.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you do risk assessments, follow how the bill interacts with tiered registration and AB 17.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB20"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB20"
+  },
+  {
+   "id": "ab11",
+   "number": "AB 11",
+   "title": "Consumer privacy: ban on selling or sharing personal information",
+   "author": "Asm. Ward",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "privacy"
+   ],
+   "overview": "AB 11 is an intent bill. It says the Legislature intends to close a loophole in the California Consumer Privacy Act by banning businesses from selling or sharing consumers' personal information with third parties.",
+   "psychImpact": "Indirect: a ban would limit the trade in data that can reveal mental health conditions, such as app use, purchases and location.",
+   "otherMhImpact": "Same for other clinicians whose clients use mental health and wellness apps.",
+   "mhImpact": "People seeking mental health help would face less risk that data about their condition is sold or shared.",
+   "healthImpact": "Affects data brokers and businesses that share data with advertisers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for the bill's language, especially whether it covers health-related inferences.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB11"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB11"
+  },
+  {
+   "id": "ab17",
+   "number": "AB 17",
+   "title": "Ending sex offender registration: hearings and treatment completion",
+   "author": "Asm. Alanis",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "forensic",
+    "criminal justice"
+   ],
+   "overview": "When a registrant petitions to end sex offender registration, AB 17 would let the court require them to attend, hold the hearing in the county where they are registered, and require the court to consider whether they held a position of trust over the victim and whether they took part in or completed sex-offender-specific treatment, which the court could verify.",
+   "psychImpact": "Directly relevant to forensic and treating psychologists: treatment participation and completion would formally count in termination decisions, and courts may seek verification from treatment providers.",
+   "otherMhImpact": "Same for certified sex offender treatment providers of any license type.",
+   "mhImpact": "It would give completed treatment a defined place in the decision to end registration.",
+   "healthImpact": "Courts may handle more evidentiary hearings.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you provide sex-offender-specific treatment, review how you document participation and completion.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB17"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB17"
+  },
+  {
+   "id": "ab18",
+   "number": "AB 18",
+   "title": "Child support arrears forgiveness program",
+   "author": "Asm. Sharp-Collins",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "families",
+    "economic security"
+   ],
+   "overview": "AB 18 would let the state forgive up to $10,000 in child support arrears, and allow forgiveness to depend on a period of paying current support. Starting July 2028 it would standardize the program across counties, and local child support agencies would have to post information about it online.",
+   "psychImpact": "Indirect: unpayable arrears are a major source of stress, and can push parents away from their children and from formal work.",
+   "otherMhImpact": "Relevant to family therapists and clinicians working with fathers, reentry or low-income families.",
+   "mhImpact": "Parents with unmanageable arrears could reduce debt and financial stress, which can support family relationships.",
+   "healthImpact": "Requires new regulations and county procedures.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work with low-income parents, note how child support debt affects their wellbeing and engagement.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB18"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB18"
+  },
+  {
+   "id": "ab19",
+   "number": "AB 19",
+   "title": "California Indian Freedom Act: tribal religious practice",
+   "author": "Asm. Ramos",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "native communities",
+    "civil rights"
+   ],
+   "overview": "Starting in 2028, AB 19 would bar government agencies from substantially burdening California Native people's or tribes' religious and spiritual practices on state lands, including access to sacred sites and objects and the ability to hold ceremonies, unless the burden serves a compelling interest by the least restrictive means.",
+   "psychImpact": "Relevant to psychologists who serve Native communities, where cultural and spiritual practice is widely recognized as protective against suicide and substance use.",
+   "otherMhImpact": "Same for tribal behavioral health programs and clinicians who integrate traditional healing.",
+   "mhImpact": "Native Californians would gain stronger protection for ceremonies and sacred sites that support healing and community connection.",
+   "healthImpact": "No direct health system effect.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work with tribal communities, consider sharing how cultural practice supports wellbeing.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB19"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB19"
+  },
+  {
+   "id": "ab23",
+   "number": "AB 23",
+   "title": "Los Angeles County Department of Public Health: audit recommendations",
+   "author": "Asm. Schiavo",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "workforce"
+   ],
+   "overview": "AB 23 is an intent bill. It says the Legislature intends to require the Los Angeles County Department of Public Health to carry out the recommendations of a State Auditor report published Sept. 29, 2026.",
+   "psychImpact": "Indirect: the county public health department shapes prevention and community health programs that overlap with mental health. Details depend on the audit's findings.",
+   "otherMhImpact": "Relevant to clinicians in LA County public and community programs.",
+   "mhImpact": "Could change how the largest county public health department in the state serves residents.",
+   "healthImpact": "Would direct county administrative changes.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work in LA County, read the State Auditor's report to see which programs it covers.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB23"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB23"
+  },
+  {
+   "id": "ab26",
+   "number": "AB 26",
+   "title": "Crimes committed using AI: liability as a party",
+   "author": "Asm. Krell",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "criminal justice"
+   ],
+   "overview": "AB 26 would allow prosecution of a person who knowingly uses artificial intelligence to carry out conduct that is a crime, intending to promote or assist that crime, as a party to the offense.",
+   "psychImpact": "Relevant to forensic psychologists, since it adds AI-assisted conduct to questions of intent and culpability, and to clinicians whose patients are harmed by AI-enabled fraud, harassment or deepfakes.",
+   "otherMhImpact": "Same for clinicians who support victims of AI-enabled abuse.",
+   "mhImpact": "People harmed by AI-enabled crimes could see clearer accountability for those who use AI to cause harm.",
+   "healthImpact": "Little direct health system effect.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Follow how intent is defined, which matters for forensic evaluations.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB26"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB26"
+  },
+  {
+   "id": "ab3",
+   "number": "AB 3",
+   "title": "Social Housing Act",
+   "author": "Asm. Lee",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "housing",
+    "homelessness",
+    "economic security"
+   ],
+   "overview": "AB 3 would create an independent California Housing Authority to build and acquire publicly owned, mixed-income social housing. The goal is to close the gap between housing production and regional housing targets and to preserve affordable housing.",
+   "psychImpact": "Indirect but significant: housing instability is one of the strongest drivers of psychological distress, and it disrupts treatment for many patients.",
+   "otherMhImpact": "Relevant to all clinicians whose clients face rent burden or housing insecurity, especially those serving people with serious mental illness.",
+   "mhImpact": "More stable, affordable housing would reduce a major source of stress and support recovery for people with mental illness.",
+   "healthImpact": "Creates a new state housing authority; financing details matter.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Note how housing instability affects your patients' treatment, which is useful if you testify or write in support.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB3"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB3"
+  },
+  {
+   "id": "ab31",
+   "number": "AB 31",
+   "title": "Misdemeanor diversion: DMV notice",
+   "author": "Asm. Wilson",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "diversion",
+    "criminal justice"
+   ],
+   "overview": "When a court grants misdemeanor diversion to someone whose conviction would have been reported to the DMV, AB 31 would require the prosecutor to make sure the DMV is notified of the arrest or incident.",
+   "psychImpact": "Relevant to psychologists who evaluate or treat people in diversion programs, since it changes what record follows a person who completes diversion.",
+   "otherMhImpact": "Same for treatment providers in diversion programs.",
+   "mhImpact": "People in diversion could have DMV records created even without a conviction, which could reduce the benefit of diversion.",
+   "healthImpact": "Adds administrative steps for prosecutors and the DMV.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work with diversion clients, follow whether this affects their driving privileges or employment.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB31"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB31"
+  },
+  {
+   "id": "ab32",
+   "number": "AB 32",
+   "title": "Chiquita Canyon landfill disaster: support for residents",
+   "author": "Asm. Schiavo",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "disasters"
+   ],
+   "overview": "AB 32 is an intent bill to support Los Angeles County's local emergency proclamation for the Chiquita Canyon landfill disaster and to support affected residents.",
+   "psychImpact": "Relevant to psychologists serving the Santa Clarita Valley, where residents have lived with toxic emissions, odors and displacement for years. Chronic environmental disasters are associated with anxiety, depression and loss of trust.",
+   "otherMhImpact": "Same for local therapists and community programs.",
+   "mhImpact": "Affected residents could receive state support during an ongoing environmental emergency.",
+   "healthImpact": "Depends on the support the bill eventually provides.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you serve affected residents, consider sharing the disaster's mental health toll with the author's office.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB32"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB32"
+  },
+  {
+   "id": "ab36",
+   "number": "AB 36",
+   "title": "Parents' liability for minors' willful misconduct (placeholder)",
+   "author": "Asm. Lowenthal",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "minors",
+    "families",
+    "civil liability"
+   ],
+   "overview": "AB 36 so far makes only nonsubstantive changes to the law that makes parents or guardians liable for civil damages caused by a minor's willful misconduct. It is a placeholder that is likely to be amended with real content.",
+   "psychImpact": "Possibly relevant to psychologists who work with youth and families, depending on the eventual content.",
+   "otherMhImpact": "Same for family and child therapists.",
+   "mhImpact": "Unknown until amended.",
+   "healthImpact": "Unknown until amended.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that give the bill real content.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB36"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB36"
+  },
+  {
+   "id": "ab39",
+   "number": "AB 39",
+   "title": "Public Safety Data Integrity and Accountability Act: license plate reader data",
+   "author": "Asm. Haney",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "surveillance",
+    "privacy"
+   ],
+   "overview": "AB 39 would require agencies that use automated license plate reader (ALPR) data to train every user every year, bar untrained users from access, and allow searches only for a legitimate reason, with penalties for violations.",
+   "psychImpact": "Relevant because ALPR data can reveal visits to mental health providers; stronger safeguards reduce misuse.",
+   "otherMhImpact": "Same for all clinicians.",
+   "mhImpact": "People could gain protection against misuse of location data that reveals sensitive visits.",
+   "healthImpact": "Adds training and audit duties for law enforcement agencies.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB39"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB39"
+  },
+  {
+   "id": "ab40",
+   "number": "AB 40",
+   "title": "Disaster assistance for food banks and community organizations",
+   "author": "Asm. Calderon",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "disasters"
+   ],
+   "overview": "AB 40 would make food banks and community-based organizations explicitly eligible for state disaster assistance, and would let the Office of Emergency Services adopt emergency regulations.",
+   "psychImpact": "Relevant to psychologists who work with community organizations that provide disaster mental health support.",
+   "otherMhImpact": "Community-based behavioral health organizations may become eligible for disaster aid.",
+   "mhImpact": "Disaster-affected communities could see community organizations funded to keep serving them during recovery.",
+   "healthImpact": "Expands who can receive state disaster assistance.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you partner with community organizations in disaster recovery, let them know about the bill.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB40"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB40"
+  },
+  {
+   "id": "ab46-2027",
+   "number": "AB 46",
+   "title": "Health inspections of private detention facilities",
+   "author": "Asm. Carrillo",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "immigration",
+    "criminal justice"
+   ],
+   "overview": "AB 46 would require county and city health officers who inspect private detention facilities, such as immigration detention centers, to use objective criteria and to consider the facility's contract, standards of care and confinement, and public health and safety standards.",
+   "psychImpact": "Relevant to psychologists who evaluate or treat people in detention, including asylum and immigration evaluations, since conditions of confinement affect mental health.",
+   "otherMhImpact": "Same for clinicians serving detained people and their families.",
+   "mhImpact": "Detained people could see stronger health and safety oversight of facility conditions.",
+   "healthImpact": "Clarifies the inspection role of local health officers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you evaluate detained people, note conditions that affect their mental health.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB46"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB46"
+  },
+  {
+   "id": "ab48",
+   "number": "AB 48",
+   "title": "Emergency alerts for vulnerable people during extreme heat",
+   "author": "Asm. Calderon",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "disasters"
+   ],
+   "overview": "AB 48 is an intent bill. It says the Legislature intends to improve emergency alerts and warnings to vulnerable populations to reduce harm during extreme heat.",
+   "psychImpact": "Relevant because people with serious mental illness, and people taking many psychiatric medications, face higher risk of heat illness and death.",
+   "otherMhImpact": "Same for clinicians serving people with serious mental illness, older adults and unhoused people.",
+   "mhImpact": "People at highest risk in heat waves, including those with serious mental illness, could get better warnings.",
+   "healthImpact": "Unknown until amended.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Consider whether your patients on heat-sensitive medications get heat warnings.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB48"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB48"
+  },
+  {
+   "id": "ab50",
+   "number": "AB 50",
+   "title": "Housing Accountability Act (intent bill)",
+   "author": "Asm. Pellerin",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "housing"
+   ],
+   "overview": "AB 50 is an intent bill. It says the Legislature intends to amend the Housing Accountability Act, the law that limits local governments' ability to block housing projects. No details yet.",
+   "psychImpact": "Indirect: housing supply and affordability affect patients' stability and stress.",
+   "otherMhImpact": "Same for all clinicians.",
+   "mhImpact": "Unknown until amended.",
+   "healthImpact": "Unknown until amended.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that give the bill real content.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB50"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB50"
+  },
+  {
+   "id": "ab51",
+   "number": "AB 51",
+   "title": "Child welfare services accountability",
+   "author": "Asm. Perea",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "child welfare",
+    "youth"
+   ],
+   "overview": "AB 51 is an intent bill. It responds to a State Department of Social Services review of Fresno County Child Welfare Services, and says the Legislature intends to strengthen accountability for county child welfare services to better protect children.",
+   "psychImpact": "Relevant to psychologists who work with children in foster care, do child welfare evaluations, or treat families involved with child welfare.",
+   "otherMhImpact": "Same for therapists and county child welfare mental health staff.",
+   "mhImpact": "Children in county child welfare systems could see stronger oversight of their safety and care.",
+   "healthImpact": "Could add state oversight of county child welfare agencies.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work with child welfare cases, watch for the bill's accountability measures.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB51"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB51"
+  },
+  {
+   "id": "ab6",
+   "number": "AB 6",
+   "title": "California Housing Security Act: housing subsidy pilot",
+   "author": "Asm. Zbur",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "housing",
+    "homelessness",
+    "economic security"
+   ],
+   "overview": "If funded, AB 6 would create a California Housing Security Program pilot that gives counties money to provide housing subsidies to eligible people, to reduce housing insecurity. The subsidy would not count as income for other public benefits.",
+   "psychImpact": "Indirect but significant: housing subsidies reduce one of the main stressors patients face and can stabilize people in treatment.",
+   "otherMhImpact": "Relevant to clinicians serving low-income clients and people with serious mental illness.",
+   "mhImpact": "People at risk of housing loss could get direct help staying housed, which supports mental health and recovery.",
+   "healthImpact": "Requires an appropriation and county administration.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Note how housing insecurity affects your patients, which is useful if you support the bill.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB6"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB6"
+  },
+  {
+   "id": "ab8",
+   "number": "AB 8",
+   "title": "Demographic data collection categories (placeholder)",
+   "author": "Asm. Patel",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "civil rights"
+   ],
+   "overview": "AB 8 so far makes only a nonsubstantive change to the law on separate demographic data collection categories. It is a placeholder that is likely to be amended with real content.",
+   "psychImpact": "Possibly relevant: disaggregated demographic data shapes how disparities in mental health and access to care are seen.",
+   "otherMhImpact": "Same for other clinicians and researchers.",
+   "mhImpact": "Unknown until amended.",
+   "healthImpact": "Unknown until amended.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that give the bill real content.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB8"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280AB8"
+  },
+  {
+   "id": "sb15",
+   "number": "SB 15",
+   "title": "Domestic violence: electronic monitoring of accused abusers",
+   "author": "Sen. Rubio",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "criminal justice",
+    "families"
+   ],
+   "overview": "SB 15 would set up court-run continuous electronic monitoring for people accused of certain domestic violence acts, including strangulation or suffocation. Courts would have to order monitoring in specified cases and charge the accused for its cost, with exceptions, and counties would contract with monitoring providers and designate an agency to respond to violations.",
+   "psychImpact": "Relevant to psychologists who treat survivors of domestic violence, for whom safety planning and fear of the abuser are central, and to forensic psychologists who assess domestic violence risk.",
+   "otherMhImpact": "Same for therapists and advocates working with survivors and with people in batterer intervention programs.",
+   "mhImpact": "Survivors could gain earlier warning when an accused abuser approaches, which may reduce fear and risk.",
+   "healthImpact": "Adds court and county monitoring programs; cost to accused people raises fairness questions.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work with survivors, consider how monitoring would fit into safety planning.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB15"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB15"
+  },
+  {
+   "id": "sb18",
+   "number": "SB 18",
+   "title": "Pupil discipline: expulsion agreements",
+   "author": "Sen. Arreguín",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "schools",
+    "youth"
+   ],
+   "overview": "SB 18 would regulate 'expulsion agreements,' in which a student and parent agree to an expulsion and give up a hearing. Districts would have to provide information about free legal services, the draft agreement in the family's language, an interpreter on request, and the right to bring an advocate or attorney. Students could appeal within 30 days of signing.",
+   "psychImpact": "Relevant to school and child psychologists: students facing expulsion often have unaddressed mental health or disability needs, and expulsion itself is a major stressor.",
+   "otherMhImpact": "Same for school counselors and therapists who work with students and families.",
+   "mhImpact": "Students and families would get due-process protections before agreeing to an expulsion.",
+   "healthImpact": "Adds procedural steps for districts.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work in schools, check whether students facing expulsion have been evaluated for mental health or disability needs.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB18"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB18"
+  },
+  {
+   "id": "sb19",
+   "number": "SB 19",
+   "title": "Homelessness prevention (intent bill)",
+   "author": "Sen. Arreguín",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "homelessness",
+    "housing"
+   ],
+   "overview": "SB 19 is an intent bill. It says the Legislature intends to enact legislation related to homelessness prevention. No details yet.",
+   "psychImpact": "Indirect but significant: homelessness and the threat of it are closely tied to mental illness and distress.",
+   "otherMhImpact": "Same for clinicians serving low-income people and people with serious mental illness.",
+   "mhImpact": "Unknown until amended.",
+   "healthImpact": "Unknown until amended.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that give the bill real content.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB19"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB19"
+  },
+  {
+   "id": "sb24",
+   "number": "SB 24",
+   "title": "State Action for Facilitation on Encampments (SAFE) Task Force",
+   "author": "Sen. Goldsmith",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "homelessness"
+   ],
+   "overview": "SB 24 would create the SAFE Task Force on homeless encampments, with support from specified state agencies.",
+   "psychImpact": "Relevant to psychologists working with unhoused people: how encampments are handled, including sweeps, affects trauma, treatment continuity and contact with outreach teams.",
+   "otherMhImpact": "Same for street medicine, outreach and county behavioral health staff.",
+   "mhImpact": "People living in encampments, many with mental illness or substance use disorders, would be affected by the state's encampment strategy.",
+   "healthImpact": "Coordinates state agency action on encampments.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you work with unhoused people, follow whether the task force includes behavioral health expertise.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB24"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB24"
+  },
+  {
+   "id": "sb26",
+   "number": "SB 26",
+   "title": "Privacy: wearable recording devices",
+   "author": "Sen. Reyes",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "privacy",
+    "surveillance",
+    "ai"
+   ],
+   "overview": "SB 26 is an intent bill. It says the Legislature intends to regulate wearable recording devices, such as smart glasses, including their ability to collect biometric information.",
+   "psychImpact": "Relevant to psychologists because wearable recorders can capture therapy sessions or waiting rooms without consent, and biometric data can reveal emotional states.",
+   "otherMhImpact": "Same for all clinicians concerned about confidentiality.",
+   "mhImpact": "People could gain protection from being recorded or having biometric data collected without their knowledge.",
+   "healthImpact": "Could affect clinic policies on recording devices.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Consider whether your practice needs a policy on wearable recording devices.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB26"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB26"
+  },
+  {
+   "id": "sb33",
+   "number": "SB 33",
+   "title": "Civil Rights Council: membership and authority",
+   "author": "Sen. Smallwood-Cuevas",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "civil rights",
+    "nondiscrimination"
+   ],
+   "overview": "SB 33 would require the Governor to make reasonable efforts to appoint a Civil Rights Council that reflects California's racial, ethnic and gender-identity diversity, with relevant experience. It would move rulemaking authority from the council to the Civil Rights Department and revise the council's role.",
+   "psychImpact": "Indirect: the Civil Rights Department's rules shape protections against discrimination, which is a well-documented driver of mental health disparities.",
+   "otherMhImpact": "Same for other clinicians.",
+   "mhImpact": "Communities facing discrimination could see a council that better reflects them.",
+   "healthImpact": "Shifts rulemaking within the Civil Rights Department.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB33"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB33"
+  },
+  {
+   "id": "sb34",
+   "number": "SB 34",
+   "title": "Restitution reform (intent bill)",
+   "author": "Sen. Ashby",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "criminal justice",
+    "economic security"
+   ],
+   "overview": "SB 34 is an intent bill. It says the Legislature intends to reform criminal restitution. No details yet.",
+   "psychImpact": "Possibly relevant to forensic psychologists and to clinicians treating crime victims or people leaving incarceration, since restitution affects both victims' recovery and offenders' financial stability.",
+   "otherMhImpact": "Same for therapists serving victims or reentry clients.",
+   "mhImpact": "Unknown until amended.",
+   "healthImpact": "Unknown until amended.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for amendments that give the bill real content.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB34"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB34"
+  },
+  {
+   "id": "sb35",
+   "number": "SB 35",
+   "title": "UC medical school branch campus in Kern County: feasibility study",
+   "author": "Sen. Hurtado",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "workforce",
+    "training"
+   ],
+   "overview": "SB 35 would require the University of California to complete a feasibility study by Jan. 1, 2029 on opening a branch campus of an existing UC medical school in Kern County.",
+   "psychImpact": "Indirect: Kern County has severe shortages of physicians, including psychiatrists, and local training tends to keep clinicians in the region.",
+   "otherMhImpact": "Relevant to behavioral health workforce planning in the Central Valley.",
+   "mhImpact": "Central Valley residents could eventually gain more local physicians, including psychiatrists.",
+   "healthImpact": "A study only; no campus is created yet.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB35"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB35"
+  },
+  {
+   "id": "sb5",
+   "number": "SB 5",
+   "title": "Lowering the DUI limit to 0.05% blood alcohol",
+   "author": "Sen. Menjivar",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "substance use",
+    "criminal justice"
+   ],
+   "overview": "SB 5 would lower the legal limit for driving under the influence from 0.08% to 0.05% blood alcohol.",
+   "psychImpact": "Relevant to psychologists who treat substance use or do DUI-related evaluations: more people would enter DUI programs and court-ordered treatment.",
+   "otherMhImpact": "Same for substance use counselors and DUI program providers.",
+   "mhImpact": "Supporters cite reduced traffic deaths; critics say it penalizes moderate drinkers and adds to court involvement.",
+   "healthImpact": "Could increase demand for DUI education and treatment programs.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "If you treat substance use, watch for changes to DUI program requirements.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB5"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB5"
+  },
+  {
+   "id": "sb9",
+   "number": "SB 9",
+   "title": "License plate readers: oversight of surveillance technology (intent bill)",
+   "author": "Sen. Cervantes",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting referral to policy committee; bills introduced Dec. 7 cannot be heard until 30 days after introduction",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "surveillance",
+    "privacy",
+    "immigration"
+   ],
+   "overview": "SB 9 is an intent bill. It says the Legislature intends to set guardrails on automated license plate reader (ALPR) technology and oversight of surveillance technology, including barring state and local agencies from acquiring or using ALPR systems without explicit statutory authorization.",
+   "psychImpact": "Relevant because location tracking can reveal visits to mental health providers, and fear of surveillance can keep immigrants and others from seeking care.",
+   "otherMhImpact": "Same for all clinicians.",
+   "mhImpact": "People could gain protection against location tracking that reveals sensitive visits, including to mental health clinics.",
+   "healthImpact": "Affects law enforcement use of surveillance data.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Watch whether the bill addresses data on visits to health care facilities.",
+    "Watch for the policy committee hearing in early 2027."
+   ],
+   "sources": [
+    {
+     "label": "Bill page (leginfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB9"
+    }
+   ],
+   "updatedAt": "2026-12-08",
+   "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
+   "leginfoId": "202720280SB9"
   }
  ],
  "leaders": [
@@ -2291,8 +3309,8 @@
   {
    "date": "2026-12-08",
    "dateLabel": "Tuesday, Dec. 8, 2026",
-   "headline": "First 2027–28 bills filed; all 28 flagged bills added",
-   "summary": "The new Legislature filed 102 measures on Dec. 7, including 87 bills. All 28 bills flagged as possibly related to mental health are now on the tracker, including SB 1 on CARE Court, AB 2 on Medi-Cal telehealth, AB 7 on Medi-Cal premiums, and AI bills such as SB 8, SB 21, SB 29 and SB 30. The other 59 bills are being reviewed, and no AI-in-psychotherapy bill has been filed yet.",
+   "headline": "Broader inclusion rules: 57 new bills now tracked",
+   "summary": "Bill Watch now follows written inclusion rules based on the site owner's own decisions, reading mental health broadly: care, AI and technology, the legal system, and people's safety, rights and basic security. Of the 87 bills filed Dec. 7, 57 are now tracked, including housing, immigration, child welfare and every AI-governance bill; three earlier additions on insurance mechanics and AI computing were removed. No AI-in-psychotherapy bill has been filed yet.",
    "items": [
     {
      "billId": "ab2",
@@ -2313,22 +3331,22 @@
      "text": "Would keep full-scope Medi-Cal, including mental health care, for immigrant adults who can't pay new premiums."
     },
     {
-     "billId": "sb8",
-     "number": "SB 8",
-     "title": "Agentic AI: consent before recording or transcribing",
-     "text": "Requires consent before agentic AI records or transcribes conversations; may reach AI scribes."
+     "billId": "sb4",
+     "number": "SB 4",
+     "title": "Medi-Cal: full coverage regardless of immigration status",
+     "text": "Would restore full-scope Medi-Cal, including mental health care, for immigrant adults now limited to emergency care."
     },
     {
-     "billId": "sb30",
-     "number": "SB 30",
-     "title": "Consumer privacy: consent before personal data trains AI",
-     "text": "Sen. Padilla would require consent before personal information is used to train AI."
+     "billId": "ab17",
+     "number": "AB 17",
+     "title": "Ending sex offender registration: hearings and treatment completion",
+     "text": "Courts would weigh completion of sex-offender-specific treatment when deciding to end registration."
     },
     {
-     "billId": "ab20",
-     "number": "AB 20",
-     "title": "988 Lifeline: tribal crisis hotline (press 4)",
-     "text": "Would add a press-4 tribal crisis option to 988."
+     "billId": "sb15",
+     "number": "SB 15",
+     "title": "Domestic violence: electronic monitoring of accused abusers",
+     "text": "Court-ordered electronic monitoring of people accused of serious domestic violence."
     }
    ],
    "next": [

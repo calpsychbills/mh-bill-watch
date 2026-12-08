@@ -386,13 +386,11 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending):
                       "> " + (r["digest"][:6000] or "(none)"), ""]
     if batch:
         lines += ["", f"## B. Candidate bills to triage ({len(batch)} of {total_pending} pending, highest-scoring first)", "",
-                  "These were flagged by a keyword/code-section matcher built for recall, so many will be off-topic. "
-                  "For each, decide `include` or `exclude` using Bill Watch's scope: legislation affecting mental "
-                  "health, with clinical psychologists first and other mental health professionals second (practice, "
-                  "licensing, reimbursement/insurance, AI/telehealth, workforce, safety, forensic, crisis/SMI, youth, "
-                  "privacy, substance use). Include when a psychologist or their patients would plausibly want to "
-                  "know about it; exclude budget/omnibus bills unless a specific mental-health provision is "
-                  "substantial, and exclude bills that only mention mental health in passing.",
+                  "Every new bill is listed here, so many will be off-topic. "
+                  "For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read "
+                  "it first, including its calibration examples: they are the site owner's own decisions. Mental "
+                  "health is read broadly there (care, AI and technology, the legal system, and people's safety, "
+                  "rights, belonging and basic security). When unsure, include and rate Low.",
                   "",
                   "For every `include`, add a full bill entry to data.json (all fields in the schema; status/stage "
                   "as given below; `updatedAt` today; sources must include the official page) and add it to "

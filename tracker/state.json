@@ -137,22 +137,25 @@
    "version": "20270AB199INT"
   },
   "202720280AB10": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 10",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB1099INT"
   },
   "202720280AB11": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 11",
+   "reason": "owner decision: Consumer privacy: ban on selling or sharing personal information",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB1199INT"
   },
   "202720280AB12": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 12",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB1299INT"
@@ -166,9 +169,9 @@
    "version": "20270AB1399INT"
   },
   "202720280AB14": {
-   "decision": "include",
+   "decision": "exclude",
    "measure": "AB 14",
-   "reason": "user: add all 28 flagged bills",
+   "reason": "owner: plan mechanics (special enrollment)",
    "score": 11.5,
    "since": "2026-12-08",
    "version": "20270AB1499INT"
@@ -190,22 +193,25 @@
    "version": "20270AB1699INT"
   },
   "202720280AB17": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 17",
+   "reason": "owner decision: Ending sex offender registration: hearings and treatment completion",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB1799INT"
   },
   "202720280AB18": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 18",
+   "reason": "owner decision: Child support arrears forgiveness program",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB1899INT"
   },
   "202720280AB19": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 19",
+   "reason": "owner decision: California Indian Freedom Act: tribal religious practice",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB1999INT"
@@ -235,15 +241,17 @@
    "version": "20270AB2199INT"
   },
   "202720280AB22": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 22",
+   "reason": "owner decision: Licensed Physicians from Mexico Program: renewable licenses",
    "score": 4.0,
    "since": "2026-12-08",
    "version": "20270AB2299INT"
   },
   "202720280AB23": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 23",
+   "reason": "owner decision: Los Angeles County Department of Public Health: audit recommendations",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB2399INT"
@@ -265,15 +273,17 @@
    "version": "20270AB2599INT"
   },
   "202720280AB26": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 26",
+   "reason": "owner decision: Crimes committed using AI: liability as a party",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB2699INT"
   },
   "202720280AB27": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 27",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB2799INT"
@@ -287,121 +297,137 @@
    "version": "20270AB2899INT"
   },
   "202720280AB29": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 29",
+   "reason": "owner decision: skipped",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB2999INT"
   },
   "202720280AB3": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 3",
+   "reason": "owner decision: Social Housing Act",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB399INT"
   },
   "202720280AB30": {
-   "decision": "include",
+   "decision": "exclude",
    "measure": "AB 30",
-   "reason": "user: add all 28 flagged bills",
+   "reason": "owner: AI research infrastructure, no rules on AI or people",
    "score": 7.0,
    "since": "2026-12-08",
    "version": "20270AB3099INT"
   },
   "202720280AB31": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 31",
+   "reason": "owner decision: Misdemeanor diversion: DMV notice",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3199INT"
   },
   "202720280AB32": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 32",
+   "reason": "owner decision: Chiquita Canyon landfill disaster: support for residents",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3299INT"
   },
   "202720280AB33": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 33",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3399INT"
   },
   "202720280AB34": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 34",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3499INT"
   },
   "202720280AB35": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 35",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3599INT"
   },
   "202720280AB36": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 36",
+   "reason": "owner decision: Parents' liability for minors' willful misconduct (placeholder)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3699INT"
   },
   "202720280AB37": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 37",
+   "reason": "owner decision: Commission on Middle Eastern and North African American Affairs",
    "score": 1.2,
    "since": "2026-12-08",
    "version": "20270AB3799INT"
   },
   "202720280AB38": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 38",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3899INT"
   },
   "202720280AB39": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 39",
+   "reason": "inclusion_rules.md: Public Safety Data Integrity and Accountability Act: license plate reader data",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB3999INT"
   },
   "202720280AB4": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 4",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB499INT"
   },
   "202720280AB40": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 40",
+   "reason": "owner decision: Disaster assistance for food banks and community organizations",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4099INT"
   },
   "202720280AB41": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 41",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4199INT"
   },
   "202720280AB42": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 42",
+   "reason": "owner decision: zoning detail",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4299INT"
   },
   "202720280AB43": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 43",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4399INT"
@@ -415,36 +441,41 @@
    "version": "20270AB4499INT"
   },
   "202720280AB45": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 45",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4599INT"
   },
   "202720280AB46": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 46",
+   "reason": "owner decision: Health inspections of private detention facilities",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4699INT"
   },
   "202720280AB47": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 47",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4799INT"
   },
   "202720280AB48": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 48",
+   "reason": "inclusion_rules.md: Emergency alerts for vulnerable people during extreme heat",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4899INT"
   },
   "202720280AB49": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 49",
+   "reason": "owner decision: penalty timing",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB4999INT"
@@ -458,29 +489,33 @@
    "version": "20270AB599INT"
   },
   "202720280AB50": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 50",
+   "reason": "owner decision: Housing Accountability Act (intent bill)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB5099INT"
   },
   "202720280AB51": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 51",
+   "reason": "inclusion_rules.md: Child welfare services accountability",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB5199INT"
   },
   "202720280AB52": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 52",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB5299INT"
   },
   "202720280AB6": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 6",
+   "reason": "inclusion_rules.md: California Housing Security Act: housing subsidy pilot",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB699INT"
@@ -494,16 +529,17 @@
    "version": "20270AB799INT"
   },
   "202720280AB8": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 8",
+   "reason": "inclusion_rules.md: Demographic data collection categories (placeholder)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270AB899INT"
   },
   "202720280AB9": {
-   "decision": "include",
+   "decision": "exclude",
    "measure": "AB 9",
-   "reason": "user: add all 28 flagged bills",
+   "reason": "owner: plan mechanics (surrogacy reimbursement)",
    "score": 9.0,
    "since": "2026-12-08",
    "version": "20270AB999INT"
@@ -517,8 +553,9 @@
    "version": "20270SB199INT"
   },
   "202720280SB10": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 10",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB1099INT"
@@ -548,57 +585,65 @@
    "version": "20270SB1399INT"
   },
   "202720280SB14": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 14",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB1499INT"
   },
   "202720280SB15": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 15",
+   "reason": "inclusion_rules.md: Domestic violence: electronic monitoring of accused abusers",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB1599INT"
   },
   "202720280SB16": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 16",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB1699INT"
   },
   "202720280SB17": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 17",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB1799INT"
   },
   "202720280SB18": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 18",
+   "reason": "inclusion_rules.md: Pupil discipline: expulsion agreements",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB1899INT"
   },
   "202720280SB19": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 19",
+   "reason": "inclusion_rules.md: Homelessness prevention (intent bill)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB1999INT"
   },
   "202720280SB2": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 2",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB299INT"
   },
   "202720280SB20": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 20",
+   "reason": "owner decision: Lifetime sex offender registration when the victim was under 14",
    "score": 1.2,
    "since": "2026-12-08",
    "version": "20270SB2099INT"
@@ -612,8 +657,9 @@
    "version": "20270SB2199INT"
   },
   "202720280SB22": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 22",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB2299INT"
@@ -627,22 +673,25 @@
    "version": "20270SB2399INT"
   },
   "202720280SB24": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 24",
+   "reason": "inclusion_rules.md: State Action for Facilitation on Encampments (SAFE) Task Force",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB2499INT"
   },
   "202720280SB25": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 25",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB2599INT"
   },
   "202720280SB26": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 26",
+   "reason": "inclusion_rules.md: Privacy: wearable recording devices",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB2699INT"
@@ -672,8 +721,9 @@
    "version": "20270SB2999INT"
   },
   "202720280SB3": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 3",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB399INT"
@@ -687,50 +737,57 @@
    "version": "20270SB3099INT"
   },
   "202720280SB31": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 31",
+   "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB3199INT"
   },
   "202720280SB32": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 32",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB3299INT"
   },
   "202720280SB33": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 33",
+   "reason": "inclusion_rules.md: Civil Rights Council: membership and authority",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB3399INT"
   },
   "202720280SB34": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 34",
+   "reason": "inclusion_rules.md: Restitution reform (intent bill)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB3499INT"
   },
   "202720280SB35": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 35",
+   "reason": "inclusion_rules.md: UC medical school branch campus in Kern County: feasibility study",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB3599INT"
   },
   "202720280SB4": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 4",
+   "reason": "owner decision: Medi-Cal: full coverage regardless of immigration status",
    "score": 1.5,
    "since": "2026-12-08",
    "version": "20270SB499INT"
   },
   "202720280SB5": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 5",
+   "reason": "inclusion_rules.md: Lowering the DUI limit to 0.05% blood alcohol",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB599INT"
@@ -744,8 +801,9 @@
    "version": "20270SB699INT"
   },
   "202720280SB7": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 7",
+   "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB799INT"
@@ -759,8 +817,9 @@
    "version": "20270SB899INT"
   },
   "202720280SB9": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 9",
+   "reason": "inclusion_rules.md: License plate readers: oversight of surveillance technology (intent bill)",
    "score": 0.0,
    "since": "2026-12-08",
    "version": "20270SB999INT"
