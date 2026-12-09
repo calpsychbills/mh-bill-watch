@@ -43,7 +43,7 @@ CA_SOURCES = re.compile(r"CalMatters|Los Angeles Times|LA Times|San Francisco Ch
     r"KQED|LAist|CapRadio|San Diego Union|Mercury News|Orange County Register|Fresno Bee|Press Democrat|"
     r"Politico.*California|California|Calif|Sacramento|Bay Area|Los Angeles|San Diego|San Jose|Oakland|Fresno|"
     r"EdSource|KCRA|KPBS|NBC Bay Area", re.I)
-CA_TEXT = re.compile(r"California|\bCalif\b|Sacramento|Newsom|Becerra|Golden State|Assemblymember|"
+CA_TEXT = re.compile(r"California|\bCalif\b|Sacramento|Newsom|Becerra|Golden State|"
     r"California Legislature", re.I)
 
 def in_california(bill, a):
