@@ -36,11 +36,12 @@ def audit(root):
     if missing_sources:
         warnings.append("Bills missing an official LegInfo URL: " + ", ".join(map(str, missing_sources)))
     task_exists = (root / "tracker/claude_task.md").is_file()
-    if pending and not task_exists:
+    amendment_pending = state.get("amendments_pending", {})
+    if (pending or amendment_pending) and not task_exists:
         warnings.append("Pending editorial decisions exist without a task file.")
     if run.get("candidates_pending") != len(pending):
         warnings.append("Last ingestion pending count differs from persistent triage; review timing may explain this.")
-    if run.get("amended"):
+    if amendment_pending:
         warnings.append("Latest ingestion detected amendments; confirm editorial review completion separately.")
     try:
         age = (datetime.datetime.now(datetime.timezone.utc).date() -
@@ -60,6 +61,9 @@ def audit(root):
         "triage_decisions": dict(counts),
         "pending_bill_ids": pending,
         "latest_amendments": run.get("amended", []),
+        "pending_amendments": amendment_pending,
+        "reviewed_amendments": state.get("amendments_reviewed", {}),
+        "decision_history_count": len(state.get("decision_history", [])),
         "legacy_task_exists": task_exists,
         "warnings": warnings,
     }
