@@ -1,15 +1,13 @@
 name: Daily update
 
-# Python reads the Legislature's official data every day (free). Claude runs only when
-# there is judgment work: new candidate bills to triage, or tracked bills that were amended.
+# Official data ingestion only. Editorial research is external and no paid API is used.
 on:
   schedule:
-    # GitHub cron is UTC: 13:17 UTC = 5:17 AM PST (6:17 AM during daylight time)
     - cron: "17 13 * * *"
   workflow_dispatch:
     inputs:
       max_candidates:
-        description: "Most candidate bills to send to Claude in one run"
+        description: "Most candidate bills to place in the editorial task"
         default: "1000"
 
 concurrency:
@@ -22,63 +20,34 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: write
-      id-token: write
-    env:
-      # No API key is configured (it costs extra). Without one, the Claude steps are skipped and the
-      # claude.ai scheduled task does the review later each morning from tracker/claude_task.md.
-      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
+      - name: Test tracker safeguards
+        run: python3 -m unittest discover -s tests
       - name: Download official legislative data
         run: python3 scripts/tracker.py fetch --dest /tmp/pubinfo.zip
-
-      - name: Update tracked bills and find candidates
-        id: track
+      - name: Update tracked bills and build editorial queue
         run: python3 scripts/tracker.py run --zip /tmp/pubinfo.zip --max-candidates "${{ inputs.max_candidates || 1000 }}"
-
-      - name: Build Claude prompt
-        if: steps.track.outputs.needs_claude == 'true' && env.HAS_KEY == 'true'
-        id: prompt
+      - name: Record versioned decisions and validate
         run: |
-          {
-            echo "text<<PROMPT_EOF"
-            echo "Today is $(TZ=America/Los_Angeles date "+%A, %b. %-d, %Y") ($(TZ=America/Los_Angeles date +%F), Pacific time)."
-            echo
-            cat .github/prompts/triage.md
-            echo "PROMPT_EOF"
-          } >> "$GITHUB_OUTPUT"
-
-      - name: Claude triage and analysis
-        if: steps.track.outputs.needs_claude == 'true' && env.HAS_KEY == 'true'
-        continue-on-error: true   # Python's updates are still committed if this step fails
-        uses: anthropics/claude-code-action@v1
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          prompt: ${{ steps.prompt.outputs.text }}
-          claude_args: |
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*)"
-            --max-turns 60
-
-      - name: Record decisions and validate
-        run: |
-          # Only data.json and tracker/ may change; discard anything else.
-          git checkout -- . ':!data.json' ':!tracker' 2>/dev/null || true
-          git clean -fdq -e data.json -e tracker
           python3 scripts/tracker.py finalize
           python3 -m json.tool data.json > /dev/null
-
-      - name: Commit and push
+      - name: Commit and push without overwriting concurrent editorial changes
         run: |
+          set -euo pipefail
+          base=$(git rev-parse HEAD)
           git add data.json tracker
           if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Daily update $(TZ=America/Los_Angeles date +%F)"
-          git pull --rebase origin main
+          git fetch origin main
+          if ! git diff --quiet "$base" origin/main -- data.json tracker scripts .github/workflows/daily-update.yml; then
+            echo "::error::Concurrent tracker or editorial changes detected; refusing stale publication. Rerun on current main."
+            exit 1
+          fi
+          git rebase origin/main
           git push origin HEAD:main
