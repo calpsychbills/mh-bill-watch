@@ -279,7 +279,7 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
 .act-stage .actBillTitle{font-size:16px;font-weight:600;margin:5px 0 12px}
 .act-stage .rail i{background:var(--brand-soft);opacity:.55}.act-stage .rail i.on{background:var(--bg);opacity:1}
 .actionTiming{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--panel)}
-.actionTiming h3{font-size:16px;margin:0 0 6px}.actionTiming p{margin:4px 0}.actionTiming a{display:inline-block;font-size:14px;font-weight:600;padding:6px 0}
+.actionTiming .actRefresh{font-weight:700;color:var(--wait);margin-bottom:8px}.actionTiming h3{font-size:16px;margin:0 0 6px}.actionTiming p{margin:4px 0}.actionTiming a{display:inline-block;font-size:14px;font-weight:600;padding:6px 0}
 .actHeading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 10px}.actHeading h3{margin:0}
 .act .todo li{align-items:start}.act .todo li.done{background:var(--panel)}
 .draftIntro{margin:0 0 14px}.actDisclosure{border:1px solid var(--line);border-radius:10px;padding:0 12px;margin:0 0 14px;background:var(--bg)}
@@ -768,8 +768,6 @@ const L={
   leginfo:"https://leginfo.legislature.ca.gov/",
   cpa:"https://www.cpapsych.org/",
   gov:"https://www.gov.ca.gov/contact/",
-  ahea:"https://ahea.assembly.ca.gov/",
-  shea:"https://shea.senate.ca.gov/",
   asmRoster:"https://www.assembly.ca.gov/assemblymembers",
   senRoster:"https://www.senate.ca.gov/senators"
 };
@@ -837,6 +835,8 @@ function draft(b,f){
   return{subj,text:"Subject: "+subj+"\n\n"+lines.join("\n")};
 }
 const actForm=()=>store.get("actForm")||{};
+const actionRevision=b=>[b.leginfoId||b.id,b.stage,b.status,b.updatedAt,b.nextStep,b.overview].join("|");
+function keepDraft(){if(state.draftEdited&&$("#dOut")&&!window.confirm("Switch bills and discard your edited draft? Copy it first if you want to keep it."))return false;return true}
 function renderAct(){
   const sel=$("#actBill");
   if(!state.bills.length){$("#actBody").innerHTML=`<div class="empty">Loading bills…</div>`;return}
@@ -844,6 +844,7 @@ function renderAct(){
   state.actId=cur;
   sel.innerHTML=state.bills.map(b=>`<option value="${esc(b.id)}" ${b.id===cur?"selected":""}>${esc(b.number)}: ${esc(b.title)}</option>`).join("");
   const b=state.bills.find(x=>x.id===cur);
+  state.actRevision=actionRevision(b);
   const n=Number(b.stage)||1, st=STAGE_INFO[n]||STAGE_INFO[1];
   const outc=({vetoed:"Vetoed",failed:"Did not pass",law:"Became law",other:"Final outcome: verify official record"})[outcome(b)];
   const fin=st.why;
@@ -857,7 +858,7 @@ function renderAct(){
   const link=(u,t)=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`:"";
   $("#actBody").innerHTML=`<div class="act">
   <div class="act-stage"><p class="note" style="color:inherit;opacity:.8;margin:0">${esc(b.number)} · ${esc(b.status)}</p><h2>${esc(n>=7?outc:st.t)}</h2><p class="actBillTitle">${esc(b.title)}</p>${rail(b,false)}<p>${esc(fin)}</p></div>
-  <div class="actionTiming"><h3>Before you act</h3><p>${esc(b.nextStep||"No next step recorded. Check the official bill history.")}</p><p class="note">Tracker updated ${esc(b.updatedAt||"date unavailable")}. A recorded stage is not a verified live deadline.</p><a href="${safeUrl(officialBill(b))}" target="_blank" rel="noopener">Verify current status ↗</a> · <a href="${L.process}" target="_blank" rel="noopener">Legislative process ↗</a></div>
+  <div class="actionTiming"><h3>Before you act</h3><p class="actRefresh" id="actRefresh" role="status" hidden></p><p>${esc(b.nextStep||"No next step recorded. Check the official bill history.")}</p><p class="note">Tracker updated ${esc(b.updatedAt||"date unavailable")}. A recorded stage is not a verified live deadline.</p><a href="${safeUrl(officialBill(b))}" target="_blank" rel="noopener">Verify current status ↗</a> · <a href="${L.process}" target="_blank" rel="noopener">Legislative process ↗</a></div>
   <div class="actHeading"><h3>Suggested next steps</h3><span class="note" id="actProgress" role="status">${steps.filter(x=>done.includes(x.key)).length} of ${steps.length} completed</span></div>
   <ul class="todo">${steps.map(x=>`<li class="${done.includes(x.key)?"done":""}"><input type="checkbox" data-done="${esc(x.key)}" ${done.includes(x.key)?"checked":""} aria-label="Mark done: ${esc(x.t)}"><div><b>${esc(x.t)}</b><p>${esc(x.d)}${link(x.u,x.ul)}${link(x.u2,x.ul2)}</p></div></li>`).join("")}</ul>
   <h3>Prepare a message</h3>
@@ -886,7 +887,7 @@ function renderAct(){
     <li><span></span><div><b>CPA advocacy alerts</b><p>Members get action alerts when a bill needs letters or calls.${link(L.cpa,"cpapsych.org")}</p></div></li>
     <li><span></span><div><b>${esc((b.author||"The author").replace(/\s*\(.*\)/,""))}'s newsletter</b><p>Most legislators' websites have an e-newsletter sign-up, usually at the bottom of the home page.${link(peopleFor(b).find(p=>p.url&&p.why.includes("author"))?.url,"Author's website")}${link(/^Sen/.test(b.author||"")?L.senRoster:L.asmRoster,/^Sen/.test(b.author||"")?"Senate roster":"Assembly roster")}</p></div></li>
     <li><span></span><div><b>Your own legislators' newsletters</b><p>Constituent newsletters announce town halls, where you can raise mental health issues in person.${link(L.findrep,"Find my legislators")}</p></div></li>
-    <li><span></span><div><b>Bill tracking emails</b><p>Get an email from leginfo whenever ${esc(b.number)} changes.${link(L.leginfo,"leginfo")}</p></div></li>
+    <li><span></span><div><b>Bill tracking emails</b><p>Get an email from leginfo whenever ${esc(b.number)} changes.${link(officialBill(b),"Official bill record")}</p></div></li>
   </ul></details>
   </div>`;
   $("#dFmt").value=f.fmt;
@@ -905,13 +906,14 @@ function updateDraft(){
 }
 document.addEventListener("input",e=>{if(e.target.id==="dOut"){state.draftEdited=true;return}if(e.target.closest&&e.target.closest(".draft"))updateDraft()});
 document.addEventListener("change",e=>{
-  if(e.target.id==="actBill"){state.actId=e.target.value;renderAct();return}
+  if(e.target.id==="actBill"){if(!keepDraft()){e.target.value=state.actId;return}state.actId=e.target.value;renderAct();return}
   if(e.target.closest&&e.target.closest(".draft")&&e.target.id!=="dOut"){updateDraft();return}
   const d=e.target.dataset&&e.target.dataset.done;
   if(d!==undefined){const k=state.actDoneKey;const list=new Set(arr(store.get(k)));e.target.checked?list.add(d):list.delete(d);store.set(k,[...list]);e.target.closest("li").classList.toggle("done",e.target.checked);const inputs=[...document.querySelectorAll("#actBody [data-done]")];$("#actProgress").textContent=inputs.filter(x=>x.checked).length+" of "+inputs.length+" completed"}
 });
 document.addEventListener("click",async e=>{
-  const a=e.target.closest("[data-act]");if(a){state.actId=a.dataset.act;renderAct();location.hash="act";show("act");window.scrollTo(0,0);return}
+  const a=e.target.closest("[data-act]");if(a){if(state.actId!==a.dataset.act){if(!keepDraft())return;state.actId=a.dataset.act;renderAct()}else if(!$("#dOut"))renderAct();location.hash="act";show("act");window.scrollTo(0,0);return}
+  if(e.target.closest("[data-refresh-act]")){if(keepDraft())renderAct();return}
   if(e.target.id==="dRegenerate"){if(state.draftEdited&&!window.confirm("Replace your edited draft with a new template?"))return;state.draftEdited=false;updateDraft();$("#dMsg").textContent="Draft regenerated.";return}
   if(e.target.id==="dCopy"){const t=$("#dOut");try{await navigator.clipboard.writeText(t.value);$("#dMsg").textContent="Copied. Paste it into your email."}catch(err){t.select();$("#dMsg").textContent="Press Ctrl+C or Cmd+C to copy."}}
 });
@@ -953,7 +955,7 @@ async function load(){
     state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
     state.meta={updated:d.updated};
     state.past=arr(d.pastSessions);
-    renderBills();renderPeople();renderTodaySummary();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
+    renderBills();renderPeople();renderTodaySummary();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();else{const b=state.bills.find(x=>x.id===state.actId);if(b&&state.actRevision!==actionRevision(b)){const warning=$("#actRefresh");if(warning){warning.hidden=false;warning.textContent="Bill information changed since this guide was opened. Copy any edited draft and refresh the guide before acting.";if(!warning.nextElementSibling?.matches("[data-refresh-act]"))warning.insertAdjacentHTML("afterend",'<button class="btn ghost" data-refresh-act>Refresh action guide</button>')}}}
     if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
   }catch(e){
     clearTimeout(timer);
