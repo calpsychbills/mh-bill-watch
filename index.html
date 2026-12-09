@@ -275,6 +275,19 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
   .billActionButtons .btn:first-child{flex-basis:100%}
   .billDisclosure summary .note{display:block;margin:3px 0 0 16px}
 }
+/* Take Action: calm sequence from verification to personal choice. */
+.act-stage .actBillTitle{font-size:16px;font-weight:600;margin:5px 0 12px}
+.act-stage .rail i{background:var(--brand-soft);opacity:.55}.act-stage .rail i.on{background:var(--bg);opacity:1}
+.actionTiming{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--panel)}
+.actionTiming h3{font-size:16px;margin:0 0 6px}.actionTiming p{margin:4px 0}.actionTiming a{display:inline-block;font-size:14px;font-weight:600;padding:6px 0}
+.actHeading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 10px}.actHeading h3{margin:0}
+.act .todo li{align-items:start}.act .todo li.done{background:var(--panel)}
+.draftIntro{margin:0 0 14px}.actDisclosure{border:1px solid var(--line);border-radius:10px;padding:0 12px;margin:0 0 14px;background:var(--bg)}
+.actDisclosure summary{cursor:pointer;color:var(--brand);font-weight:700;font-size:14px;padding:12px 0;min-height:44px}
+.actDisclosure .grid2{margin-top:8px}.rememberLine{display:flex;align-items:center;gap:8px;font-size:13px;margin:0 0 12px}.rememberLine input{accent-color:var(--brand);width:19px;height:19px}
+.followUpdates{margin-top:22px}.followUpdates .todo{margin-bottom:12px}
+.draft #dOut{min-height:260px;resize:vertical}.draft #dMsg{flex-basis:100%}
+@media(max-width:600px){.act-stage{padding:16px}.actionTiming{padding:12px}.act .todo li{padding:12px;grid-template-columns:26px minmax(0,1fr)}.draft{padding:14px}.draft .row .btn{flex:1 1 130px;justify-content:center;text-align:center}.act .contacts{gap:8px}.actHeading{gap:4px}.draft .grid2{gap:0}}
 </style>
 </head>
 <body>
@@ -761,80 +774,67 @@ const L={
   senRoster:"https://www.senate.ca.gov/senators"
 };
 const STAGE_INFO={
-  1:{t:"Just introduced",why:"This is the best time to shape the bill. Authors are still collecting input and may amend it before the first hearing."},
-  2:{t:"In policy committee",why:"Committee hearings are where most bills live or die. Written position letters and brief public comment count most here."},
-  3:{t:"In Appropriations",why:"This committee looks at cost. Bills with significant cost go to the 'suspense file' and are decided in one hearing without testimony, so contact members beforehand."},
-  4:{t:"Passed first house",why:"The bill heads to the other house. A quick note to your own legislators before floor votes is effective and easy."},
-  5:{t:"In the second house",why:"The process starts again: policy committee, Appropriations, floor. Send your letter to the second house's committees too."},
-  6:{t:"On the Governor's desk",why:"The Governor has 12 days to act, or until Sept. 30 for bills passed at the end of session. Signature and veto requests matter now."},
-  7:{t:"Final",why:""}
+  1:{t:"Early input",why:"Review the introduced text or intent language. The author's office may welcome practical feedback before committee consideration."},
+  2:{t:"Committee consideration",why:"Check the actual committee assignment, hearing notice and its rules before submitting a position or testimony."},
+  3:{t:"Fiscal review",why:"Focus on costs, implementation and evidence. Check the assigned fiscal committee's procedures, including any suspense-file rules."},
+  4:{t:"Transition to the other house",why:"Verify the current referral and any floor action before contacting the appropriate office."},
+  5:{t:"Second-house consideration",why:"Check the latest amendments, committee referral and hearing calendar. Reassess your position if the text changes."},
+  6:{t:"Executive decision",why:"Confirm the bill is on the Governor's desk and check the applicable decision deadline before requesting signature or veto."},
+  7:{t:"Final outcome",why:"Review the official outcome. Further action depends on whether it became law, was vetoed or failed to pass."}
 };
+L.asmCommittees="https://www.assembly.ca.gov/committees";
+L.senCommittees="https://www.senate.ca.gov/committees";
+L.process="https://www.senate.ca.gov/citizens-guide/legislative-process";
+L.portal="https://calegislation.lc.ca.gov/Advocates/faces/index.xhtml";
+function officialBill(b){return arr(b.sources).find(s=>{try{return new URL(s.url).hostname==="leginfo.legislature.ca.gov"}catch(e){return false}})?.url||L.leginfo}
+function outcome(b){const s=String(b.status||"").toLowerCase();return /veto/.test(s)?"vetoed":/died|dead|failed/.test(s)?"failed":/signed|chaptered|became law/.test(s)?"law":"other"}
 function stageSteps(b){
-  const n=Number(b.stage)||1, s=String(b.status||"").toLowerCase(), author=b.author||"the author";
-  const own={t:"Find your own legislators",d:"Your own Assemblymember and Senator pay most attention to people who live in their district. Look them up by address.",u:L.findrep,ul:"Find my legislators"};
-  const cpa={t:"Coordinate with CPA",d:"Ask the California Psychological Association's advocacy team for its position and talking points, so your message matches the profession's.",u:L.cpa,ul:"cpapsych.org"};
-  const track={t:"Track this bill",d:"On leginfo, open the bill and use 'Track bill' (free account) to get an email whenever it changes.",u:L.leginfo,ul:"leginfo"};
-  const letter={t:"Submit a position letter",d:"Upload a letter through the Legislature's Advocates Portal (free account). Letters received before the committee's deadline, often about a week before the hearing, are listed in the committee analysis. Use the draft below.",u:L.portal,ul:"Advocates Portal"};
-  if(n<=1)return[track,cpa,{t:"Offer your expertise to "+author.replace(/\s*\(.*\)/,""),d:"Authors' staff welcome clinicians who can explain real-world effects. Send a short note offering to be a resource. Use the draft below with \"Bill author\" selected."},own];
-  if(n===2)return[letter,{t:"Email committee members",d:"Health bills usually go to the Assembly or Senate Health Committee. Write especially to any member who represents you.",u:L.ahea,ul:"Assembly Health",u2:L.shea,ul2:"Senate Health"},{t:"Speak at the hearing",d:"Anyone can give a brief statement at the standing microphone: name, affiliation, support or oppose. Hearing dates are on the committee page and in the Daily File."},cpa];
-  if(n===3)return[{t:"Make the cost case",d:"In your letter or email, explain why the bill is worth its cost, or how costs could be reduced. That's what Appropriations weighs."},letter,own,cpa];
-  if(n===4)return[{...own,t:"Contact your legislator before the floor vote",d:"Send a short email or call your Assemblymember and Senator's Capitol office and say how you'd like them to vote."},track,{t:"Rally colleagues",d:"Share this bill with your consultation group or local psychological association chapter. A few constituent emails from one district stand out."}];
-  if(n===5)return[{...letter,t:"Send your letter to the second house"},own,{t:"Watch for amendments",d:"Bills often change in the second house. Re-read the latest version before each contact and update your position if needed."},cpa];
-  if(n===6)return[{t:"Ask the Governor to sign or veto",d:"Send a short message through the Governor's contact page, choosing the topic for pending legislation. Use the draft below with \"Governor\" selected.",u:L.gov,ul:"Governor's contact page"},cpa,{t:"Thank the author",d:"A brief thank-you builds a relationship you can use on future bills."}];
-  if(/died|dead|failed/.test(s))return[{t:"Find out why it stalled",d:"Bills often die over cost or opposition in committee. The bill's sources and committee analyses explain the concerns a new version would need to address."},{t:"Ask the author to reintroduce",d:"Contact "+author.replace(/\s*\(.*\)/,"")+" and say you'd support a new version in the 2027–28 session. Offer your clinical perspective."},cpa,track];
-  if(s.includes("veto"))return[{t:"Read the veto message",d:"The Governor's reasons show what a revised bill would need to change. It's linked in the bill's sources."},{t:"Ask the author to reintroduce",d:"Thank "+author.replace(/\s*\(.*\)/,"")+" and say you'd support a revised version that addresses the veto concerns. Offer your clinical perspective."},cpa,track];
-  return[{t:"Prepare for implementation",d:"Check the bill's 'Possible actions' for practice changes before the law takes effect."},{t:"Comment on regulations",d:"Agencies such as DMHC, the Department of Insurance or the Board of Psychology may write rules to carry out the law. Watch for public-comment periods."},{t:"Thank the author",d:"A short thank-you note keeps the door open for future issues."},{t:"Tell colleagues",d:"Share what changes and when, so your network is ready."}];
+  const n=Number(b.stage)||1, author=b.author||"the author";
+  const read={key:"read",t:"Check the official bill record",d:"Read the latest text, history and any hearing notice. Confirm the stage and deadlines before acting.",u:officialBill(b),ul:"Official bill record"};
+  const own={key:"rep",t:"Find your legislators",d:"Use the official address lookup to identify your Assemblymember and Senator. The tracker does not collect your street address.",u:L.findrep,ul:"Find my legislators"};
+  const cpa={key:"cpa",t:"Check professional guidance",d:"If relevant, consult the California Psychological Association for its current position. Your own views need not match an organization's position.",u:L.cpa,ul:"CPA website"};
+  const authorStep={key:"author",t:"Contact the author's office",d:"Offer a question, clinical perspective or concrete amendment suggestion in your own capacity.",u:/^Sen/.test(author)?L.senRoster:L.asmRoster,ul:"Find author in roster"};
+  const letter={key:"letter",t:"Check committee procedures",d:"Confirm the assigned committee and its position-letter deadline. Use the official portal if appropriate; submission and public comment rules vary.",u:L.portal,ul:"Position Letter Portal"};
+  if(n===1)return[read,authorStep,cpa,own];
+  if(n===2)return[read,letter,{key:"hearing",t:"Check hearing and testimony options",d:"Verify the hearing date and how the assigned committee accepts public comment. Do not assume testimony is available.",u:L.asmCommittees,ul:"Assembly committees",u2:L.senCommittees,ul2:"Senate committees"},own,cpa];
+  if(n===3)return[read,{key:"cost",t:"Consider fiscal and implementation issues",d:"Use documented evidence about costs, access or feasibility; avoid unsupported estimates."},letter,own,cpa];
+  if(n===4)return[read,own,authorStep,cpa];
+  if(n===5)return[read,letter,own,cpa];
+  if(n===6)return[read,{key:"governor",t:"Contact the Governor if appropriate",d:"Confirm the bill is awaiting executive action. Express your own position and reasons through the official contact page.",u:L.gov,ul:"Governor contact"},cpa];
+  if(outcome(b)==="law")return[read,{key:"implementation",t:"Review implementation",d:"Check effective dates, applicable agency guidance and whether regulations are needed."},cpa];
+  return[read,{key:"future",t:"Consider future legislation",d:"Review why the bill ended, if documented. If you wish, discuss revisions or a future proposal with the author's office."},authorStep,cpa];
 }
 function peopleFor(b){
-  const out=[];
-  for(const p of state.leaders){
-    const pos=arr(p.positions).find(x=>x.billId===b.id);
-    if(pos)out.push({name:p.name,role:p.role,why:pos.label,url:p.website});
-  }
-  if(!out.find(x=>/Psychological Association/.test(x.name)))out.push({name:"California Psychological Association",role:"Professional association for psychologists",why:"Advocacy team and member alerts",url:L.cpa});
-  if(Number(b.stage)<=5){
-    out.push({name:"Assembly Health Committee",role:"Hears most health bills in the Assembly",why:"Hearing dates, letters, contacts",url:L.ahea});
-    out.push({name:"Senate Health Committee",role:"Hears most health bills in the Senate",why:"Hearing dates, letters, contacts",url:L.shea});
-  }
-  out.push({name:"Your Assemblymember and Senator",role:"The legislators who represent your address",why:"Most responsive to constituents",url:L.findrep});
+  const n=Number(b.stage)||1,out=[];
+  if(n===6)out.push({name:"Governor's office",role:"Executive decision",why:"Confirm current status and applicable deadline.",url:L.gov});
+  else if(n<7)out.push({name:b.author||"Bill author",role:"Author's office",why:"Locate current contact information in the legislative roster.",url:/^Sen/.test(b.author||"")?L.senRoster:L.asmRoster});
+  if(n>=2&&n<=5){out.push({name:"Assembly committee directory",role:"Confirm actual referral",why:"Use the bill history to identify the correct committee.",url:L.asmCommittees});out.push({name:"Senate committee directory",role:"Confirm actual referral",why:"Check the assigned committee's hearing and submission rules.",url:L.senCommittees})}
+  out.push({name:"Your Assemblymember and Senator",role:"Constituent contacts",why:"Official district lookup.",url:L.findrep});
+  for(const p of state.leaders){const pos=arr(p.positions).find(x=>x.billId===b.id);if(pos)out.push({name:p.name,role:p.role,why:"Recorded position: "+pos.label,url:p.website})}
+  if(!out.some(x=>/Psychological Association/.test(x.name)))out.push({name:"California Psychological Association",role:"Professional association",why:"Check current advocacy guidance and alerts.",url:L.cpa});
   return out;
 }
-const POSITIONS={support:"Support",oppose:"Oppose",amend:"Support if amended",thanks:"Thank you",reintro:"Please reintroduce"};
-const RECIPS={mine:"My legislator",author:"Bill author",chair:"Committee chair",gov:"Governor"};
-function govName(){return today()>="2027-01-04"?"Governor Xavier Becerra":"Governor Gavin Newsom"}
-function defaultPos(b){const s=String(b.status).toLowerCase();if(s.includes("veto"))return"reintro";if(Number(b.stage)>=7)return"thanks";return"support"}
-function stagePhrase(b){const n=Number(b.stage)||1;return({1:"was recently introduced",2:"is pending in policy committee",3:"is pending in the Appropriations Committee",4:"has passed its house of origin",5:"is now before the second house",6:"is on the Governor's desk"})[n]||(/veto/.test(String(b.status).toLowerCase())?"was vetoed":/died|dead|failed/.test(String(b.status).toLowerCase())?"did not pass":"was signed into law")}
+const POSITIONS={question:"Ask a question / offer input",support:"Support",oppose:"Oppose",amend:"Request amendments",thanks:"Thank you",reintro:"Consider future legislation"};
+const RECIPS={mine:"My legislator",author:"Bill author",chair:"Assigned committee chair",gov:"Governor",agency:"Implementing agency"};
+function allowedPositions(b){const n=Number(b.stage)||1;return n>=7?(outcome(b)==="law"?["question","thanks"]:["question","reintro","thanks"]):n===6?["question","support","oppose"]:["question","support","oppose","amend"]}
+function allowedRecipients(b){const n=Number(b.stage)||1;return n>=7?(outcome(b)==="law"?["agency","author","mine"]:["author","mine"]):n===6?["gov"]:n===1?["author","mine"]:["chair","mine","author"]}
+function defaultPos(){return"question"}
+function stagePhrase(b){const n=Number(b.stage)||1;return({1:"was introduced",2:"is recorded as pending in policy committee",3:"is recorded as pending in fiscal review",4:"has passed its house of origin",5:"is recorded as before the second house",6:"is recorded as awaiting executive action"})[n]||({vetoed:"was vetoed",failed:"did not pass",law:"became law"})[outcome(b)]||"has a recorded final outcome"}
 function firstSentence(t){const m=String(t||"").match(/^.*?[.!?](\s|$)/);return m?m[0].trim():String(t||"")}
 function draft(b,f){
-  const raw=(b.author||"").replace(/\s*\(.*\)/,"");
-  const single=!/ and /.test(raw);
-  const title=/^Sen/.test(raw)?"Senator":/^Asm/.test(raw)?"Assemblymember":"";
-  const full=raw.replace(/^(Sens?\.|Asm\.)\s*/,"");
-  const last=full.split(" ").pop();
-  const author=full;
-  const rname=f.recip==="gov"?govName():f.recip==="author"?author:f.recip==="chair"?"[Committee Chair name]":"[Your Assemblymember or Senator]";
-  const sal=f.recip==="gov"?"Dear Governor "+govName().split(" ").pop()+",":f.recip==="mine"?"Dear [Assemblymember/Senator Last Name],":f.recip==="author"?(single&&title?"Dear "+title+" "+last+",":"Dear Senators,"):"Dear Chair [Last Name],";
-  const who=(f.name||"[Your name]")+(f.cred?", "+f.cred:"");
-  const where=f.city?" in "+f.city:"";
-  const me=`I am ${f.role==="Psychologist"?"a licensed psychologist":"a "+(f.role||"mental health professional").toLowerCase()}${where}${f.recip==="mine"?" and your constituent":""}.`;
-  const ref=`${b.number} (${b.title})`;
-  let ask="",subj="";
-  const p=f.pos;
-  if(p==="support"){subj=`Support for ${b.number}`;ask=f.recip==="gov"?`I respectfully urge you to sign ${ref}.`:`I am writing to ask for your support of ${ref}, which ${stagePhrase(b)}.`}
-  if(p==="oppose"){subj=`Opposition to ${b.number}`;ask=f.recip==="gov"?`I respectfully urge you to veto ${ref}.`:`I am writing to respectfully oppose ${ref}, which ${stagePhrase(b)}.`}
-  if(p==="amend"){subj=`${b.number}: request for amendments`;ask=`I am writing about ${ref}, which ${stagePhrase(b)}. I support its goals but respectfully ask that it be amended to [describe the change you want].`}
-  if(p==="thanks"){subj=`Thank you for ${b.number}`;ask=`Thank you for your work on ${ref}.`}
-  if(p==="reintro"){subj=`Reintroducing ${b.number}`;ask=`Thank you for your work on ${ref}. I hope you will introduce a revised version in the 2027–28 session that addresses the concerns raised in the veto message, and I would be glad to help.`}
-  const why=firstSentence(b.mhImpact)||firstSentence(b.overview);
-  const story=f.story?f.story.trim():"[Add one or two sentences from your own experience, with no details that could identify a patient.]";
-  const close=p==="thanks"?"I'm happy to serve as a resource as this law is put into practice.":p==="reintro"?"Please consider me a resource as you develop the next version.":f.recip==="gov"?"Thank you for your consideration.":"I would be glad to serve as a resource to your office. Thank you for your consideration.";
-  const body=[sal,"",`${me} ${ask}`,"",`Why it matters for patients and my profession: ${why}`,"",story,"",close,"","Sincerely,",who,f.city?f.city+", California":"[City], California",f.email||"[Email or phone]"].join("\n");
-  if(f.fmt==="letter"){
-    const d=new Date().toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
-    const head=[d,"",f.recip==="gov"?"The Honorable "+govName().replace("Governor ","")+"\nGovernor of California\n1021 O Street, Suite 9000\nSacramento, CA 95814":"The Honorable "+rname+"\nCalifornia State Legislature\n1021 O Street\nSacramento, CA 95814","",`RE: ${b.number} (${b.title}): ${POSITIONS[p].toUpperCase()}`,""].join("\n");
-    return {subj,text:head+"\n"+body};
-  }
-  return {subj,text:"Subject: "+subj+"\n\n"+body};
+  const ref=b.number+" ("+b.title+")";
+  const pos=allowedPositions(b).includes(f.pos)?f.pos:"question";
+  const recipient=allowedRecipients(b).includes(f.recip)?f.recip:allowedRecipients(b)[0];
+  const sal={gov:"Dear Governor,",mine:"Dear [Legislator's name],",author:"Dear [Bill author's name],",chair:"Dear Chair [Last Name],",agency:"Dear [Agency contact],"}[recipient];
+  const role=f.role==="Psychologist"?"psychologist":f.role==="Other mental health professional"?"mental health professional":f.role==="Student or trainee"?"student or trainee":"California resident or interested individual";
+  const who=f.name||"[Your name]";
+  const identity="I am writing in my individual capacity"+(f.city?" from "+f.city+", California":"")+".";
+  const requests={question:"I would appreciate clarification about "+ref+", which "+stagePhrase(b)+". [Add your question or practical feedback.]",support:recipient==="gov"?"I respectfully request that you sign "+ref+".":"I am writing in support of "+ref+". [Explain your reasons.]",oppose:recipient==="gov"?"I respectfully request that you veto "+ref+".":"I am writing in opposition to "+ref+". [Explain your concerns.]",amend:"I respectfully request that "+ref+" be amended to [describe the specific change and rationale].",thanks:"Thank you for your work concerning "+ref+".",reintro:"I would welcome consideration of a future proposal addressing [describe the issue] following the outcome of "+ref+"."};
+  const subj=({question:"Question about ",support:"Support for ",oppose:"Opposition to ",amend:"Amendment request: ",thanks:"Thank you regarding ",reintro:"Future legislation: "})[pos]+b.number;
+  const context=firstSentence(b.overview);
+  const lines=[sal,"",identity,"",requests[pos],"",context?"My understanding of the proposal is: "+context:"[Briefly describe the relevant provision.]","","My perspective ("+role+"): "+(f.story?.trim()||"[Add your own experience and reasoning. Do not include identifiable patient information.]"),"","Thank you for considering my views.","","Sincerely,",who+(f.cred?", "+f.cred:""),f.city?f.city+", California":"[City, California]",f.email||"[Optional contact information]"];
+  if(f.fmt==="letter")return{subj,text:new Date().toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+"\n\nTo: "+RECIPS[recipient]+"\nRE: "+subj+"\n\n"+lines.join("\n")};
+  return{subj,text:"Subject: "+subj+"\n\n"+lines.join("\n")};
 }
 const actForm=()=>store.get("actForm")||{};
 function renderAct(){
@@ -844,47 +844,50 @@ function renderAct(){
   state.actId=cur;
   sel.innerHTML=state.bills.map(b=>`<option value="${esc(b.id)}" ${b.id===cur?"selected":""}>${esc(b.number)}: ${esc(b.title)}</option>`).join("");
   const b=state.bills.find(x=>x.id===cur);
-  const n=Number(b.stage)||1, st=STAGE_INFO[n];
-  const outc=/veto/.test(String(b.status).toLowerCase())?"Vetoed":/died|dead|failed/.test(String(b.status).toLowerCase())?"Did not pass":"Signed into law";
-  const fin=n>=7?(outc!=="Signed into law"?outc+". Advocacy now means shaping the next version.":"Signed into law. Advocacy now means implementation and building relationships."):st.why;
-  const done=store.get("done_"+b.id)||[];
+  const n=Number(b.stage)||1, st=STAGE_INFO[n]||STAGE_INFO[1];
+  const outc=({vetoed:"Vetoed",failed:"Did not pass",law:"Became law",other:"Final outcome: verify official record"})[outcome(b)];
+  const fin=st.why;
+  const doneKey="action_v2_"+(b.leginfoId||b.session+"_"+b.id)+"_"+n;
+  const done=arr(store.get(doneKey));state.actDoneKey=doneKey;
   const steps=stageSteps(b);
   const pf=actForm(), prof=state.profile||{};
-  const f={pos:defaultPos(b),recip:n>=7?"author":n===6?"gov":"mine",fmt:"email",name:pf.name||prof.name||"",cred:pf.cred||"",city:pf.city||"",email:pf.email||"",role:prof.role||"Psychologist",story:""};
+  const f={pos:defaultPos(b),recip:allowedRecipients(b)[0],fmt:"email",name:pf.name||prof.name||"",cred:pf.cred||"",city:pf.city||"",email:pf.email||"",role:prof.role||"Other",story:""};
+  state.draftEdited=false;
   state.actF=f;
   const link=(u,t)=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`:"";
   $("#actBody").innerHTML=`<div class="act">
-  <div class="act-stage"><p class="note" style="color:inherit;opacity:.8;margin:0">${esc(b.number)} · ${esc(b.status)}</p><h2>${esc(n>=7?outc:st.t)}</h2>${rail(b)}<p>${esc(fin)}</p></div>
-  <h3>Do this now</h3>
-  <ul class="todo">${steps.map((x,i)=>`<li class="${done.includes(i)?"done":""}"><input type="checkbox" data-done="${i}" ${done.includes(i)?"checked":""} aria-label="Mark done: ${esc(x.t)}"><div><b>${esc(x.t)}</b><p>${esc(x.d)}${link(x.u,x.ul)}${link(x.u2,x.ul2)}</p></div></li>`).join("")}</ul>
-  <h3>Write to a decision-maker</h3>
-  <div class="draft">
+  <div class="act-stage"><p class="note" style="color:inherit;opacity:.8;margin:0">${esc(b.number)} · ${esc(b.status)}</p><h2>${esc(n>=7?outc:st.t)}</h2><p class="actBillTitle">${esc(b.title)}</p>${rail(b,false)}<p>${esc(fin)}</p></div>
+  <div class="actionTiming"><h3>Before you act</h3><p>${esc(b.nextStep||"No next step recorded. Check the official bill history.")}</p><p class="note">Tracker updated ${esc(b.updatedAt||"date unavailable")}. A recorded stage is not a verified live deadline.</p><a href="${safeUrl(officialBill(b))}" target="_blank" rel="noopener">Verify current status ↗</a> · <a href="${L.process}" target="_blank" rel="noopener">Legislative process ↗</a></div>
+  <div class="actHeading"><h3>Suggested next steps</h3><span class="note" id="actProgress" role="status">${steps.filter(x=>done.includes(x.key)).length} of ${steps.length} completed</span></div>
+  <ul class="todo">${steps.map(x=>`<li class="${done.includes(x.key)?"done":""}"><input type="checkbox" data-done="${esc(x.key)}" ${done.includes(x.key)?"checked":""} aria-label="Mark done: ${esc(x.t)}"><div><b>${esc(x.t)}</b><p>${esc(x.d)}${link(x.u,x.ul)}${link(x.u2,x.ul2)}</p></div></li>`).join("")}</ul>
+  <h3>Prepare a message</h3>
+  <div class="draft"><p class="note draftIntro">Optional: choose your own position. Nothing is sent automatically. Review the current bill before sending.</p>
     <div class="grid2">
-      <div class="field"><label for="dPos">Your position</label><select id="dPos">${Object.entries(POSITIONS).map(([k,v])=>`<option value="${k}" ${k===f.pos?"selected":""}>${v}</option>`).join("")}</select></div>
-      <div class="field"><label for="dRecip">Send to</label><select id="dRecip">${Object.entries(RECIPS).map(([k,v])=>`<option value="${k}" ${k===f.recip?"selected":""}>${v}</option>`).join("")}</select></div>
-      <div class="field"><label for="dFmt">Format</label><select id="dFmt"><option value="email">Email</option><option value="letter">Formal letter (for the Advocates Portal)</option></select></div>
+      <div class="field"><label for="dPos">Your position</label><select id="dPos">${allowedPositions(b).map(k=>[k,POSITIONS[k]]).map(([k,v])=>`<option value="${k}" ${k===f.pos?"selected":""}>${v}</option>`).join("")}</select></div>
+      <div class="field"><label for="dRecip">Send to</label><select id="dRecip">${allowedRecipients(b).map(k=>[k,RECIPS[k]]).map(([k,v])=>`<option value="${k}" ${k===f.recip?"selected":""}>${v}</option>`).join("")}</select></div>
+      <div class="field"><label for="dFmt">Format</label><select id="dFmt"><option value="email">Email</option><option value="letter">Formal letter</option></select></div>
     </div>
-    <div class="grid2">
+    <details class="actDisclosure"><summary>Personal details (optional)</summary><div class="grid2">
       <div class="field"><label for="dName">Your name</label><input type="text" id="dName" value="${esc(f.name)}"></div>
       <div class="field"><label for="dCred">Credentials</label><input type="text" id="dCred" placeholder="e.g. Ph.D., licensed psychologist" value="${esc(f.cred)}"></div>
       <div class="field"><label for="dCity">City</label><input type="text" id="dCity" value="${esc(f.city)}"></div>
       <div class="field"><label for="dEmail">Email or phone</label><input type="text" id="dEmail" value="${esc(f.email)}"></div>
-    </div>
-    <div class="field"><label for="dStory">Your experience (optional, one or two sentences)</label><input type="text" id="dStory" placeholder="e.g. In my practice, prior-authorization delays have…"></div>
+    </div><label class="rememberLine"><input type="checkbox" id="dRemember" ${pf.remember?"checked":""}> Remember contact details on this device</label></details>
+    <div class="field"><label for="dStory">Your perspective or question (optional)</label><input type="text" id="dStory" placeholder="e.g. In my practice, prior-authorization delays have…"></div>
     <div class="field"><label for="dOut">Your draft (edit freely)</label><textarea id="dOut"></textarea></div>
-    <div class="row"><button class="btn" id="dCopy">Copy text</button><a class="btn ghost" style="display:inline-flex;align-items:center;text-decoration:none" href="${L.findrep}" target="_blank" rel="noopener">Find my legislators ↗</a><span class="note" id="dMsg" aria-live="polite"></span></div>
-    <p class="tip">Short, personal and specific works best. Legislators' offices count constituent messages, so mention that you live in their district. Never include information that could identify a patient.</p>
+    <div class="row"><button class="btn" id="dCopy">Copy draft</button><button class="btn ghost" id="dRegenerate">Regenerate draft</button><a class="btn ghost recipientLink" id="dRoute" style="display:inline-flex;align-items:center;text-decoration:none" href="${L.findrep}" target="_blank" rel="noopener">Find contact ↗</a><span class="note" id="dMsg" aria-live="polite"></span></div>
+    <p class="tip">Review all wording, placeholders and recipient details. Only claim constituent status, credentials or organizational authority if accurate. Position letters may enter the public record. Never include patient-identifying details.</p>
   </div>
   <p style="margin-top:14px"><button class="btn ghost" data-ask="${esc(b.id)}">Ask ChatGPT about ${esc(b.number)}</button></p>
-  <h3>People to connect with</h3>
+  <h3>Contact routes</h3>
   <div class="contacts">${peopleFor(b).map(p=>`<div class="contact"><b>${esc(p.name)}</b><span class="note">${esc(p.role)}</span>${esc(p.why)}${p.url&&safeUrl(p.url)?`<br><a href="${safeUrl(p.url)}" target="_blank" rel="noopener">Website ↗</a>`:""}</div>`).join("")}</div>
-  <h3>Join the mailing lists</h3>
+  <details class="actDisclosure followUpdates"><summary>Stay informed: alerts and newsletters</summary>
   <ul class="todo">
     <li><span></span><div><b>CPA advocacy alerts</b><p>Members get action alerts when a bill needs letters or calls.${link(L.cpa,"cpapsych.org")}</p></div></li>
     <li><span></span><div><b>${esc((b.author||"The author").replace(/\s*\(.*\)/,""))}'s newsletter</b><p>Most legislators' websites have an e-newsletter sign-up, usually at the bottom of the home page.${link(peopleFor(b).find(p=>p.url&&p.why.includes("author"))?.url,"Author's website")}${link(/^Sen/.test(b.author||"")?L.senRoster:L.asmRoster,/^Sen/.test(b.author||"")?"Senate roster":"Assembly roster")}</p></div></li>
     <li><span></span><div><b>Your own legislators' newsletters</b><p>Constituent newsletters announce town halls, where you can raise mental health issues in person.${link(L.findrep,"Find my legislators")}</p></div></li>
     <li><span></span><div><b>Bill tracking emails</b><p>Get an email from leginfo whenever ${esc(b.number)} changes.${link(L.leginfo,"leginfo")}</p></div></li>
-  </ul>
+  </ul></details>
   </div>`;
   $("#dFmt").value=f.fmt;
   updateDraft();
@@ -893,18 +896,23 @@ function updateDraft(){
   const b=state.bills.find(x=>x.id===state.actId);if(!b)return;
   const f=state.actF;
   for(const [k,id] of [["pos","dPos"],["recip","dRecip"],["fmt","dFmt"],["name","dName"],["cred","dCred"],["city","dCity"],["email","dEmail"],["story","dStory"]]){const el=document.getElementById(id);if(el)f[k]=el.value}
-  store.set("actForm",{name:f.name,cred:f.cred,city:f.city,email:f.email});
-  $("#dOut").value=draft(b,f).text;
+  const remember=$("#dRemember")?.checked;
+  store.set("actForm",remember?{remember:true,name:f.name,cred:f.cred,city:f.city,email:f.email}:{});
+  const route={gov:[L.gov,"Governor contact"],mine:[L.findrep,"Find my legislators"],author:[/^Sen/.test(b.author||"")?L.senRoster:L.asmRoster,"Find bill author"],chair:[L.portal,"Position Letter Portal"],agency:[officialBill(b),"Check implementing agency"]}[f.recip];
+  $("#dRoute").href=route[0];$("#dRoute").textContent=route[1]+" ↗";
+  if(!state.draftEdited)$("#dOut").value=draft(b,f).text;
+  else $("#dMsg").textContent="Your edits are preserved. Regenerate only if you want to replace them.";
 }
-document.addEventListener("input",e=>{if(e.target.closest&&e.target.closest(".draft")&&e.target.id!=="dOut")updateDraft()});
+document.addEventListener("input",e=>{if(e.target.id==="dOut"){state.draftEdited=true;return}if(e.target.closest&&e.target.closest(".draft"))updateDraft()});
 document.addEventListener("change",e=>{
   if(e.target.id==="actBill"){state.actId=e.target.value;renderAct();return}
   if(e.target.closest&&e.target.closest(".draft")&&e.target.id!=="dOut"){updateDraft();return}
   const d=e.target.dataset&&e.target.dataset.done;
-  if(d!==undefined){const k="done_"+state.actId;const list=new Set(store.get(k)||[]);e.target.checked?list.add(Number(d)):list.delete(Number(d));store.set(k,[...list]);e.target.closest("li").classList.toggle("done",e.target.checked)}
+  if(d!==undefined){const k=state.actDoneKey;const list=new Set(arr(store.get(k)));e.target.checked?list.add(d):list.delete(d);store.set(k,[...list]);e.target.closest("li").classList.toggle("done",e.target.checked);const inputs=[...document.querySelectorAll("#actBody [data-done]")];$("#actProgress").textContent=inputs.filter(x=>x.checked).length+" of "+inputs.length+" completed"}
 });
 document.addEventListener("click",async e=>{
-  const a=e.target.closest("[data-act]");if(a){state.actId=a.dataset.act;renderAct();location.hash="act";window.scrollTo(0,0);return}
+  const a=e.target.closest("[data-act]");if(a){state.actId=a.dataset.act;renderAct();location.hash="act";show("act");window.scrollTo(0,0);return}
+  if(e.target.id==="dRegenerate"){if(state.draftEdited&&!window.confirm("Replace your edited draft with a new template?"))return;state.draftEdited=false;updateDraft();$("#dMsg").textContent="Draft regenerated.";return}
   if(e.target.id==="dCopy"){const t=$("#dOut");try{await navigator.clipboard.writeText(t.value);$("#dMsg").textContent="Copied. Paste it into your email."}catch(err){t.select();$("#dMsg").textContent="Press Ctrl+C or Cmd+C to copy."}}
 });
 
