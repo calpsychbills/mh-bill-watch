@@ -165,6 +165,7 @@ textarea{min-height:320px;line-height:1.5}
 .news a.ttl:hover{text-decoration:underline}
 .news .meta{font-size:14px;color:var(--mute);margin-bottom:4px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .news .ext::after{content:" ↗";color:var(--mute)}
+.newslabel{font-size:12px;font-weight:700;background:var(--brand-soft);color:var(--brand);border-radius:6px;padding:2px 6px}.newsSummary{font-size:15px;margin:8px 0 0;color:var(--mute);overflow-wrap:anywhere}
 .newsfoot{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
 .psess{margin:0 0 26px}.psess h2{margin-bottom:10px}
 .prow{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
@@ -252,7 +253,8 @@ w.addEventListener("click",done);setTimeout(done,1600)})();
     <div class="people" id="peopleList"><div class="empty">Loading people…</div></div>
   </section>
   <section class="view" id="news" role="tabpanel" aria-labelledby="t-news" hidden>
-    <div class="field"><label for="newsBill">Choose a bill</label><select id="newsBill"></select></div>
+    <div class="field"><label for="newsBill">News by bill or topic</label><select id="newsBill"></select></div>
+    <div class="field"><label for="newsMode">Coverage type</label><select id="newsMode"><option value="all">All coverage</option><option value="direct">Direct bill coverage</option><option value="context">Related policy &amp; emerging legislation</option><option value="reviewed">Source-reviewed articles</option></select></div>
     <div id="newsBody"><div class="empty">Loading news…</div></div>
   </section>
   <section class="view" id="act" role="tabpanel" aria-labelledby="t-act" hidden>
@@ -496,9 +498,10 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-topic]");i
 
 
 
-/* ---------- News ---------- */
-state.news={};state.newsCur={};state.newsUpdated="";state.newsId="__all";
+/* ---------- News intelligence ---------- */
+state.news={};state.newsCur={};state.newsContext=[];state.newsIntel=[];state.newsUpdated="";state.intelUpdated="";state.newsId="__all";state.newsMode="all";state.newsFailures=0;state.newsLoaded=false;
 const RAW="https://raw.githubusercontent.com/calpsychbills/mh-bill-watch/main/news.json";
+const NEWS_CATEGORIES={care:"Mental health care",access:"Coverage & access",regulation:"Regulation & licensing",technology:"AI & technology",crisis:"Crisis care",social:"Social conditions & rights",forensic:"Forensic & legal",emerging:"Emerging legislation",stakeholder:"Stakeholder positions",research:"Research & evidence",professional:"Professional developments"};
 async function getJSON(name){
   for(const u of [RAW.replace("news.json",name)+"?t="+Date.now(),name+"?t="+Date.now()]){
     try{const r=await fetch(u,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}
@@ -506,45 +509,68 @@ async function getJSON(name){
   return null;
 }
 async function loadNews(){
-  const [auto,cur]=await Promise.all([getJSON("news.json"),getJSON("news_curated.json")]);
-  if(auto){state.news=auto.bills||{};state.newsUpdated=auto.updated||""}
+  const [auto,cur,intel]=await Promise.all([getJSON("news.json"),getJSON("news_curated.json"),getJSON("news_intelligence.json")]);
+  if(auto){state.news=auto.bills||{};state.newsUpdated=auto.updated||"";state.newsContext=arr(auto.context);state.newsFailures=arr(auto.context_log?.failed).length+Object.values(auto.log||{}).reduce((n,x)=>n+(Number(x.failed)||0),0)}
   state.newsCur=(cur&&cur.bills)||{};
+  state.newsIntel=arr(intel?.articles);state.intelUpdated=intel?.updated||"";state.newsLoaded=!!auto||!!intel;
   renderNews();renderBills();
 }
-function newsFor(id){
-  const seen=new Set(),out=[];
-  for(const a of [...arr(state.news&&state.news[id]),...arr(state.newsCur&&state.newsCur[id]).map(x=>({...x,claude:true}))]){
-    const k=String(a.url||"")+"|"+String(a.title||"").toLowerCase().slice(0,80);
-    if(!a.title||seen.has(k)||[...seen].some(s=>s.split("|")[1]===String(a.title).toLowerCase().slice(0,80)))continue;
-    seen.add(k);out.push(a);
+function newsKey(a){return String(a.title||"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim()}
+function mergeNews(rows){
+  const urls=new Set(),titles=new Set(),out=[];
+  // Prefer reviewed records over automated headlines when they describe the same article.
+  for(const a of rows.slice().sort((x,y)=>Number(y.verification==="reviewed")-Number(x.verification==="reviewed"))){
+    const k=newsKey(a),u=String(a.url||"").split("#")[0];
+    if(!k||!safeUrl(u)||titles.has(k)||urls.has(u))continue;
+    titles.add(k);urls.add(u);out.push(a);
   }
   return out.sort((x,y)=>String(y.date||"").localeCompare(String(x.date||"")));
+}
+function newsFor(id){
+  const b=state.bills.find(x=>x.id===id);if(!b)return [];
+  const year=Number(String(b.session||"").slice(0,4));
+  const start=year?String(year-1)+"-12-01":"9999-01-01";
+  return mergeNews([
+    ...arr(state.news[id]).map(a=>({...a,kind:"direct",verification:"headline"})),
+    // Legacy IDs can recur across sessions; unknown or old dates are not evidence of current coverage.
+    ...arr(state.newsCur[id]).filter(a=>a.date&&a.date>=start).map(a=>({...a,kind:"context",verification:"legacy"})),
+    ...state.newsIntel.filter(a=>b.leginfoId&&arr(a.billIds).includes(b.leginfoId))
+  ]);
 }
 function ago(d){if(!d)return"";const days=Math.round((new Date(today())-new Date(d))/864e5);return days<=0?"Today":days===1?"Yesterday":days<31?days+" days ago":new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
 function gnLink(b){return "https://news.google.com/search?q="+encodeURIComponent('"'+b.number+'" California')}
 function renderNews(){
   const sel=$("#newsBill");if(!sel)return;
-  if(!state.bills.length){$("#newsBody").innerHTML=`<div class="empty">Loading…</div>`;return}
-  const total=state.bills.reduce((n,b)=>n+newsFor(b.id).length,0);
-  const opts=[`<option value="__all">All tracked bills: latest news (${total})</option>`].concat(state.bills.slice().sort((a,b)=>newsFor(b.id).length-newsFor(a.id).length).map(b=>`<option value="${esc(b.id)}">${esc(b.number)}: ${esc(b.title)} (${newsFor(b.id).length})</option>`));
-  sel.innerHTML=opts.join("");sel.value=state.newsId;if(!sel.value){state.newsId="__all";sel.value="__all"}
-  const item=(a,b)=>{const u=safeUrl(a.url);return `<li><div class="meta"><span>${esc(a.source||"News")}</span>${a.date?`<span>·</span><span>${esc(ago(a.date))}</span>`:""}${a.claude?`<span class="note" title="Found by Claude's weekly research">· found by Claude</span>`:""}${b?`<button class="linkbtn" data-goto="${esc(b.id)}">${esc(b.number)}</button>`:""}</div>${u?`<a class="ttl ext" href="${u}" target="_blank" rel="noopener">${esc(a.title)}</a>`:`<span class="ttl">${esc(a.title)}</span>`}</li>`};
-  const upd=state.newsUpdated?`<p class="note">Headlines naming each bill are collected automatically every morning (last checked ${esc(state.newsUpdated)}), and Claude adds other coverage it finds each week. Articles link to the original publishers, and some may require a subscription.</p>`:`<p class="note">News is gathered automatically each morning. The first collection may still be running.</p>`;
-  if(state.newsId==="__all"){
-    const all=[];for(const b of state.bills)for(const a of newsFor(b.id))all.push([a,b]);
-    all.sort((x,y)=>String(y[0].date).localeCompare(String(x[0].date)));
-    $("#newsBody").innerHTML=upd+(all.length?`<ul class="news">${all.slice(0,30).map(([a,b])=>item(a,b)).join("")}</ul>`:`<div class="empty">No news articles yet.</div>`);
-    return;
-  }
-  const b=state.bills.find(x=>x.id===state.newsId);if(!b)return;
-  const list=newsFor(b.id);
-  $("#newsBody").innerHTML=`<p style="margin:0 0 12px">${pill(b)} <span class="note">${esc(b.nextStep||"")}</span></p>`+upd+
-   (list.length?`<ul class="news">${list.map(a=>item(a)).join("")}</ul>`:`<div class="empty">No news articles mention ${esc(b.number)} yet. That's common for bills early in the process or with little press coverage.</div>`)+
-   `<div class="newsfoot"><a class="btn ghost" style="display:inline-flex;align-items:center;text-decoration:none" href="${gnLink(b)}" target="_blank" rel="noopener">Search more coverage ↗</a><button class="btn ghost" data-asknews="${esc(b.id)}">Ask Claude about the news</button><button class="btn ghost" data-goto="${esc(b.id)}">Open bill</button></div>`;
+  if(!state.bills.length){$("#newsBody").innerHTML='<div class="empty">Loading…</div>';return}
+  const direct=state.bills.flatMap(b=>newsFor(b.id).map(a=>({...a,billLabels:[b]})));
+  const global=state.newsIntel.map(a=>({...a,billLabels:state.bills.filter(b=>b.leginfoId&&arr(a.billIds).includes(b.leginfoId))}));
+  const all=mergeNews([...global,...direct,...state.newsContext]);
+  const opts=[["__all","All news and policy developments ("+all.length+")"],...state.bills.slice().sort((a,b)=>newsFor(b.id).length-newsFor(a.id).length).map(b=>[b.id,b.number+": "+b.title+" ("+newsFor(b.id).length+")"])];
+  sel.innerHTML=opts.map(([v,l])=>'<option value="'+esc(v)+'">'+esc(l)+'</option>').join("");
+  sel.value=state.newsId;if(!sel.value){state.newsId="__all";sel.value="__all"}
+  const filter=$("#newsMode");if(filter)filter.value=state.newsMode;
+  const item=(a)=>{
+    const u=safeUrl(a.url);
+    const kind=a.kind==="direct"?"Bill coverage":a.kind==="emerging"?"Emerging legislation":"Related policy";
+    const verified=a.verification==="reviewed"?"Source reviewed":a.verification==="legacy"?"Previously curated":"Automated headline · not source reviewed";
+    const related=a.billLabels||state.bills.filter(b=>b.leginfoId&&arr(a.billIds).includes(b.leginfoId));
+    return '<li><div class="meta"><span>'+esc(a.source||"News")+'</span>'+(a.date?'<span>· '+esc(ago(a.date))+'</span>':'')+'</div>'+
+      '<div class="meta"><span class="newslabel">'+esc(kind)+'</span>'+(a.category?'<span>'+esc(NEWS_CATEGORIES[a.category]||a.category)+'</span>':'')+
+      '<span class="note">'+esc(verified)+'</span>'+(a.relevance?'<span class="note">'+esc(a.relevance)+' relevance</span>':'')+'</div>'+
+      (u?'<a class="ttl ext" href="'+u+'" target="_blank" rel="noopener">'+esc(a.title)+'</a>':'<span class="ttl">'+esc(a.title)+'</span>')+
+      (a.summary?'<p class="newsSummary">'+esc(a.summary)+'</p>':'')+
+      (related.length?'<div class="meta" style="margin-top:8px">'+related.map(b=>'<button class="linkbtn" data-goto="'+esc(b.id)+'">'+esc(b.number)+'</button>').join("")+'</div>':'')+'</li>';
+  };
+  const upd='<p class="note">'+(state.newsUpdated?'Automated headline search: '+esc(state.newsUpdated)+'. ':'Automated search date unavailable. ')+(state.intelUpdated?'Curated research updated '+esc(state.intelUpdated)+'. ':'No dated curated research yet. ')+'Policy headlines may not name a bill; they are not evidence of its status. Some publishers require a subscription.'+(state.newsFailures?' '+state.newsFailures+' search queries reported errors; coverage may be incomplete.':'')+'</p>';
+  const b=state.bills.find(x=>x.id===state.newsId);
+  const rows=(b?newsFor(b.id):all).filter(a=>state.newsMode==="all"||(state.newsMode==="direct"&&a.kind==="direct")||(state.newsMode==="context"&&a.kind!=="direct")||(state.newsMode==="reviewed"&&a.verification==="reviewed"));
+  $("#newsBody").innerHTML=(b?'<p style="margin:0 0 12px">'+pill(b)+' <span class="note">'+esc(b.nextStep||"")+'</span></p>':'')+upd+
+    (rows.length?'<ul class="news">'+rows.slice(0,b?100:60).map(item).join("")+'</ul>':'<div class="empty">'+(state.newsLoaded?'No matching articles yet. Try all news or a different filter.':'News feeds could not be loaded. Try again later.')+'</div>')+
+    (b?'<div class="newsfoot"><a class="btn ghost" style="display:inline-flex;align-items:center;text-decoration:none" href="'+gnLink(b)+'" target="_blank" rel="noopener">Search more coverage ↗</a><button class="btn ghost" data-asknews="'+esc(b.id)+'">Ask about the news</button><button class="btn ghost" data-goto="'+esc(b.id)+'">Open bill</button></div>':'');
 }
-document.addEventListener("change",e=>{if(e.target.id==="newsBill"){state.newsId=e.target.value;renderNews()}});
+document.addEventListener("change",e=>{if(e.target.id==="newsBill"){state.newsId=e.target.value;renderNews()}if(e.target.id==="newsMode"){state.newsMode=e.target.value;renderNews()}});
 document.addEventListener("click",e=>{
-  const n=e.target.closest("[data-news]");if(n){state.newsId=n.dataset.news;renderNews();location.hash="news";window.scrollTo(0,0);return}
+  const n=e.target.closest("[data-news]");if(n){state.newsId=n.dataset.news;state.newsMode="all";renderNews();location.hash="news";window.scrollTo(0,0);return}
   const k=e.target.closest("[data-asknews]");if(k){openAsk(k.dataset.asknews);$("#askQ").value="What does recent news coverage say about this bill, and what does it mean for psychologists? Please read the linked articles if you can.";}
 });
 loadNews();
