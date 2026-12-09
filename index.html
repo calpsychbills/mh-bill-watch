@@ -201,6 +201,44 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
 .tab{flex:1 1 0;flex-direction:column;gap:3px;padding:6px 2px 7px;font-size:11.5px;line-height:1.15;text-align:center;min-height:52px}
 .tab svg{width:22px;height:22px}.lgonly{display:none}.imp{margin-left:0;width:100%}.top .btn{width:100%}}
 @media(prefers-reduced-motion:no-preference){.body:not([hidden]){animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(-4px)}}}
+/* Refine the existing dossier visual language; reduce first-screen clutter. */
+[hidden]{display:none!important}
+.todayOverview{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 14px;background:var(--bg)}
+.eyebrow{font-size:12px;font-weight:700;color:var(--mute);margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em}
+.todayStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.todayStats button{appearance:none;border:0;border-radius:0;border-right:1px solid var(--line);background:transparent;text-align:left;color:var(--brand);padding:5px 12px;cursor:pointer;font:inherit}
+.todayStats button:first-child{padding-left:0}.todayStats button:last-child{border:0}
+.todayStats button strong{display:block;font-size:25px;line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums}
+.todayStats button span{display:block;font-size:13px;line-height:1.35;color:var(--mute);margin-top:4px}
+.todayStats button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#me{margin-top:22px}.focusIntro{display:flex;align-items:center;justify-content:space-between;gap:16px;border-color:var(--line)}.focusIntro p{margin:4px 0 0;font-size:14px}
+.focusIntro .btn{flex:none}.formActions{display:flex;gap:8px;flex-wrap:wrap}
+.digestMore{margin-top:8px;border-top:1px solid var(--line);padding-top:8px}.digestMore summary,.topicPanel summary{cursor:pointer;color:var(--brand);font-size:14px;font-weight:700;min-height:44px;padding:10px 0}
+.digestMore .items{margin-top:6px}
+.topicPanel{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:0 12px}
+.topicPanel summary .note{margin-left:6px;font-weight:400;overflow-wrap:anywhere}
+.topicPanel .tools{margin:4px 0 12px}
+.resultsBar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 8px}
+.resultsBar .resultCount{margin:0}.resultsBar .textbtn{font-size:13px;flex:none}
+.newsFilters input[type=search]{width:100%;min-height:44px}
+.news .meta{gap:5px 8px}.news li{overflow-wrap:anywhere}
+.card>button[aria-expanded=true]{background:var(--panel)}
+.card>button:focus-visible{outline-offset:-3px}
+.tab{white-space:normal}.pill{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:600px){
+  header{padding-top:max(12px,env(safe-area-inset-top))!important}
+  main.wrap{padding-top:16px}
+  .todayOverview{padding:12px}.todayStats button{padding:4px 8px}.todayStats button strong{font-size:23px}.todayStats button span{font-size:12px}
+  .focusIntro{align-items:stretch;flex-direction:column;gap:10px}.focusIntro .btn{align-self:flex-start}
+  .digest,.signup{padding:16px}.card>button{padding:14px}.body{padding:4px 14px 14px}
+  .tools{gap:6px;margin-bottom:12px}.chip{padding:0 11px;min-height:44px;font-size:13px}.linkbtn{min-height:40px}
+  .row1{gap:6px 8px}.imp{width:auto;margin-left:auto;white-space:normal}.imp b{white-space:nowrap}
+  .stagecap{line-height:1.4}.tab{min-height:52px}
+  .newsFilters{gap:0}.newsFilters .field{margin-bottom:10px}
+  .newsfoot .btn{flex:1 1 140px;justify-content:center;text-align:center}
+  .askbox{max-height:85dvh}
+}
+@media(max-width:360px){.tab{font-size:10.5px}.imp{width:100%;margin-left:0}.todayStats button span{font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -246,9 +284,10 @@ w.addEventListener("click",done);setTimeout(done,900)})();
 
 <main class="wrap">
   <section class="view" id="week" role="tabpanel" aria-labelledby="t-week">
-    <div id="me"></div>
-    <div id="since"></div>
+    <div id="todaySummary"></div>
     <div id="digest"><div class="empty">Loading today's readout…</div></div>
+    <div id="since"></div>
+    <div id="me"></div>
   </section>
 
   <section class="view" id="bills" role="tabpanel" aria-labelledby="t-bills" hidden>
@@ -260,10 +299,10 @@ w.addEventListener("click",done);setTimeout(done,900)})();
       <button class="chip" data-f="active">Moving now</button>
       <button class="chip" data-f="signed">Signed</button>
       <button class="chip" data-f="vetoed">Vetoed or died</button>
-      <button class="chip" data-f="high">High impact for psychologists</button>
+      <button class="chip" data-f="high">High impact</button><button class="chip" data-f="priority">Medium / high impact</button>
     </div>
-    <div class="tools" id="topics" role="group" aria-label="Filter by topic"></div>
-    <p class="note resultCount" id="billCount" role="status" aria-live="polite"></p>
+    <details class="topicPanel" id="topicPanel"><summary>Topics <span class="note" id="topicSelection">All topics</span></summary><div class="tools" id="topics" role="group" aria-label="Filter by topic"></div></details>
+    <div class="resultsBar"><p class="note resultCount" id="billCount" role="status" aria-live="polite"></p><button class="textbtn" id="clearBills" hidden>Clear filters</button></div>
     <div class="list" id="billList"><div class="empty">Loading bills…</div></div>
   </section>
 
@@ -279,6 +318,7 @@ w.addEventListener("click",done);setTimeout(done,900)})();
   <section class="view" id="news" role="tabpanel" aria-labelledby="t-news" hidden>
     <div class="newsFilters"><div class="field"><label for="newsBill">News by bill</label><select id="newsBill"></select></div>
     <div class="field"><label for="newsMode">Coverage type</label><select id="newsMode"><option value="all">All coverage</option><option value="direct">Direct bill coverage</option><option value="context">Related policy &amp; emerging legislation</option><option value="reviewed">Source-reviewed articles</option></select></div></div>
+    <div class="newsFilters"><div class="field"><label for="newsTopic">Policy topic</label><select id="newsTopic"><option value="">All topics</option></select></div><div class="field"><label for="newsSearch">Search articles</label><input type="search" id="newsSearch" placeholder="Headline, source or keyword"></div></div>
     <div id="newsBody"><div class="empty">Loading news…</div></div>
   </section>
   <section class="view" id="act" role="tabpanel" aria-labelledby="t-act" hidden>
@@ -381,12 +421,14 @@ function renderBills(){
     if(f==="vetoed"&&!/veto|died|dead|failed/.test(s))return false;
     if(f==="active"&&(Number(b.stage)>=7))return false;
     if(f==="high"&&String(b.psychImpactLevel).toLowerCase()!=="high")return false;
+    if(f==="priority"&&!["high","medium"].includes(String(b.psychImpactLevel).toLowerCase()))return false;
     if(state.topic==="mine"){if(!forMe(b))return false}else if(state.topic){if(!topicMatch(b,state.topic))return false}
-    if(q){const hay=[b.number,b.title,b.author,b.overview,arr(b.topics).join(" ")].join(" ").toLowerCase();if(!hay.includes(q))return false}
+    if(q){const hay=[b.number,b.title,b.author,b.overview,arr(b.topics).join(" ")].join(" ").toLowerCase();if(!q.split(/\s+/).every(word=>hay.includes(word))&&!hay.replace(/\s+/g,"").includes(q.replace(/\s+/g,"")))return false}
     return true;
   });
   $("#billCount").textContent=state.bills.length?`${rows.length} of ${state.bills.length} tracked bills`:"";
-  $("#billList").innerHTML=rows.length?rows.map(billCard).join(""):`<div class="empty">${state.bills.length?"No bills match this filter.":"No bills loaded yet. Check the connection or try again."}</div>`;
+  $("#clearBills").hidden=!(q||state.topic||state.filter!=="all");
+  $("#billList").innerHTML=rows.length?rows.map(billCard).join(""):`<div class="empty">${state.bills.length?"No matching bills. Try a different search or clear filters.":"No bills loaded yet. Check the connection or try again."}</div>`;
 }
 
 function renderPeople(){
@@ -432,6 +474,7 @@ function renderMe(){
     $("#me").innerHTML=`<div class="hello"><h2>Hi ${esc(p.name||"there")}</h2><div><button class="textbtn" data-mine="1">See my ${nMine} bill${nMine===1?"":"s"}</button> · <button class="textbtn" id="editMe">Edit my focus</button></div></div>`;
     return;
   }
+  if(!p&&!state.editing){$("#me").innerHTML=`<div class="signup focusIntro"><div><h3>Make this tracker yours</h3><p>Choose topics to see the bills that matter to you. Optional; saved only on this device.</p></div><button class="btn ghost" id="editMe">Set my focus</button></div>`;return}
   const sel=new Set(arr(p?.interests).map(k=>ALIAS[k]||k));
   $("#me").innerHTML=`<form class="signup" id="signup">
     <h2>${p?"Update your focus":"Sign up for your readout"}</h2>
@@ -439,7 +482,7 @@ function renderMe(){
     <div class="field"><label for="nm">Your name</label><input type="text" id="nm" autocomplete="name" value="${esc(p?.name||"")}" required></div>
     <fieldset class="field"><legend>Your role</legend><div class="opts">${ROLES.map(r=>`<button type="button" class="chip" data-role="${esc(r)}" aria-pressed="${(p?.role||"Psychologist")===r}">${esc(r)}</button>`).join("")}</div></fieldset>
     <fieldset class="field"><legend>Topics you care about</legend><div class="opts">${Object.entries(INTERESTS).map(([k,v])=>`<button type="button" class="chip" data-int="${k}" aria-pressed="${sel.has(k)}">${esc(v.label)}</button>`).join("")}</div></fieldset>
-    <button class="btn" type="submit">${p?"Save":"Sign up"}</button>
+    <div class="formActions"><button class="btn" type="submit">Save my focus</button><button class="btn ghost" type="button" id="cancelFocus">Cancel</button></div>
   </form>`;
 }
 function renderSince(){
@@ -460,20 +503,30 @@ document.addEventListener("submit",async e=>{
   renderMe();renderSince();renderBills();
 });
 document.addEventListener("click",e=>{
-  if(e.target.id==="editMe"){state.editing=true;renderMe();return}
+  if(e.target.id==="editMe"){state.editing=true;renderMe();$("#nm")?.focus();return}
+  if(e.target.id==="cancelFocus"){state.editing=false;renderMe();return}
   if(e.target.closest("[data-mine]")){state.topic="mine";renderBills();location.hash="bills";return}
   const r=e.target.closest("[data-role]");if(r){r.parentElement.querySelectorAll("[data-role]").forEach(x=>x.setAttribute("aria-pressed",String(x===r)));return}
   const i=e.target.closest("[data-int]");if(i){i.setAttribute("aria-pressed",String(i.getAttribute("aria-pressed")!=="true"))}
 });
 
+function renderTodaySummary(){
+  if(!state.bills.length)return;
+  const priority=state.bills.filter(b=>["high","medium"].includes(String(b.psychImpactLevel).toLowerCase())).length;
+  const active=state.bills.filter(b=>Number(b.stage)<7).length;
+  $("#todaySummary").innerHTML=`<div class="todayOverview"><div class="eyebrow">At a glance</div><div class="todayStats"><button data-overview="all"><strong>${state.bills.length}</strong><span>Tracked bills</span></button><button data-overview="priority"><strong>${priority}</strong><span>Medium / high impact</span></button><button data-overview="active"><strong>${active}</strong><span>Active bills</span></button></div></div>`;
+}
 function renderDigest(){
   const d=state.digest;
   if(!d){$("#digest").innerHTML=`<div class="empty">No daily readout available yet.</div>`;return}
+  const items=arr(d.items), visible=items.slice(0,5), rest=items.slice(5);
+  const itemMarkup=it=>`<li><button class="linkbtn" data-goto="${esc(it.billId)}">${esc(it.number)}</button><div><b>${esc(it.title)}</b><br>${esc(it.text)}</div></li>`;
+  const moreWasOpen=$("#digestMore")?.open;
   $("#digest").innerHTML=`<div class="digest">
     <p class="note">Daily legislative readout · ${esc(d.dateLabel||d.date)}</p>
     <h2>${esc(d.headline)}</h2>
     <p class="lead">${esc(d.summary)}</p>
-    <ul class="items">${arr(d.items).map(it=>`<li><button class="linkbtn" data-goto="${esc(it.billId)}">${esc(it.number)}</button><div><b>${esc(it.title)}</b><br>${esc(it.text)}</div></li>`).join("")}</ul>
+    <ul class="items">${visible.map(itemMarkup).join("")}</ul>${rest.length?`<details class="digestMore" id="digestMore" ${moreWasOpen?"open":""}><summary>Show ${rest.length} more updates</summary><ul class="items">${rest.map(itemMarkup).join("")}</ul></details>`:""}
   </div>
   ${arr(d.next).length?`<div class="next"><h3>Coming up</h3><ul>${arr(d.next).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}`;
 }
@@ -486,12 +539,18 @@ function renderMeta(){
 const VIEWS=["week","bills","people","news","act","past"];
 function show(v){
   if(!VIEWS.includes(v))v="week";
-  for(const id of VIEWS){$("#"+id).hidden=id!==v;$("#t-"+id).setAttribute("aria-selected",String(id===v))}
+  for(const id of VIEWS){$("#"+id).hidden=id!==v;const tab=$("#t-"+id);tab.setAttribute("aria-selected",String(id===v));tab.tabIndex=id===v?0:-1}
 }
-for(const id of VIEWS)$("#t-"+id).addEventListener("click",()=>{location.hash=id});
+for(const id of VIEWS)$("#t-"+id).addEventListener("click",()=>{location.hash=id;show(id);window.scrollTo(0,0)});
+$(".tabs").addEventListener("keydown",e=>{const tab=e.target.closest(".tab");if(!tab)return;let i=VIEWS.indexOf(tab.id.slice(2));if(e.key==="ArrowRight")i=(i+1)%VIEWS.length;else if(e.key==="ArrowLeft")i=(i+VIEWS.length-1)%VIEWS.length;else if(e.key==="Home")i=0;else if(e.key==="End")i=VIEWS.length-1;else return;e.preventDefault();$("#t-"+VIEWS[i]).click();$("#t-"+VIEWS[i]).focus()});
 window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
 
+function setBillFilters(filter="all"){
+  state.filter=filter;state.topic="";state.q="";$("#q").value="";
+  document.querySelectorAll("#filters .chip").forEach(c=>c.setAttribute("aria-pressed",String(c.dataset.f===filter)));
+  renderBills();
+}
 function gotoBill(id){
   if(!id)return;
   if(!state.bills.some(b=>b.id===id)&&pastBills().some(b=>b.id===id)){gotoPast(id);return}
@@ -501,6 +560,8 @@ function gotoBill(id){
   requestAnimationFrame(()=>{const el=document.getElementById("bill-"+id);if(el)el.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})});
 }
 document.addEventListener("click",e=>{
+  const overview=e.target.closest("[data-overview]");if(overview){setBillFilters(overview.dataset.overview);location.hash="bills";show("bills");window.scrollTo(0,0);return}
+  if(e.target.id==="clearBills"){setBillFilters();$("#q").focus();return}
   const g=e.target.closest("[data-goto]");if(g){gotoBill(g.dataset.goto);return}
   const o=e.target.closest("[data-open]");
   if(o){const id=o.dataset.open;state.open.has(id)?state.open.delete(id):state.open.add(id);renderBills();document.getElementById("bill-"+id)?.querySelector("button")?.focus({preventScroll:true});return}
@@ -516,6 +577,7 @@ function renderTopics(){
   const chips=[["","All topics",state.bills.length]];
   if(mine.length)chips.push(["mine","My topics",state.bills.filter(forMe).length]);
   for(const [k,v] of Object.entries(INTERESTS))chips.push([k,v.label,state.bills.filter(b=>topicMatch(b,k)).length]);
+  $("#topicSelection").textContent=chips.find(([k])=>k===(state.topic||""))?.[1]||"All topics";
   $("#topics").innerHTML=chips.map(([k,l,n])=>`<button class="chip" data-topic="${k}" aria-pressed="${(state.topic||"")===k}" ${n?"":"disabled"}>${esc(l)} <span class="note">${n}</span></button>`).join("");
 }
 document.addEventListener("click",e=>{const t=e.target.closest("[data-topic]");if(t){state.topic=t.dataset.topic;renderTopics();renderBills()}});
@@ -524,7 +586,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-topic]");i
 
 
 /* ---------- News intelligence ---------- */
-state.news={};state.newsCur={};state.newsContext=[];state.newsIntel=[];state.newsUpdated="";state.intelUpdated="";state.newsId="__all";state.newsMode="all";state.newsFailures=0;state.newsLoaded=false;
+state.news={};state.newsCur={};state.newsContext=[];state.newsIntel=[];state.newsUpdated="";state.intelUpdated="";state.newsId="__all";state.newsMode="all";state.newsTopic="";state.newsSearch="";state.newsFailures=0;state.newsLoaded=false;
 const RAW="https://raw.githubusercontent.com/calpsychbills/mh-bill-watch/main/news.json";
 const NEWS_CATEGORIES={care:"Mental health care",access:"Coverage & access",regulation:"Regulation & licensing",technology:"AI & technology",crisis:"Crisis care",social:"Social conditions & rights",forensic:"Forensic & legal",emerging:"Emerging legislation",stakeholder:"Stakeholder positions",research:"Research & evidence",professional:"Professional developments"};
 async function getJSON(name){
@@ -574,28 +636,33 @@ function renderNews(){
   sel.innerHTML=opts.map(([v,l])=>'<option value="'+esc(v)+'">'+esc(l)+'</option>').join("");
   sel.value=state.newsId;if(!sel.value){state.newsId="__all";sel.value="__all"}
   const filter=$("#newsMode");if(filter)filter.value=state.newsMode;
+  const categories=[...new Set(all.map(a=>a.category).filter(Boolean))].sort((x,y)=>(NEWS_CATEGORIES[x]||x).localeCompare(NEWS_CATEGORIES[y]||y));
+  const topic=$("#newsTopic");topic.innerHTML='<option value="">All topics</option>'+categories.map(k=>'<option value="'+esc(k)+'">'+esc(NEWS_CATEGORIES[k]||k)+'</option>').join("");topic.value=state.newsTopic;if(topic.value!==state.newsTopic){state.newsTopic="";topic.value=""}
   const item=(a)=>{
     const u=safeUrl(a.url);
     const kind=a.kind==="direct"?"Bill coverage":a.kind==="emerging"?"Emerging legislation":"Related policy";
-    const verified=a.verification==="reviewed"?"Source reviewed":a.verification==="legacy"?"Previously curated":"Automated headline · not source reviewed";
+    const verified=a.verification==="reviewed"?"Source reviewed":a.verification==="legacy"?"Previously curated":"Automated headline";
     const related=a.billLabels||state.bills.filter(b=>b.leginfoId&&arr(a.billIds).includes(b.leginfoId));
     return '<li><div class="meta"><span>'+esc(a.source||"News")+'</span>'+(a.date?'<span>· '+esc(ago(a.date))+'</span>':'')+'</div>'+
       '<div class="meta"><span class="newslabel">'+esc(kind)+'</span>'+(a.category?'<span>'+esc(NEWS_CATEGORIES[a.category]||a.category)+'</span>':'')+
-      '<span class="note">'+esc(verified)+'</span>'+(a.relevance?'<span class="note">'+esc(a.relevance)+' relevance</span>':'')+'</div>'+
+      '<span class="note" title="Automated headlines are not independently source reviewed.">'+esc(verified)+'</span>'+(a.relevance?'<span class="note">'+esc(a.relevance)+' relevance</span>':'')+'</div>'+
       (u?'<a class="ttl ext" href="'+u+'" target="_blank" rel="noopener">'+esc(a.title)+'</a>':'<span class="ttl">'+esc(a.title)+'</span>')+
       (a.summary?'<p class="newsSummary">'+esc(a.summary)+'</p>':'')+
       (related.length?'<div class="meta" style="margin-top:8px">'+related.map(b=>'<button class="linkbtn" data-goto="'+esc(b.id)+'">'+esc(b.number)+'</button>').join("")+'</div>':'')+'</li>';
   };
   const upd='<p class="note">'+(state.newsUpdated?'Automated headline search: '+esc(state.newsUpdated)+'. ':'Automated search date unavailable. ')+(state.intelUpdated?'Curated research updated '+esc(state.intelUpdated)+'. ':'No dated curated research yet. ')+'Policy headlines may not name a bill; they are not evidence of its status. Some publishers require a subscription.'+(state.newsFailures?' '+state.newsFailures+' search queries reported errors; coverage may be incomplete.':'')+'</p>';
   const b=state.bills.find(x=>x.id===state.newsId);
-  const rows=(b?newsFor(b.id):all).filter(a=>state.newsMode==="all"||(state.newsMode==="direct"&&a.kind==="direct")||(state.newsMode==="context"&&a.kind!=="direct")||(state.newsMode==="reviewed"&&a.verification==="reviewed"));
-  $("#newsBody").innerHTML=(b?'<p style="margin:0 0 12px">'+pill(b)+' <span class="note">'+esc(b.nextStep||"")+'</span></p>':'')+upd+
+  const rows=(b?newsFor(b.id):all).filter(a=>(state.newsMode==="all"||(state.newsMode==="direct"&&a.kind==="direct")||(state.newsMode==="context"&&a.kind!=="direct")||(state.newsMode==="reviewed"&&a.verification==="reviewed"))&&(!state.newsTopic||a.category===state.newsTopic)&&(!state.newsSearch||state.newsSearch.toLowerCase().trim().split(/\s+/).every(word=>[a.title,a.source,a.summary,NEWS_CATEGORIES[a.category]].join(" ").toLowerCase().includes(word))));
+  const count='<div class="resultsBar"><p class="note resultCount" role="status">'+rows.length+' matching article'+(rows.length===1?"":"s")+'</p>'+((state.newsId!=="__all"||state.newsMode!=="all"||state.newsTopic||state.newsSearch)?'<button class="textbtn" id="clearNews">Clear filters</button>':"")+'</div>';
+  $("#newsBody").innerHTML=(b?'<p style="margin:0 0 12px">'+pill(b)+' <span class="note">'+esc(b.nextStep||"")+'</span></p>':'')+upd+count+
     (rows.length?'<ul class="news">'+rows.slice(0,b?100:60).map(item).join("")+'</ul>':'<div class="empty">'+(state.newsLoaded?'No matching articles yet. Try all news or a different filter.':'News feeds could not be loaded. Try again later.')+'</div>')+
     (b?'<div class="newsfoot"><a class="btn ghost" style="display:inline-flex;align-items:center;text-decoration:none" href="'+gnLink(b)+'" target="_blank" rel="noopener">Search more coverage ↗</a><button class="btn ghost" data-asknews="'+esc(b.id)+'">Ask about the news</button><button class="btn ghost" data-goto="'+esc(b.id)+'">Open bill</button></div>':'');
 }
-document.addEventListener("change",e=>{if(e.target.id==="newsBill"){state.newsId=e.target.value;renderNews()}if(e.target.id==="newsMode"){state.newsMode=e.target.value;renderNews()}});
+document.addEventListener("change",e=>{if(e.target.id==="newsBill"){state.newsId=e.target.value;renderNews()}if(e.target.id==="newsMode"){state.newsMode=e.target.value;renderNews()}if(e.target.id==="newsTopic"){state.newsTopic=e.target.value;renderNews()}});
+$("#newsSearch").addEventListener("input",e=>{state.newsSearch=e.target.value;renderNews()});
 document.addEventListener("click",e=>{
-  const n=e.target.closest("[data-news]");if(n){state.newsId=n.dataset.news;state.newsMode="all";renderNews();location.hash="news";window.scrollTo(0,0);return}
+  if(e.target.id==="clearNews"){state.newsId="__all";state.newsMode="all";state.newsTopic="";state.newsSearch="";$("#newsSearch").value="";renderNews();$("#newsBill").focus();return}
+  const n=e.target.closest("[data-news]");if(n){state.newsId=n.dataset.news;state.newsMode="all";state.newsTopic="";state.newsSearch="";$("#newsSearch").value="";renderNews();location.hash="news";show("news");window.scrollTo(0,0);return}
   const k=e.target.closest("[data-asknews]");if(k){openAsk(k.dataset.asknews);$("#askQ").value="What does recent news coverage say about this bill, and what does it mean for psychologists? Please read the linked articles if you can.";}
 });
 loadNews();
@@ -827,12 +894,12 @@ async function load(){
     const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
     const d=await r.json();
     clearTimeout(timer);
-    state.bills=arr(d.bills).sort((a,b)=>(ORDER[String(a.psychImpactLevel).toLowerCase()]??3)-(ORDER[String(b.psychImpactLevel).toLowerCase()]??3)||String(a.number).localeCompare(String(b.number)));
+    state.bills=arr(d.bills).sort((a,b)=>(ORDER[String(a.psychImpactLevel).toLowerCase()]??3)-(ORDER[String(b.psychImpactLevel).toLowerCase()]??3)||String(a.number).localeCompare(String(b.number),undefined,{numeric:true}));
     state.leaders=arr(d.leaders).sort((a,b)=>(Number(a.rank)||99)-(Number(b.rank)||99));
     state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
     state.meta={updated:d.updated};
     state.past=arr(d.pastSessions);
-    renderBills();renderPeople();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
+    renderBills();renderPeople();renderTodaySummary();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();
     if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
   }catch(e){
     clearTimeout(timer);
