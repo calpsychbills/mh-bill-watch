@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 06:38 PT",
+ "updated": "2026-12-09 10:12 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -359,5 +359,147 @@
    "searches": 2,
    "failed": 0
   }
+ },
+ "context": [
+  {
+   "title": "Uncovering California’s long-hidden population of homeless youth",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRG51a0huTlpyeGhEek5OQVNuWWQ5SWJWeU1BSEFYMjVLLTBJSWpJZ1RXYlh1OVBxdlFmNHZiMmZEMWZnUXVmOGxnR011akQtbnlPcHJWeDlNTGg0R2xQdVpRRl9fbnFzUUdyS0JJR2R2ZUFHczl6Ylh1Qk54UGhsZXBUc1VkNWNmVUgzMHBSTnlWQ1Fvd2Y4dVZhNmNSc3l0bzRZZXlub1hMNTZwcjFGaEdjRm9ZQ0RKTWRkbg?oc=5",
+   "source": "UC Berkeley School of Public Health",
+   "date": "2026-12-09",
+   "category": "social",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Governor Newsom announces new transformative Prop 1-funded behavioral health facility, community-based model addressing critical needs",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONm1WZnB1MkxieEhpVlJVSHNBWi14bklDSzNiRG52WDAwYl80ckZRNGZSdFZvX0VtVU1ISG9kempZLXBqc3VEYXB3NzliTEY0eHJIRW1sQmU1dlNOUHJWbm9uYVU3b2NUY0hYVnZpc1g4Q0tadlB6RjFZbWs1OERqbldZYTVVUUZ1WXk4UVdKLVRQUEE1ZmR4bHVHWnJLTGhUalM5Qm9lZjA0WW9NbDItVlZkckgwRXVWMC0tZjZUX19rcVBJVnlkM1RUdXRzTWpSdHRkVUFVbmtreldXajBpb04wajFFTEFWWjJmc0VuV2xqaGdnOUM4TDlPSng?oc=5",
+   "source": "California State Portal | CA.gov",
+   "date": "2026-12-08",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "5 ways California’s mental health workforce is growing because of innovation",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kRFk5TElKN2p1MmxPcmVHVERMRDFYczFWUFhUT3RJLXFpTDZQZnhjTFNLU1FRNnJVX3Y2aUtzbVRSNlNEUUJickxTVm8wcTVWc3NacDBDVExWSnlOaVBLOXBzVEp3QTlxTDNhNGZoaW9xUHVoalE?oc=5",
+   "source": "CalMatters",
+   "date": "2026-12-08",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "‘Scrappy’ California county defies behavioral health workforce shortage – by growing its own",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZmRkcFRuaDhRR1NWa09GcE5xMERRX3lic3JWU0pKSkZybDFNcFBEM0JtMkFqXzRmRkczS3JQcDhDbGhTMnB5WUxXZmtjX0lEaHhEUmRCMU9sUS1mLWViOHRWbm02S1FJS0xwN2ZTdFRHM091eUZXSjhtTGpVYnJCOWFuUllzT0ZzaHVkRDVkWFRDRVpNdDRkX0NIMUphdFloNHNDWWFXcDROYzI5OGVmQThhNTJ0Tk5ObzZzRXVySnQzNTZFemVKaEkxMGhqMlo4T1ltVHFmYnVxQQ?oc=5",
+   "source": "Palo Alto Online",
+   "date": "2026-12-08",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Newsom Announces New Behavioral Health Campus as Proposition 1 Expands Treatment Capacity Across California",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdFNkTWRVTXdyZFkyaGVQcHNwOTlvZG5kaEhtU1Bqa3B3Y3Z4eDlxRHFKcU9raWRjUW94Y1JfaHNzM3BVMy1oYjlVcF9fTWp1WHRvZnhCdkt4ZTNpd0Zld01CemRLXzhkOWdkV0ZkM3B3V0pFSVowTDdEaE5ueXFpVmp1UXA?oc=5",
+   "source": "Davis Vanguard",
+   "date": "2026-12-08",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California Assemblymember introduces AI Safety Bill",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51aTVnczQxU0Y1Ti1nb1k0MHZuZktUS09PVkgtbWtncVE4SnJnWVIyNVUwRTZBMEdkTGhTc0wxcUtSdjNadmlRakpoMG5zTXdpMDd1d2ljQ0Z5VE1oNTJWazJSVTFpVU1ZeHVCcmlVaw?oc=5",
+   "source": "Digital Watch Observatory",
+   "date": "2026-12-08",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California Attorney General Backs AI Control Bill",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzFVSUdxRklXcjFiWEh5OEYyQUVBUkJ0Z3VRaVh3T2QtbzdkZWt0V1MzdHhUZ010bm5UTXoxcHQxS0JmUXBCYndLRXByUE5CSnZGT3d3QXpLa1pFZF9GNUVpd3hfZDIzYXN3Sm9pM2JzQnBIcC1PWXVybzFOb2NIcjB3TEVmSHF5?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-08",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "AI Toy Ban, Age Gates: Here’s What to Know About California’s New Online Child Safety Laws",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd09fY1RGQnM5TzQxYkV5NTVHV1hTRzMxeEJoRGplcEcwMktpQ3dwTTBzX1NiR0xHUmw3VGVLTGswdTNfS2JHbEY2YXZMdWpSclp5M1FjZzdkOXRIa01iOF9QNzlHRGU4Z1hEeXY4cDQwSi1LT3ZpZm1zRU5GMTFyWGpKamltMjh0RjhYZW9nbTdWNXMtdS1UMHpZaU1UeFAzdEQwSk1KTjZ5aDZTYjlfclluOA?oc=5",
+   "source": "KQED",
+   "date": "2026-12-07",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "‘I Was in Fear’: Why Maternal Mental Health Screenings Aren’t Working for Many California Moms",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTd3NDExQ0tTWnNyZ00xN09ZcjJmLUFJZU1sUHExbUJ5M3FQdDZQS21FQXZRNGNjZ3ZXZF81ZEk4YTJacmJDZWdxdVc4WjcwV1U1LW5Jd0pvaGtEaE84ZkdJQjNKS1NQUkw2UnRWWW5GUFV5MHZrZDY3S1BlTXVzcWJiMW16elBsUE8tb2VTOFlLRUpCWHZKRmRWWk9ISmppV3ZBY1Y0MC1iX19SRGltQVYwY2lkSWYzbFRkWkRyUjY3NXM?oc=5",
+   "source": "KQED",
+   "date": "2026-12-06",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Gavin Newsom took on homelessness. As he exits, California’s crisis remains.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXV6cDFSTnJmV3hSQjFiQTRkR0lOZlkzdnFTQXZBX05qak5ON1lkR3hxZ0xaTkVZMWlxRWcxbnRjdFBJRERFaGl5ckNuRjJKMWYtbjZvckNyRW9OdnNMUWdFdjAzTmRQUUw2ZzlpYVU2ZUlsOUZaQkVieWlIR1BpeE5XQXFCcU9fU3JFRHV4UUlFQkpfaFhXUzVuUUJTb2RyR2NFeEk2d0E0M0VtQm1HWUYxTDdaRUdMZmduM0VNdk1vWkxjTk03a1NUNmhNVFVYcnJlWU5OOA?oc=5",
+   "source": "Daily Kos",
+   "date": "2026-12-05",
+   "category": "social",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Orange County youth mental health shelters face closure over funding gap, Waymakers says",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdk5YUndfRHFBZjd0MXZPUXFrYWRBM1o2SGc2Z0h0VVlKZURkTlFQb2hnb1gzdlE5UU5nM0hqZEZDdGNBNGlOQThiekdhN3ZHdmVLTGRhWko4U3g3aTlQNk16M05wRnI0VS1GMnhPckgyTGVhTnVoZVdfbVpHY3FBQmN6M25WeUVzUUVpUFp4aGZud1QwUEtqY3hBZThTODZNSF8xLXRWN1I0NzZ2aHhqenJRNGZldw?oc=5",
+   "source": "ABC7 Los Angeles",
+   "date": "2026-12-04",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California’s consumer czar Rohit Chopra is coming for the chatbots",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjEwdlMxbGVnbGR4bmhCajM2UFFMSjVzUHg4ZGREbHlOdVlJNkdDSTNxeW5XRlZUbHVHZlFHcnRYT1hNR19nZ1dlSmJKemRIVnZhZjhGVEUtdHJZdk1xU2FQQ0pyZzlLTmZwenhtVHd0azNEZlFGTFM5MVBDa0k1WEExRG83b3k3VFE?oc=5",
+   "source": "The Guardian",
+   "date": "2026-12-01",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Building California’s School-Based Behavioral Health Future",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNSdC1zZldjQW1KQmdtWU04c2Fubmc5UW5lc1RvS3o3cGNPQ3RycjhDNVF5S1BoMlQtV1luZzJ3cU0wUTNtcU5YTEg5VDFmVW90Mm5wWDRWTk1GTUxvSk9pZG11QWc5eDNiZi1JZHhxa19UdVl4Z3JlWDZmTWRyNUU4SlFuMUpWeVM4Yl9DakYtdDY3?oc=5",
+   "source": "LA School Report",
+   "date": "2026-11-25",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Gavin Newsom releases rogue AI report, calls for giving California the power to pull the plug",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMS1SbFdIVnMtSDM5UDU3VHdDVktMU3pqem9YSXFlM3hoUnJxVzdFLXA1cmwxVlU1d29TVVJHcHhJbXJoaU0xbGx5UXl4a3JNY2tYcW8wbEtEamk0LTNjR050VkJRUURIbWFBc2xZVGNFYXpqb2d3ZV9ELUN0ZlE0dm50TVRWX2tUZkZVZDQzd3EyQm4tcE5z?oc=5",
+   "source": "New York Post",
+   "date": "2026-11-18",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California Requires Background Checks for Patient-Facing Medi-Cal ABA Staff by July 1, 2027",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmdhY2UzRjVCdEg2UExnVFA5c19kZHpSblBXSERfT3hMZHFBeEZCcGRfU1FIYVZZQUp2cnY4VlpSYlB1dW5CRUoxUXFtVDVvMGdLQThLRHF4NmpxMF9COXBqZTA5LXpRWkQtM0oyR3d2RVFfRTBOQzVoUjdrOUFUUUZ3N2taQ1BHM1l3NWp5WF8?oc=5",
+   "source": "Breaking News ABA",
+   "date": "2026-11-16",
+   "category": "access",
+   "kind": "context",
+   "verification": "headline"
+  }
+ ],
+ "context_log": {
+  "searches": 7,
+  "failed": [],
+  "articles": 15
  }
 }
