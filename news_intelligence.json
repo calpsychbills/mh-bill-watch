@@ -1,5 +1,19 @@
 {
   "about": "Source-reviewed California mental health policy intelligence. Maintained separately from automatic headlines and legacy curated news.",
-  "updated": null,
-  "articles": []
+  "updated": "2026-12-09",
+  "articles": [
+    {
+      "title": "Governor Newsom Announces New Transformative Prop 1-Funded Behavioral Health Facility, Community-Based Model Addressing Critical Needs",
+      "source": "California Department of Health Care Services",
+      "url": "https://www.dhcs.ca.gov/news/governor-newsom-announces-new-transformative-prop-1-funded-behavioral-health-facility-community-based-model-addressing-critical-needs/",
+      "date": "2026-12-08",
+      "verifiedAt": "2026-12-09",
+      "verification": "reviewed",
+      "kind": "context",
+      "category": "care",
+      "relevance": "High",
+      "summary": "DHCS announced an integrated behavioral health campus in Perris, with services expected to begin in January 2027. The planned capacity includes 154 treatment and crisis beds and nearly 1,400 outpatient slots. Relevant to community-based access and implementation of Proposition 1; not evidence of a current bill's status.",
+      "billIds": []
+    }
+  ]
 }
