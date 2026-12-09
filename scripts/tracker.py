@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+from urllib.parse import urlsplit, parse_qs
 import urllib.request
 import zipfile
 from zoneinfo import ZoneInfo
@@ -205,7 +206,9 @@ def cmd_run(a):
             tracked[lid] = b
 
     changes = []      # mechanical changes applied (for readout and log)
-    amended = []      # tracked bills whose text changed -> Claude refreshes analysis
+    amended = []      # durable editorial backlog, not just today's changes
+    pending_amendments = state.setdefault("amendments_pending", {})
+    state.setdefault("amendments_reviewed", {})
     for lid, b in tracked.items():
         r = recs.get(lid)
         if r is None:
@@ -222,8 +225,15 @@ def cmd_run(a):
             if fp["history_len"] > prev.get("history_len", 0):
                 new = r["history"][prev.get("history_len", 0):]
                 notes += [clean_action(h[1]) for h in new if h[1]]
-            if prev.get("version") and fp["version"] != prev.get("version"):
-                amended.append(lid)
+            if prev.get("version") and fp["version"] and fp["version"] != prev.get("version"):
+                pending_amendments[lid] = {
+                    "version": fp["version"], "measure": r["measure"],
+                    "since": pending_amendments.get(lid, {}).get("since", today.isoformat()),
+                    "detected": today.isoformat(),
+                }
+        # Only explicit version-matched acknowledgement removes a pending amendment.
+        if lid in pending_amendments and fp["version"] == pending_amendments[lid]["version"]:
+            amended.append(lid)
         if hearing and (not prev or hearing[0].isoformat() + " " + str(hearing[1]) not in prev.get("hearings", [])):
             notes.append(f"Set for hearing in {hearing[1]} on {ap_date(hearing[0], False)}")
         changed = False
@@ -268,8 +278,8 @@ def cmd_run(a):
                 pass
             elif t.get("version") == r.get("latest_version_id"):
                 continue  # already decided on this text
-            elif m.score < t.get("score", 0) + 5 and m.band != "high":
-                continue  # amended, but not meaningfully more relevant
+            # Every changed version of an excluded bill gets another review.
+            # A low matcher score must never suppress a changed bill under the owner's policy.
         if stage == 7 and not t:
             continue  # don't queue bills that are already dead/final at first sight
         queue.append((m.score, lid, r, m))
@@ -283,17 +293,20 @@ def cmd_run(a):
     # -------- readout skeleton (Python-only days get a complete readout)
     write_readout(data, today, changes, len(queue), bool(batch or amended))
     data["updated"] = f"{MONTHS[today.month - 1]} {today.day}, {today.year}"
+    validate_data(data)
     save_data(data)
     save_json(STATE, state)
 
-    need = bool(batch or amended)
+    need = bool(batch or pending_amendments or any(t.get("decision") == "pending" for t in state["triage"].values()))
     if need:
-        write_task(data, today, batch, [recs[x] for x in amended], tracked, len(queue))
+        write_task(data, today, batch, [recs[x] for x in amended], tracked, len(queue), pending_amendments)
     elif os.path.exists(TASK):
         os.remove(TASK)
     summary = {"date": today.isoformat(), "measures_in_file": len(recs), "sessions": sessions,
                "tracked_changes": changes, "amended": [recs[x]["measure"] for x in amended],
-               "candidates_pending": len(queue), "candidates_in_task": len(batch),
+               "candidates_pending": sum(t.get("decision") == "pending" for t in state["triage"].values()), "candidates_in_task": len(batch),
+               "amendments_pending": len(pending_amendments), "amendment_ids_pending": sorted(pending_amendments),
+               "needs_editorial_review": need,
                "needs_claude": need}
     save_json(RUN, summary)
     print(json.dumps({k: v for k, v in summary.items() if k != "tracked_changes"}, indent=1))
@@ -368,21 +381,25 @@ def write_readout(data, today, changes, pending, claude_will_edit):
     data["readouts"] = sorted(data["readouts"], key=lambda r: r["date"], reverse=True)[:60]
 
 
-def write_task(data, today, batch, amended_recs, tracked, total_pending):
+def write_task(data, today, batch, amended_recs, tracked, total_pending, pending_amendments=None):
     existing_ids = {b["id"] for b in data["bills"]}
     lines = [f"# Bill Watch tasks for {today.isoformat()}", ""]
     lines.append("Python has already applied every status, stage, hearing and final-action change from "
                  "official records, and written today's readout skeleton. Your job is only the judgment work below.")
+    unavailable = set(pending_amendments or {}) - {r["bill_id"] for r in amended_recs}
+    if unavailable:
+        lines += ["", "Pending amendments not available in the latest download: " + ", ".join(sorted(unavailable)) + ". Do not acknowledge without verifying the exact version.", ""]
     if amended_recs:
         lines += ["", "## A. Tracked bills whose text was amended", "",
                   "For each: read the new digest, then update overview, psychImpact, otherMhImpact, mhImpact, "
                   "healthImpact, psychImpactLevel, topics and actions in data.json *only where the amendment changes "
                   "them*. Put one sentence on what the amendment did in changeNote, and improve that bill's item "
-                  "in today's readout.", ""]
+                  "in today's readout. Record explicit completion in tracker/decisions.json with decision "
+                  "'reviewed_amendment', leginfoId, exact version, and a nonempty reason, even if no analysis change was needed.", ""]
         for r in amended_recs:
             b = tracked[r["bill_id"]]
             lines += [f"### {r['measure']} (data.json id `{b['id']}`) — amended {r['versions'][-1]['date'] if r['versions'] else ''}",
-                      f"Official page: {LEGINFO}{r['bill_id']}", "", "New Legislative Counsel's digest:", "",
+                      f"Official page: {LEGINFO}{r['bill_id']}", f"Version: `{r.get('latest_version_id')}`", "", "New Legislative Counsel's digest:", "",
                       "> " + (r["digest"][:6000] or "(none)"), ""]
     if batch:
         lines += ["", f"## B. Candidate bills to triage ({len(batch)} of {total_pending} pending, highest-scoring first)", "",
@@ -397,7 +414,7 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending):
                   "today's readout. Bills not yet heard can have short impact text; say what is known.",
                   "",
                   "Record EVERY decision in tracker/decisions.json as a JSON list: "
-                  '[{"leginfoId": "...", "measure": "AB 1", "decision": "include"|"exclude", "reason": "short"}]. '
+                  '[{"leginfoId": "...", "version": "exact version below", "measure": "AB 1", "decision": "include"|"exclude", "reason": "short"}]. '
                   "Anything you don't decide stays queued for the next run.", ""]
         for score, lid, r, m in batch:
             stage, status = infer_status(r, today)
@@ -408,6 +425,7 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending):
             house = next((x["house"] for x in r.get("authors") or [] if x.get("role") == "LEAD_AUTHOR"), "")
             lines += [f"### {num} — {r.get('subject') or ''}",
                       f"- leginfoId: `{lid}` · suggested id: `{sid}` · session: {session_label(r['session_year'])}",
+                      f"- version: `{r.get('latest_version_id')}`",
                       f"- lead author: {('Asm. ' if house.startswith('ASSEMBLY') else 'Sen. ' if house.startswith('SENATE') else '')}{lead}",
                       f"- status: {status} (stage {stage}) · matcher score {score} ({m.band}) · suggested topics: {', '.join(sorted(m.topics)) or '-'}",
                       f"- why flagged: {'; '.join(m.reasons[:5])}",
@@ -418,39 +436,97 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending):
 
 
 # ----------------------------------------------------------------------------- finalize
+def validate_data(data):
+    """Reject corrupt current-session records before state or publication changes."""
+    if not isinstance(data, dict) or not isinstance(data.get("bills"), list):
+        raise ValueError("data.json must contain a bills array")
+    seen, official = set(), set()
+    for b in data["bills"]:
+        for k in ("id", "number", "title", "session", "status", "overview", "psychImpact"):
+            if not isinstance(b.get(k), str) or not b[k].strip():
+                raise ValueError(f"Invalid {k}: {b.get('number')}")
+        lid = leginfo_id(b["number"], b["session"])
+        if not lid or b.get("leginfoId") != lid or lid in official or b["id"] in seen:
+            raise ValueError(f"Invalid or duplicate bill identity: {b['number']}")
+        seen.add(b["id"])
+        official.add(lid)
+        if type(b.get("stage")) is not int or not 1 <= b["stage"] <= 7:
+            raise ValueError(f"Invalid stage: {lid}")
+        if b.get("psychImpactLevel") not in ("High", "Medium", "Low"):
+            raise ValueError(f"Invalid impact level: {lid}")
+        for k in ("topics", "supporters", "opponents", "actions", "sources"):
+            if not isinstance(b.get(k), list):
+                raise ValueError(f"Invalid {k}: {lid}")
+        matched = False
+        for source in b["sources"]:
+            if not isinstance(source, dict) or not isinstance(source.get("url"), str):
+                raise ValueError(f"Invalid source: {lid}")
+            u = urlsplit(source["url"])
+            if u.scheme != "https" or not u.hostname:
+                raise ValueError(f"Non-HTTPS or invalid source: {lid}")
+            if u.hostname == "leginfo.legislature.ca.gov" and lid in parse_qs(u.query).get("bill_id", []):
+                matched = True
+        if not matched:
+            raise ValueError(f"Missing exact official bill source: {lid}")
+
+
+def apply_decisions(data, state, decisions, date):
+    """Acknowledge only pending work with matching official ID and version."""
+    if not isinstance(decisions, list):
+        raise ValueError("decisions.json must be a list")
+    bills = {b["leginfoId"]: b for b in data["bills"]}
+    pending = state.setdefault("amendments_pending", {})
+    reviewed = state.setdefault("amendments_reviewed", {})
+    audit = state.setdefault("decision_history", [])
+    ok = 0
+    for d in decisions:
+        if not isinstance(d, dict):
+            raise ValueError("Decision must be an object")
+        lid, dec, version = d.get("leginfoId"), d.get("decision"), d.get("version")
+        reason = d.get("reason")
+        if not isinstance(reason, str) or not reason.strip() or not isinstance(version, str) or not version:
+            print(f"warning: missing version/reason for {lid}; leaving pending")
+            continue
+        if dec == "reviewed_amendment":
+            entry = pending.get(lid)
+            if not entry or entry.get("version") != version or lid not in bills:
+                print(f"warning: stale or unknown amendment {lid}; leaving pending")
+                continue
+            reviewed[lid] = {"version": version, "reviewedAt": date, "reason": reason[:500]}
+            del pending[lid]
+        elif dec in ("include", "exclude"):
+            entry = state["triage"].get(lid)
+            if not entry or entry.get("decision") != "pending" or entry.get("version") != version:
+                print(f"warning: stale or unknown candidate {lid}; leaving pending")
+                continue
+            if (dec == "include") != (lid in bills):
+                print(f"warning: decision conflicts with published data for {lid}; leaving pending")
+                continue
+            entry.update({"decision": dec, "reason": reason[:500], "reviewedAt": date})
+        else:
+            print(f"warning: unknown decision {dec} for {lid}; leaving pending")
+            continue
+        audit.append({"leginfoId": lid, "version": version, "decision": dec, "reason": reason[:500], "reviewedAt": date})
+        ok += 1
+    return ok
+
+
 def cmd_finalize(a):
     data = load_json(DATA, None)
     state = load_json(STATE, {"tracked": {}, "triage": {}})
     decisions = load_json(DECISIONS, [])
-    numbers = {(b.get("number") or "").replace(" ", "").upper() for b in data["bills"]}
-    ok = 0
-    for d in decisions:
-        lid = d.get("leginfoId")
-        if not lid or lid not in state["triage"]:
-            continue
-        dec = d.get("decision")
-        if dec == "include" and (d.get("measure") or "").replace(" ", "").upper() not in numbers:
-            print(f"warning: {d.get('measure')} marked include but not found in data.json; leaving pending")
-            continue
-        if dec in ("include", "exclude"):
-            state["triage"][lid].update({"decision": dec, "reason": (d.get("reason") or "")[:200]})
-            ok += 1
-    # new bills Claude added are now tracked: baseline them on the next run
+    validate_data(data)
+    ok = apply_decisions(data, state, decisions, today_pt().isoformat())
+    remaining = sum(t.get("decision") == "pending" for t in state["triage"].values())
+    amendments = len(state.get("amendments_pending", {}))
     save_json(STATE, state)
-    # Keep the task file (it is committed with tracker/) when nobody worked on it, so the
-    # claude.ai scheduled task can pick it up later; clear it once decisions were recorded.
+    # Preserve the task when any work remains, even on partial or stale decisions.
+    # The next ingestion regenerates it with current versions.
     if os.path.exists(DECISIONS):
         os.remove(DECISIONS)
-        if os.path.exists(TASK):
-            os.remove(TASK)
-    # schema sanity
-    req = ["id", "number", "title", "status", "stage", "topics", "sources"]
-    bad = [b.get("id") for b in data["bills"] if any(k not in b for k in req)]
-    ids = [b.get("id") for b in data["bills"]]
-    dup = {i for i in ids if ids.count(i) > 1}
-    if bad or dup:
-        sys.exit(f"data.json problems: missing fields {bad}, duplicate ids {sorted(dup)}")
-    print(f"recorded {ok} decisions; {sum(1 for t in state['triage'].values() if t.get('decision') == 'pending')} still pending")
+    if not remaining and not amendments and os.path.exists(TASK):
+        os.remove(TASK)
+    print(f"recorded {ok} decisions; {remaining} candidates and {amendments} amendments still pending")
 
 
 if __name__ == "__main__":
