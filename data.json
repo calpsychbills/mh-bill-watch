@@ -1991,6 +1991,46 @@
    "updatedAt": "2026-12-08",
    "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
    "leginfoId": "202720280SB9"
+  },
+  {
+   "id": "ab60",
+   "number": "AB 60",
+   "title": "Employment: paid reproductive loss leave",
+   "author": "Asm. Michelle Rodriguez",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting legislative consideration; no hearing confirmed.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "workplace",
+    "health",
+    "rights"
+   ],
+   "overview": "As introduced, AB 60 would require paid leave for the five days of reproductive loss leave currently protected by California law. It would also broaden the definition of a reproductive loss event, including specified abortions and the date a prospective parent learns of a loss or failed event. The proposal is not enacted law.",
+   "psychImpact": "Potentially relevant to psychologists supporting clients through reproductive grief or advising employers on workplace wellbeing; the bill does not directly change psychology practice.",
+   "otherMhImpact": "May affect leave-related support for clients and employees experiencing reproductive loss.",
+   "mhImpact": "Paid leave could reduce financial pressure during bereavement. This is an anticipated policy effect, not a demonstrated outcome of the proposal.",
+   "healthImpact": "No direct changes to healthcare reimbursement or clinical scope identified in the supplied digest.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor committee referral and amendments.",
+    "Review proposed leave provisions alongside existing law."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo; digest in tracker queue)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB60"
+    },
+    {
+     "label": "LegiScan introduction and sponsor information",
+     "url": "https://legiscan.com/CA/bill/AB60/2027"
+    }
+   ],
+   "updatedAt": "2026-12-09",
+   "changeNote": "Proposed addition in editorial pilot; official digest reviewed, direct LegInfo page unavailable.",
+   "leginfoId": "202720280AB60"
   }
  ],
  "leaders": [
@@ -2204,6 +2244,12 @@
      "number": "AB 28",
      "title": "Introduced",
      "text": "From printer. May be heard in committee January 7."
+    },
+    {
+     "billId": "ab60",
+     "number": "AB 60",
+     "title": "Proposed addition: reproductive loss leave",
+     "text": "Editorial pilot: proposal would make existing reproductive loss leave paid and expand qualifying events."
     }
    ],
    "next": [
