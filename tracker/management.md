@@ -9,7 +9,7 @@ For each candidate record bill ID (leginfoId), measure, session, version, includ
 
 ## Pilot operating procedure
 - Daily, after the GitHub morning ingestion, inspect main and report review proposals, amendments, hearing changes, and data health.
-- Sunday: include regulatory guidance, documented stakeholder positions, leadership and verified California news.
+- Daily: follow tracker/news_research.md, check automated news collection and propose source-reviewed news entries. Sunday: expand to regulatory guidance, documented stakeholder positions, leadership and research evidence.
 - Run python3 scripts/management_audit.py from a repository checkout when available; otherwise reproduce the checks from the three JSON files. Treat warnings as investigation leads, not proof of a data error.
 - Scheduled access is not guaranteed by interactive connector access. A successful pilot must show actual source reads and a dated report. Never pretend a missing connector worked.
 - No writes by the scheduled manager in shadow mode. No overlapping editorial writers. No new paid API.

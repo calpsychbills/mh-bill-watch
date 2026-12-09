@@ -21,4 +21,7 @@ The optional Claude API steps require `ANTHROPIC_API_KEY`; without it, daily off
 ## AI management handoff (Build 1)
 ChatGPT is being introduced in read-only shadow mode without new paid services. See [AGENTS.md](AGENTS.md) and [management handoff](tracker/management.md). The existing external reviewer stays in place until scheduled access is verified and the owner confirms cutover. Run `python3 scripts/management_audit.py` for a read-only health report.
 
+## News intelligence (Build 1B)
+The free daily Google News RSS collector searches bill numbers and seven broader California policy topics. The News tab distinguishes direct bill coverage, related policy and emerging legislation, and source-reviewed articles. Automated headlines are not verified bill-status evidence. The historical curated feed is retained, and the new `news_intelligence.json` is reserved for reviewed research under [the news research protocol](tracker/news_research.md). Run `python3 -m unittest discover -s tests -p 'test_news*.py'` and `python3 scripts/validate_news.py` to check the news code and reviewed data.
+
 Impact ratings and suggested actions are analysis based on public sources, not legal advice.
