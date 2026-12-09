@@ -519,7 +519,7 @@
    "decision": "include",
    "measure": "AB 1",
    "reason": "user: add all 28 flagged bills",
-   "score": 10.0,
+   "score": 10,
    "since": "2026-12-08",
    "version": "20270AB199INT"
   },
@@ -527,7 +527,7 @@
    "decision": "exclude",
    "measure": "AB 10",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB1099INT"
   },
@@ -535,7 +535,7 @@
    "decision": "include",
    "measure": "AB 11",
    "reason": "owner decision: Consumer privacy: ban on selling or sharing personal information",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB1199INT"
   },
@@ -543,7 +543,7 @@
    "decision": "exclude",
    "measure": "AB 12",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB1299INT"
   },
@@ -551,7 +551,7 @@
    "decision": "include",
    "measure": "AB 13",
    "reason": "user: add all 28 flagged bills",
-   "score": 10.0,
+   "score": 10,
    "since": "2026-12-08",
    "version": "20270AB1399INT"
   },
@@ -583,7 +583,7 @@
    "decision": "include",
    "measure": "AB 17",
    "reason": "owner decision: Ending sex offender registration: hearings and treatment completion",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB1799INT"
   },
@@ -591,7 +591,7 @@
    "decision": "include",
    "measure": "AB 18",
    "reason": "owner decision: Child support arrears forgiveness program",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB1899INT"
   },
@@ -599,7 +599,7 @@
    "decision": "include",
    "measure": "AB 19",
    "reason": "owner decision: California Indian Freedom Act: tribal religious practice",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB1999INT"
   },
@@ -623,7 +623,7 @@
    "decision": "include",
    "measure": "AB 21",
    "reason": "user: add all 28 flagged bills",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270AB2199INT"
   },
@@ -631,7 +631,7 @@
    "decision": "include",
    "measure": "AB 22",
    "reason": "owner decision: Licensed Physicians from Mexico Program: renewable licenses",
-   "score": 4.0,
+   "score": 4,
    "since": "2026-12-08",
    "version": "20270AB2299INT"
   },
@@ -639,7 +639,7 @@
    "decision": "include",
    "measure": "AB 23",
    "reason": "owner decision: Los Angeles County Department of Public Health: audit recommendations",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB2399INT"
   },
@@ -647,7 +647,7 @@
    "decision": "include",
    "measure": "AB 24",
    "reason": "user: add all 28 flagged bills",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270AB2499INT"
   },
@@ -655,7 +655,7 @@
    "decision": "include",
    "measure": "AB 25",
    "reason": "reconsidered: AI trained on clinicians' work; user review",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270AB2599INT"
   },
@@ -663,7 +663,7 @@
    "decision": "include",
    "measure": "AB 26",
    "reason": "owner decision: Crimes committed using AI: liability as a party",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB2699INT"
   },
@@ -671,7 +671,7 @@
    "decision": "exclude",
    "measure": "AB 27",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB2799INT"
   },
@@ -679,7 +679,7 @@
    "decision": "include",
    "measure": "AB 28",
    "reason": "reconsidered under broader standard; user review",
-   "score": 6.0,
+   "score": 6,
    "since": "2026-12-08",
    "version": "20270AB2899INT"
   },
@@ -687,7 +687,7 @@
    "decision": "exclude",
    "measure": "AB 29",
    "reason": "owner decision: skipped",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB2999INT"
   },
@@ -695,7 +695,7 @@
    "decision": "include",
    "measure": "AB 3",
    "reason": "owner decision: Social Housing Act",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB399INT"
   },
@@ -703,7 +703,7 @@
    "decision": "exclude",
    "measure": "AB 30",
    "reason": "owner: AI research infrastructure, no rules on AI or people",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270AB3099INT"
   },
@@ -711,7 +711,7 @@
    "decision": "include",
    "measure": "AB 31",
    "reason": "owner decision: Misdemeanor diversion: DMV notice",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3199INT"
   },
@@ -719,7 +719,7 @@
    "decision": "include",
    "measure": "AB 32",
    "reason": "owner decision: Chiquita Canyon landfill disaster: support for residents",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3299INT"
   },
@@ -727,7 +727,7 @@
    "decision": "exclude",
    "measure": "AB 33",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3399INT"
   },
@@ -735,7 +735,7 @@
    "decision": "exclude",
    "measure": "AB 34",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3499INT"
   },
@@ -743,7 +743,7 @@
    "decision": "exclude",
    "measure": "AB 35",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3599INT"
   },
@@ -751,7 +751,7 @@
    "decision": "include",
    "measure": "AB 36",
    "reason": "owner decision: Parents' liability for minors' willful misconduct (placeholder)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3699INT"
   },
@@ -767,7 +767,7 @@
    "decision": "exclude",
    "measure": "AB 38",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3899INT"
   },
@@ -775,7 +775,7 @@
    "decision": "include",
    "measure": "AB 39",
    "reason": "inclusion_rules.md: Public Safety Data Integrity and Accountability Act: license plate reader data",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB3999INT"
   },
@@ -783,7 +783,7 @@
    "decision": "exclude",
    "measure": "AB 4",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB499INT"
   },
@@ -791,7 +791,7 @@
    "decision": "include",
    "measure": "AB 40",
    "reason": "owner decision: Disaster assistance for food banks and community organizations",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4099INT"
   },
@@ -799,7 +799,7 @@
    "decision": "exclude",
    "measure": "AB 41",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4199INT"
   },
@@ -807,7 +807,7 @@
    "decision": "exclude",
    "measure": "AB 42",
    "reason": "owner decision: zoning detail",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4299INT"
   },
@@ -815,7 +815,7 @@
    "decision": "exclude",
    "measure": "AB 43",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4399INT"
   },
@@ -823,7 +823,7 @@
    "decision": "include",
    "measure": "AB 44",
    "reason": "reconsidered under broader standard; user review",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270AB4499INT"
   },
@@ -831,7 +831,7 @@
    "decision": "exclude",
    "measure": "AB 45",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4599INT"
   },
@@ -839,7 +839,7 @@
    "decision": "include",
    "measure": "AB 46",
    "reason": "owner decision: Health inspections of private detention facilities",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4699INT"
   },
@@ -847,7 +847,7 @@
    "decision": "exclude",
    "measure": "AB 47",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4799INT"
   },
@@ -855,7 +855,7 @@
    "decision": "include",
    "measure": "AB 48",
    "reason": "inclusion_rules.md: Emergency alerts for vulnerable people during extreme heat",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4899INT"
   },
@@ -863,7 +863,7 @@
    "decision": "exclude",
    "measure": "AB 49",
    "reason": "owner decision: penalty timing",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB4999INT"
   },
@@ -871,7 +871,7 @@
    "decision": "include",
    "measure": "AB 5",
    "reason": "reconsidered under broader standard; user review",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270AB599INT"
   },
@@ -879,7 +879,7 @@
    "decision": "include",
    "measure": "AB 50",
    "reason": "owner decision: Housing Accountability Act (intent bill)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB5099INT"
   },
@@ -887,7 +887,7 @@
    "decision": "include",
    "measure": "AB 51",
    "reason": "inclusion_rules.md: Child welfare services accountability",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB5199INT"
   },
@@ -895,73 +895,89 @@
    "decision": "exclude",
    "measure": "AB 52",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB5299INT"
   },
   "202720280AB53": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 53",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5399INT"
+   "version": "20270AB5399INT",
+   "reason": "Narrow technical change to pesticide notification timing; no specific mental health or access provision.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB54": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 54",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5499INT"
+   "version": "20270AB5499INT",
+   "reason": "Utility tax and charge intent proposal; primarily rate and tax mechanics without a defined vulnerable-population or care provision.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB55": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 55",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5599INT"
+   "version": "20270AB5599INT",
+   "reason": "Specific highway off-ramp closure and community consultation; infrastructure mechanics.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB56": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 56",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5699INT"
+   "version": "20270AB5699INT",
+   "reason": "Close call: educational opportunity can affect child wellbeing; intent language only.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB57": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 57",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5799INT"
+   "version": "20270AB5799INT",
+   "reason": "Community disaster preparedness and protection of people at risk.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB58": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 58",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5899INT"
+   "version": "20270AB5899INT",
+   "reason": "Wildlife habitat incentives; no substantive mental health, access or vulnerable-population provision.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB59": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "AB 59",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5999INT"
+   "version": "20270AB5999INT",
+   "reason": "Narrow increase from 36 to 38 training hours for long-term care ombudspeople, without substantive access or protection changes.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB6": {
    "decision": "include",
    "measure": "AB 6",
    "reason": "inclusion_rules.md: California Housing Security Act: housing subsidy pilot",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB699INT"
   },
   "202720280AB60": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "AB 60",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB6099INT"
+   "version": "20270AB6099INT",
+   "reason": "Reproductive grief, workplace support and financial security.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280AB7": {
    "decision": "include",
@@ -975,7 +991,7 @@
    "decision": "include",
    "measure": "AB 8",
    "reason": "inclusion_rules.md: Demographic data collection categories (placeholder)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270AB899INT"
   },
@@ -983,7 +999,7 @@
    "decision": "exclude",
    "measure": "AB 9",
    "reason": "owner: plan mechanics (surrogacy reimbursement)",
-   "score": 9.0,
+   "score": 9,
    "since": "2026-12-08",
    "version": "20270AB999INT"
   },
@@ -991,7 +1007,7 @@
    "decision": "include",
    "measure": "SB 1",
    "reason": "CARE Act/LPS coordination",
-   "score": 63.0,
+   "score": 63,
    "since": "2026-12-08",
    "version": "20270SB199INT"
   },
@@ -999,7 +1015,7 @@
    "decision": "exclude",
    "measure": "SB 10",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB1099INT"
   },
@@ -1007,7 +1023,7 @@
    "decision": "include",
    "measure": "SB 11",
    "reason": "user: add all 28 flagged bills",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270SB1199INT"
   },
@@ -1015,7 +1031,7 @@
    "decision": "include",
    "measure": "SB 12",
    "reason": "reconsidered: psychiatric hospitals and CMIA; user review",
-   "score": 21.0,
+   "score": 21,
    "since": "2026-12-08",
    "version": "20270SB1299INT"
   },
@@ -1031,7 +1047,7 @@
    "decision": "exclude",
    "measure": "SB 14",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB1499INT"
   },
@@ -1039,7 +1055,7 @@
    "decision": "include",
    "measure": "SB 15",
    "reason": "inclusion_rules.md: Domestic violence: electronic monitoring of accused abusers",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB1599INT"
   },
@@ -1047,7 +1063,7 @@
    "decision": "exclude",
    "measure": "SB 16",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB1699INT"
   },
@@ -1055,7 +1071,7 @@
    "decision": "exclude",
    "measure": "SB 17",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB1799INT"
   },
@@ -1063,7 +1079,7 @@
    "decision": "include",
    "measure": "SB 18",
    "reason": "inclusion_rules.md: Pupil discipline: expulsion agreements",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB1899INT"
   },
@@ -1071,7 +1087,7 @@
    "decision": "include",
    "measure": "SB 19",
    "reason": "inclusion_rules.md: Homelessness prevention (intent bill)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB1999INT"
   },
@@ -1079,7 +1095,7 @@
    "decision": "exclude",
    "measure": "SB 2",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB299INT"
   },
@@ -1095,7 +1111,7 @@
    "decision": "include",
    "measure": "SB 21",
    "reason": "user: add all 28 flagged bills",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270SB2199INT"
   },
@@ -1103,7 +1119,7 @@
    "decision": "exclude",
    "measure": "SB 22",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB2299INT"
   },
@@ -1111,7 +1127,7 @@
    "decision": "include",
    "measure": "SB 23",
    "reason": "reconsidered under broader standard; user review",
-   "score": 25.0,
+   "score": 25,
    "since": "2026-12-08",
    "version": "20270SB2399INT"
   },
@@ -1119,7 +1135,7 @@
    "decision": "include",
    "measure": "SB 24",
    "reason": "inclusion_rules.md: State Action for Facilitation on Encampments (SAFE) Task Force",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB2499INT"
   },
@@ -1127,7 +1143,7 @@
    "decision": "exclude",
    "measure": "SB 25",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB2599INT"
   },
@@ -1135,7 +1151,7 @@
    "decision": "include",
    "measure": "SB 26",
    "reason": "inclusion_rules.md: Privacy: wearable recording devices",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB2699INT"
   },
@@ -1151,7 +1167,7 @@
    "decision": "include",
    "measure": "SB 28",
    "reason": "user: add all 28 flagged bills",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270SB2899INT"
   },
@@ -1159,7 +1175,7 @@
    "decision": "include",
    "measure": "SB 29",
    "reason": "user: add all 28 flagged bills",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270SB2999INT"
   },
@@ -1167,7 +1183,7 @@
    "decision": "exclude",
    "measure": "SB 3",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB399INT"
   },
@@ -1175,7 +1191,7 @@
    "decision": "include",
    "measure": "SB 30",
    "reason": "consent before personal data trains AI; Padilla",
-   "score": 7.0,
+   "score": 7,
    "since": "2026-12-08",
    "version": "20270SB3099INT"
   },
@@ -1183,7 +1199,7 @@
    "decision": "exclude",
    "measure": "SB 31",
    "reason": "inclusion_rules.md: no plausible path to mental health, safety, rights or care",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB3199INT"
   },
@@ -1191,7 +1207,7 @@
    "decision": "exclude",
    "measure": "SB 32",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB3299INT"
   },
@@ -1199,7 +1215,7 @@
    "decision": "include",
    "measure": "SB 33",
    "reason": "inclusion_rules.md: Civil Rights Council: membership and authority",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB3399INT"
   },
@@ -1207,7 +1223,7 @@
    "decision": "include",
    "measure": "SB 34",
    "reason": "inclusion_rules.md: Restitution reform (intent bill)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB3499INT"
   },
@@ -1215,37 +1231,45 @@
    "decision": "include",
    "measure": "SB 35",
    "reason": "inclusion_rules.md: UC medical school branch campus in Kern County: feasibility study",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB3599INT"
   },
   "202720280SB36": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 36",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3699INT"
+   "version": "20270SB3699INT",
+   "reason": "Privacy, surveillance and civil rights; intent language only.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280SB37": {
-   "decision": "pending",
+   "decision": "exclude",
    "measure": "SB 37",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3799INT"
+   "version": "20270SB3799INT",
+   "reason": "General digital advertising intent proposal; no specific AI, privacy, health or vulnerable-population provision yet.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280SB38": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 38",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3899INT"
+   "version": "20270SB3899INT",
+   "reason": "Immigrant privacy and housing security.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280SB39": {
-   "decision": "pending",
+   "decision": "include",
    "measure": "SB 39",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3999INT"
+   "version": "20270SB3999INT",
+   "reason": "Close call: explicit household affordability and basic security, not merely infrastructure mechanics.",
+   "reviewedAt": "2026-12-09"
   },
   "202720280SB4": {
    "decision": "include",
@@ -1259,7 +1283,7 @@
    "decision": "include",
    "measure": "SB 5",
    "reason": "inclusion_rules.md: Lowering the DUI limit to 0.05% blood alcohol",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB599INT"
   },
@@ -1275,7 +1299,7 @@
    "decision": "exclude",
    "measure": "SB 7",
    "reason": "inclusion_rules.md: technical or no clear mental health path (close call)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB799INT"
   },
@@ -1291,9 +1315,97 @@
    "decision": "include",
    "measure": "SB 9",
    "reason": "inclusion_rules.md: License plate readers: oversight of surveillance technology (intent bill)",
-   "score": 0.0,
+   "score": 0,
    "since": "2026-12-08",
    "version": "20270SB999INT"
   }
- }
+ },
+ "decision_history": [
+  {
+   "leginfoId": "202720280AB56",
+   "version": "20270AB5699INT",
+   "decision": "include",
+   "reason": "Close call: educational opportunity can affect child wellbeing; intent language only.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280AB57",
+   "version": "20270AB5799INT",
+   "decision": "include",
+   "reason": "Community disaster preparedness and protection of people at risk.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280AB60",
+   "version": "20270AB6099INT",
+   "decision": "include",
+   "reason": "Reproductive grief, workplace support and financial security.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280SB36",
+   "version": "20270SB3699INT",
+   "decision": "include",
+   "reason": "Privacy, surveillance and civil rights; intent language only.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280SB38",
+   "version": "20270SB3899INT",
+   "decision": "include",
+   "reason": "Immigrant privacy and housing security.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280SB39",
+   "version": "20270SB3999INT",
+   "decision": "include",
+   "reason": "Close call: explicit household affordability and basic security, not merely infrastructure mechanics.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280AB53",
+   "version": "20270AB5399INT",
+   "decision": "exclude",
+   "reason": "Narrow technical change to pesticide notification timing; no specific mental health or access provision.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280AB54",
+   "version": "20270AB5499INT",
+   "decision": "exclude",
+   "reason": "Utility tax and charge intent proposal; primarily rate and tax mechanics without a defined vulnerable-population or care provision.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280AB55",
+   "version": "20270AB5599INT",
+   "decision": "exclude",
+   "reason": "Specific highway off-ramp closure and community consultation; infrastructure mechanics.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280AB58",
+   "version": "20270AB5899INT",
+   "decision": "exclude",
+   "reason": "Wildlife habitat incentives; no substantive mental health, access or vulnerable-population provision.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280AB59",
+   "version": "20270AB5999INT",
+   "decision": "exclude",
+   "reason": "Narrow increase from 36 to 38 training hours for long-term care ombudspeople, without substantive access or protection changes.",
+   "reviewedAt": "2026-12-09"
+  },
+  {
+   "leginfoId": "202720280SB37",
+   "version": "20270SB3799INT",
+   "decision": "exclude",
+   "reason": "General digital advertising intent proposal; no specific AI, privacy, health or vulnerable-population provision yet.",
+   "reviewedAt": "2026-12-09"
+  }
+ ],
+ "amendments_pending": {},
+ "amendments_reviewed": {}
 }

@@ -1,9 +1,9 @@
-# Management handoff — Build 1
+# Management handoff — Build 4
 
-Status: shadow pilot; no paid API. The existing official GitHub ingestion remains the sole mechanical writer. The existing Claude external scheduled review is not assumed disabled.
+Status: owner-authorized interactive editorial publication; no paid API. On December 9, 2026 the owner confirmed Claude is no longer involved. ChatGPT is the editorial manager. The first independent scheduled run must still be verified before unattended publication. GitHub ingestion remains the mechanical writer.
 
 ## Editorial interface (provider-neutral contract)
-The existing tracker/claude_task.md is a legacy filename, not a dependency on an AI provider. It contains official digests and review instructions. Read it as the current editorial queue, together with tracker/state.json (pending decisions and versions), tracker/last_run.json (download/run summary), tracker/inclusion_rules.md (owner policy) and data.json (published data). Do not rename the legacy file while the existing worker may still read it. Never infer a successful review merely from absence of the task file.
+The existing tracker/claude_task.md is a legacy filename, not a dependency on an AI provider. It contains official digests and review instructions. Read it as the current editorial queue, together with tracker/state.json (pending decisions and versions), tracker/last_run.json (download/run summary), tracker/inclusion_rules.md (owner policy) and data.json (published data). Retain this filename for existing tracker compatibility. Never infer a successful review merely from absence of the task file.
 
 For each candidate record bill ID (leginfoId), measure, session, version, include/exclude, rationale and primary source. For an amendment, preserve prior analysis until replacement has been verified. A new included bill needs all existing schema fields, correct current status and official source; distinguish facts from analysis. For write-mode integration the finalize command expects tracker/decisions.json with leginfoId, exact version, decision and nonempty reason. Candidate decisions are include/exclude; tracked amendments require reviewed_amendment. Only matching pending versions are accepted. Acknowledgements are retained in decision_history. This validates identities and version, not substantive legal accuracy.
 
@@ -12,13 +12,13 @@ For each candidate record bill ID (leginfoId), measure, session, version, includ
 - Daily: follow tracker/news_research.md, check automated news collection and propose source-reviewed news entries. Sunday: expand to regulatory guidance, documented stakeholder positions, leadership and research evidence.
 - Run python3 scripts/management_audit.py from a repository checkout when available; otherwise reproduce the checks from the three JSON files. Treat warnings as investigation leads, not proof of a data error.
 - Scheduled access is not guaranteed by interactive connector access. A successful pilot must show actual source reads and a dated report. Never pretend a missing connector worked.
-- No writes by the scheduled manager in shadow mode. No overlapping editorial writers. No new paid API.
+- No unattended production writes until the independent scheduled test passes and publication is enabled. Interactive owner-authorized PRs are permitted. No overlapping editorial writers or paid API.
 
 ## Cutover gates
 1. Successful scheduled read-only run with current commit and verifiable results.
-2. Owner confirms external Claude schedule is paused (and optional paid Claude workflow is not active).
+2. Completed December 9: owner confirms Claude is no longer involved; paid daily and weekly workflow paths are retired.
 3. Build 2 introduces durable amendment and candidate queues, explicit version-matched acknowledgements, identity/source validation and a daily writer conflict guard. Verify pull-request checks and test actual scheduled access before cutover. External editors must follow the new versioned protocol; older acknowledgements remain pending rather than being guessed.
-4. Test one isolated editorial PR with source-backed changes and passing checks. Owner approves production write policy.
+4. Completed test: draft PR #4 passed automated checks on actual proposed bill and news records. Owner authorized the first interactive production publication on December 9.
 5. Publish only after verifying current main and tests. Keep GitHub ingestion intact; roll back editorial changes via a normal revert, never force push. Record the transition and date here.
 
 ## Escalation and maintenance

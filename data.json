@@ -1991,6 +1991,246 @@
    "updatedAt": "2026-12-08",
    "changeNote": "Introduced Dec. 7, 2026; added under the updated inclusion rules.",
    "leginfoId": "202720280SB9"
+  },
+  {
+   "id": "ab56",
+   "number": "AB 56",
+   "title": "Education savings accounts (intent bill)",
+   "author": "Asm. DeMaio",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting legislative consideration; no hearing confirmed.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "schools",
+    "youth",
+    "economic security"
+   ],
+   "overview": "Would express the Legislature's intent to create education savings accounts to give parents access to higher-performing schools. The bill has no operative program details yet.",
+   "psychImpact": "Educational access and school environments matter for child development and wellbeing; no direct change to psychology practice is specified.",
+   "otherMhImpact": "Related implications for other mental health professionals are indirect; no new clinical duties identified in the introduced digest.",
+   "mhImpact": "Eligibility, funding and implications for special education or access are not yet specified.",
+   "healthImpact": "No direct change to healthcare reimbursement or clinical scope identified in the introduced digest.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor committee referral and amendments.",
+    "Review the official bill text as details develop."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo; digest from official ingestion)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB56"
+    },
+    {
+     "label": "LegiScan introduction and status",
+     "url": "https://legiscan.com/CA/bill/AB56/2027"
+    }
+   ],
+   "updatedAt": "2026-12-09",
+   "changeNote": "Added after review of the introduced Legislative Counsel digest.",
+   "leginfoId": "202720280AB56"
+  },
+  {
+   "id": "ab57",
+   "number": "AB 57",
+   "title": "Community wildfire preparedness strategy",
+   "author": "Asm. Bennett",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting legislative consideration; no hearing confirmed.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "disasters",
+    "families"
+   ],
+   "overview": "Would require a statewide community wildfire preparedness strategy by July 1, 2028, and every five years thereafter, developed with state agencies and research from two or three California universities.",
+   "psychImpact": "Disaster preparedness may inform trauma prevention, community resilience and continuity planning; no clinical duties are created.",
+   "otherMhImpact": "Related implications for other mental health professionals are indirect; no new clinical duties identified in the introduced digest.",
+   "mhImpact": "Potential benefits for community safety and disaster-related stress; mental health services are not specified.",
+   "healthImpact": "No direct change to healthcare reimbursement or clinical scope identified in the introduced digest.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor committee referral and amendments.",
+    "Review the official bill text as details develop."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo; digest from official ingestion)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB57"
+    },
+    {
+     "label": "LegiScan introduction and status",
+     "url": "https://legiscan.com/CA/bill/AB57/2027"
+    }
+   ],
+   "updatedAt": "2026-12-09",
+   "changeNote": "Added after review of the introduced Legislative Counsel digest.",
+   "leginfoId": "202720280AB57"
+  },
+  {
+   "id": "ab60",
+   "number": "AB 60",
+   "title": "Paid reproductive loss leave",
+   "author": "Asm. Michelle Rodriguez",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting legislative consideration; no hearing confirmed.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "labor",
+    "perinatal",
+    "families",
+    "economic security"
+   ],
+   "overview": "Would make the existing five days of reproductive loss leave paid and expand the definition of qualifying events, including specified abortions and the date a prospective parent learns of a loss or failed event.",
+   "psychImpact": "Relevant to psychologists supporting reproductive grief or consulting on employee wellbeing; no direct clinical practice change.",
+   "otherMhImpact": "Related implications for other mental health professionals are indirect; no new clinical duties identified in the introduced digest.",
+   "mhImpact": "Paid leave could reduce financial pressure during bereavement; this is a potential benefit, not an established outcome of the bill.",
+   "healthImpact": "No direct change to healthcare reimbursement or clinical scope identified in the introduced digest.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor committee referral and amendments.",
+    "Review the official bill text as details develop."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo; digest from official ingestion)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB60"
+    },
+    {
+     "label": "LegiScan introduction and status",
+     "url": "https://legiscan.com/CA/bill/AB60/2027"
+    }
+   ],
+   "updatedAt": "2026-12-09",
+   "changeNote": "Added after review of the introduced Legislative Counsel digest.",
+   "leginfoId": "202720280AB60"
+  },
+  {
+   "id": "sb36",
+   "number": "SB 36",
+   "title": "Fusion centers: civil rights and privacy (intent bill)",
+   "author": "Sen. Cervantes",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting legislative consideration; no hearing confirmed.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "privacy",
+    "surveillance",
+    "civil rights"
+   ],
+   "overview": "Would express intent to establish safeguards for fusion centers and require comprehensive privacy, civil rights and civil liberties policies. Operative requirements have not yet been drafted.",
+   "psychImpact": "Potentially relevant to confidentiality, trust in public institutions and vulnerable communities; no clinical records rules are specified.",
+   "otherMhImpact": "Related implications for other mental health professionals are indirect; no new clinical duties identified in the introduced digest.",
+   "mhImpact": "May affect privacy and civil liberties, with potential consequences for perceived safety and trust.",
+   "healthImpact": "No direct change to healthcare reimbursement or clinical scope identified in the introduced digest.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor committee referral and amendments.",
+    "Review the official bill text as details develop."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo; digest from official ingestion)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB36"
+    },
+    {
+     "label": "LegiScan introduction and status",
+     "url": "https://legiscan.com/CA/bill/SB36/2027"
+    }
+   ],
+   "updatedAt": "2026-12-09",
+   "changeNote": "Added after review of the introduced Legislative Counsel digest.",
+   "leginfoId": "202720280SB36"
+  },
+  {
+   "id": "sb38",
+   "number": "SB 38",
+   "title": "Housing: citizenship and immigration information",
+   "author": "Sen. Valencia",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting legislative consideration; no hearing confirmed.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "housing",
+    "immigration",
+    "privacy",
+    "economic security"
+   ],
+   "overview": "Would require state consultation with public housing agencies to limit personal information collection and sharing to legal requirements, address third-party disclosures where feasible and assist with challenges to improper federal requests.",
+   "psychImpact": "May matter to clinicians working with immigrant families experiencing housing insecurity or fear about disclosure; no direct clinical practice change.",
+   "otherMhImpact": "Related implications for other mental health professionals are indirect; no new clinical duties identified in the introduced digest.",
+   "mhImpact": "Potentially reduces privacy-related barriers to housing assistance; effects would depend on implementation.",
+   "healthImpact": "No direct change to healthcare reimbursement or clinical scope identified in the introduced digest.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor committee referral and amendments.",
+    "Review the official bill text as details develop."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo; digest from official ingestion)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB38"
+    },
+    {
+     "label": "LegiScan introduction and status",
+     "url": "https://legiscan.com/CA/bill/SB38/2027"
+    }
+   ],
+   "updatedAt": "2026-12-09",
+   "changeNote": "Added after review of the introduced Legislative Counsel digest.",
+   "leginfoId": "202720280SB38"
+  },
+  {
+   "id": "sb39",
+   "number": "SB 39",
+   "title": "Water affordability and system stabilization",
+   "author": "Sen. Soria",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Awaiting legislative consideration; no hearing confirmed.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "economic security",
+    "families"
+   ],
+   "overview": "Would establish a trust and funds supporting long-term water affordability and community water infrastructure, contingent on legislative funding, including grant provisions for financially strained systems.",
+   "psychImpact": "Indirect relevance through household financial stress and basic necessities; no direct practice change.",
+   "otherMhImpact": "Related implications for other mental health professionals are indirect; no new clinical duties identified in the introduced digest.",
+   "mhImpact": "Could reduce water-related financial hardship over time; no immediate rate reduction is guaranteed.",
+   "healthImpact": "No direct change to healthcare reimbursement or clinical scope identified in the introduced digest.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor committee referral and amendments.",
+    "Review the official bill text as details develop."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo; digest from official ingestion)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB39"
+    },
+    {
+     "label": "LegiScan introduction and status",
+     "url": "https://legiscan.com/CA/bill/SB39/2027"
+    }
+   ],
+   "updatedAt": "2026-12-09",
+   "changeNote": "Added after review of the introduced Legislative Counsel digest.",
+   "leginfoId": "202720280SB39"
   }
  ],
  "leaders": [
@@ -2119,7 +2359,7 @@
    "date": "2026-12-09",
    "dateLabel": "Wednesday, Dec. 9, 2026",
    "headline": "14 updates on tracked bills",
-   "summary": "Official legislative records show new action on tracked bills; details below. New bills are being reviewed for the tracker.",
+   "summary": "Official legislative records show new action on tracked bills; details below. Six additional bills were added after editorial review; six other measures were screened out.",
    "items": [
     {
      "billId": "sb1",
@@ -2204,6 +2444,42 @@
      "number": "AB 28",
      "title": "Introduced",
      "text": "From printer. May be heard in committee January 7."
+    },
+    {
+     "billId": "ab56",
+     "number": "AB 56",
+     "title": "Added to tracker",
+     "text": "Education savings accounts (intent bill) — Close call: educational opportunity can affect child wellbeing; intent language only."
+    },
+    {
+     "billId": "ab57",
+     "number": "AB 57",
+     "title": "Added to tracker",
+     "text": "Community wildfire preparedness strategy — Community disaster preparedness and protection of people at risk."
+    },
+    {
+     "billId": "ab60",
+     "number": "AB 60",
+     "title": "Added to tracker",
+     "text": "Paid reproductive loss leave — Reproductive grief, workplace support and financial security."
+    },
+    {
+     "billId": "sb36",
+     "number": "SB 36",
+     "title": "Added to tracker",
+     "text": "Fusion centers: civil rights and privacy (intent bill) — Privacy, surveillance and civil rights; intent language only."
+    },
+    {
+     "billId": "sb38",
+     "number": "SB 38",
+     "title": "Added to tracker",
+     "text": "Housing: citizenship and immigration information — Immigrant privacy and housing security."
+    },
+    {
+     "billId": "sb39",
+     "number": "SB 39",
+     "title": "Added to tracker",
+     "text": "Water affordability and system stabilization — Close call: explicit household affordability and basic security, not merely infrastructure mechanics."
     }
    ],
    "next": [
