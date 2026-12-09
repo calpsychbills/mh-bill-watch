@@ -121,13 +121,19 @@ const check = (c,msg)=>assert.ok(c,msg);
       check(await page.evaluate(()=>JSON.parse(localStorage.getItem("mhbw.actForm")).email==="test@example.invalid"),"opt-in local contact storage");
       await page.locator("#dRemember").uncheck();
       check(await page.evaluate(()=>!JSON.parse(localStorage.getItem("mhbw.actForm")||"{}").email),"opt-out clears contact details");
+      const originalBill=await page.locator("#actBill").inputValue();
+      const otherBill=data.bills.find(b=>b.id!==originalBill).id;
+      page.once("dialog",dialog=>dialog.dismiss());
+      await page.locator("#actBill").selectOption(otherBill);
+      check(await page.locator("#actBill").inputValue()===originalBill,"switch cancellation preserves bill");
+      check(await page.locator("#dOut").inputValue()==="My edited message","switch cancellation preserves draft");
       check(await noOverflow(),"take action layout fits viewport "+width);
       // Simulate stage changes using local fixture data only; never alter the repository data.
       const fixture=JSON.parse(JSON.stringify(data));
       const samples=[[1,"Introduced"],[2,"In committee"],[3,"In Appropriations"],[4,"Passed first house"],[5,"In second house"],[6,"On Governor's desk"],[7,"Signed"],[7,"Vetoed"],[7,"Died"]];
       samples.forEach(([stage,status],i)=>{fixture.bills[i].stage=stage;fixture.bills[i].status=status});
       await page.route("**/data.json?*",route=>route.fulfill({status:200,contentType:"application/json",body:JSON.stringify(fixture)}));
-      await page.goto(url+"#act");
+      await page.reload();
       await page.locator("#dPos").waitFor();
       for(let i=0;i<samples.length;i++){
         const [stage,status]=samples[i];
