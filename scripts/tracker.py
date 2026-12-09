@@ -195,6 +195,8 @@ def cmd_run(a):
         recs = {r["bill_id"]: r for r in map(json.loads, gzip.open(a.zip, "rt", encoding="utf-8"))}
     else:
         recs = {r["bill_id"]: r for r in iter_records(zipfile.ZipFile(a.zip), all_versions=True, max_body=60_000)}
+    if not recs:
+        raise ValueError("Official download contains no measures; refusing to publish")
     sessions = sorted({r["session_year"] for r in recs.values()})
     print(f"{len(recs)} measures in file; sessions {sessions}")
 
@@ -248,8 +250,12 @@ def cmd_run(a):
             if b.get("nextStep") != ns:
                 b["nextStep"] = ns
                 changed = True
-        elif changed and 2 <= stage <= 5 and r.get("current_location_name"):
+        elif (changed or (b.get("nextStep") or "").startswith("Hearing: ")) and 2 <= stage <= 5 and r.get("current_location_name"):
             b["nextStep"] = f"Pending in {r['current_location_name']}"
+            changed = True
+        elif (b.get("nextStep") or "").startswith("Hearing: "):
+            b["nextStep"] = "No upcoming hearing in current official records."
+            changed = True
         if notes and prev is not None:
             changed = True
         if changed:
@@ -266,7 +272,7 @@ def cmd_run(a):
     tracked_ids = set(tracked)
     queue = []
     for lid, r in recs.items():
-        if lid in tracked_ids or not re.match(r"^(AB|SB)", r["measure_type"] or ""):
+        if (lid in tracked_ids and state["triage"].get(lid, {}).get("decision") != "pending") or not re.match(r"^(AB|SB)", r["measure_type"] or ""):
             continue
         stage, _ = infer_status(r, today)
         m = score_bill(r)
@@ -291,7 +297,8 @@ def cmd_run(a):
              "measure": r["measure"], "since": state["triage"].get(lid, {}).get("since", today.isoformat())})
 
     # -------- readout skeleton (Python-only days get a complete readout)
-    write_readout(data, today, changes, len(queue), bool(batch or amended))
+    remaining_candidates = sum(t.get("decision") == "pending" for t in state["triage"].values())
+    write_readout(data, today, changes, remaining_candidates, bool(remaining_candidates or pending_amendments))
     data["updated"] = f"{MONTHS[today.month - 1]} {today.day}, {today.year}"
     validate_data(data)
     save_data(data)
@@ -299,7 +306,7 @@ def cmd_run(a):
 
     need = bool(batch or pending_amendments or any(t.get("decision") == "pending" for t in state["triage"].values()))
     if need:
-        write_task(data, today, batch, [recs[x] for x in amended], tracked, len(queue), pending_amendments)
+        write_task(data, today, batch, [recs[x] for x in amended], tracked, remaining_candidates, pending_amendments)
     elif os.path.exists(TASK):
         os.remove(TASK)
     summary = {"date": today.isoformat(), "measures_in_file": len(recs), "sessions": sessions,
@@ -401,6 +408,8 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending, pending
             lines += [f"### {r['measure']} (data.json id `{b['id']}`) — amended {r['versions'][-1]['date'] if r['versions'] else ''}",
                       f"Official page: {LEGINFO}{r['bill_id']}", f"Version: `{r.get('latest_version_id')}`", "", "New Legislative Counsel's digest:", "",
                       "> " + (r["digest"][:6000] or "(none)"), ""]
+    if total_pending > len(batch):
+        lines += ["", f"{total_pending-len(batch)} additional candidates remain pending outside this batch; do not treat them as reviewed.", ""]
     if batch:
         lines += ["", f"## B. Candidate bills to triage ({len(batch)} of {total_pending} pending, highest-scoring first)", "",
                   "Every new bill is listed here, so many will be off-topic. "
@@ -409,7 +418,7 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending, pending
                   "health is read broadly there (care, AI and technology, the legal system, and people's safety, "
                   "rights, belonging and basic security). When unsure, include and rate Low.",
                   "",
-                  "For every `include`, add a full bill entry to data.json (all fields in the schema; status/stage "
+                  "For every `include`, add a full bill entry to data.json, or verify/update the existing entry without duplicating it (all fields in the schema; status/stage "
                   "as given below; `updatedAt` today; sources must include the official page) and add it to "
                   "today's readout. Bills not yet heard can have short impact text; say what is known.",
                   "",
@@ -420,7 +429,7 @@ def write_task(data, today, batch, amended_recs, tracked, total_pending, pending
             stage, status = infer_status(r, today)
             num = r["measure"]
             base = num.lower().replace(" ", "")
-            sid = base if base not in existing_ids else f"{base}-{r['session_year'][:4]}"
+            sid = tracked[lid]["id"] if lid in tracked else (base if base not in existing_ids else f"{base}-{r['session_year'][:4]}")
             lead = next((x["name"] for x in r.get("authors") or [] if x.get("role") == "LEAD_AUTHOR"), "")
             house = next((x["house"] for x in r.get("authors") or [] if x.get("role") == "LEAD_AUTHOR"), "")
             lines += [f"### {num} — {r.get('subject') or ''}",
