@@ -93,11 +93,12 @@
     },
     {
       "name": "Department of Developmental Services",
-      "url": "https://www.dds.ca.gov/",
+      "url": "https://www.dds.ca.gov/services/mhsa/additional-mental-health-resources/",
       "category": "Government & regulation",
-      "focus": "Disability services",
+      "focus": "Mental health resources for developmental disability services",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Rehabilitation",
@@ -182,9 +183,9 @@
     },
     {
       "name": "Board of Psychology",
-      "url": "https://www.psychology.ca.gov/laws_regs/index.html",
+      "url": "https://www.psychology.ca.gov/laws_regs/index.shtml",
       "category": "Government & regulation",
-      "focus": "Psychology laws, regulations and legislation",
+      "focus": "Licensing statutes, regulations and legislative advisories",
       "cadence": "daily",
       "status": "source-checked",
       "checked_on": "2026-12-09"
@@ -453,19 +454,21 @@
     },
     {
       "name": "Steinberg Institute",
-      "url": "https://steinberginstitute.org/",
+      "url": "https://steinberginstitute.org/public-policy-research/",
       "category": "Research & foundations",
-      "focus": "Policy advocacy",
+      "focus": "Behavioral health policy research and systems reform",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Public Policy Institute of California",
-      "url": "https://www.ppic.org/",
+      "url": "https://www.ppic.org/publication/teen-mental-health-and-school-based-services-in-california/",
       "category": "Research & foundations",
-      "focus": "State policy and surveys",
+      "focus": "California youth mental health and education policy research",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Budget & Policy Center",
@@ -550,11 +553,12 @@
     },
     {
       "name": "California Association of Marriage and Family Therapists",
-      "url": "https://www.camft.org/",
+      "url": "https://www.camft.org/Advocacy/Legislative-Update",
       "category": "Professional & provider associations",
-      "focus": "Therapist practice",
+      "focus": "Legislative updates; some materials may require membership",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "NASW California",
@@ -574,11 +578,12 @@
     },
     {
       "name": "California Primary Care Association",
-      "url": "https://cpca.org/",
+      "url": "https://cpca.org/data-reports/",
       "category": "Professional & provider associations",
-      "focus": "FQHCs and reimbursement",
+      "focus": "Community health center data and quality reports",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Hospital Association",
@@ -654,19 +659,21 @@
     },
     {
       "name": "Cal Voices",
-      "url": "https://www.calvoices.org/",
+      "url": "https://www.calvoices.org/sacmap-onlineresources",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Peer and consumer advocacy",
+      "focus": "Consumer and peer mental health policy resource links",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Disability Rights California",
-      "url": "https://www.disabilityrightsca.org/",
+      "url": "https://www.disabilityrightsca.org/public-policy",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Disability rights",
+      "focus": "Disability rights and mental health policy positions",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "CAMHPRO",
@@ -783,11 +790,12 @@
     },
     {
       "name": "Children Now",
-      "url": "https://www.childrennow.org/",
+      "url": "https://www.childrennow.org/research/",
       "category": "Children & families",
-      "focus": "Children's policy",
+      "focus": "Child well-being research and county scorecards",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "The Children's Partnership",
@@ -815,11 +823,12 @@
     },
     {
       "name": "California School-Based Health Alliance",
-      "url": "https://www.schoolhealthcenters.org/",
+      "url": "https://www.schoolhealthcenters.org/our-work/policy/",
       "category": "Children & families",
-      "focus": "School health",
+      "focus": "School health policy and advocacy",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California School Boards Association",
@@ -909,9 +918,10 @@
       "name": "County Behavioral Health Directors Association",
       "url": "https://www.cbhda.org/",
       "category": "Counties & health plans",
-      "focus": "County policy",
+      "focus": "County behavioral health policy, publications and resources",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Mental Health Services Authority",
@@ -1280,7 +1290,154 @@
       "focus": "Health policy analysis",
       "cadence": "weekly",
       "status": "candidate"
+    },
+    {
+      "name": "California Behavioral Health Planning Council • Reports",
+      "url": "https://www.dhcs.ca.gov/services/mental-health-services-division-default/california-behavioral-health-planning-council-reports/",
+      "category": "Government & regulation",
+      "focus": "Council studies and policy briefs",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "California Behavioral Health Planning Council • Recommendations",
+      "url": "https://www.dhcs.ca.gov/cbhpc-reccomendations/",
+      "category": "Government & regulation",
+      "focus": "BHSA implementation recommendations and public comments",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "California State Association of Psychiatrists",
+      "url": "https://www.calpsychiatrists.org/advocacy/",
+      "category": "Professional & provider associations",
+      "focus": "Psychiatric stakeholder policy priorities",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     }
   ],
-  "publications": []
+  "publications": [
+    {
+      "id": "chcf-data-exchange-2026",
+      "title": "Beyond Clinical Care: Closing California’s Data Exchange Gap",
+      "publisher": "California Health Care Foundation",
+      "published": "2026-03-04",
+      "type": "Report",
+      "url": "https://www.chcf.org/resource/2026/03/04/clinical-care-california-data-exchange-gap/",
+      "topics": [
+        "Data exchange",
+        "behavioral health",
+        "integrated care"
+      ],
+      "summary": "The publisher reports that 71% of county behavioral health agencies surveyed do not receive electronic alerts when someone is hospitalized for a mental health emergency. It describes barriers and proposed cross-sector information-sharing improvements.",
+      "limitations": "Survey of stakeholders; the percentage concerns county agencies, not individual patients. Publisher page reviewed, not independent methodological audit.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": []
+    },
+    {
+      "id": "chcf-data-landscape-2024",
+      "title": "California’s Behavioral Health Data Landscape",
+      "publisher": "California Health Care Foundation",
+      "published": "2024-12-18",
+      "type": "Report",
+      "url": "https://www.chcf.org/resource/2024/12/18/californias-behavioral-health-data-landscape/",
+      "topics": [
+        "Medi-Cal",
+        "quality",
+        "data",
+        "BHSA"
+      ],
+      "summary": "Maps public behavioral health reporting requirements and describes fragmented data collection across funding programs. It discusses opportunities for common measures and reporting improvements.",
+      "limitations": "Describes the system as of October 2024; later requirements may differ. Publisher summary reviewed.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": []
+    },
+    {
+      "id": "chcf-street-medicine-2026",
+      "title": "Street Medicine: A Critical Pathway for Behavioral Health in California",
+      "publisher": "California Health Care Foundation",
+      "published": "2026-01-21",
+      "type": "Issue brief",
+      "url": "https://www.chcf.org/resource/2026/01/21/street-medicine-pathway-behavioral-health-california/",
+      "topics": [
+        "Homelessness",
+        "Medi-Cal",
+        "CalAIM",
+        "integrated care"
+      ],
+      "summary": "Describes street-based integrated care and how managed care and county behavioral health contracting may support delivery under CalAIM and No Wrong Door.",
+      "limitations": "Policy analysis, not a comparative effectiveness trial or independent legal determination. Check official guidance for billing rules.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": []
+    },
+    {
+      "id": "ucla-chis-2025-release",
+      "title": "Wildfires, heat waves, and access to care among health-related problems facing Californians",
+      "publisher": "UCLA Center for Health Policy Research",
+      "published": "2026-10-15",
+      "type": "Survey release",
+      "url": "https://healthpolicy.ucla.edu/newsroom/blog/wildfires-heat-waves-access-california-health-interview-survey?language=en",
+      "topics": [
+        "Population health",
+        "climate",
+        "mental health",
+        "CHIS"
+      ],
+      "summary": "The 2025 CHIS release estimates 2.1 million California adults reported mental health harm from wildfire smoke in the preceding two years, compared with 1.6 million in the 2024 survey.",
+      "limitations": "Self-reported survey estimates; does not establish causality. Data year 2025, publication year 2026.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": []
+    },
+    {
+      "id": "ppic-teen-mental-health-2026",
+      "title": "Teen Mental Health and School-Based Services in California",
+      "publisher": "Public Policy Institute of California",
+      "published": "2026-01",
+      "type": "Report",
+      "url": "https://www.ppic.org/publication/teen-mental-health-and-school-based-services-in-california/",
+      "topics": [
+        "Youth",
+        "school mental health",
+        "access",
+        "prevention"
+      ],
+      "summary": "Examines adolescent psychological distress, barriers to care, school-based services and district spending. The report describes gaps despite expanded state investment.",
+      "limitations": "Combines survey and administrative data from different periods. Distress indicators are not clinical diagnoses. Publication month only is supplied.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": []
+    },
+    {
+      "id": "ucsf-aanhpi-workforce-2026",
+      "title": "Expanding Community-Based Behavioral Health Models to Support Asian American, Native Hawaiian, and Pacific Islander Communities: The Roles of Paraprofessionals",
+      "publisher": "Healthforce Center at UCSF",
+      "published": "2026",
+      "type": "Report",
+      "url": "https://healthforce.ucsf.edu/publications/expanding-community-based-behavioral-health-models-support-asian-american-native-hawaiian-and",
+      "topics": [
+        "Workforce",
+        "equity",
+        "peer support",
+        "community health"
+      ],
+      "summary": "Describes the use of peer workers and other paraprofessionals by Bay Area organizations serving Asian American, Native Hawaiian and Pacific Islander communities to improve culturally and linguistically responsive access.",
+      "limitations": "Regional focus; do not generalize to all California providers. Publisher page and linked report filename establish year; exact publication day not confirmed.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": []
+    }
+  ]
 }
