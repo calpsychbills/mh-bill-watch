@@ -85,11 +85,12 @@
     },
     {
       "name": "Department of State Hospitals",
-      "url": "https://www.dsh.ca.gov/",
+      "url": "https://www.dsh.ca.gov/Publications/Reports_and_Data/",
       "category": "Government & regulation",
-      "focus": "Forensic mental health",
+      "focus": "State hospital reports and data",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Developmental Services",
@@ -110,11 +111,12 @@
     },
     {
       "name": "Department of Social Services",
-      "url": "https://www.cdss.ca.gov/",
+      "url": "https://cdss.ca.gov/inforesources/research-and-data",
       "category": "Government & regulation",
-      "focus": "Child welfare",
+      "focus": "Social services research and data",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Aging",
@@ -126,19 +128,21 @@
     },
     {
       "name": "Department of Education",
-      "url": "https://www.cde.ca.gov/",
+      "url": "https://www.cde.ca.gov/ls/mh/",
       "category": "Government & regulation",
-      "focus": "School mental health",
+      "focus": "Student mental health guidance",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Housing and Community Development",
-      "url": "https://www.hcd.ca.gov/",
+      "url": "https://www.hcd.ca.gov/planning-and-community-development/housing-open-data-tools",
       "category": "Government & regulation",
-      "focus": "Housing and homelessness",
+      "focus": "Housing and homelessness data",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Corrections and Rehabilitation",
@@ -150,19 +154,21 @@
     },
     {
       "name": "California Civil Rights Department",
-      "url": "https://calcivilrights.ca.gov/",
+      "url": "https://calcivilrights.ca.gov/legalrecords/",
       "category": "Government & regulation",
-      "focus": "Discrimination and disability",
+      "focus": "Civil rights laws, reports and statistics",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Office of the Surgeon General",
-      "url": "https://osg.ca.gov/",
+      "url": "https://osg.ca.gov/california-surgeon-generals-report-library/",
       "category": "Government & regulation",
-      "focus": "ACEs and prevention",
+      "focus": "ACEs, toxic stress and health reports",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Covered California",
@@ -201,19 +207,21 @@
     },
     {
       "name": "Medical Board",
-      "url": "https://www.mbc.ca.gov/",
+      "url": "https://www.mbc.ca.gov/Resources/Publications/Annual-reports.aspx",
       "category": "Government & regulation",
-      "focus": "Psychiatric practice",
+      "focus": "Medical Board annual reports",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Board of Registered Nursing",
-      "url": "https://www.rn.ca.gov/",
+      "url": "https://www.rn.ca.gov/forms/reports.shtml",
       "category": "Government & regulation",
-      "focus": "Nursing scope",
+      "focus": "Nursing workforce reports",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Legislative Information",
@@ -234,35 +242,39 @@
     },
     {
       "name": "Department of Finance",
-      "url": "https://dof.ca.gov/",
+      "url": "https://dof.ca.gov/reports/",
       "category": "Government & regulation",
-      "focus": "State budget",
+      "focus": "State fiscal and demographic reports",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "State Auditor",
-      "url": "https://www.auditor.ca.gov/",
+      "url": "https://www.auditor.ca.gov/reports/?ep_filter_category=social-services&ep_filter_csa_audit_type=report",
       "category": "Government & regulation",
-      "focus": "Program audits",
+      "focus": "Social services audits",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Little Hoover Commission",
-      "url": "https://lhc.ca.gov/",
+      "url": "https://lhc.ca.gov/report-library/",
       "category": "Government & regulation",
-      "focus": "Government reform",
+      "focus": "Government oversight report library",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Judicial Council",
-      "url": "https://courts.ca.gov/",
+      "url": "https://courts.ca.gov/news-reference/research-data/care-act-implementation-california-courts",
       "category": "Government & regulation",
-      "focus": "CARE Court and diversion",
+      "focus": "CARE Act court implementation data",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "CHCF • California Health Care Almanac",
@@ -373,11 +385,12 @@
     },
     {
       "name": "UC Berkeley Labor Center",
-      "url": "https://laborcenter.berkeley.edu/",
+      "url": "https://laborcenter.berkeley.edu/health-care/",
       "category": "Research & foundations",
-      "focus": "Workforce and coverage",
+      "focus": "Healthcare workforce, coverage and economics",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Policy Lab",
@@ -1150,11 +1163,12 @@
     },
     {
       "name": "SAMHSA",
-      "url": "https://www.samhsa.gov/",
+      "url": "https://www.samhsa.gov/data/",
       "category": "Federal & national policy",
-      "focus": "Behavioral health and national data",
+      "focus": "National mental health and substance use data",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "HRSA",
@@ -1198,11 +1212,12 @@
     },
     {
       "name": "MACPAC",
-      "url": "https://www.macpac.gov/",
+      "url": "https://www.macpac.gov/topic/behavioral-health/",
       "category": "Federal & national policy",
-      "focus": "Medicaid analysis",
+      "focus": "Federal Medicaid behavioral health policy analysis",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "MedPAC",
@@ -1334,6 +1349,24 @@
       "cadence": "weekly",
       "status": "source-checked",
       "checked_on": "2026-12-09"
+    },
+    {
+      "name": "California Agency Reports • Reports due",
+      "url": "https://agencyreports.ca.gov/reportdue",
+      "category": "Government & regulation",
+      "focus": "State-mandated reporting obligations across agencies",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "California Association of Local Behavioral Health Boards and Commissions • Reports",
+      "url": "https://www.calbhbc.org/reports.html",
+      "category": "Counties & health plans",
+      "focus": "County and state oversight report discovery",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     }
   ],
   "publications": [
@@ -1394,7 +1427,19 @@
       "geography": "California",
       "reviewed_on": "2026-12-09",
       "review_scope": "Publisher page review",
-      "related_bills": []
+      "related_bills": [
+        {
+          "session": "2027–28",
+          "bill_id": "ab15",
+          "number": "AB 15",
+          "title": "Office of Youth Homelessness Prevention",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB15",
+          "source_label": "Bill page (leginfo)",
+          "relationship": "Topic context",
+          "rationale": "Both address homelessness; street medicine provides healthcare context, not evidence evaluating the proposed youth office.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
     },
     {
       "id": "ucla-chis-2025-release",
@@ -1414,7 +1459,19 @@
       "geography": "California",
       "reviewed_on": "2026-12-09",
       "review_scope": "Publisher page review",
-      "related_bills": []
+      "related_bills": [
+        {
+          "session": "2027–28",
+          "bill_id": "ab57",
+          "number": "AB 57",
+          "title": "Community wildfire preparedness strategy",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB57",
+          "source_label": "Official bill page (LegInfo; digest from official ingestion)",
+          "relationship": "Topic context",
+          "rationale": "Survey findings on wildfire-related mental health harm provide context for preparedness; they do not evaluate this bill.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
     },
     {
       "id": "ppic-teen-mental-health-2026",
@@ -1452,6 +1509,38 @@
       "summary": "Describes the use of peer workers and other paraprofessionals by Bay Area organizations serving Asian American, Native Hawaiian and Pacific Islander communities to improve culturally and linguistically responsive access.",
       "limitations": "Regional focus; do not generalize to all California providers. Publisher page and linked report filename establish year; exact publication day not confirmed.",
       "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2025–26",
+          "bill_id": "ab96",
+          "number": "AB 96",
+          "title": "Peer support specialist certification",
+          "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab96",
+          "source_label": "Bill page (Digital Democracy)",
+          "relationship": "Topic context",
+          "rationale": "Peer and paraprofessional roles provide workforce context for peer specialist certification, not evidence evaluating the bill.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "macpac-march-2026",
+      "title": "March 2026 Report to Congress on Medicaid and CHIP",
+      "publisher": "MACPAC",
+      "published": "2026-03",
+      "type": "Report to Congress",
+      "url": "https://www.macpac.gov/publication/march-2026-report-to-congress-on-medicaid-and-chip/",
+      "topics": [
+        "Medicaid",
+        "behavioral health",
+        "workforce",
+        "child welfare"
+      ],
+      "summary": "The report addresses behavioral health in Medicaid and CHIP, the home- and community-based services workforce, justice-involved youth, and children in foster care.",
+      "limitations": "Federal policy analysis; not specific to California or an evaluation of state bills. Publisher overview reviewed.",
+      "geography": "United States",
       "reviewed_on": "2026-12-09",
       "review_scope": "Publisher page review",
       "related_bills": []
