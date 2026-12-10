@@ -52,7 +52,13 @@ jobs:
                   page = browser.new_page(viewport={'width': width, 'height': height}, reduced_motion='reduce')
                   errors = []
                   page.on('pageerror', lambda error: errors.append(str(error)))
-                  page.goto('http://localhost:8765/#research')
+                  page.add_init_script("sessionStorage.setItem('mhbwWelcome','1')")
+                  page.route("**/data.json?*", lambda route: route.fulfill(status=200, content_type="application/json", body=open("data.json").read()))
+                  page.goto('http://localhost:8765/')
+                  page.locator('#todaySummary .todayStats').wait_for(timeout=15000)
+                  page.locator('#todayResearch').click()
+                  assert page.locator('#research').is_visible()
+                  assert page.locator('.researchTopicPanel').is_visible()
                   page.locator('#researchResults .policyCard').first.wait_for(timeout=15000)
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
@@ -116,8 +122,9 @@ jobs:
                   assert page.locator('#researchResults .policyCard').count() == sum(s['category'] == 'Government & regulation' for s in registry['sources'])
                   page.locator('#t-bills').click()
                   assert page.locator('#bills').is_visible()
+                  page.locator('#bill-ab57').wait_for(timeout=15000)
                   page.locator('#q').fill('AB 57')
-                  page.locator('#billList .card>button').first.click()
+                  page.locator('#bill-ab57 > button').click()
                   page.locator('[data-research-bill="ab57"]').click()
                   assert page.locator('#researchBillFilter').is_visible()
                   assert page.locator('#publicationResults .publicationCard').count() == 1
