@@ -2,7 +2,7 @@
 "use strict";
 const root=document.getElementById("research"), q=document.getElementById("researchQuery"), category=document.getElementById("researchCategory"), status=document.getElementById("researchStatus"), list=document.getElementById("researchResults"), count=document.getElementById("researchCount");
 if(!root||!q||!category||!status||!list||!count)return;
-let sources=[], publications=[], implementation=[], loaded=false, loading=false, selectedBill=null;
+let sources=[], publications=[], implementation=[], briefs=[], loaded=false, loading=false, selectedBill=null;
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}}
 function render(){
@@ -18,7 +18,7 @@ function render(){
  card.append(meta);
  const h=node("h3"),url=safeUrl(s.url);
  if(url){const a=node("a",s.name);a.href=url;a.target="_blank";a.rel="noopener noreferrer";h.append(a)}else h.textContent=s.name;
- card.append(h,node("p",s.focus),node("p",s.checked_on?"Source page checked "+s.checked_on+" · Suggested review: "+s.cadence:"Suggested review: "+s.cadence+" · Link awaiting validation","note"));
+ card.append(h,node("p",s.focus),node("p",s.checked_on?"Source page checked "+s.checked_on+(s.verification_scope?" · "+s.verification_scope.replaceAll("-"," "):"")+" · Suggested review: "+s.cadence:"Suggested review: "+s.cadence+" · Link awaiting validation","note"));
  list.append(card);
  }
 }
@@ -26,7 +26,8 @@ const pubQuery=document.getElementById("publicationQuery"),pubResults=document.g
 function renderPublications(){
  if(!pubQuery||!pubResults||!pubCount)return;
  const terms=pubQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
- const matches=publications.filter(p=>(!selectedBill||(p.related_bills||[]).some(b=>b.session===selectedBill.session&&b.bill_id===selectedBill.id))&&terms.every(t=>[p.title,p.publisher,p.summary,p.type,...p.topics,...(p.related_bills||[]).map(b=>b.number+" "+b.title+" "+b.session)].join(" ").toLowerCase().includes(t)));
+ const type=document.getElementById("publicationType").value,geo=document.getElementById("publicationGeography").value;
+ const matches=publications.filter(p=>(!type||p.type===type)&&(!geo||p.geography===geo)&&(!selectedBill||(p.related_bills||[]).some(b=>b.session===selectedBill.session&&b.bill_id===selectedBill.id))&&terms.every(t=>[p.title,p.publisher,p.summary,p.type,...p.topics,...(p.related_bills||[]).map(b=>b.number+" "+b.title+" "+b.session)].join(" ").toLowerCase().includes(t)));
  const banner=document.getElementById("researchBillFilter");banner.hidden=!selectedBill;
  document.getElementById("researchBillLabel").textContent=selectedBill?"Related to "+selectedBill.number+" · "+selectedBill.session:"";
  pubCount.textContent=matches.length+" of "+publications.length;
@@ -35,15 +36,16 @@ function renderPublications(){
  for(const p of matches){
  const card=node("article","","publicationCard policyCard"),h=node("h3"),a=node("a",p.title);
  a.href=safeUrl(p.url);a.target="_blank";a.rel="noopener noreferrer";h.append(a);
- card.append(node("div",p.publisher+" · "+p.published+" · "+p.type,"policyMeta"),h,node("p",p.summary),node("p","Limitations: "+p.limitations,"note"),node("p",p.review_scope+" · "+p.reviewed_on+" · "+p.topics.join(" · "),"note"));
+ card.append(node("div",p.publisher+" · "+p.published+" · "+p.type+" · "+p.geography,"policyMeta"),h,node("p",p.summary),node("p","Limitations: "+p.limitations,"note"),node("p",p.review_scope+" · "+p.reviewed_on+" · "+p.topics.join(" · "),"note"));
  const links=(Array.isArray(p.related_bills)?p.related_bills:[]).filter(b=>b.relationship==="Topic context"&&safeUrl(b.url));
  if(links.length){const section=node("div","","policyConnections");section.append(node("h4","Related legislation — topic context"));for(const b of links){const row=node("div","","policyConnection");const link=node("a",b.number+" · "+b.session+" — "+b.title);link.href=safeUrl(b.url);link.target="_blank";link.rel="noopener noreferrer";row.append(link,node("p",b.rationale,"note"),node("p",b.source_label,"note"));section.append(row)}card.append(section)}
  pubResults.append(card);
  }
 }
 if(pubQuery)pubQuery.addEventListener("input",renderPublications);
-document.getElementById("researchBillClear").addEventListener("click",()=>{selectedBill=null;pubQuery.value="";if(loaded)renderPublications()});
-document.addEventListener("click",e=>{const b=e.target.closest("[data-research-bill]");if(!b)return;selectedBill={id:b.dataset.researchBill,session:b.dataset.researchSession,number:b.dataset.researchNumber};pubQuery.value="";document.getElementById("publicationResults").closest("details").open=true;document.getElementById("t-research").click();if(loaded)renderPublications()});
+for(const id of ["publicationType","publicationGeography"])document.getElementById(id).addEventListener("change",renderPublications);
+document.getElementById("researchBillClear").addEventListener("click",()=>{selectedBill=null;pubQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";if(loaded)renderPublications()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-research-bill]");if(!b)return;selectedBill={id:b.dataset.researchBill,session:b.dataset.researchSession,number:b.dataset.researchNumber};pubQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";document.getElementById("publicationResults").closest("details").open=true;document.getElementById("t-research").click();if(loaded)renderPublications()});
 const implQuery=document.getElementById("implementationQuery"),implResults=document.getElementById("implementationResults"),implCount=document.getElementById("implementationCount");
 function renderImplementation(){
  const terms=implQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -62,10 +64,26 @@ function renderImplementation(){
  }
  card.append(timeline,node("p","What to watch: "+p.watch,"note"));
  const source=node("a","Official implementation resource");source.href=safeUrl(p.source_url);source.target="_blank";source.rel="noopener noreferrer";
- card.append(source,node("p","Source checked "+p.checked_on+" · Rollout does not establish outcomes.","note"));implResults.append(card);
+ card.append(source,node("p","Source checked "+p.checked_on+" · Rollout does not establish outcomes.","note"));
+ for(const x of (p.resources||[])){if(!safeUrl(x.url))continue;const a=node("a",x.title);a.href=safeUrl(x.url);a.target="_blank";a.rel="noopener noreferrer";const wrap=node("p");wrap.append(a);card.append(wrap)}implResults.append(card);
  }
 }
 implQuery.addEventListener("input",renderImplementation);
+const briefQuery=document.getElementById("briefQuery"),briefResults=document.getElementById("briefResults"),briefCount=document.getElementById("briefCount");
+function renderBriefs(){
+ const terms=briefQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const matches=briefs.filter(b=>terms.every(t=>[b.title,b.question,b.summary,...b.unknowns].join(" ").toLowerCase().includes(t)));
+ briefCount.textContent=matches.length+" of "+briefs.length;briefResults.replaceChildren();
+ if(!matches.length){briefResults.append(node("p","No policy briefs match.","empty"));return}
+ const refs=(pids=[],iids=[])=>[...pids.map(id=>publications.find(p=>p.id===id)).filter(Boolean).map(p=>({title:p.title,url:p.url})),...iids.map(id=>implementation.find(p=>p.id===id)).filter(Boolean).map(p=>({title:p.title,url:p.source_url}))];
+ function addRefs(container,items){for(const item of items){if(!safeUrl(item.url))continue;const a=node("a",item.title);a.href=safeUrl(item.url);a.target="_blank";a.rel="noopener noreferrer";const li=node("li");li.append(a);container.append(li)}}
+ for(const b of matches){
+ const card=node("article","","policyCard briefCard");card.append(node("div","Editorial synthesis · reviewed "+b.reviewed_on,"policyMeta"),node("h3",b.title),node("p",b.question),node("p",b.summary));
+ for(const ob of b.observations){const block=node("div","","policyConnections"),ul=node("ul","","note");block.append(node("p",ob.text));addRefs(ul,refs(ob.publication_ids,ob.implementation_ids));block.append(ul);card.append(block)}
+ card.append(node("h4","Evidence gaps"));const unknown=node("ul");for(const u of b.unknowns)unknown.append(node("li",u));card.append(unknown,node("h4","Related research and implementation"));const links=node("ul","","note");addRefs(links,refs(b.publication_ids,b.implementation_ids));card.append(links,node("p","Curated editorial synthesis; not a systematic review or advocacy position.","note"));briefResults.append(card);
+ }
+}
+briefQuery.addEventListener("input",renderBriefs);
 async function load(){
  if(loaded||loading)return;loading=true;count.textContent="Loading policy sources…";
  try{
@@ -75,8 +93,10 @@ async function load(){
  for(const c of [...new Set(sources.map(s=>s.category))].sort()){const o=node("option",c);o.value=c;category.append(o)}
  publications=(Array.isArray(data.publications)?data.publications:[]).filter(p=>p&&safeUrl(p.url)&&["title","publisher","published","type","summary","limitations","review_scope","reviewed_on"].every(k=>typeof p[k]==="string")&&Array.isArray(p.topics)).sort((a,b)=>b.published.localeCompare(a.published));
  implementation=(Array.isArray(data.implementation)?data.implementation:[]).filter(p=>p&&safeUrl(p.source_url)&&["title","agency","scope","status","summary","watch","checked_on"].every(k=>typeof p[k]==="string")&&Array.isArray(p.milestones)&&p.milestones.every(m=>safeUrl(m.url)&&["date","kind","description"].every(k=>typeof m[k]==="string")));
- loaded=true;render();renderPublications();renderImplementation();
- }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
+ briefs=(Array.isArray(data.briefs)?data.briefs:[]).filter(b=>b&&typeof b.title==="string"&&typeof b.question==="string"&&typeof b.summary==="string"&&Array.isArray(b.observations)&&Array.isArray(b.unknowns));
+ for(const [id,key] of [["publicationType","type"],["publicationGeography","geography"]]){const select=document.getElementById(id);for(const value of [...new Set(publications.map(p=>p[key]).filter(Boolean))].sort()){const opt=node("option",value);opt.value=value;select.append(opt)}}
+ loaded=true;render();renderPublications();renderImplementation();renderBriefs();
+ }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";briefCount.textContent="Unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
  finally{loading=false}
 }
 for(const e of [q,category,status])e.addEventListener(e===q?"input":"change",()=>{if(loaded)render()});
