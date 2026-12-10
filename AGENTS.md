@@ -19,3 +19,6 @@ Official Legislature bill pages and analyses, official regulatory and agency pub
 
 ## Engineering
 Keep deterministic ingestion independent of editorial AI. Preserve stable bill IDs, sessions, source URLs, historical archive, mobile interface and data schema. Run available tests and inspect diffs; do not merge conflicting/stale changes. New changes should be small and reversible. See tracker/management.md for handover criteria.
+
+## Weekly bill evidence cache
+Read tracker/bill_evidence_queue.json and tracker/bill_evidence_cache.json if available, especially on Sundays; see tracker/bill_evidence_cache.md. Check source commit, dates, input hashes, missing official snapshots and exact current versions. Focus people/stakeholder research on new evidence and persistent review gaps. The cache is mechanical; do not treat a cache refresh or a headline as source verification, or skip pending daily bill/amendment review. The scheduled workflow may write only its generated cache/queue files; the existing editorial publication gates still govern the separately maintained review ledger and app data.
