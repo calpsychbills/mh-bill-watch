@@ -1,4 +1,4 @@
-# Policy intelligence and research — editions 1–3
+# Policy intelligence and research — editions 1–4
 
 The app's Research tab is a discovery directory. It includes a curated seed of publisher-page reviewed research, not an automated feed and does not assert that organizations endorse particular bills.
 
@@ -15,3 +15,6 @@ The app's Research tab is a discovery directory. It includes a curated seed of p
 
 ## Validation
 Run `python3 -m unittest discover -s tests -p 'test_policy_library.py'` and the existing project tests. Manually check the Research tab at mobile and desktop widths, keyboard navigation, deep link #research, filtering, retry, offline cache, and original tabs before promoting to production. No separate website is created in this edition.
+
+## Legislative connections
+Each curated link is scoped to a session and a stable bill identifier. Topic context is an editorial relevance judgment, not evidence of bill efficacy, causation, organizational endorsement, or direct discussion of the bill by the publisher. The bill link uses an existing tracker source; the source label is displayed. Links should be reviewed again after amendments. Do not match a bill number across different sessions. No automatic association or advocacy recommendation is generated.
