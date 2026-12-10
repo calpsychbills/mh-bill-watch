@@ -11,7 +11,7 @@ on:
       - '.github/workflows/policy-review-queue.yml'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only]
 permissions:
   contents: read
 jobs:
@@ -56,15 +56,13 @@ jobs:
                   page.route("**/data.json?*", lambda route: route.fulfill(status=200, content_type="application/json", body=open("data.json").read()))
                   page.goto('http://localhost:8765/')
                   page.locator('#todaySummary .todayStats').wait_for(timeout=15000)
-                  assert page.locator('#todayPolicyGroups .researchTopicGroup').count() == 6
-                  assert page.locator('#todayPolicyGroups [data-policy-topic="Workforce"]').is_visible()
-                  page.locator('#todayPolicyGroups [data-policy-topic="Workforce"]').click()
+                  assert page.locator('#week').is_visible()
+                  assert page.locator('#week [data-policy-topic]').count() == 0
+                  page.locator('#t-research').click()
                   assert page.locator('#research').is_visible()
-                  assert page.locator('#topicFocus').is_visible()
-                  assert not page.locator('.researchTopicPanel').is_visible()
                   page.locator('#publicationResults .publicationCard').first.wait_for(timeout=15000)
-                  assert page.locator('#topicFocusTitle').inner_text() == 'Workforce'
-                  page.locator('#researchTopicClear').click()
+                  assert page.locator('#researchTopicGroups .researchTopicGroup').count() == 6
+                  assert page.locator('#researchTopicGroups [data-policy-topic="Workforce"]').is_visible()
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
                   assert page.locator('#researchTopicGroups .researchTopicGroup').count() == 6
@@ -75,6 +73,12 @@ jobs:
                   assert page.locator('#topicFocusTitle').inner_text() == 'Workforce'
                   assert page.locator('#topicPreview .topicPreviewCard').count() > 0
                   assert not page.locator('#researchTopicGroups').is_visible()
+                  page.wait_for_function("document.activeElement.id === 'topicFocusTitle'")
+                  assert page.evaluate("document.getElementById('topicFocusTitle').getBoundingClientRect().top >= document.querySelector('.tabbar').getBoundingClientRect().bottom - 1 && document.getElementById('topicFocusTitle').getBoundingClientRect().bottom <= innerHeight")
+                  page.locator('#topicPreview .topicInlineRecord summary').first.click()
+                  page.locator('#topicPreview .topicInlineRecord[open] .policyCard').first.wait_for(timeout=5000)
+                  assert page.locator('#topicFocus').is_visible()
+                  page.locator('#topicPreview .topicInlineRecord summary').first.click()
                   page.locator('#researchTopicLinks button').nth(1).click()
                   assert page.locator('details:has(#implementationResults)').get_attribute('open') is not None
                   page.locator('details:has(#implementationResults) summary').click()
