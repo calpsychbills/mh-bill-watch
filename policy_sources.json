@@ -49,35 +49,39 @@
     },
     {
       "name": "CalHHS",
-      "url": "https://www.chhs.ca.gov/",
+      "url": "https://www.chhs.ca.gov/mental-health-for-all/",
       "category": "Government & regulation",
-      "focus": "State health strategy",
+      "focus": "Mental Health for All — statewide behavioral health transformation",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Department of Insurance",
-      "url": "https://www.insurance.ca.gov/",
+      "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/05-health/health-ins-guide.cfm",
       "category": "Government & regulation",
-      "focus": "Coverage and parity",
+      "focus": "Health insurance guide; mental health and substance use coverage",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Department of Public Health",
-      "url": "https://www.cdph.ca.gov/",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DCDIC/SACB/Pages/Data-on-Suicide-and-Self-Harm.aspx",
       "category": "Government & regulation",
-      "focus": "Population health and suicide prevention",
+      "focus": "Suicide and self-harm data and dashboards",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Behavioral Health Services Oversight and Accountability Commission",
       "url": "https://bhsoac.ca.gov/",
       "category": "Government & regulation",
-      "focus": "Behavioral health evaluation",
+      "focus": "Commission for Behavioral Health; transparency and oversight data",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of State Hospitals",
@@ -169,27 +173,30 @@
     },
     {
       "name": "Office of Administrative Law",
-      "url": "https://oal.ca.gov/",
+      "url": "https://oal.ca.gov/publications/notice_register/",
       "category": "Government & regulation",
-      "focus": "Rulemaking and regulatory notices",
+      "focus": "California Regulatory Notice Register",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Board of Psychology",
-      "url": "https://www.psychology.ca.gov/",
+      "url": "https://www.psychology.ca.gov/laws_regs/index.html",
       "category": "Government & regulation",
-      "focus": "Licensure and supervision",
+      "focus": "Psychology laws, regulations and legislation",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Board of Behavioral Sciences",
-      "url": "https://www.bbs.ca.gov/",
+      "url": "https://www.bbs.ca.gov/about/law_reg.html",
       "category": "Government & regulation",
-      "focus": "Clinical licensure",
+      "focus": "Law changes and regulations for behavioral sciences",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Medical Board",
@@ -217,11 +224,12 @@
     },
     {
       "name": "Legislative Analyst's Office",
-      "url": "https://lao.ca.gov/",
+      "url": "https://www.lao.ca.gov/",
       "category": "Government & regulation",
-      "focus": "Budget and legislative analysis",
+      "focus": "California budget and independent legislative analysis",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Finance",
@@ -338,19 +346,21 @@
     },
     {
       "name": "UCSF Philip R. Lee Institute",
-      "url": "https://healthpolicy.ucsf.edu/",
+      "url": "https://healthpolicy.ucsf.edu/research-policy/publications",
       "category": "Research & foundations",
-      "focus": "Health services research",
+      "focus": "Health policy and health services publications",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "UCSF Benioff Homelessness and Housing Initiative",
       "url": "https://homelessness.ucsf.edu/",
       "category": "Research & foundations",
-      "focus": "Housing and health",
+      "focus": "Policy-oriented homelessness research and studies",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "UC Berkeley Petris Center",
@@ -370,11 +380,12 @@
     },
     {
       "name": "California Policy Lab",
-      "url": "https://capolicylab.org/",
+      "url": "https://capolicylab.org/topics/health/",
       "category": "Research & foundations",
-      "focus": "Program evaluation",
+      "focus": "Health research including serious mental illness and homelessness",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "UC Davis Center for Reducing Health Disparities",
@@ -460,9 +471,10 @@
       "name": "California Budget & Policy Center",
       "url": "https://calbudgetcenter.org/",
       "category": "Research & foundations",
-      "focus": "Budget and Medi-Cal",
+      "focus": "State budget and health policy research and analyses",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Prevention Institute",
@@ -674,11 +686,12 @@
     },
     {
       "name": "California Pan-Ethnic Health Network",
-      "url": "https://cpehn.org/",
+      "url": "https://cpehn.org/publications/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Health equity",
+      "focus": "Health equity research, policy briefs and stakeholder recommendations",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Black Health Network",
