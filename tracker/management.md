@@ -31,3 +31,6 @@ Report stale downloads, missing pending tasks, inconsistent decision totals, mis
 - data.json updated timestamp describes mechanical update, not necessarily editorial verification.
 - matcher threshold is zero, so recall alone no longer measures editorial quality.
 - Do not add a paid AI API to resolve these issues.
+
+## Weekly bill evidence cache
+The weekly mechanical job runs Sundays before the 8 AM manager review and reuses daily data and news, with one official bulk refresh. Read the cache and queue according to tracker/bill_evidence_cache.md. Cross-check newer main inputs, version mismatches and source errors. Review changes and due items rather than indiscriminately re-searching every bill. Propose dated source-backed ledger acknowledgements and app corrections within the existing publication gates; do not clear unresolved reviews merely because a cache was refreshed. Monthly, review committee chairs/rosters and stakeholder leadership against authoritative sources.
