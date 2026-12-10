@@ -432,25 +432,28 @@
       "name": "California Wellness Foundation",
       "url": "https://www.calwellness.org/",
       "category": "Research & foundations",
-      "focus": "Prevention and equity",
+      "focus": "Health equity and prevention grantmaking and strategy",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Blue Shield of California Foundation",
-      "url": "https://blueshieldcafoundation.org/",
+      "url": "https://www.blueshieldcafoundation.org/",
       "category": "Research & foundations",
-      "focus": "Health equity",
+      "focus": "Health equity, domestic violence prevention and public opinion research",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Sierra Health Foundation",
-      "url": "https://www.sierrahealth.org/",
+      "url": "https://sierrahealth.org/knowledge-center/publications/",
       "category": "Research & foundations",
-      "focus": "Community behavioral health",
+      "focus": "Community health publications and evaluation reports",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Steinberg Institute",
@@ -483,9 +486,10 @@
       "name": "Prevention Institute",
       "url": "https://www.preventioninstitute.org/",
       "category": "Research & foundations",
-      "focus": "Community prevention",
+      "focus": "Community prevention, health equity and wellbeing",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Commonwealth Fund",
@@ -545,11 +549,12 @@
     },
     {
       "name": "California Psychological Association",
-      "url": "https://www.cpapsych.org/",
+      "url": "https://www.cpapsych.org/page/501",
       "category": "Professional & provider associations",
-      "focus": "Psychology practice and legislation",
+      "focus": "Psychology advocacy and federal policy updates",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Association of Marriage and Family Therapists",
@@ -562,11 +567,12 @@
     },
     {
       "name": "NASW California",
-      "url": "https://www.naswca.org/",
+      "url": "https://www.naswca.org/page/ca-advocacy-political-action",
       "category": "Professional & provider associations",
-      "focus": "Social work",
+      "focus": "Social work advocacy and stakeholder policy positions",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Medical Association",
@@ -589,17 +595,19 @@
       "name": "California Hospital Association",
       "url": "https://calhospital.org/",
       "category": "Professional & provider associations",
-      "focus": "Hospital policy",
+      "focus": "Hospital policy and legislation",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Association of Public Hospitals",
-      "url": "https://caph.org/",
+      "url": "https://caph.org/advocacy/state/",
       "category": "Professional & provider associations",
-      "focus": "Safety net",
+      "focus": "State policy and public safety-net health systems",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Rural Health Association",
@@ -643,19 +651,21 @@
     },
     {
       "name": "Center for Connected Health Policy",
-      "url": "https://www.cchpca.org/",
+      "url": "https://www.cchpca.org/resources/",
       "category": "Professional & provider associations",
-      "focus": "Telehealth",
+      "focus": "Telehealth research, state laws and reimbursement policy reports",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "NAMI California",
-      "url": "https://namica.org/",
+      "url": "https://namica.org/reports/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Family and consumer voices",
+      "focus": "State of the Community reports and policy platform",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Cal Voices",
@@ -685,11 +695,12 @@
     },
     {
       "name": "California Behavioral Health Association",
-      "url": "https://www.calbha.org/",
+      "url": "https://www.calbha.org/advocacy-policy/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Community providers",
+      "focus": "Provider stakeholder advocacy and policy platform",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Pan-Ethnic Health Network",
@@ -712,25 +723,28 @@
       "name": "Latino Coalition for a Healthy California",
       "url": "https://www.lchc.org/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Latino health policy",
+      "focus": "Latino health equity policy and community initiatives",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Rural Indian Health Board",
       "url": "https://crihb.org/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Tribal health",
+      "focus": "Tribal health programs and prevention resources",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Consortium for Urban Indian Health",
-      "url": "https://ccuih.org/",
+      "url": "https://ccuih.org/research/reports/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Urban Indigenous health",
+      "focus": "Urban Indigenous health research and reports",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Immigrant Policy Center",
@@ -744,9 +758,10 @@
       "name": "National Health Law Program",
       "url": "https://healthlaw.org/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Medicaid and legal rights",
+      "focus": "Legal advocacy, Medicaid and healthcare access",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Western Center on Law & Poverty",
@@ -927,17 +942,19 @@
       "name": "California Mental Health Services Authority",
       "url": "https://www.calmhsa.org/",
       "category": "Counties & health plans",
-      "focus": "County implementation",
+      "focus": "County implementation, quality improvement and behavioral health infrastructure",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Association of Health Plans",
       "url": "https://www.calhealthplans.org/",
       "category": "Counties & health plans",
-      "focus": "Health plans",
+      "focus": "Health plan policy and stakeholder resources",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California State Association of Counties",
