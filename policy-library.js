@@ -98,7 +98,7 @@ function chooseTopic(label,terms){
  clearSectionFilters();if(loaded){render();renderPublications();renderImplementation();renderBriefs()}renderTopicNavigator();
 }
 function focusTopicHeading(){
- requestAnimationFrame(()=>{if(root.hidden)return;const h=selectedTopic?topicTitle:document.getElementById("researchTopicTitle");h.setAttribute("tabindex","-1");h.scrollIntoView({block:"start",behavior:"instant"});h.focus({preventScroll:true})});
+ requestAnimationFrame(()=>{if(root.hidden)return;const h=selectedTopic?topicTitle:document.getElementById("researchTopicTitle");h.setAttribute("tabindex","-1");(selectedTopic?topicFocus:h).scrollIntoView({block:"start",behavior:"instant"});h.focus({preventScroll:true})});
 }
 function jumpTo(id){
  const target=document.getElementById(id);if(!target)return;
