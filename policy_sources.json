@@ -1,0 +1,1273 @@
+{
+  "schema": 1,
+  "updated": "2026-12-09",
+  "sources": [
+    {
+      "name": "DHCS • Behavioral health notices",
+      "url": "https://www.dhcs.ca.gov/forms-laws-publications/mental-health-substance-use-disorder-services-and-behavioral-health-information-notices/",
+      "category": "Government & regulation",
+      "focus": "Official Medi-Cal guidance and notices",
+      "cadence": "daily",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • County and provider monitoring",
+      "url": "https://www.dhcs.ca.gov/services/mental-health-services-division-default/county-and-provider-monitoring/",
+      "category": "Government & regulation",
+      "focus": "County compliance and service oversight",
+      "cadence": "daily",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DMHC • Public reports",
+      "url": "https://www.dmhc.ca.gov/Resources/DMHCReports/PublicReports.aspx",
+      "category": "Government & regulation",
+      "focus": "Parity, investigations and timely access",
+      "cadence": "daily",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "HCAI • Behavioral health data",
+      "url": "https://hcai.ca.gov/data/initiatives/behavioral-health/",
+      "category": "Government & regulation",
+      "focus": "Workforce, cost and utilization",
+      "cadence": "daily",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "HCAI • Workforce data",
+      "url": "https://hcai.ca.gov/workforce/health-workforce/workforce-data/",
+      "category": "Government & regulation",
+      "focus": "Workforce supply and demand",
+      "cadence": "daily",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "CalHHS",
+      "url": "https://www.chhs.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "State health strategy",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "California Department of Insurance",
+      "url": "https://www.insurance.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Coverage and parity",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "California Department of Public Health",
+      "url": "https://www.cdph.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Population health and suicide prevention",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Behavioral Health Services Oversight and Accountability Commission",
+      "url": "https://bhsoac.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Behavioral health evaluation",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of State Hospitals",
+      "url": "https://www.dsh.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Forensic mental health",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Developmental Services",
+      "url": "https://www.dds.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Disability services",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Rehabilitation",
+      "url": "https://www.dor.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Disability and employment",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Social Services",
+      "url": "https://www.cdss.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Child welfare",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Aging",
+      "url": "https://aging.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Older adults",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Education",
+      "url": "https://www.cde.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "School mental health",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Housing and Community Development",
+      "url": "https://www.hcd.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Housing and homelessness",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Corrections and Rehabilitation",
+      "url": "https://www.cdcr.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Correctional mental health",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "California Civil Rights Department",
+      "url": "https://calcivilrights.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Discrimination and disability",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Office of the Surgeon General",
+      "url": "https://osg.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "ACEs and prevention",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Covered California",
+      "url": "https://www.coveredca.com/",
+      "category": "Government & regulation",
+      "focus": "Insurance access",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Office of Administrative Law",
+      "url": "https://oal.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Rulemaking and regulatory notices",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Board of Psychology",
+      "url": "https://www.psychology.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Licensure and supervision",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Board of Behavioral Sciences",
+      "url": "https://www.bbs.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Clinical licensure",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Medical Board",
+      "url": "https://www.mbc.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Psychiatric practice",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Board of Registered Nursing",
+      "url": "https://www.rn.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Nursing scope",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Legislative Information",
+      "url": "https://leginfo.legislature.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Statutes and bills",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Legislative Analyst's Office",
+      "url": "https://lao.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Budget and legislative analysis",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Department of Finance",
+      "url": "https://dof.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "State budget",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "State Auditor",
+      "url": "https://www.auditor.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Program audits",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Little Hoover Commission",
+      "url": "https://lhc.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "Government reform",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "Judicial Council",
+      "url": "https://courts.ca.gov/",
+      "category": "Government & regulation",
+      "focus": "CARE Court and diversion",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "name": "CHCF • California Health Care Almanac",
+      "url": "https://www.chcf.org/almanac/",
+      "category": "Research & foundations",
+      "focus": "Mental health, access and costs",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "CHCF • Mental Health in California (2022)",
+      "url": "https://www.chcf.org/resource/almanac/mental-health-california/",
+      "category": "Research & foundations",
+      "focus": "Historical data; not current estimates",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "CHCF • Health Care Workforce Almanac (2024)",
+      "url": "https://www.chcf.org/resource/almanac/california-health-care-workforce/",
+      "category": "Research & foundations",
+      "focus": "Workforce reference data",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "CHCF • California Health Policy Survey (2026)",
+      "url": "https://www.chcf.org/resource/2026/02/25/2026-california-health-policy-survey/",
+      "category": "Research & foundations",
+      "focus": "Statewide public experiences and views",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "UCLA • Mental Health Program",
+      "url": "https://healthpolicy.ucla.edu/our-work/mental-health-program",
+      "category": "Research & foundations",
+      "focus": "Population mental health and disparities",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "UCLA • California Health Interview Survey (CHIS)",
+      "url": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/about-chis?language=en",
+      "category": "Research & foundations",
+      "focus": "Annual survey and data access",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "UCSF Healthforce Center • Research publications",
+      "url": "https://healthforce.ucsf.edu/research-publications",
+      "category": "Research & foundations",
+      "focus": "Workforce and policy evaluations",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "The California Endowment",
+      "url": "https://www.calendow.org/",
+      "category": "Research & foundations",
+      "focus": "Health equity and community health",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "KFF • California health policy archive",
+      "url": "https://www.kff.org/program/california-health-policy/",
+      "category": "Research & foundations",
+      "focus": "Insurance and policy research; includes historical materials",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "UCSF Philip R. Lee Institute",
+      "url": "https://healthpolicy.ucsf.edu/",
+      "category": "Research & foundations",
+      "focus": "Health services research",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "UCSF Benioff Homelessness and Housing Initiative",
+      "url": "https://homelessness.ucsf.edu/",
+      "category": "Research & foundations",
+      "focus": "Housing and health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "UC Berkeley Petris Center",
+      "url": "https://petris.org/",
+      "category": "Research & foundations",
+      "focus": "Health economics",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "UC Berkeley Labor Center",
+      "url": "https://laborcenter.berkeley.edu/",
+      "category": "Research & foundations",
+      "focus": "Workforce and coverage",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Policy Lab",
+      "url": "https://capolicylab.org/",
+      "category": "Research & foundations",
+      "focus": "Program evaluation",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "UC Davis Center for Reducing Health Disparities",
+      "url": "https://health.ucdavis.edu/crhd/",
+      "category": "Research & foundations",
+      "focus": "Culturally responsive care",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "UC Davis MIND Institute",
+      "url": "https://health.ucdavis.edu/mind-institute/",
+      "category": "Research & foundations",
+      "focus": "Neurodevelopment",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Stanford Center for Health Policy",
+      "url": "https://healthpolicy.fsi.stanford.edu/",
+      "category": "Research & foundations",
+      "focus": "Health systems",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "USC Schaeffer Center",
+      "url": "https://healthpolicy.usc.edu/",
+      "category": "Research & foundations",
+      "focus": "Health economics",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "RAND",
+      "url": "https://www.rand.org/",
+      "category": "Research & foundations",
+      "focus": "Policy evaluation",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Wellness Foundation",
+      "url": "https://www.calwellness.org/",
+      "category": "Research & foundations",
+      "focus": "Prevention and equity",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Blue Shield of California Foundation",
+      "url": "https://blueshieldcafoundation.org/",
+      "category": "Research & foundations",
+      "focus": "Health equity",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Sierra Health Foundation",
+      "url": "https://www.sierrahealth.org/",
+      "category": "Research & foundations",
+      "focus": "Community behavioral health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Steinberg Institute",
+      "url": "https://steinberginstitute.org/",
+      "category": "Research & foundations",
+      "focus": "Policy advocacy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Public Policy Institute of California",
+      "url": "https://www.ppic.org/",
+      "category": "Research & foundations",
+      "focus": "State policy and surveys",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Budget & Policy Center",
+      "url": "https://calbudgetcenter.org/",
+      "category": "Research & foundations",
+      "focus": "Budget and Medi-Cal",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Prevention Institute",
+      "url": "https://www.preventioninstitute.org/",
+      "category": "Research & foundations",
+      "focus": "Community prevention",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Commonwealth Fund",
+      "url": "https://www.commonwealthfund.org/",
+      "category": "Research & foundations",
+      "focus": "Health system performance",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Milbank Memorial Fund",
+      "url": "https://www.milbank.org/",
+      "category": "Research & foundations",
+      "focus": "State health policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "SCAN Foundation",
+      "url": "https://www.thescanfoundation.org/",
+      "category": "Research & foundations",
+      "focus": "Aging and integrated care",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Archstone Foundation",
+      "url": "https://archstone.org/",
+      "category": "Research & foundations",
+      "focus": "Older adults",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Robert Wood Johnson Foundation",
+      "url": "https://www.rwjf.org/",
+      "category": "Research & foundations",
+      "focus": "Health equity",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Community Foundation",
+      "url": "https://www.calfund.org/",
+      "category": "Research & foundations",
+      "focus": "Los Angeles health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Conrad N. Hilton Foundation",
+      "url": "https://www.hiltonfoundation.org/",
+      "category": "Research & foundations",
+      "focus": "Homelessness and substance use",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Psychological Association",
+      "url": "https://www.cpapsych.org/",
+      "category": "Professional & provider associations",
+      "focus": "Psychology practice and legislation",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Association of Marriage and Family Therapists",
+      "url": "https://www.camft.org/",
+      "category": "Professional & provider associations",
+      "focus": "Therapist practice",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "NASW California",
+      "url": "https://www.naswca.org/",
+      "category": "Professional & provider associations",
+      "focus": "Social work",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Medical Association",
+      "url": "https://www.cmadocs.org/",
+      "category": "Professional & provider associations",
+      "focus": "Medicine and health policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Primary Care Association",
+      "url": "https://cpca.org/",
+      "category": "Professional & provider associations",
+      "focus": "FQHCs and reimbursement",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Hospital Association",
+      "url": "https://calhospital.org/",
+      "category": "Professional & provider associations",
+      "focus": "Hospital policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Association of Public Hospitals",
+      "url": "https://caph.org/",
+      "category": "Professional & provider associations",
+      "focus": "Safety net",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Rural Health Association",
+      "url": "https://www.calruralhealth.org/",
+      "category": "Professional & provider associations",
+      "focus": "Rural access",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Association of School Psychologists",
+      "url": "https://casponline.org/",
+      "category": "Professional & provider associations",
+      "focus": "School psychology",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Association of School Counselors",
+      "url": "https://www.schoolcounselor-ca.org/",
+      "category": "Professional & provider associations",
+      "focus": "School counseling",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Society of Addiction Medicine",
+      "url": "https://csam-asam.org/",
+      "category": "Professional & provider associations",
+      "focus": "Addiction treatment",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Consortium of Addiction Programs and Professionals",
+      "url": "https://ccapp.us/",
+      "category": "Professional & provider associations",
+      "focus": "Addiction workforce",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Center for Connected Health Policy",
+      "url": "https://www.cchpca.org/",
+      "category": "Professional & provider associations",
+      "focus": "Telehealth",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "NAMI California",
+      "url": "https://namica.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Family and consumer voices",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Cal Voices",
+      "url": "https://www.calvoices.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Peer and consumer advocacy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Disability Rights California",
+      "url": "https://www.disabilityrightsca.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Disability rights",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "CAMHPRO",
+      "url": "https://camhpro.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Peer workforce",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Behavioral Health Association",
+      "url": "https://www.calbha.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Community providers",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Pan-Ethnic Health Network",
+      "url": "https://cpehn.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Health equity",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Black Health Network",
+      "url": "https://www.cablackhealthnetwork.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Black health equity",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Latino Coalition for a Healthy California",
+      "url": "https://www.lchc.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Latino health policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Rural Indian Health Board",
+      "url": "https://crihb.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Tribal health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Consortium for Urban Indian Health",
+      "url": "https://ccuih.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Urban Indigenous health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Immigrant Policy Center",
+      "url": "https://caimmigrant.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Immigrant access",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "National Health Law Program",
+      "url": "https://healthlaw.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Medicaid and legal rights",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Western Center on Law & Poverty",
+      "url": "https://wclp.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Safety net",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Health Access California",
+      "url": "https://health-access.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Coverage and affordability",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Justice in Aging",
+      "url": "https://justiceinaging.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Older adults",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Drug Policy Alliance",
+      "url": "https://drugpolicy.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Substance use policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Mental Health Advocacy Services",
+      "url": "https://www.mhas-la.org/",
+      "category": "Advocacy, equity & lived experience",
+      "focus": "Mental health rights",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Children Now",
+      "url": "https://www.childrennow.org/",
+      "category": "Children & families",
+      "focus": "Children's policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "The Children's Partnership",
+      "url": "https://childrenspartnership.org/",
+      "category": "Children & families",
+      "focus": "Children's health equity",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Alliance of Child and Family Services",
+      "url": "https://www.cacfs.org/",
+      "category": "Children & families",
+      "focus": "Child and family care",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "National Center for Youth Law",
+      "url": "https://youthlaw.org/",
+      "category": "Children & families",
+      "focus": "Youth rights",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California School-Based Health Alliance",
+      "url": "https://www.schoolhealthcenters.org/",
+      "category": "Children & families",
+      "focus": "School health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California School Boards Association",
+      "url": "https://www.csba.org/",
+      "category": "Children & families",
+      "focus": "School policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "First 5 California",
+      "url": "https://www.first5california.com/",
+      "category": "Children & families",
+      "focus": "Early childhood",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "KidsData",
+      "url": "https://www.kidsdata.org/",
+      "category": "Children & families",
+      "focus": "Child wellbeing",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "ACEs Aware",
+      "url": "https://www.acesaware.org/",
+      "category": "Children & families",
+      "focus": "Trauma-informed care",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "WestEd",
+      "url": "https://www.wested.org/",
+      "category": "Children & families",
+      "focus": "Education data",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Child Mind Institute",
+      "url": "https://childmind.org/",
+      "category": "Children & families",
+      "focus": "Youth mental health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "DHCS • County mental health plan directory",
+      "url": "https://www.dhcs.ca.gov/individuals/county-mental-health-plan-information/",
+      "category": "Counties & health plans",
+      "focus": "All county specialty mental health plans",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • Managed care plan directory",
+      "url": "https://www.dhcs.ca.gov/individuals/Pages/MMCDHealthPlanDir.aspx",
+      "category": "Counties & health plans",
+      "focus": "County Medi-Cal plans",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • Managed care plan report cards",
+      "url": "https://www.dhcs.ca.gov/managed-care-plan-report-cards/",
+      "category": "Counties & health plans",
+      "focus": "Health plan quality",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "Local Health Plans of California • Member plans",
+      "url": "https://www.lhpc.org/local-member-plans/",
+      "category": "Counties & health plans",
+      "focus": "17 local health plans directory",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "County Behavioral Health Directors Association",
+      "url": "https://www.cbhda.org/",
+      "category": "Counties & health plans",
+      "focus": "County policy",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Mental Health Services Authority",
+      "url": "https://www.calmhsa.org/",
+      "category": "Counties & health plans",
+      "focus": "County implementation",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Association of Health Plans",
+      "url": "https://www.calhealthplans.org/",
+      "category": "Counties & health plans",
+      "focus": "Health plans",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "California State Association of Counties",
+      "url": "https://www.counties.org/",
+      "category": "Counties & health plans",
+      "focus": "County governance",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Rural County Representatives of California",
+      "url": "https://www.rcrcnet.org/",
+      "category": "Counties & health plans",
+      "focus": "Rural counties",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "League of California Cities",
+      "url": "https://www.calcities.org/",
+      "category": "Counties & health plans",
+      "focus": "Local government",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Integrated Healthcare Association",
+      "url": "https://www.iha.org/",
+      "category": "Counties & health plans",
+      "focus": "Quality measures",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "L.A. Care",
+      "url": "https://www.lacare.org/",
+      "category": "Counties & health plans",
+      "focus": "Medi-Cal",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Inland Empire Health Plan",
+      "url": "https://www.iehp.org/",
+      "category": "Counties & health plans",
+      "focus": "Regional access",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Partnership HealthPlan",
+      "url": "https://www.partnershiphp.org/",
+      "category": "Counties & health plans",
+      "focus": "Northern California",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Alameda Alliance",
+      "url": "https://alamedaalliance.org/",
+      "category": "Counties & health plans",
+      "focus": "Local Medi-Cal",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Health Plan of San Mateo",
+      "url": "https://www.hpsm.org/",
+      "category": "Counties & health plans",
+      "focus": "Local Medi-Cal",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "CalOptima Health",
+      "url": "https://www.caloptima.org/",
+      "category": "Counties & health plans",
+      "focus": "Orange County",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Central California Alliance for Health",
+      "url": "https://thealliance.health/",
+      "category": "Counties & health plans",
+      "focus": "Regional Medi-Cal",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "CenCal Health",
+      "url": "https://www.cencalhealth.org/",
+      "category": "Counties & health plans",
+      "focus": "Regional Medi-Cal",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "San Francisco Health Plan",
+      "url": "https://www.sfhp.org/",
+      "category": "Counties & health plans",
+      "focus": "Local Medi-Cal",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Santa Clara Family Health Plan",
+      "url": "https://www.scfhp.com/",
+      "category": "Counties & health plans",
+      "focus": "Local Medi-Cal",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Kaiser Permanente",
+      "url": "https://about.kaiserpermanente.org/",
+      "category": "Counties & health plans",
+      "focus": "Health system and community health",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Blue Shield of California",
+      "url": "https://www.blueshieldca.com/",
+      "category": "Counties & health plans",
+      "focus": "Coverage and networks",
+      "cadence": "monthly",
+      "status": "candidate"
+    },
+    {
+      "name": "Housing California",
+      "url": "https://www.housingca.org/",
+      "category": "Housing, justice & social determinants",
+      "focus": "Housing policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Corporation for Supportive Housing",
+      "url": "https://www.csh.org/",
+      "category": "Housing, justice & social determinants",
+      "focus": "Supportive housing",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Housing Partnership",
+      "url": "https://chpc.net/",
+      "category": "Housing, justice & social determinants",
+      "focus": "Housing affordability",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Vera Institute of Justice",
+      "url": "https://www.vera.org/",
+      "category": "Housing, justice & social determinants",
+      "focus": "Justice reform",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Council of State Governments Justice Center",
+      "url": "https://csgjusticecenter.org/",
+      "category": "Housing, justice & social determinants",
+      "focus": "Behavioral health and justice",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Legal Aid at Work",
+      "url": "https://legalaidatwork.org/",
+      "category": "Housing, justice & social determinants",
+      "focus": "Workplace rights",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "California Partnership to End Domestic Violence",
+      "url": "https://www.cpedv.org/",
+      "category": "Housing, justice & social determinants",
+      "focus": "Trauma and prevention",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "CMS",
+      "url": "https://www.cms.gov/",
+      "category": "Federal & national policy",
+      "focus": "Medicaid, Medicare, waivers",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "SAMHSA",
+      "url": "https://www.samhsa.gov/",
+      "category": "Federal & national policy",
+      "focus": "Behavioral health and national data",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "HRSA",
+      "url": "https://www.hrsa.gov/",
+      "category": "Federal & national policy",
+      "focus": "FQHCs and workforce",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "NIMH",
+      "url": "https://www.nimh.nih.gov/",
+      "category": "Federal & national policy",
+      "focus": "Mental health research",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "NIDA",
+      "url": "https://nida.nih.gov/",
+      "category": "Federal & national policy",
+      "focus": "Addiction research",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "CDC",
+      "url": "https://www.cdc.gov/",
+      "category": "Federal & national policy",
+      "focus": "Population health and suicide data",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "AHRQ",
+      "url": "https://www.ahrq.gov/",
+      "category": "Federal & national policy",
+      "focus": "Healthcare quality",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "MACPAC",
+      "url": "https://www.macpac.gov/",
+      "category": "Federal & national policy",
+      "focus": "Medicaid analysis",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "MedPAC",
+      "url": "https://www.medpac.gov/",
+      "category": "Federal & national policy",
+      "focus": "Medicare payments",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "GAO",
+      "url": "https://www.gao.gov/",
+      "category": "Federal & national policy",
+      "focus": "Program evaluation",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "National Academy for State Health Policy",
+      "url": "https://nashp.org/",
+      "category": "Federal & national policy",
+      "focus": "State policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "National Council for Mental Wellbeing",
+      "url": "https://www.thenationalcouncil.org/",
+      "category": "Federal & national policy",
+      "focus": "Behavioral health systems",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "American Psychological Association",
+      "url": "https://www.apa.org/",
+      "category": "Federal & national policy",
+      "focus": "Psychology science and policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "American Psychiatric Association",
+      "url": "https://www.psychiatry.org/",
+      "category": "Federal & national policy",
+      "focus": "Psychiatric practice",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "National Association of Community Health Centers",
+      "url": "https://www.nachc.org/",
+      "category": "Federal & national policy",
+      "focus": "FQHC policy",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "CalMatters",
+      "url": "https://calmatters.org/",
+      "category": "Policy journalism",
+      "focus": "State policy and budgets",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "KFF Health News",
+      "url": "https://kffhealthnews.org/",
+      "category": "Policy journalism",
+      "focus": "Healthcare policy journalism",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Capitol Weekly",
+      "url": "https://capitolweekly.net/",
+      "category": "Policy journalism",
+      "focus": "State government",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "EdSource",
+      "url": "https://edsource.org/",
+      "category": "Policy journalism",
+      "focus": "Education and student mental health",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "The Imprint",
+      "url": "https://imprintnews.org/",
+      "category": "Policy journalism",
+      "focus": "Child welfare and justice",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "name": "Health Affairs",
+      "url": "https://www.healthaffairs.org/",
+      "category": "Policy journalism",
+      "focus": "Health policy analysis",
+      "cadence": "weekly",
+      "status": "candidate"
+    }
+  ],
+  "publications": []
+}
