@@ -28,3 +28,6 @@ The free daily Google News RSS collector searches bill numbers and seven broader
 Amendments remain pending until explicitly reviewed against the exact official version. Candidate decisions also require exact bill ID and version, and partial completion keeps the queue. The daily ingestion job runs regression tests, validates official sources and rejects conflicting concurrent changes rather than silently overwriting them. See [management handoff](tracker/management.md) for the remaining cutover requirements.
 
 Impact ratings and suggested actions are analysis based on public sources, not legal advice.
+
+## Key People freshness
+Current bill authors and their linked measures are derived automatically from the latest published `data.json`. The separate curated leadership and stakeholder profiles are reviewed through the existing editorial process; the app displays their review date separately from the bill update date, and flags an unrecorded date. No new paid services or duplicate writer.
