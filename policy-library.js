@@ -2,7 +2,7 @@
 "use strict";
 const root=document.getElementById("research"), q=document.getElementById("researchQuery"), category=document.getElementById("researchCategory"), status=document.getElementById("researchStatus"), list=document.getElementById("researchResults"), count=document.getElementById("researchCount");
 if(!root||!q||!category||!status||!list||!count)return;
-let sources=[], publications=[], loaded=false, loading=false, selectedBill=null;
+let sources=[], publications=[], implementation=[], loaded=false, loading=false, selectedBill=null;
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}}
 function render(){
@@ -44,6 +44,28 @@ function renderPublications(){
 if(pubQuery)pubQuery.addEventListener("input",renderPublications);
 document.getElementById("researchBillClear").addEventListener("click",()=>{selectedBill=null;pubQuery.value="";if(loaded)renderPublications()});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-research-bill]");if(!b)return;selectedBill={id:b.dataset.researchBill,session:b.dataset.researchSession,number:b.dataset.researchNumber};pubQuery.value="";document.getElementById("publicationResults").closest("details").open=true;document.getElementById("t-research").click();if(loaded)renderPublications()});
+const implQuery=document.getElementById("implementationQuery"),implResults=document.getElementById("implementationResults"),implCount=document.getElementById("implementationCount");
+function renderImplementation(){
+ const terms=implQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const matches=implementation.filter(p=>terms.every(t=>[p.title,p.agency,p.scope,p.status,p.summary,p.watch].join(" ").toLowerCase().includes(t)));
+ implCount.textContent=matches.length+" of "+implementation.length;implResults.replaceChildren();
+ if(!matches.length){implResults.append(node("p","No implementation records match.","empty"));return}
+ for(const p of matches){
+ const card=node("article","","policyCard implementationCard");
+ const h=node("h3",p.title);
+ card.append(node("div",p.agency+" · "+p.scope,"policyMeta"),h,node("p",p.status,"policyChecked"),node("p",p.summary));
+ const timeline=node("ol","","implementationTimeline");
+ for(const m of p.milestones.slice().sort((a,b)=>a.date.localeCompare(b.date))){
+ const item=node("li"),link=node("a","Source");
+ link.href=safeUrl(m.url);link.target="_blank";link.rel="noopener noreferrer";
+ item.append(node("div",m.date+" · "+m.kind,"policyMeta"),node("p",m.description),link);timeline.append(item)
+ }
+ card.append(timeline,node("p","What to watch: "+p.watch,"note"));
+ const source=node("a","Official implementation resource");source.href=safeUrl(p.source_url);source.target="_blank";source.rel="noopener noreferrer";
+ card.append(source,node("p","Source checked "+p.checked_on+" · Rollout does not establish outcomes.","note"));implResults.append(card);
+ }
+}
+implQuery.addEventListener("input",renderImplementation);
 async function load(){
  if(loaded||loading)return;loading=true;count.textContent="Loading policy sources…";
  try{
@@ -52,8 +74,9 @@ async function load(){
  sources=data.sources.filter(s=>s&&typeof s.name==="string"&&typeof s.focus==="string"&&typeof s.category==="string"&&safeUrl(s.url)&&["candidate","source-checked"].includes(s.status)).sort((a,b)=>(a.status==="candidate")-(b.status==="candidate")||a.name.localeCompare(b.name));
  for(const c of [...new Set(sources.map(s=>s.category))].sort()){const o=node("option",c);o.value=c;category.append(o)}
  publications=(Array.isArray(data.publications)?data.publications:[]).filter(p=>p&&safeUrl(p.url)&&["title","publisher","published","type","summary","limitations","review_scope","reviewed_on"].every(k=>typeof p[k]==="string")&&Array.isArray(p.topics)).sort((a,b)=>b.published.localeCompare(a.published));
- loaded=true;render();renderPublications();
- }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
+ implementation=(Array.isArray(data.implementation)?data.implementation:[]).filter(p=>p&&safeUrl(p.source_url)&&["title","agency","scope","status","summary","watch","checked_on"].every(k=>typeof p[k]==="string")&&Array.isArray(p.milestones)&&p.milestones.every(m=>safeUrl(m.url)&&["date","kind","description"].every(k=>typeof m[k]==="string")));
+ loaded=true;render();renderPublications();renderImplementation();
+ }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
  finally{loading=false}
 }
 for(const e of [q,category,status])e.addEventListener(e===q?"input":"change",()=>{if(loaded)render()});
