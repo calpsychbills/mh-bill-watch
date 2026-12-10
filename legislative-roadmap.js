@@ -4,7 +4,7 @@
 "use strict";
 const YEAR=2027, START="2026-12-07", END="2027-10-10";
 const SOURCES={
-  Assembly:"https://www.assembly.ca.gov/system/files/2026-11/2027-tentative-assembly-legislative-calendar.pdf",
+  Assembly:"https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-11/2027-assembly-legislative-calendar.pdf",
   Senate:"https://www.senate.ca.gov/legislative-deadlines"
 };
 const icons=[
