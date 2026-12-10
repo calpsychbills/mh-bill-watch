@@ -296,6 +296,7 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
 #topicFocus{margin:12px 0 0;min-width:0;overflow-anchor:none}.topicHero{padding:14px 16px}.topicHero h2{font-size:clamp(22px,5vw,30px)}.topicBack{margin:8px 0 0;min-height:40px}.topicJump{margin:10px 0 0}.researchTopicGroup .researchTopicButtons{overflow-anchor:auto}.researchTopicGroup:has(#topicFocus:not([hidden])){padding-bottom:14px}.topicPreviewGroup .textbtn{display:block}.researchTopicButton[aria-pressed=true]{background:#3b2457;color:#fff;border-color:#3b2457}.topicResultExcerpt{overflow-wrap:anywhere}
 /* Independent inline topic panels. No moving, hiding or scrolling the surrounding page. */
 #research{overflow-anchor:none}.topicStationaryPanel{margin:12px 0 0;min-width:0}.topicStationaryPanel .topicHero{padding:14px 16px}.topicStationaryPanel .topicHero h2{font-size:clamp(22px,5vw,30px);margin:4px 0}.topicStationaryPanel .topicResultExcerpt{overflow-wrap:anywhere}.topicStationaryPanel .topicPreviewGroup{margin-top:12px}.topicStationaryPanel .topicResultText{min-width:0}.topicStationaryPanel .topicMore{min-height:44px;margin:4px 0}.topicStationaryPanel .topicInlineRecord>summary{cursor:pointer}.topicStationaryPanel .policyCard{overflow-wrap:anywhere}
+#peopleBill{width:100%;min-width:0;max-width:100%}.peopleBillHeading{margin:12px 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--brand-soft);overflow-wrap:anywhere}.peopleBillHeading h3{margin:0 0 6px;font-size:18px}.peopleBillHeading p{margin:0 0 6px}.peopleRoleTabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.peopleRoleTabs .chip{min-height:44px}.peopleRoleTabs .chip[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}#peopleRoleResults{min-height:240px;overflow-wrap:anywhere}#peopleRoleResults h4{margin:10px 0 6px;font-size:18px}.peopleActorList{display:grid;gap:8px}.peopleActor{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--panel)}.peopleActor p{margin:4px 0}.peopleActor .role{font-size:13px;color:var(--mute)}.peopleSection{margin:16px 0 24px}.peopleSection h3{font-size:18px;margin:0 0 6px}.peopleSection .person h4{font-size:16px;margin:0 0 4px}.authorBills{display:grid;gap:4px}.authorBills .linkbtn{text-align:left;white-space:normal;overflow-wrap:anywhere;line-height:1.4;padding:6px 0;min-height:36px}.peopleSection #authorMore{margin-top:10px}.authorProfile{min-width:0}.peopleSection .field{max-width:520px}
 </style>
 </head>
 <body>
@@ -365,13 +366,42 @@ w.addEventListener("click",done);setTimeout(done,900)})();
   </section>
 
   <section class="view" id="people" role="tabpanel" aria-labelledby="t-people" hidden>
-    <div class="tools" id="pfilters" role="group" aria-label="Filter people">
-      <button class="chip" data-p="all" aria-pressed="true">Everyone</button>
-      <button class="chip" data-p="for">Supporting</button>
-      <button class="chip" data-p="against">Opposing</button>
-      <button class="chip" data-p="decide">Decision-makers</button>
+    <h2 style="margin:0 0 6px">Key people and organizations</h2>
+    <p class="note" id="peopleFreshness">Loading directory information…</p>
+    <div class="field"><label for="peopleBill">Choose a bill</label><select id="peopleBill"><option value="">All tracked bills</option></select></div>
+    <section id="peopleBillExplorer" hidden aria-label="People connected with selected bill">
+      <div class="peopleBillHeading"><h3 id="peopleBillTitle"></h3><p class="note" id="peopleBillMeta"></p><a id="peopleOfficial" target="_blank" rel="noopener">Official bill record ↗</a></div>
+      <div class="tools peopleRoleTabs" id="peopleRoleTabs" role="group" aria-label="Relationship to selected bill">
+        <button type="button" class="chip" data-people-role="authors" aria-pressed="true">Authors</button>
+        <button type="button" class="chip" data-people-role="sponsor" aria-pressed="false">Sponsors</button>
+        <button type="button" class="chip" data-people-role="support" aria-pressed="false">Supporters</button>
+        <button type="button" class="chip" data-people-role="oppose" aria-pressed="false">Opponents</button>
+        <button type="button" class="chip" data-people-role="decide" aria-pressed="false">Decision-makers</button>
+        <button type="button" class="chip" data-people-role="implementation" aria-pressed="false">Implementation</button>
+      </div>
+      <div id="peopleRoleResults" role="region" aria-label="Selected relationship" aria-live="polite"></div>
+    </section>
+    <div id="peopleAll">
+      <section class="peopleSection" aria-labelledby="currentAuthorsTitle">
+        <h3 id="currentAuthorsTitle">Current bill authors</h3>
+        <p class="note">Drawn from the current tracked bills. Authorship is not a general endorsement or advocacy ranking.</p>
+        <div class="field"><label for="authorSearch">Find an author or bill</label><input type="search" id="authorSearch" placeholder="Name, bill number or topic"></div>
+        <p class="note" id="authorCount" role="status"></p>
+        <div id="authorList" class="people"></div>
+        <button class="btn ghost" type="button" id="authorMore" hidden>Show all authors</button>
+      </section>
+      <section class="peopleSection" aria-labelledby="curatedPeopleTitle">
+        <h3 id="curatedPeopleTitle">Leadership and stakeholder profiles</h3>
+        <p class="note">Editorial background, including prior-session activity. Verify current roles and bill-specific positions before acting.</p>
+        <div class="tools" id="pfilters" role="group" aria-label="Filter editorial profiles">
+          <button class="chip" data-p="all" aria-pressed="true">Everyone</button>
+          <button class="chip" data-p="for">Historical support</button>
+          <button class="chip" data-p="against">Historical opposition</button>
+          <button class="chip" data-p="decide">Decision-makers</button>
+        </div>
+        <div class="people" id="peopleList"><div class="empty">Loading people…</div></div>
+      </section>
     </div>
-    <div class="people" id="peopleList"><div class="empty">Loading people…</div></div>
   </section>
   <section class="view" id="news" role="tabpanel" aria-labelledby="t-news" hidden>
     <div class="newsFilters"><div class="field"><label for="newsBill">News by bill</label><select id="newsBill"></select></div>
@@ -515,16 +545,123 @@ function renderBills(){
   $("#billList").innerHTML=rows.length?rows.map(billCard).join(""):`<div class="empty">${state.bills.length?"No matching bills. Try a different search or clear filters.":"No bills loaded yet. Check the connection or try again."}</div>`;
 }
 
-function renderPeople(){
-  const f=state.pfilter;
-  const rows=state.leaders.filter(p=>f==="all"||p.stance===f||(f==="decide"&&p.stance==="decide"));
-  $("#peopleList").innerHTML=rows.length?rows.map(p=>`<article class="person">
-    <h3>${esc(p.name)}</h3>
-    <div class="role">${esc(p.role)}</div>
-    <p>${esc(p.dossier)}</p>
-    <div class="tags">${arr(p.positions).map(x=>`<button class="tag ${x.side==="for"?"t-for":x.side==="against"?"t-against":"t-mixed"}" data-goto="${esc(x.billId)}">${esc(x.label)}</button>`).join("")}</div>
-  </article>`).join(""):`<div class="empty">No one listed yet.</div>`;
+let showAllAuthors=false, peopleCache=null, peopleCacheStatus="not loaded", peopleCacheRequest=0;
+const PEOPLE_ROLES={authors:"Authors and coauthors",sponsor:"Organizational sponsors",support:"Supporters",oppose:"Opponents",decide:"Decision-makers",implementation:"Implementation and oversight"};
+function peopleRecord(b){
+  const record=peopleCache?.schema===1&&b.leginfoId?peopleCache.bills?.[b.leginfoId]:null;
+  return record?.active&&record.session===b.session&&record.bill_id===b.id?record:null;
 }
+function peopleDateAge(value){
+  const d=Date.parse(String(value||"").slice(0,10));
+  return Number.isFinite(d)?Math.floor((Date.now()-d)/86400000):Infinity;
+}
+function currentPeopleSnapshot(b,record){
+  // Cache dates alone cannot establish that a weekly snapshot matches today's version.
+  // Compare the exact tracker version fetched alongside the cache, plus bill identity.
+  const version=state.peopleVersions?.[b.leginfoId]?.version;
+  return !!(version&&record?.official_current_at_build&&record.version===version&&record.official?.version===version&&peopleDateAge(record.official.source_modified)>=0&&peopleDateAge(record.official.source_modified)<=7);
+}
+function peopleSource(url,label){
+  return safeUrl(url)?'<a href="'+safeUrl(url)+'" target="_blank" rel="noopener">'+esc(label||"Source")+' ↗</a>':"";
+}
+function actorRow(name,role,detail,url){
+  return {name:String(name||""),role,detail,url};
+}
+function renderAuthorDirectory(){
+  const groups=new Map();
+  for(const b of state.bills){
+    const author=String(b.author||"").trim();if(!author||!b.id)continue;
+    if(!groups.has(author))groups.set(author,[]);groups.get(author).push(b);
+  }
+  const query=$("#authorSearch").value.trim().toLocaleLowerCase();
+  const rows=[...groups].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0])).filter(([name,bills])=>!query||[name,...bills.flatMap(b=>[b.number,b.title,...arr(b.topics)])].join(" ").toLocaleLowerCase().includes(query));
+  $("#authorCount").textContent=rows.length+" of "+groups.size+" recorded authors · "+state.bills.length+" tracked bills";
+  $("#authorList").innerHTML=rows.length?rows.slice(0,query||showAllAuthors?rows.length:8).map(([name,bills])=>'<article class="person authorProfile"><h4>'+esc(name)+'</h4><div class="role">'+bills.length+' tracked bill'+(bills.length===1?"":"s")+'</div><div class="authorBills">'+bills.map(b=>'<button class="linkbtn" data-people-bill="'+esc(b.leginfoId||b.id)+'">'+esc(b.number)+' · '+esc(b.title)+'</button>').join("")+'</div></article>').join(""):'<div class="empty">No matching authors.</div>';
+  const more=$("#authorMore");more.hidden=!!query||rows.length<=8;more.textContent=showAllAuthors?"Show fewer authors":"Show all "+rows.length+" authors";
+}
+function renderPeopleBill(){
+  const b=state.bills.find(x=>(x.leginfoId||x.id)===state.peopleBill);
+  $("#peopleBillExplorer").hidden=!b;$("#peopleAll").hidden=!!b;
+  if(!b)return;
+  const role=state.peopleRole||"authors",record=peopleRecord(b),current=currentPeopleSnapshot(b,record);
+  const url=officialBill(b);
+  $("#peopleBillTitle").textContent=b.number+" · "+b.title;
+  $("#peopleBillMeta").textContent=b.session+" · "+b.status+" · Bill data "+(state.meta?.updated||"date unavailable");
+  $("#peopleOfficial").href=url;
+  const actors=[],seen=new Set();
+  const add=(name,relation,detail,source)=>{if(typeof name!=="string"||!name.trim())return;const key=name.trim().toLocaleLowerCase()+"|"+relation;if(seen.has(key))return;seen.add(key);actors.push(actorRow(name.trim(),relation,detail,source))};
+  if(role==="authors"){
+    if(current&&arr(record.official.authors).some(a=>a.name)){
+      for(const a of record.official.authors)add(a.name,/LEAD_AUTHOR/i.test(a.role)?"Lead author":/COAUTHOR|CO_AUTHOR/i.test(a.role)?"Coauthor":"Recorded legislative author", "Official bill XML · source dated "+String(record.official.source_modified).slice(0,10),url);
+    }else add(b.author,"Recorded bill author","Current tracker record; full coauthor list not verified in a current cache.",url);
+  }
+  if(role==="support"||role==="oppose"){
+    for(const name of arr(role==="support"?b.supporters:b.opponents))add(name,role==="support"?"Recorded supporter":"Recorded opponent","Published tracker position; not independently reverified in this view.",url);
+  }
+  // Only show independently reviewed actor records that match exact current identity and evidence.
+  const review=record?.people_review?.editor_record,version=state.peopleVersions?.[b.leginfoId]?.version;
+  const reviewCurrent=!!(current&&record.people_review?.current_at_build&&review?.version===version&&review.evidence_fingerprint===record.evidence_fingerprint&&peopleDateAge(review.reviewed_on)>=0&&peopleDateAge(review.reviewed_on)<=30);
+  if(reviewCurrent){
+    for(const p of arr(review.positions)){
+      if(p.leginfoId!==b.leginfoId||p.session!==b.session||p.version!==version||!safeUrl(p.source_url)||typeof p.evidence_summary!=="string"||!p.evidence_summary.trim())continue;
+      if(p.relation===role||(role==="authors"&&["author","coauthor"].includes(p.relation))||(role==="decide"&&p.relation==="decision-maker"))
+        add(p.actor,PEOPLE_ROLES[role],p.evidence_summary+(p.source_date?" · "+p.source_date:"")+" · Reviewed "+review.reviewed_on,p.source_url);
+    }
+  }
+  if(role==="decide"){
+    if(current){
+      for(const name of [...new Set(arr(record.official.hearings).map(x=>x[2]).filter(Boolean))])add(name,"Recorded hearing location","Consult the official hearing record for current assignments and members.",url);
+      for(const name of arr(record.official.analysis_committees))add(name,"Committee associated with analysis","Analysis metadata does not establish current referral or chair.",url);
+    }
+    const stage=Number(b.stage);
+    if(stage===6)add("Governor’s office","Executive decision","Tracker records the bill at the executive stage. Verify current status and deadline.",L.gov);
+  }
+  const guidance={
+    authors:"Authorship is distinct from sponsorship or support. Coauthors are shown only when current official evidence is available.",
+    sponsor:"An organizational sponsor is not necessarily the legislative author or a supporter. Only documented sponsorship is shown.",
+    support:"Recorded positions apply to this bill, not to the person's or organization's general policy views.",
+    oppose:"No recorded opposition does not mean opposition is absent.",
+    decide:"Decision-making roles depend on the current stage and official referral; committee activity is not proof of a particular member’s position.",
+    implementation:"Implementing agencies and oversight bodies are shown only when a bill-specific role is documented."
+  }[role];
+  const empty=role==="authors"?"No author recorded.":"No "+(role==="sponsor"?"organizational sponsors":role==="support"?"supporters":role==="oppose"?"opponents":role==="decide"?"bill-specific decision-makers":"implementation or oversight actors")+" recorded in the available evidence.";
+  const cacheNote=peopleCacheStatus==="loading"?"Weekly evidence loading…":peopleCacheStatus==="unavailable"?"Weekly evidence unavailable; showing published bill data.":!record?"No weekly evidence record for this bill yet.":current?"Weekly official snapshot matches the currently recorded version.":"Weekly evidence is historical or its current version could not be confirmed.";
+  $("#peopleRoleResults").innerHTML='<h4>'+esc(PEOPLE_ROLES[role])+'</h4><p class="note">'+esc(guidance)+'</p><p class="note">'+esc(cacheNote)+'</p>'+(actors.length?'<div class="peopleActorList">'+actors.map(p=>'<article class="peopleActor"><strong>'+esc(p.name)+'</strong><div class="role">'+esc(p.role)+'</div><p>'+esc(p.detail)+'</p>'+peopleSource(p.url,"Evidence")+'</article>').join("")+'</div>':'<div class="empty">'+esc(empty)+'<p class="note">This is an evidence gap, not a finding that none exist.</p>'+peopleSource(url,"Check official bill analyses and history")+'</div>');
+  document.querySelectorAll("[data-people-role]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.peopleRole===role)));
+}
+function renderPeople(){
+  const sel=$("#peopleBill"),chosen=state.peopleBill||"";
+  const opts=state.bills.map(b=>'<option value="'+esc(b.leginfoId||b.id)+'">'+esc(b.number)+': '+esc(b.title)+'</option>').join("");
+  const signature=state.bills.map(b=>[b.leginfoId||b.id,b.number,b.title]).join("|");
+  if(sel.dataset.signature!==signature){sel.innerHTML='<option value="">All tracked bills</option>'+opts;sel.dataset.signature=signature;}
+  state.peopleBill=state.bills.some(b=>(b.leginfoId||b.id)===chosen)?chosen:"";sel.value=state.peopleBill;
+  const reviewed=state.meta?.leadersReviewedOn;
+  $("#peopleFreshness").textContent="Bill data: "+(state.meta?.updated||"date unavailable")+" · Leadership profiles: "+(reviewed?"last reviewed "+reviewed:"review date not recorded");
+  renderAuthorDirectory();
+  const f=state.pfilter;
+  const rows=state.leaders.filter(p=>f==="all"||p.stance===f);
+  $("#peopleList").innerHTML=rows.length?rows.map(p=>'<article class="person"><h3>'+esc(p.name)+'</h3><div class="role">'+esc(p.role)+'</div><p>'+esc(p.dossier)+'</p>'+peopleSource(p.website,"Website")+'</article>').join(""):'<div class="empty">No one listed yet.</div>';
+  renderPeopleBill();
+}
+async function loadPeopleEvidence(){
+  const token=++peopleCacheRequest;
+  peopleCacheStatus="loading";renderPeopleBill();
+  try{
+    const [c,v]=await Promise.all([fetch("tracker/bill_evidence_cache.json",{cache:"no-cache"}),fetch("tracker/state.json",{cache:"no-cache"})]);
+    if(!c.ok||!v.ok)throw Error("Evidence unavailable");
+    const [cache,tracker]=await Promise.all([c.json(),v.json()]);
+    if(cache.schema!==1||!cache.bills||!tracker.tracked)throw Error("Invalid evidence");
+    if(token!==peopleCacheRequest)return;
+    peopleCache=cache;state.peopleVersions=tracker.tracked;peopleCacheStatus="available";
+  }catch(e){if(token!==peopleCacheRequest)return;peopleCacheStatus="unavailable";peopleCache=null;state.peopleVersions=null;}
+  renderPeopleBill();
+}
+$("#peopleBill").addEventListener("change",e=>{state.peopleBill=e.target.value;renderPeopleBill();if(state.peopleBill&&peopleCacheStatus!=="loading")loadPeopleEvidence()});
+$("#peopleRoleTabs").addEventListener("click",e=>{const b=e.target.closest("[data-people-role]");if(!b)return;state.peopleRole=b.dataset.peopleRole;renderPeopleBill()});
+$("#authorSearch").addEventListener("input",renderAuthorDirectory);
+$("#authorMore").addEventListener("click",()=>{showAllAuthors=!showAllAuthors;renderAuthorDirectory()});
+$("#authorList").addEventListener("click",e=>{const b=e.target.closest("[data-people-bill]");if(!b)return;state.peopleBill=b.dataset.peopleBill;$("#peopleBill").value=state.peopleBill;state.peopleRole="authors";renderPeopleBill();loadPeopleEvidence()});
+$("#t-people").addEventListener("click",()=>{if(state.peopleBill)loadPeopleEvidence()});
 
 /* sign-up and personal readout */
 const INTERESTS={
@@ -979,9 +1116,9 @@ async function load(){
     state.bills=arr(d.bills).sort((a,b)=>(ORDER[String(a.psychImpactLevel).toLowerCase()]??3)-(ORDER[String(b.psychImpactLevel).toLowerCase()]??3)||String(a.number).localeCompare(String(b.number),undefined,{numeric:true}));
     state.leaders=arr(d.leaders).sort((a,b)=>(Number(a.rank)||99)-(Number(b.rank)||99));
     state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
-    state.meta={updated:d.updated};
+    state.meta={updated:d.updated,leadersReviewedOn:d.leadersReviewedOn};
     state.past=arr(d.pastSessions);
-    renderBills();renderPeople();renderTodaySummary();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();else{const b=state.bills.find(x=>x.id===state.actId);if(b&&state.actRevision!==actionRevision(b)){const warning=$("#actRefresh");if(warning){warning.hidden=false;warning.textContent="Bill information changed since this guide was opened. Copy any edited draft and refresh the guide before acting.";if(!warning.nextElementSibling?.matches("[data-refresh-act]"))warning.insertAdjacentHTML("afterend",'<button class="btn ghost" data-refresh-act>Refresh action guide</button>')}}}
+    renderBills();renderPeople();if(state.peopleBill)loadPeopleEvidence();renderTodaySummary();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();else{const b=state.bills.find(x=>x.id===state.actId);if(b&&state.actRevision!==actionRevision(b)){const warning=$("#actRefresh");if(warning){warning.hidden=false;warning.textContent="Bill information changed since this guide was opened. Copy any edited draft and refresh the guide before acting.";if(!warning.nextElementSibling?.matches("[data-refresh-act]"))warning.insertAdjacentHTML("afterend",'<button class="btn ghost" data-refresh-act>Refresh action guide</button>')}}}
     if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
   }catch(e){
     clearTimeout(timer);

@@ -11,7 +11,7 @@ on:
       - '.github/workflows/policy-review-queue.yml'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish, research-stationary-panels]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish, research-stationary-panels, people-bill-explorer]
 permissions:
   contents: read
 jobs:
@@ -154,6 +154,34 @@ jobs:
                   page.locator('#researchClear').click()
                   page.locator('#researchCategory').select_option('Government & regulation')
                   assert page.locator('#researchResults .policyCard').count() == sum(s['category'] == 'Government & regulation' for s in registry['sources'])
+                  page.locator('#t-people').click()
+                  assert page.locator('#people').is_visible()
+                  d = json.load(open('data.json'))
+                  authors = {b['author'] for b in d['bills'] if b.get('author')}
+                  assert 'of '+str(len(authors))+' recorded authors' in page.locator('#authorCount').inner_text()
+                  assert page.locator('#peopleBill option').count() == len(d['bills'])+1
+                  page.locator('#authorSearch').fill('Padilla')
+                  assert 'SB 29' in page.locator('#authorList').inner_text()
+                  page.locator('#authorSearch').fill('')
+                  page.locator('#peopleBill').select_option('202720280SB1')
+                  assert page.locator('#peopleBillTitle').inner_text().startswith('SB 1')
+                  assert 'Blakespear' in page.locator('#peopleRoleResults').inner_text()
+                  assert page.locator('#peopleRoleTabs button').count() == 6
+                  support = page.locator('[data-people-role="support"]')
+                  support.scroll_into_view_if_needed()
+                  top = support.evaluate("(el) => el.getBoundingClientRect().top")
+                  support.click()
+                  assert 'No supporters recorded' in page.locator('#peopleRoleResults').inner_text()
+                  assert abs(support.evaluate("(el) => el.getBoundingClientRect().top")-top) <= 2
+                  page.locator('[data-people-role="sponsor"]').click()
+                  assert 'No organizational sponsors recorded' in page.locator('#peopleRoleResults').inner_text()
+                  page.locator('#peopleBill').select_option('202720280AB20')
+                  assert page.locator('#peopleBillTitle').inner_text().startswith('AB 20')
+                  page.locator('[data-people-role="authors"]').click()
+                  assert 'Ramos' in page.locator('#peopleRoleResults').inner_text()
+                  assert page.locator('#people').is_visible()
+                  page.locator('#peopleBill').select_option('')
+                  assert page.locator('#peopleAll').is_visible()
                   page.locator('#t-bills').click()
                   assert page.locator('#bills').is_visible()
                   page.locator('#bill-ab57').wait_for(timeout=15000)

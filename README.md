@@ -31,3 +31,6 @@ Impact ratings and suggested actions are analysis based on public sources, not l
 
 ## Weekly bill evidence cache
 The free Sunday GitHub Actions job persists session-specific bill evidence and a prioritized unresolved-review queue in tracker/. It reuses daily tracker/news data, downloads one official bulk snapshot and retains prior evidence when a source fails. The manager reviews changes and stale evidence rather than restarting every search. See [cache contract](tracker/bill_evidence_cache.md). This does not automatically verify endorsements or alter published editorial positions.
+
+## Key People explorer
+Choose a current bill to explore authors, organizational sponsors, supporters, opponents, decision-makers and implementation actors. Results change inline; absent evidence is marked as missing, not as absence of a relationship. All tracked bills shows the automatically derived current-author directory and separate editorial profiles with independent review dates. Current official/coauthor and reviewed actor records are read from the weekly evidence cache only after matching the current tracker version. The UI does not write the cache or editorial ledger.

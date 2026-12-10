@@ -22,3 +22,6 @@ Keep deterministic ingestion independent of editorial AI. Preserve stable bill I
 
 ## Weekly bill evidence cache
 Read tracker/bill_evidence_queue.json and tracker/bill_evidence_cache.json if available, especially on Sundays; see tracker/bill_evidence_cache.md. Check source commit, dates, input hashes, missing official snapshots and exact current versions. Focus people/stakeholder research on new evidence and persistent review gaps. The cache is mechanical; do not treat a cache refresh or a headline as source verification, or skip pending daily bill/amendment review. The scheduled workflow may write only its generated cache/queue files; the existing editorial publication gates still govern the separately maintained review ledger and app data.
+
+## Key People freshness
+Check current authors and leadership review dates on every management run; flag stale or missing dates and changes to official roles. Verify source-backed, bill-specific actor relationships, never infer endorsements from authorship. See tracker/management.md and the weekly cache contract.
