@@ -2,7 +2,7 @@
 "use strict";
 const root=document.getElementById("research"), q=document.getElementById("researchQuery"), category=document.getElementById("researchCategory"), status=document.getElementById("researchStatus"), list=document.getElementById("researchResults"), count=document.getElementById("researchCount");
 if(!root||!q||!category||!status||!list||!count)return;
-let sources=[], publications=[], implementation=[], briefs=[], loaded=false, loading=false, selectedBill=null, selectedTopic=null;
+let sources=[], publications=[], implementation=[], briefs=[], loaded=false, loading=false, selectedBill=null, selectedTopic=null, recentTopics=[];
 const TOPIC_GROUPS=[["Healthcare access and financing","Medi-Cal|medicaid;Reimbursement|billing|payment|claims|pps;Parity;Insurance|coverage|health plans;Network adequacy|network standards|timely access;FQHCs|fqhc|community health centers|federally qualified health centers|rhc|rhcs"],["Professional practice","Psychology|psychologist|psychologists|psychological associate|psychological associates;Licensure|licensing|license;Supervision|supervised;Workforce|staffing|shortages;Scope of practice;Training|certification|credentialing"],["Behavioral health systems","BHSA|behavioral health services act|proposition 1;CalAIM;BH-CONNECT;CARE Court|care act;988|lifeline;Crisis services|crisis;Integrated care|integrated behavioral health|primary care|data exchange|care coordination"],["Population health","Youth|children|child|adolescent|adolescents|teen|teens;Older adults|aging|seniors;Veterans|veteran;Disability|disabilities|neurodevelopmental;Racial equity|health equity|racial disparities|ethnic disparities|racial;LGBTQ+ health|lgbtq|lgbt|gender identity|sexual orientation;Rural health|rural"],["Clinical and emerging issues","Trauma|traumatic|aces|adverse childhood experiences;Suicide prevention|suicide|self-harm;Substance use|addiction|opioid|overdose|alcohol;Serious mental illness|severe mental illness|smi|psychosis|schizophrenia;Chronic pain|pain management;AI|artificial intelligence|chatbot|chatbots;Telehealth|telemedicine|telepsychology"],["Social and legal systems","Housing;Homelessness|homeless|unhoused;Diversion|justice-involved;Civil rights|discrimination|nondiscrimination;Involuntary treatment|involuntary commitment|conservatorship;Privacy|confidentiality|hipaa;Employment|workplace|labor|vocational"]];
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}}
@@ -115,6 +115,8 @@ function renderTopicNavigator(){
  return;
  }
  topicTitle.textContent=selectedTopic.label;
+ recentTopics=[selectedTopic,...recentTopics.filter(t=>t.label!==selectedTopic.label)].slice(0,3);
+ const recent=document.getElementById("topicRecent");recent.replaceChildren();for(const t of recentTopics){const b=node("button",t.label,"chip");b.type="button";b.setAttribute("aria-pressed",String(t.label===selectedTopic.label));b.addEventListener("click",()=>{if(t.label!==selectedTopic.label){chooseTopic(t.label,t.terms);focusTopicHeading()}});recent.append(b)}
  if(!loaded){topicSummary.textContent="Loading material for "+selectedTopic.label+"…";return}
  const groups=[
  {label:"Policy briefs",rows:briefs.filter(b=>topicMatch(briefText(b))),section:"briefResults",limit:1,item:b=>({title:b.title,meta:"Editorial synthesis · "+b.reviewed_on,summary:b.summary,id:"topic-brief-"+b.id})},
@@ -127,7 +129,14 @@ function renderTopicNavigator(){
  const b=node("button",g.label+" ("+g.rows.length+")","chip");b.type="button";b.addEventListener("click",()=>jumpTo(g.section));topicLinks.append(b);
  if(!g.rows.length)continue;
  const section=node("section","","topicPreviewGroup");section.append(node("h3",g.label+" · "+g.rows.length));
- for(const row of g.rows.slice(0,g.limit)){const x=g.item(row),card=node("article","","topicPreviewCard"),more=node("details","","topicInlineRecord"),summary=node("summary","Read full record"),original=document.getElementById(x.id);more.append(summary);more.addEventListener("toggle",()=>{if(!more.open||more.children.length>1||!original)return;const copy=original.cloneNode(true);copy.removeAttribute("id");for(const child of copy.querySelectorAll("[id]"))child.removeAttribute("id");more.append(copy)});card.append(node("div",x.meta,"note"),node("h4",x.title),node("p",x.summary),more);section.append(card)}
+ for(const row of g.rows.slice(0,g.limit)){
+ const x=g.item(row),card=node("article","","topicPreviewCard"),more=node("details","","topicInlineRecord"),summary=node("summary"),original=document.getElementById(x.id),copyText=node("span","","topicResultText");
+ const icon=node("span",({"Policy briefs":"▤","Implementation":"✓","Publications":"▣","Sources":"◇"})[g.label],"topicResultIcon");icon.setAttribute("aria-hidden","true");
+ const chevron=node("span","›","topicResultChevron");chevron.setAttribute("aria-hidden","true");
+ copyText.append(node("span",x.meta,"note"),node("strong",x.title),node("span",x.summary,"topicResultExcerpt"));summary.append(icon,copyText,chevron);more.append(summary);
+ more.addEventListener("toggle",()=>{if(!more.open||more.children.length>1||!original)return;const copy=original.cloneNode(true);copy.removeAttribute("id");for(const child of copy.querySelectorAll("[id]"))child.removeAttribute("id");more.append(copy)});
+ card.append(more);section.append(card)
+ }
  if(g.rows.length>g.limit){const all=node("button","View all "+g.rows.length+" "+g.label.toLowerCase(),"textbtn");all.type="button";all.addEventListener("click",()=>jumpTo(g.section));section.append(all)}
  topicPreview.append(section);
  }
