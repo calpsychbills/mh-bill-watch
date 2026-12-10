@@ -95,18 +95,19 @@ const topicPanel=document.getElementById("researchTopicGroups"),topicSummary=doc
 function clearSectionFilters(){q.value=category.value=status.value=pubQuery.value=implQuery.value=briefQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";selectedBill=null}
 function chooseTopic(label,terms){
  selectedTopic=selectedTopic&&selectedTopic.label===label?null:{label,terms};
- clearSectionFilters();renderTopicNavigator();render();renderPublications();renderImplementation();renderBriefs();
+ clearSectionFilters();renderTopicNavigator();if(loaded){render();renderPublications();renderImplementation();renderBriefs()}
 }
 function renderTopicNavigator(){
- for(const b of topicPanel.querySelectorAll("button[data-topic]"))b.setAttribute("aria-pressed",String(!!selectedTopic&&b.dataset.topic===selectedTopic.label));
+ for(const b of document.querySelectorAll("button[data-policy-topic]"))b.setAttribute("aria-pressed",String(!!selectedTopic&&b.dataset.policyTopic===selectedTopic.label));
  topicClear.hidden=!selectedTopic;topicLinks.replaceChildren();
  if(!selectedTopic){topicSummary.textContent="Choose any topic to explore matching material across the library.";return}
+ if(!loaded){topicSummary.textContent="Loading material for "+selectedTopic.label+"…";return}
  const sections=[["Publications",publications.filter(p=>topicMatch(publicationText(p))).length,"publicationResults"],["Implementation",implementation.filter(p=>topicMatch(implementationText(p))).length,"implementationResults"],["Policy briefs",briefs.filter(p=>topicMatch(briefText(p))).length,"briefResults"],["Sources",sources.filter(s=>topicMatch(sourceText(s))).length,"researchSourceHeading"]];
  topicSummary.textContent="Exploring "+selectedTopic.label+" · keyword matches, not verified topical coverage.";
  for(const [label,n,id] of sections){const b=node("button",label+" ("+n+")","chip");b.type="button";b.addEventListener("click",()=>{const target=document.getElementById(id),details=target.closest("details");if(details)details.open=true;target.scrollIntoView({block:"start"});target.setAttribute("tabindex","-1");target.focus({preventScroll:true})});topicLinks.append(b)}
 }
 function initTopicNavigator(){
- for(const [label,topics] of TOPIC_GROUPS){const row=node("div","","researchTopicGroup"),heading=node("h3",label),buttons=node("div","","researchTopicButtons");for(const entry of topics.split(";")){const terms=entry.split("|"),topic=terms[0],b=node("button",topic,"researchTopicButton");b.type="button";b.dataset.topic=topic;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>chooseTopic(topic,terms));buttons.append(b)}row.append(heading,buttons);topicPanel.append(row)}
+ for(const panel of [document.getElementById("todayPolicyGroups"),topicPanel]){for(const [label,topics] of TOPIC_GROUPS){const row=node("div","","researchTopicGroup"),heading=node("h3",label),buttons=node("div","","researchTopicButtons");for(const entry of topics.split(";")){const terms=entry.split("|"),topic=terms[0],b=node("button",topic,"researchTopicButton");b.type="button";b.dataset.policyTopic=topic;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{if(panel!==topicPanel){selectedTopic=null;chooseTopic(topic,terms);document.getElementById("t-research").click()}else chooseTopic(topic,terms)});buttons.append(b)}row.append(heading,buttons);panel.append(row)}}
  topicClear.addEventListener("click",()=>{selectedTopic=null;clearSectionFilters();renderTopicNavigator();render();renderPublications();renderImplementation();renderBriefs()});
  renderTopicNavigator();
 }
@@ -134,7 +135,7 @@ async function load(){
  implementation=(Array.isArray(data.implementation)?data.implementation:[]).filter(p=>p&&safeUrl(p.source_url)&&["title","agency","scope","status","summary","watch","checked_on"].every(k=>typeof p[k]==="string")&&Array.isArray(p.milestones)&&p.milestones.every(m=>safeUrl(m.url)&&["date","kind","description"].every(k=>typeof m[k]==="string")));
  briefs=(Array.isArray(data.briefs)?data.briefs:[]).filter(b=>b&&typeof b.title==="string"&&typeof b.question==="string"&&typeof b.summary==="string"&&Array.isArray(b.observations)&&Array.isArray(b.unknowns));
  for(const [id,key] of [["publicationType","type"],["publicationGeography","geography"]]){const select=document.getElementById(id);for(const value of [...new Set(publications.map(p=>p[key]).filter(Boolean))].sort()){const opt=node("option",value);opt.value=value;select.append(opt)}}
- initTopicNavigator();render();renderPublications();renderImplementation();renderBriefs();renderFreshness();loaded=true;
+ render();renderPublications();renderImplementation();renderBriefs();renderFreshness();loaded=true;renderTopicNavigator();
  }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";briefCount.textContent="Unavailable";document.getElementById("researchFreshness").textContent="Freshness data unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
  finally{loading=false}
 }
@@ -142,5 +143,6 @@ for(const e of [q,category,status])e.addEventListener(e===q?"input":"change",()=
 document.getElementById("researchClear").addEventListener("click",()=>{q.value=category.value=status.value="";if(loaded)render();q.focus()});
 document.getElementById("t-research").addEventListener("click",load);
 window.addEventListener("hashchange",()=>{if(location.hash==="#research")load()});
+initTopicNavigator();
 if(location.hash==="#research"||!root.hidden)load();
 })();
