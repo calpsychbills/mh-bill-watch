@@ -1,0 +1,68 @@
+"""Offline checks for the policy intelligence source registry."""
+import json
+import unittest
+from pathlib import Path
+from urllib.parse import urlsplit
+from datetime import date
+
+ROOT = Path(__file__).resolve().parents[1]
+
+class PolicyLibraryTests(unittest.TestCase):
+    def setUp(self):
+        self.registry = json.loads((ROOT / "policy_sources.json").read_text())
+        self.sources = self.registry["sources"]
+
+    def test_registry(self):
+        self.assertEqual(self.registry["schema"], 1)
+        date.fromisoformat(self.registry["updated"])
+        self.assertTrue(self.sources)
+        urls = set()
+        for entry in self.sources:
+            with self.subTest(source=entry["name"]):
+                for key in ("name", "focus", "category", "cadence"):
+                    self.assertTrue(entry[key].strip())
+                url = urlsplit(entry["url"])
+                self.assertEqual(url.scheme, "https")
+                self.assertTrue(url.hostname)
+                self.assertIsNone(url.username)
+                self.assertIsNone(url.password)
+                self.assertNotIn(entry["url"], urls)
+                urls.add(entry["url"])
+                self.assertIn(entry["cadence"], ("daily", "weekly", "monthly", "quarterly"))
+                self.assertIn(entry["status"], ("source-checked", "candidate"))
+                if entry["status"] == "source-checked":
+                    self.assertLessEqual(date.fromisoformat(entry["checked_on"]), date.fromisoformat(self.registry["updated"]))
+                else:
+                    self.assertNotIn("checked_on", entry)
+
+    def test_publications(self):
+        ids, urls = set(), set()
+        for p in self.registry["publications"]:
+            for key in ("id", "title", "publisher", "published", "type", "summary", "limitations", "geography", "reviewed_on", "review_scope"):
+                self.assertTrue(p[key].strip())
+            self.assertNotIn(p["id"], ids)
+            self.assertNotIn(p["url"], urls)
+            ids.add(p["id"])
+            urls.add(p["url"])
+            self.assertEqual(urlsplit(p["url"]).scheme, "https")
+            date.fromisoformat(p["reviewed_on"])
+            self.assertRegex(p["published"], r"^\d{4}(-\d{2}(-\d{2})?)?$")
+            self.assertTrue(p["topics"])
+            self.assertIsInstance(p["related_bills"], list)
+
+    def test_ui_contract(self):
+        html = (ROOT / "index.html").read_text()
+        js = (ROOT / "policy-library.js").read_text()
+        sw = (ROOT / "sw.js").read_text()
+        for id_ in ("t-research", "research", "researchQuery", "researchCategory", "researchStatus", "researchResults", "researchCount", "researchClear"):
+            self.assertEqual(html.count('id="' + id_ + '"'), 1)
+        self.assertIn('"past","research"', html)
+        self.assertIn('src="policy-library.js" defer', html)
+        self.assertIn("policy_sources.json", sw)
+        self.assertIn("policy-library.js", sw)
+        self.assertNotIn("innerHTML", js)
+        self.assertIn("textContent", js)
+        self.assertIn('u.protocol==="https:"', js)
+
+if __name__ == "__main__":
+    unittest.main()
