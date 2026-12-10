@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import zipfile
 from urllib.parse import urlsplit
+from stakeholder_discovery import discover, stable_evidence, analysis_document
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = "tracker/bill_evidence_cache.json"
@@ -65,7 +66,8 @@ def load_official(zip_path, ids):
         for a in read_table(zf, "BILL_ANALYSIS_TBL"):
             if a["bill_id"] in ids:
                 analyses.setdefault(a["bill_id"], []).append({
-                    k: a[k] for k in ("analysis_id", "house", "analysis_type", "committee_name", "analysis_date", "amendment_date")
+                    **{k: a[k] for k in ("analysis_id", "house", "analysis_type", "committee_name", "analysis_date", "amendment_date")},
+                    **analysis_document(zf, a.get("source_doc"))
                 })
     if not records:
         raise ValueError("No current tracked measures in bulk source")
@@ -87,7 +89,7 @@ def headline_key(a):
     return re.sub(r"\W+", " ", (str(a.get("title", "")) + " " + str(a.get("source", ""))).casefold()).strip()
 
 
-def build(root, today, commit, official=None, official_error=None):
+def build(root, today, commit, official=None, official_error=None, search_stakeholders=False):
     inputs = {p: read(root, p) for p in INPUTS}
     data, state, run, news, reviewed = [inputs[p] for p in INPUTS]
     old = read(root, CACHE, {"schema": 1, "bills": {}})
@@ -100,6 +102,7 @@ def build(root, today, commit, official=None, official_error=None):
     if not bills or len(set(ids)) != len(ids) or len(set(local)) != len(local) or any(not isinstance(i, str) or not re.fullmatch(r"\d{9}[A-Z]+\d+", i) for i in ids) or any(not i for i in local):
         raise ValueError("Missing or duplicate bill identity; refusing refresh")
     old_bills = old["bills"]
+    discovery = discover(bills, state.get("tracked", {}), {k:v.get("stakeholder_discovery", {}) for k,v in old_bills.items()}, today, enabled=search_stakeholders)
     result = dict(old_bills)  # retain inactive/session history
     for lid in result:
         if lid not in ids:
@@ -154,7 +157,7 @@ def build(root, today, commit, official=None, official_error=None):
             claim_history.append({"observed_on": today, "version_observed": version, "claims": claims})
         evidence = {"version": version, "facts": facts, "official": last_official,
                     "published_claims": claims, "headline_keys": sorted(headline_key(a) for a in leads),
-                    "reviewed_articles": linked}
+                    "reviewed_articles": linked, "stakeholder_lead_keys": stable_evidence(discovery[lid])}
         # Exclude source download timestamps so unchanged facts don't create false churn.
         stable_official = {k: v for k, v in (last_official or {}).items() if k not in ("source_modified", "source_url")}
         fingerprint = digest({**evidence, "official": stable_official})
@@ -183,7 +186,7 @@ def build(root, today, commit, official=None, official_error=None):
                 reasons.append("review_evidence_changed")
             else:
                 reasons.append("review_due_or_invalid")
-        changed = [k for k in ("version", "facts", "headline_keys", "published_claims", "reviewed_articles") if prev.get("evidence", {}).get(k) != evidence[k]]
+        changed = [k for k in ("version", "facts", "headline_keys", "published_claims", "reviewed_articles", "stakeholder_lead_keys") if prev.get("evidence", {}).get(k) != evidence[k]]
         if (prev.get("evidence_fingerprint") != fingerprint and not changed):
             changed.append("official_metadata")
         result[lid] = {"active": True, "bill_id": b["id"], "session": b["session"], "bill_url": LEGINFO + lid,
@@ -193,11 +196,11 @@ def build(root, today, commit, official=None, official_error=None):
                        "news_scan": {"updated": news.get("updated"), "usable": news_usable, "log": log},
                        "people_review": {"reviewed_on": review.get("reviewed_on"), "current_at_build": reviewed_current,
                                          "editor_record": review or None},
-                       "review_reasons": reasons}
+                       "review_reasons": reasons, "stakeholder_discovery": discovery[lid]}
         if reasons:
             queue.append({"leginfoId": lid, "number": b["number"], "title": b["title"], "version": version,
                           "evidence_fingerprint": fingerprint, "reasons": reasons, "changed_fields": changed,
-                          "headline_count": len(leads), "analysis_count": len((last_official or {}).get("analyses", [])),
+                          "headline_count": len(leads), "stakeholder_lead_count": len(discovery[lid]["leads"]), "stakeholder_scans": discovery[lid]["scans"], "analysis_count": len((last_official or {}).get("analyses", [])),
                           "bill_url": LEGINFO + lid})
     queue.sort(key=lambda x: (0 if "pending_amendment" in x["reasons"] else 1 if x["changed_fields"] and "never_people_reviewed" not in x["reasons"] else 2 if x["analysis_count"] or x["headline_count"] else 3, x["leginfoId"]))
     authors = {}
@@ -209,7 +212,10 @@ def build(root, today, commit, official=None, official_error=None):
         for a in names:
             if a.get("name"):
                 authors.setdefault(a["name"], []).append({"leginfoId": lid, "role": a.get("role"), "house": a.get("house")})
-    meta = {"schema": 1, "as_of": today, "source_commit": commit,
+    discovery_stats = {"attempted_today": sum(x.get("last_attempt") == today for x in discovery.values()), "leads": sum(len(x["leads"]) for x in discovery.values()), "failed_scans": sum(s.get("status") == "failed" for x in discovery.values() for s in x["scans"].values())}
+    if discovery_stats["failed_scans"]:
+        warnings.append("Stakeholder search failures remain in the discovery records; prior leads retained")
+    meta = {"schema": 1, "stakeholder_discovery_stats": discovery_stats, "as_of": today, "source_commit": commit,
             "input_hashes": {p: digest(v) for p, v in inputs.items()},
             "review_ledger_hash": digest(ledger), "bill_data_updated": data.get("updated"),
             "ingestion_date": run.get("date"), "news_updated": news.get("updated"), "reviewed_news_updated": reviewed.get("updated"),
@@ -226,6 +232,7 @@ def main():
     p.add_argument("--today", required=True)
     p.add_argument("--commit", required=True)
     p.add_argument("--official-zip", type=Path)
+    p.add_argument("--search-stakeholders", action="store_true")
     p.add_argument("--output-dir", type=Path, required=True)
     a = p.parse_args()
     dt.date.fromisoformat(a.today)
@@ -238,7 +245,7 @@ def main():
             error = str(exc)
     else:
         error = "No official bulk file supplied"
-    cache, queue = build(a.root, a.today, a.commit, official, error)
+    cache, queue = build(a.root, a.today, a.commit, official, error, search_stakeholders=a.search_stakeholders)
     a.output_dir.mkdir(parents=True, exist_ok=True)
     for name, obj in ((CACHE, cache), (QUEUE, queue)):
         (a.output_dir / Path(name).name).write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
