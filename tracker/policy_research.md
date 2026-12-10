@@ -30,3 +30,5 @@ The read-only `scripts/policy_review_queue.py` generates a dated queue of candid
 
 ## Browse by topic (Build 8)
 The six-group policy navigator is a single-select, cross-library keyword filter with explicit synonyms, normalized word boundaries, count shortcuts and a clear action. It does not infer authoritative classifications or imply completeness. Selecting a topic clears local filters; opening research from a specific bill clears the topic and preserves exact session-scoped matching. No source data or existing bill workflows are altered.
+
+The full six-group navigator is rendered on Today without opening any panel, and mirrored in Research. Policy topic controls use a separate attribute from legislative topic filters to avoid cross-view interference. Choosing a Today topic opens the filtered library; both copies retain the selected state.
