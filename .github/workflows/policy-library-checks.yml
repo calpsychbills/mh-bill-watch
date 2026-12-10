@@ -57,6 +57,7 @@ jobs:
                   page.on('pageerror', lambda error: errors.append(str(error)))
                   page.add_init_script("sessionStorage.setItem('mhbwWelcome','1')")
                   page.route("**/data.json?*", lambda route: route.fulfill(status=200, content_type="application/json", body=open("data.json").read()))
+                  page.clock.set_fixed_time(__import__('datetime').datetime(2026,12,10,20,0,tzinfo=__import__('datetime').timezone.utc))
                   page.goto('http://localhost:8765/')
                   page.locator('#todaySummary .todayStats').wait_for(timeout=15000)
                   assert page.locator('#week').is_visible()
