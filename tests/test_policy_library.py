@@ -67,6 +67,24 @@ class PolicyLibraryTests(unittest.TestCase):
                 self.assertIn(link["url"], [s["url"] for s in bill["sources"]])
                 self.assertEqual(urlsplit(link["url"]).scheme, "https")
 
+    def test_implementation(self):
+        ids = set()
+        for p in self.registry.get("implementation", []):
+            self.assertNotIn(p["id"], ids)
+            ids.add(p["id"])
+            for key in ("title", "agency", "scope", "status", "summary", "watch"):
+                self.assertTrue(p[key].strip())
+            date.fromisoformat(p["checked_on"])
+            self.assertIn(p["status"], ("Approved", "Implementation underway", "Statewide rollout documented"))
+            self.assertEqual(urlsplit(p["source_url"]).scheme, "https")
+            self.assertTrue(p["milestones"])
+            for m in p["milestones"]:
+                day = date.fromisoformat(m["date"])
+                self.assertEqual(urlsplit(m["url"]).scheme, "https")
+                self.assertTrue(m["description"].strip())
+                if day > date.fromisoformat(p["checked_on"]):
+                    self.assertTrue(m["kind"].startswith("Scheduled"))
+
     def test_ui_contract(self):
         html = (ROOT / "index.html").read_text()
         js = (ROOT / "policy-library.js").read_text()
