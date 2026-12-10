@@ -9,7 +9,7 @@ on:
       - 'tests/**'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5]
 permissions:
   contents: read
 jobs:
@@ -54,6 +54,14 @@ jobs:
                   page.locator('#researchResults .policyCard').first.wait_for(timeout=15000)
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
+                  page.locator('details:has(#implementationResults) summary').click()
+                  assert page.locator('.implementationCard').count() == len(registry['implementation'])
+                  page.locator('#implementationQuery').fill('AB 2703')
+                  assert page.locator('.implementationCard').count() == 1
+                  assert '2026-04-06' in page.locator('.implementationCard').inner_text()
+                  page.locator('#implementationQuery').fill('no-implementation-xyz')
+                  assert page.locator('#implementationResults .empty').is_visible()
+                  page.locator('#implementationQuery').fill('')
                   assert page.locator('.policyConnection').count() == sum(len(p['related_bills']) for p in registry['publications'])
                   page.locator('#publicationQuery').fill('AB 57')
                   assert page.locator('#publicationResults .publicationCard').count() == 1
@@ -82,6 +90,11 @@ jobs:
                   assert page.locator('#publicationResults .publicationCard').count() == 1
                   page.locator('#researchBillClear').click()
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
+                  page.locator('#t-past').click()
+                  page.locator('[data-research-bill="ab96"]').click()
+                  assert page.locator('#researchBillFilter').is_visible()
+                  assert page.locator('#publicationResults .publicationCard').count() == 1
+                  page.locator('#researchBillClear').click()
                   page.locator('#t-research').click()
                   assert page.locator('#research').is_visible()
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1 && [...document.querySelectorAll("nav.tabs .tab")].every(x=>x.getBoundingClientRect().right<=innerWidth+2)')
