@@ -2,12 +2,19 @@
 "use strict";
 const root=document.getElementById("research"), q=document.getElementById("researchQuery"), category=document.getElementById("researchCategory"), status=document.getElementById("researchStatus"), list=document.getElementById("researchResults"), count=document.getElementById("researchCount");
 if(!root||!q||!category||!status||!list||!count)return;
-let sources=[], publications=[], implementation=[], briefs=[], loaded=false, loading=false, selectedBill=null;
+let sources=[], publications=[], implementation=[], briefs=[], loaded=false, loading=false, selectedBill=null, selectedTopic=null;
+const TOPIC_GROUPS=[["Healthcare access and financing","Medi-Cal|medicaid;Reimbursement|billing|payment|claims|pps;Parity;Insurance|coverage|health plans;Network adequacy|network standards|timely access;FQHCs|fqhc|community health centers|federally qualified health centers|rhc|rhcs"],["Professional practice","Psychology|psychologist|psychologists|psychological associate|psychological associates;Licensure|licensing|license;Supervision|supervised;Workforce|staffing|shortages;Scope of practice;Training|certification|credentialing"],["Behavioral health systems","BHSA|behavioral health services act|proposition 1;CalAIM;BH-CONNECT;CARE Court|care act;988|lifeline;Crisis services|crisis;Integrated care|integrated behavioral health|primary care|data exchange|care coordination"],["Population health","Youth|children|child|adolescent|adolescents|teen|teens;Older adults|aging|seniors;Veterans|veteran;Disability|disabilities|neurodevelopmental;Racial equity|health equity|racial disparities|ethnic disparities|racial;LGBTQ+ health|lgbtq|lgbt|gender identity|sexual orientation;Rural health|rural"],["Clinical and emerging issues","Trauma|traumatic|aces|adverse childhood experiences;Suicide prevention|suicide|self-harm;Substance use|addiction|opioid|overdose|alcohol;Serious mental illness|severe mental illness|smi|psychosis|schizophrenia;Chronic pain|pain management;AI|artificial intelligence|chatbot|chatbots;Telehealth|telemedicine|telepsychology"],["Social and legal systems","Housing;Homelessness|homeless|unhoused;Diversion|justice-involved;Civil rights|discrimination|nondiscrimination;Involuntary treatment|involuntary commitment|conservatorship;Privacy|confidentiality|hipaa;Employment|workplace|labor|vocational"]];
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}}
+function normTopic(v){return " "+String(v||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()+" "}
+function topicMatch(v){return !selectedTopic||selectedTopic.terms.some(t=>normTopic(v).includes(normTopic(t)))}
+function sourceText(s){return [s.name,s.focus,s.category].join(" ")}
+function publicationText(p){return [p.title,p.summary,...p.topics,...(p.related_bills||[]).map(b=>b.title+" "+b.rationale)].join(" ")}
+function implementationText(p){return [p.title,p.scope,p.summary,p.watch,...p.milestones.map(m=>m.description)].join(" ")}
+function briefText(b){return [b.title,b.question,b.summary,...b.unknowns,...b.observations.map(o=>o.text)].join(" ")}
 function render(){
  const terms=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
- const matches=sources.filter(s=>(!category.value||s.category===category.value)&&(!status.value||s.status===status.value)&&terms.every(t=>[s.name,s.focus,s.category,s.url].join(" ").toLowerCase().includes(t)));
+ const matches=sources.filter(s=>topicMatch(sourceText(s))&&(!category.value||s.category===category.value)&&(!status.value||s.status===status.value)&&terms.every(t=>[s.name,s.focus,s.category,s.url].join(" ").toLowerCase().includes(t)));
  list.replaceChildren();
  count.textContent=matches.length+" of "+sources.length+" sources · "+matches.filter(s=>s.status==="source-checked").length+" source-checked";
  if(!matches.length){list.append(node("p","No sources match these filters.","empty"));return}
@@ -27,7 +34,7 @@ function renderPublications(){
  if(!pubQuery||!pubResults||!pubCount)return;
  const terms=pubQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
  const type=document.getElementById("publicationType").value,geo=document.getElementById("publicationGeography").value;
- const matches=publications.filter(p=>(!type||p.type===type)&&(!geo||p.geography===geo)&&(!selectedBill||(p.related_bills||[]).some(b=>b.session===selectedBill.session&&b.bill_id===selectedBill.id))&&terms.every(t=>[p.title,p.publisher,p.summary,p.type,...p.topics,...(p.related_bills||[]).map(b=>b.number+" "+b.title+" "+b.session)].join(" ").toLowerCase().includes(t)));
+ const matches=publications.filter(p=>topicMatch(publicationText(p))&&(!type||p.type===type)&&(!geo||p.geography===geo)&&(!selectedBill||(p.related_bills||[]).some(b=>b.session===selectedBill.session&&b.bill_id===selectedBill.id))&&terms.every(t=>[p.title,p.publisher,p.summary,p.type,...p.topics,...(p.related_bills||[]).map(b=>b.number+" "+b.title+" "+b.session)].join(" ").toLowerCase().includes(t)));
  const banner=document.getElementById("researchBillFilter");banner.hidden=!selectedBill;
  document.getElementById("researchBillLabel").textContent=selectedBill?"Related to "+selectedBill.number+" · "+selectedBill.session:"";
  pubCount.textContent=matches.length+" of "+publications.length;
@@ -45,11 +52,11 @@ function renderPublications(){
 if(pubQuery)pubQuery.addEventListener("input",renderPublications);
 for(const id of ["publicationType","publicationGeography"])document.getElementById(id).addEventListener("change",renderPublications);
 document.getElementById("researchBillClear").addEventListener("click",()=>{selectedBill=null;pubQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";if(loaded)renderPublications()});
-document.addEventListener("click",e=>{const b=e.target.closest("[data-research-bill]");if(!b)return;selectedBill={id:b.dataset.researchBill,session:b.dataset.researchSession,number:b.dataset.researchNumber};pubQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";document.getElementById("publicationResults").closest("details").open=true;document.getElementById("t-research").click();if(loaded)renderPublications()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-research-bill]");if(!b)return;selectedTopic=null;renderTopicNavigator();selectedBill={id:b.dataset.researchBill,session:b.dataset.researchSession,number:b.dataset.researchNumber};pubQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";document.getElementById("publicationResults").closest("details").open=true;document.getElementById("t-research").click();if(loaded){renderPublications();render();renderImplementation();renderBriefs()}});
 const implQuery=document.getElementById("implementationQuery"),implResults=document.getElementById("implementationResults"),implCount=document.getElementById("implementationCount");
 function renderImplementation(){
  const terms=implQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
- const matches=implementation.filter(p=>terms.every(t=>[p.title,p.agency,p.scope,p.status,p.summary,p.watch].join(" ").toLowerCase().includes(t)));
+ const matches=implementation.filter(p=>topicMatch(implementationText(p))&&terms.every(t=>[p.title,p.agency,p.scope,p.status,p.summary,p.watch].join(" ").toLowerCase().includes(t)));
  implCount.textContent=matches.length+" of "+implementation.length;implResults.replaceChildren();
  if(!matches.length){implResults.append(node("p","No implementation records match.","empty"));return}
  for(const p of matches){
@@ -72,7 +79,7 @@ implQuery.addEventListener("input",renderImplementation);
 const briefQuery=document.getElementById("briefQuery"),briefResults=document.getElementById("briefResults"),briefCount=document.getElementById("briefCount");
 function renderBriefs(){
  const terms=briefQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
- const matches=briefs.filter(b=>terms.every(t=>[b.title,b.question,b.summary,...b.unknowns].join(" ").toLowerCase().includes(t)));
+ const matches=briefs.filter(b=>topicMatch(briefText(b))&&terms.every(t=>[b.title,b.question,b.summary,...b.unknowns].join(" ").toLowerCase().includes(t)));
  briefCount.textContent=matches.length+" of "+briefs.length;briefResults.replaceChildren();
  if(!matches.length){briefResults.append(node("p","No policy briefs match.","empty"));return}
  const refs=(pids=[],iids=[])=>[...pids.map(id=>publications.find(p=>p.id===id)).filter(Boolean).map(p=>({title:p.title,url:p.url})),...iids.map(id=>implementation.find(p=>p.id===id)).filter(Boolean).map(p=>({title:p.title,url:p.source_url}))];
@@ -84,6 +91,25 @@ function renderBriefs(){
  }
 }
 briefQuery.addEventListener("input",renderBriefs);
+const topicPanel=document.getElementById("researchTopicGroups"),topicSummary=document.getElementById("researchTopicSummary"),topicLinks=document.getElementById("researchTopicLinks"),topicClear=document.getElementById("researchTopicClear");
+function clearSectionFilters(){q.value=category.value=status.value=pubQuery.value=implQuery.value=briefQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";selectedBill=null}
+function chooseTopic(label,terms){
+ selectedTopic=selectedTopic&&selectedTopic.label===label?null:{label,terms};
+ clearSectionFilters();renderTopicNavigator();render();renderPublications();renderImplementation();renderBriefs();
+}
+function renderTopicNavigator(){
+ for(const b of topicPanel.querySelectorAll("button[data-topic]"))b.setAttribute("aria-pressed",String(!!selectedTopic&&b.dataset.topic===selectedTopic.label));
+ topicClear.hidden=!selectedTopic;topicLinks.replaceChildren();
+ if(!selectedTopic){topicSummary.textContent="Choose any topic to explore matching material across the library.";return}
+ const sections=[["Publications",publications.filter(p=>topicMatch(publicationText(p))).length,"publicationResults"],["Implementation",implementation.filter(p=>topicMatch(implementationText(p))).length,"implementationResults"],["Policy briefs",briefs.filter(p=>topicMatch(briefText(p))).length,"briefResults"],["Sources",sources.filter(s=>topicMatch(sourceText(s))).length,"researchSourceHeading"]];
+ topicSummary.textContent="Exploring "+selectedTopic.label+" · keyword matches, not verified topical coverage.";
+ for(const [label,n,id] of sections){const b=node("button",label+" ("+n+")","chip");b.type="button";b.addEventListener("click",()=>{const target=document.getElementById(id),details=target.closest("details");if(details)details.open=true;target.scrollIntoView({block:"start"});target.setAttribute("tabindex","-1");target.focus({preventScroll:true})});topicLinks.append(b)}
+}
+function initTopicNavigator(){
+ for(const [label,topics] of TOPIC_GROUPS){const row=node("div","","researchTopicGroup"),heading=node("h3",label),buttons=node("div","","researchTopicButtons");for(const entry of topics.split(";")){const terms=entry.split("|"),topic=terms[0],b=node("button",topic,"researchTopicButton");b.type="button";b.dataset.topic=topic;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>chooseTopic(topic,terms));buttons.append(b)}row.append(heading,buttons);topicPanel.append(row)}
+ topicClear.addEventListener("click",()=>{selectedTopic=null;clearSectionFilters();renderTopicNavigator();render();renderPublications();renderImplementation();renderBriefs()});
+ renderTopicNavigator();
+}
 function renderFreshness(){
  const target=document.getElementById("researchFreshness");
  const date=new Date(), today=Date.UTC(date.getFullYear(),date.getMonth(),date.getDate()), cadence={daily:1,weekly:7,monthly:30,quarterly:90};
@@ -108,7 +134,7 @@ async function load(){
  implementation=(Array.isArray(data.implementation)?data.implementation:[]).filter(p=>p&&safeUrl(p.source_url)&&["title","agency","scope","status","summary","watch","checked_on"].every(k=>typeof p[k]==="string")&&Array.isArray(p.milestones)&&p.milestones.every(m=>safeUrl(m.url)&&["date","kind","description"].every(k=>typeof m[k]==="string")));
  briefs=(Array.isArray(data.briefs)?data.briefs:[]).filter(b=>b&&typeof b.title==="string"&&typeof b.question==="string"&&typeof b.summary==="string"&&Array.isArray(b.observations)&&Array.isArray(b.unknowns));
  for(const [id,key] of [["publicationType","type"],["publicationGeography","geography"]]){const select=document.getElementById(id);for(const value of [...new Set(publications.map(p=>p[key]).filter(Boolean))].sort()){const opt=node("option",value);opt.value=value;select.append(opt)}}
- loaded=true;render();renderPublications();renderImplementation();renderBriefs();renderFreshness();
+ loaded=true;initTopicNavigator();render();renderPublications();renderImplementation();renderBriefs();renderFreshness();
  }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";briefCount.textContent="Unavailable";document.getElementById("researchFreshness").textContent="Freshness data unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
  finally{loading=false}
 }
