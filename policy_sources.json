@@ -1041,81 +1041,111 @@
       "name": "L.A. Care",
       "url": "https://www.lacare.org/",
       "category": "Counties & health plans",
-      "focus": "Medi-Cal",
+      "focus": "Local Medi-Cal plan — Los Angeles",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Inland Empire Health Plan",
       "url": "https://www.iehp.org/",
       "category": "Counties & health plans",
-      "focus": "Regional access",
+      "focus": "Local Medi-Cal plan — Riverside and San Bernardino",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Partnership HealthPlan",
-      "url": "https://www.partnershiphp.org/",
+      "url": "https://www.partnershiphp.org/phc",
       "category": "Counties & health plans",
-      "focus": "Northern California",
+      "focus": "Local Medi-Cal plan — Northern California",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Alameda Alliance",
       "url": "https://alamedaalliance.org/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — Alameda",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Health Plan of San Mateo",
       "url": "https://www.hpsm.org/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — San Mateo",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "CalOptima Health",
       "url": "https://www.caloptima.org/",
       "category": "Counties & health plans",
-      "focus": "Orange County",
+      "focus": "Local Medi-Cal plan — Orange",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Central California Alliance for Health",
       "url": "https://thealliance.health/",
       "category": "Counties & health plans",
-      "focus": "Regional Medi-Cal",
+      "focus": "Local Medi-Cal plan — Central Coast and inland counties",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "CenCal Health",
       "url": "https://www.cencalhealth.org/",
       "category": "Counties & health plans",
-      "focus": "Regional Medi-Cal",
+      "focus": "Local Medi-Cal plan — San Luis Obispo and Santa Barbara",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "San Francisco Health Plan",
       "url": "https://www.sfhp.org/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — San Francisco",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Santa Clara Family Health Plan",
       "url": "https://www.scfhp.com/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — Santa Clara",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Kaiser Permanente",
@@ -1151,11 +1181,14 @@
     },
     {
       "name": "California Housing Partnership",
-      "url": "https://chpc.net/",
+      "url": "https://calhousingpartnership.org/publications/",
       "category": "Housing, justice & social determinants",
-      "focus": "Housing affordability",
+      "focus": "Housing needs reports and policy analysis",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication or data portal",
+      "verification_url": "https://calhousingpartnership.org/publications/"
     },
     {
       "name": "Vera Institute of Justice",
@@ -1228,11 +1261,14 @@
     },
     {
       "name": "NIDA",
-      "url": "https://nida.nih.gov/",
+      "url": "https://datashare.nida.nih.gov/divisions/ctn",
       "category": "Federal & national policy",
-      "focus": "Addiction research",
+      "focus": "Substance use clinical trials data repository",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication or data portal",
+      "verification_url": "https://datashare.nida.nih.gov/divisions/ctn"
     },
     {
       "name": "CDC",
@@ -1245,11 +1281,14 @@
     },
     {
       "name": "AHRQ",
-      "url": "https://www.ahrq.gov/",
+      "url": "https://integrationacademy.ahrq.gov/products/literature-collection/about",
       "category": "Federal & national policy",
-      "focus": "Healthcare quality",
+      "focus": "Integrated behavioral health and primary care literature",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication or data portal",
+      "verification_url": "https://integrationacademy.ahrq.gov/products/literature-collection/about"
     },
     {
       "name": "MACPAC",
@@ -1487,6 +1526,127 @@
       "status": "source-checked",
       "checked_on": "2026-12-09",
       "verification_scope": "data or guidance page"
+    },
+    {
+      "name": "CalViva Health",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://calvivahealth.org/",
+      "focus": "Local Medi-Cal plan — Fresno, Kings and Madera",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Community Health Group",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.chgsd.com/",
+      "focus": "Local Medi-Cal plan — San Diego",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Community Health Plan of Imperial County",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://chpiv.org/",
+      "focus": "Local Medi-Cal plan — Imperial",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Contra Costa Health Plan",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.cchealth.org/",
+      "focus": "Local Medi-Cal plan — Contra Costa",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Gold Coast Health Plan",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.goldcoasthealthplan.org/",
+      "focus": "Local Medi-Cal plan — Ventura",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Health Plan of San Joaquin / Mountain Valley Health Plan",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.hpsj.com/",
+      "focus": "Local Medi-Cal plan — Alpine, El Dorado, San Joaquin and Stanislaus",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Kern Health Systems",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.kernfamilyhealthcare.com/",
+      "focus": "Local Medi-Cal plan — Kern",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "CalHHS • 988 California",
+      "url": "https://www.chhs.ca.gov/988california/",
+      "category": "Government & regulation",
+      "focus": "Crisis system implementation and coordination",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.chhs.ca.gov/988california/"
+    },
+    {
+      "name": "DHCS • Community and Crisis Care Programs",
+      "url": "https://www.dhcs.ca.gov/community-and-crisis-care-programs-branch/",
+      "category": "Government & regulation",
+      "focus": "Crisis services, assisted outpatient treatment and oversight",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.dhcs.ca.gov/community-and-crisis-care-programs-branch/"
+    },
+    {
+      "name": "DHCS • CalAIM behavioral health initiative",
+      "url": "https://www.dhcs.ca.gov/calaim-behavioral-health-initiative/",
+      "category": "Government & regulation",
+      "focus": "Implementation guidance for Medi-Cal behavioral health services",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.dhcs.ca.gov/calaim-behavioral-health-initiative/"
+    },
+    {
+      "name": "DHCS • Behavioral health transformation",
+      "url": "https://www.dhcs.ca.gov/behavioral-health-transformation/",
+      "category": "Government & regulation",
+      "focus": "BHSA guidance and implementation updates",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.dhcs.ca.gov/behavioral-health-transformation/"
     }
   ],
   "publications": [
@@ -1757,6 +1917,70 @@
           "reviewed_on": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "cpehn-access-2026",
+      "title": "Landscape of Access: Medi-Cal behavioral health access and disparities",
+      "publisher": "California Pan-Ethnic Health Network",
+      "published": "2026-08",
+      "type": "Stakeholder research summary",
+      "url": "https://cpehn.org/about-us/blog/landscape-of-access-release/",
+      "topics": [
+        "Medi-Cal",
+        "access",
+        "equity",
+        "behavioral health"
+      ],
+      "summary": "CPEHN reports relatively unchanged service access and engagement rates in the two Medi-Cal mental health systems during 2020–2023, with differences by race, language and county.",
+      "limitations": "Publisher release summarizing historical administrative data; advocacy recommendations are distinct from measured findings. Not a post-BHSA evaluation. Publication month estimated from source metadata.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2025–26",
+          "bill_id": "ab2011",
+          "number": "AB 2011",
+          "title": "Mental health parity: nonquantitative treatment limitations",
+          "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2011",
+          "source_label": "Bill page (Digital Democracy)",
+          "relationship": "Topic context",
+          "rationale": "Access disparities provide background for parity and network standards, not evidence of the effect of this law.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "dhcs-network-2026",
+      "title": "California Takes Action to Improve Timely Access to Behavioral Health Care",
+      "publisher": "DHCS",
+      "published": "2026-08-12",
+      "type": "Agency announcement",
+      "url": "https://www.dhcs.ca.gov/news/california-takes-action-to-improve-timely-access-to-behavioral-health-care/",
+      "topics": [
+        "network adequacy",
+        "Medi-Cal",
+        "access",
+        "accountability"
+      ],
+      "summary": "DHCS reports ten behavioral health plans had unresolved deficiencies over at least two years in the 2025–26 certification cycle and describes temporary funding withholding.",
+      "limitations": "Administrative enforcement announcement; not an independent outcome evaluation or proof that deficiencies have been resolved.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2025–26",
+          "bill_id": "ab2011",
+          "number": "AB 2011",
+          "title": "Mental health parity: nonquantitative treatment limitations",
+          "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2011",
+          "source_label": "Bill page (Digital Democracy)",
+          "relationship": "Topic context",
+          "rationale": "Network standards are a shared topic; county Medi-Cal certification and the bill's insurance parity provisions are distinct regulatory mechanisms.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
     }
   ],
   "implementation": [
@@ -1875,6 +2099,25 @@
       "watch": "Petition counts, case dispositions, service access and independent outcome evaluations.",
       "source_url": "https://courts.ca.gov/news-reference/research-data/care-act-implementation-california-courts",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "network-adequacy-2026",
+      "title": "Medi-Cal behavioral health network adequacy enforcement",
+      "agency": "DHCS",
+      "scope": "County behavioral health plans",
+      "status": "Implementation underway",
+      "summary": "DHCS announced temporary funding withholding for ten plans with persistent network deficiencies in the 2025–26 certification cycle.",
+      "milestones": [
+        {
+          "date": "2026-08-12",
+          "kind": "State announcement",
+          "description": "DHCS described certification findings and enforcement action.",
+          "url": "https://www.dhcs.ca.gov/news/california-takes-action-to-improve-timely-access-to-behavioral-health-care/"
+        }
+      ],
+      "watch": "Subsequent certification results, corrective action, timely access and independent evidence of improved patient access.",
+      "source_url": "https://www.dhcs.ca.gov/news/california-takes-action-to-improve-timely-access-to-behavioral-health-care/",
+      "checked_on": "2026-12-09"
     }
   ],
   "briefs": [
@@ -1945,6 +2188,43 @@
       "unknowns": [
         "Which measures are comparable across counties and over time?",
         "What independent evidence shows changes in access, service quality or patient outcomes?"
+      ],
+      "reviewed_on": "2026-12-09"
+    },
+    {
+      "id": "medi-cal-access-equity",
+      "title": "Medi-Cal behavioral health access and equity",
+      "question": "What do service access data and network enforcement tell us?",
+      "summary": "Historical access data and recent enforcement actions offer different evidence about barriers to behavioral health care. Neither establishes that recent reforms improved patient outcomes.",
+      "publication_ids": [
+        "cpehn-access-2026",
+        "dhcs-network-2026",
+        "chcf-data-landscape-2024"
+      ],
+      "implementation_ids": [
+        "network-adequacy-2026",
+        "bhsa"
+      ],
+      "observations": [
+        {
+          "text": "CPEHN reports disparities in service access and engagement in 2020–2023.",
+          "publication_ids": [
+            "cpehn-access-2026"
+          ]
+        },
+        {
+          "text": "DHCS identified persistent network deficiencies and announced funding withholding in August 2026.",
+          "publication_ids": [
+            "dhcs-network-2026"
+          ],
+          "implementation_ids": [
+            "network-adequacy-2026"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Have corrective actions improved wait times and network availability?",
+        "Have disparities narrowed since the historical data period?"
       ],
       "reviewed_on": "2026-12-09"
     }
