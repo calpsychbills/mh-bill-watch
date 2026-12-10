@@ -1,9 +1,9 @@
-# Policy intelligence and research — edition 1
+# Policy intelligence and research — editions 1–3
 
-The app's Research tab is a discovery directory. It is not a feed of newly published or reviewed research and does not assert that organizations endorse particular bills.
+The app's Research tab is a discovery directory. It includes a curated seed of publisher-page reviewed research, not an automated feed and does not assert that organizations endorse particular bills.
 
 ## Registry
-`policy_sources.json` contains a versioned public source registry and a reserved empty publications array. Each entry has a name, HTTPS link, source category, subject focus, proposed review cadence, and verification status. Source-checked means the source page was located and judged relevant on the stated date; it does not mean a full report or every assertion was checked. Candidate links are not yet validated. Keep those labels until evidence supports a change.
+`policy_sources.json` contains a versioned public source registry and a curated publications array. Each entry has a name, HTTPS link, source category, subject focus, proposed review cadence, and verification status. Source-checked means the source page was located and judged relevant on the stated date; it does not mean a full report or every assertion was checked. Candidate links are not yet validated. Keep those labels until evidence supports a change.
 
 ## Editorial rules for later editions
 - Review primary official notices and regulations daily; research and stakeholder publications weekly; county and plan implementation sources monthly. These are proposed intervals, not a new automation or a guarantee of coverage.
