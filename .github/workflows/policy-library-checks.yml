@@ -11,7 +11,7 @@ on:
       - '.github/workflows/policy-review-queue.yml'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish, research-stationary-panels]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish, research-stationary-panels, people-live-author-directory]
 permissions:
   contents: read
 jobs:
@@ -154,6 +154,19 @@ jobs:
                   page.locator('#researchClear').click()
                   page.locator('#researchCategory').select_option('Government & regulation')
                   assert page.locator('#researchResults .policyCard').count() == sum(s['category'] == 'Government & regulation' for s in registry['sources'])
+                  page.locator('#t-people').click()
+                  assert page.locator('#people').is_visible()
+                  authors = {b['author'] for b in json.load(open('data.json'))['bills'] if b.get('author')}
+                  assert 'of '+str(len(authors))+' recorded authors' in page.locator('#authorCount').inner_text()
+                  assert page.locator('#authorList .authorProfile').count() == min(8,len(authors))
+                  page.locator('#authorSearch').fill('Padilla')
+                  assert page.locator('#authorList .authorProfile').count() >= 1
+                  assert 'SB 29' in page.locator('#authorList').inner_text()
+                  assert 'Bill data:' in page.locator('#peopleFreshness').inner_text()
+                  page.locator('#authorSearch').fill('')
+                  page.locator('#authorMore').click()
+                  assert page.locator('#authorList .authorProfile').count() == len(authors)
+                  page.locator('#authorMore').click()
                   page.locator('#t-bills').click()
                   assert page.locator('#bills').is_visible()
                   page.locator('#bill-ab57').wait_for(timeout=15000)
