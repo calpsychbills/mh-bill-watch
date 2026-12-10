@@ -1,4 +1,4 @@
-# Policy intelligence and research — editions 1–6
+# Policy intelligence and research — editions 1–7
 
 The app's Research tab is a discovery directory. It includes a curated seed of publisher-page reviewed research, not an automated feed and does not assert that organizations endorse particular bills.
 
@@ -24,3 +24,6 @@ Separate administrative milestones from observed service outcomes. Every milesto
 
 ## Policy synthesis
 Curated briefs reference stable publication and implementation IDs. Observations must reference the specific records that support them, and each brief must state unknowns. Distinguish evidence type, geography, dates, agency actions and outcomes. A source-page check may be scoped to an organization homepage, publication page or data portal; it is not a full report audit. Publication filtering by evidence type and geography is available. Do not infer causal effects or endorsements. These briefs are not systematic reviews.
+
+## Monitoring and freshness (Build 7)
+The read-only `scripts/policy_review_queue.py` generates a dated queue of candidate, scope-follow-up, and cadence-due sources, plus scheduled implementation deadlines within 90 days (including overdue dates, without inferring completion). Weekly GitHub Actions runs create a private-to-the-run artifact / public repository job summary, not an editorial write. No network or AI service is invoked. The UI reports directly scoped checks, directory confirmations, earlier checks with missing scope, and candidates separately. Directory confirmations establish the organization and listed destination, not live destination availability or research validity. The existing Bill Watch Manager must remain the sole editorial manager; automated publication is gated under management.md. Research discovery and source-level content review require actual retrieval, not just a calculated due date. Never mark a source reviewed based only on queue or link status.
