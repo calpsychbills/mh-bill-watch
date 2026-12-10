@@ -1,0 +1,71 @@
+name: Weekly bill evidence cache
+on:
+  schedule:
+    - cron: '35 13 * * 0'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/bill_evidence_cache.py'
+      - 'tests/test_bill_evidence_cache.py'
+      - '.github/workflows/bill-evidence-cache.yml'
+      - 'tracker/bill_people_reviews.json'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/bill_evidence_cache.py'
+      - '.github/workflows/bill-evidence-cache.yml'
+      - 'tracker/bill_people_reviews.json'
+permissions:
+  contents: read
+concurrency:
+  group: bill-evidence-cache-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test cache logic
+        run: python3 -m unittest discover -s tests -p 'test_bill_evidence_cache.py'
+      - name: Fetch official public bulk data
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python3 scripts/tracker.py fetch --dest "$RUNNER_TEMP/pubinfo.zip"
+      - name: Build cache and durable review queue
+        run: |
+          python3 scripts/bill_evidence_cache.py \
+            --today "$(TZ=America/Los_Angeles date +%F)" \
+            --commit "$(git rev-parse HEAD)" \
+            --official-zip "$RUNNER_TEMP/pubinfo.zip" \
+            --output-dir "$RUNNER_TEMP/bill-evidence"
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          from pathlib import Path
+          q=json.loads((Path(os.environ["RUNNER_TEMP"])/"bill-evidence/bill_evidence_queue.json").read_text())
+          print("## Weekly bill evidence cache")
+          print(f"{q['active_count']} active bills; {q['official_current_count']} current version-matched bulk snapshots; {q['review_due_count']} need follow-up.")
+          for w in q["warnings"]: print("- Warning: "+w)
+          for b in q["queue"][:20]: print(f"- {b['number']}: "+", ".join(b["reasons"]))
+          print("Mechanical evidence only; no editorial position or verification inferred.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bill-evidence-cache
+          path: ${{ runner.temp }}/bill-evidence/*.json
+          retention-days: 30
+      - name: Persist generated cache only
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" || { echo "::error::Main advanced; cache artifact retained, refusing stale push"; exit 1; }
+          cp "$RUNNER_TEMP/bill-evidence/"*.json tracker/
+          git add -- tracker/bill_evidence_cache.json tracker/bill_evidence_queue.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh mechanical bill evidence cache"
+          git push origin HEAD:main
