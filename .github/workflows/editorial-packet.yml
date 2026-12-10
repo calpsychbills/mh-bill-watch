@@ -1,0 +1,46 @@
+name: Editorial evidence packet
+on:
+  schedule:
+    - cron: '20 14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/editorial_packet.py'
+      - '.github/workflows/editorial-packet.yml'
+  pull_request:
+    paths:
+      - 'scripts/editorial_packet.py'
+      - 'tests/test_editorial_packet.py'
+      - '.github/workflows/editorial-packet.yml'
+permissions:
+  contents: read
+concurrency:
+  group: editorial-evidence-packet
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and generate packet
+        run: |
+          python3 -m unittest discover -s tests -p 'test_editorial_packet.py'
+          python3 scripts/editorial_packet.py > editorial-packet.json
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          d=json.load(open("editorial-packet.json"))
+          print("## Editorial evidence packet — "+d["as_of"])
+          print("Source commit: "+d["source_commit"])
+          for name, obj in [("Bill candidates",d["legislation"]["candidates"]),("Amendments",d["legislation"]["amendments"]),("News leads",d["news"]["candidates"]),("Policy sources",d["policy"]["source_review"])]:
+              print(f"- {name}: {obj['total']} total, {len(obj['shown'])} shown")
+          for warning in d["warnings"]: print("- Warning: "+warning)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-evidence-packet
+          path: editorial-packet.json
+          retention-days: 14
+      - name: Print machine-readable packet for connector fallback
+        run: python3 -c 'import json; print("EDITORIAL_PACKET=" + json.dumps(json.load(open("editorial-packet.json")), ensure_ascii=False, separators=(",", ":")))'
