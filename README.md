@@ -28,3 +28,6 @@ The free daily Google News RSS collector searches bill numbers and seven broader
 Amendments remain pending until explicitly reviewed against the exact official version. Candidate decisions also require exact bill ID and version, and partial completion keeps the queue. The daily ingestion job runs regression tests, validates official sources and rejects conflicting concurrent changes rather than silently overwriting them. See [management handoff](tracker/management.md) for the remaining cutover requirements.
 
 Impact ratings and suggested actions are analysis based on public sources, not legal advice.
+
+## Weekly bill evidence cache
+The free Sunday GitHub Actions job persists session-specific bill evidence and a prioritized unresolved-review queue in tracker/. It reuses daily tracker/news data, downloads one official bulk snapshot and retains prior evidence when a source fails. The manager reviews changes and stale evidence rather than restarting every search. See [cache contract](tracker/bill_evidence_cache.md). This does not automatically verify endorsements or alter published editorial positions.
