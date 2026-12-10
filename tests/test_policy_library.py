@@ -35,8 +35,20 @@ class PolicyLibraryTests(unittest.TestCase):
                 else:
                     self.assertNotIn("checked_on", entry)
 
-    def test_initial_publications_reserved(self):
-        self.assertEqual(self.registry["publications"], [])
+    def test_publications(self):
+        ids, urls = set(), set()
+        for p in self.registry["publications"]:
+            for key in ("id", "title", "publisher", "published", "type", "summary", "limitations", "geography", "reviewed_on", "review_scope"):
+                self.assertTrue(p[key].strip())
+            self.assertNotIn(p["id"], ids)
+            self.assertNotIn(p["url"], urls)
+            ids.add(p["id"])
+            urls.add(p["url"])
+            self.assertEqual(urlsplit(p["url"]).scheme, "https")
+            date.fromisoformat(p["reviewed_on"])
+            self.assertRegex(p["published"], r"^\d{4}(-\d{2}(-\d{2})?)?$")
+            self.assertTrue(p["topics"])
+            self.assertIsInstance(p["related_bills"], list)
 
     def test_ui_contract(self):
         html = (ROOT / "index.html").read_text()
