@@ -2,7 +2,7 @@
 "use strict";
 const root=document.getElementById("research"), q=document.getElementById("researchQuery"), category=document.getElementById("researchCategory"), status=document.getElementById("researchStatus"), list=document.getElementById("researchResults"), count=document.getElementById("researchCount");
 if(!root||!q||!category||!status||!list||!count)return;
-let sources=[], publications=[], loaded=false, loading=false;
+let sources=[], publications=[], loaded=false, loading=false, selectedBill=null;
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}}
 function render(){
@@ -26,18 +26,24 @@ const pubQuery=document.getElementById("publicationQuery"),pubResults=document.g
 function renderPublications(){
  if(!pubQuery||!pubResults||!pubCount)return;
  const terms=pubQuery.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
- const matches=publications.filter(p=>terms.every(t=>[p.title,p.publisher,p.summary,p.type,...p.topics].join(" ").toLowerCase().includes(t)));
+ const matches=publications.filter(p=>(!selectedBill||(p.related_bills||[]).some(b=>b.session===selectedBill.session&&b.bill_id===selectedBill.id))&&terms.every(t=>[p.title,p.publisher,p.summary,p.type,...p.topics,...(p.related_bills||[]).map(b=>b.number+" "+b.title+" "+b.session)].join(" ").toLowerCase().includes(t)));
+ const banner=document.getElementById("researchBillFilter");banner.hidden=!selectedBill;
+ document.getElementById("researchBillLabel").textContent=selectedBill?"Related to "+selectedBill.number+" · "+selectedBill.session:"";
  pubCount.textContent=matches.length+" of "+publications.length;
  pubResults.replaceChildren();
- if(!matches.length){pubResults.append(node("p","No publications match.","empty"));return}
+ if(!matches.length){pubResults.append(node("p",selectedBill?"No reviewed contextual connections yet. This does not mean that no relevant research exists.":"No publications match.","empty"));return}
  for(const p of matches){
  const card=node("article","","publicationCard policyCard"),h=node("h3"),a=node("a",p.title);
  a.href=safeUrl(p.url);a.target="_blank";a.rel="noopener noreferrer";h.append(a);
  card.append(node("div",p.publisher+" · "+p.published+" · "+p.type,"policyMeta"),h,node("p",p.summary),node("p","Limitations: "+p.limitations,"note"),node("p",p.review_scope+" · "+p.reviewed_on+" · "+p.topics.join(" · "),"note"));
+ const links=(Array.isArray(p.related_bills)?p.related_bills:[]).filter(b=>b.relationship==="Topic context"&&safeUrl(b.url));
+ if(links.length){const section=node("div","","policyConnections");section.append(node("h4","Related legislation — topic context"));for(const b of links){const row=node("div","","policyConnection");const link=node("a",b.number+" · "+b.session+" — "+b.title);link.href=safeUrl(b.url);link.target="_blank";link.rel="noopener noreferrer";row.append(link,node("p",b.rationale,"note"),node("p",b.source_label,"note"));section.append(row)}card.append(section)}
  pubResults.append(card);
  }
 }
 if(pubQuery)pubQuery.addEventListener("input",renderPublications);
+document.getElementById("researchBillClear").addEventListener("click",()=>{selectedBill=null;pubQuery.value="";if(loaded)renderPublications()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-research-bill]");if(!b)return;selectedBill={id:b.dataset.researchBill,session:b.dataset.researchSession,number:b.dataset.researchNumber};pubQuery.value="";document.getElementById("publicationResults").closest("details").open=true;document.getElementById("t-research").click();if(loaded)renderPublications()});
 async function load(){
  if(loaded||loading)return;loading=true;count.textContent="Loading policy sources…";
  try{
