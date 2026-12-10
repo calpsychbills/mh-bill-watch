@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '20 14 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/editorial_packet.py'
+      - '.github/workflows/editorial-packet.yml'
   pull_request:
     paths:
       - 'scripts/editorial_packet.py'
@@ -10,6 +15,9 @@ on:
       - '.github/workflows/editorial-packet.yml'
 permissions:
   contents: read
+concurrency:
+  group: editorial-evidence-packet
+  cancel-in-progress: false
 jobs:
   prepare:
     runs-on: ubuntu-latest
@@ -34,3 +42,5 @@ jobs:
           name: editorial-evidence-packet
           path: editorial-packet.json
           retention-days: 14
+      - name: Print machine-readable packet for connector fallback
+        run: python3 -c 'import json; print("EDITORIAL_PACKET=" + json.dumps(json.load(open("editorial-packet.json")), ensure_ascii=False, separators=(",", ":")))'
