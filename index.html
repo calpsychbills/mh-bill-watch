@@ -288,6 +288,7 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
 .followUpdates{margin-top:22px}.followUpdates .todo{margin-bottom:12px}
 .draft #dOut{min-height:260px;resize:vertical}.draft #dMsg{flex-basis:100%}
 @media(max-width:600px){.act-stage{padding:16px}.actionTiming{padding:12px}.act .todo li{padding:12px;grid-template-columns:26px minmax(0,1fr)}.draft{padding:14px}.draft .row .btn{flex:1 1 130px;justify-content:center;text-align:center}.act .contacts{gap:8px}.actHeading{gap:4px}.draft .grid2{gap:0}}
+.policyIntro{margin-bottom:18px}.policyIntro .note{margin:0}.policyFilters{display:grid;grid-template-columns:2fr 1.4fr 1fr;gap:12px}.policyFilters input{width:100%}.policyCard{border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-wrap:anywhere}.policyCard h3{margin:6px 0}.policyCard p{margin:4px 0}.policyMeta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--mute)}.policyChecked{color:var(--ok);font-weight:700}@media(max-width:600px){.policyFilters{grid-template-columns:1fr;gap:0}nav.tabs{overflow-x:auto}.tab{flex:0 0 64px}}
 </style>
 </head>
 <body>
@@ -327,6 +328,7 @@ w.addEventListener("click",done);setTimeout(done,900)})();
       <button class="tab" role="tab" id="t-news" aria-controls="news"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="15" height="16" rx="2"/><path d="M18 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-4 0M7 8h7M7 12h7M7 16h4"/></svg><span>News</span></button>
       <button class="tab" role="tab" id="t-act" aria-controls="act"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h3l6 4V5L7 9H4a1 1 0 0 0-1 1z"/><path d="M17 9a4 4 0 0 1 0 6M19.5 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Take action</span></button>
       <button class="tab" role="tab" id="t-past" aria-controls="past"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg><span>Past<span class="lgonly"> sessions</span></span></button>
+      <button class="tab" role="tab" id="t-research" aria-controls="research"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a2 2 0 0 1 2 2v13a3 3 0 0 0-3-2H4zM13 7a2 2 0 0 1 2-2h5v13h-5a2 2 0 0 0-2 2"/></svg><span>Research</span></button>
     </nav>
   </div>
 </div>
@@ -384,6 +386,16 @@ w.addEventListener("click",done);setTimeout(done,900)})();
       <button class="chip" data-pf="died">Died</button>
     </div>
     <div id="pastList"><div class="empty">Loading…</div></div>
+  </section>
+  <section class="view" id="research" role="tabpanel" aria-labelledby="t-research" hidden>
+    <div class="digest policyIntro"><div class="eyebrow">Policy intelligence · Source directory</div><h2>Policy &amp; Research Library</h2><p class="lead">Explore the organizations, data and official guidance shaping California mental health care.</p><p class="note">Source checked means the linked page was located and reviewed for relevance, not that every claim or report is verified. Candidate links await review. Suggested review intervals are a plan, not an active monitoring schedule. Individual reviewed publications will be added separately.</p></div>
+    <div class="policyFilters">
+      <div class="field"><label for="researchQuery">Search sources</label><input type="search" id="researchQuery" placeholder="Organization, topic or keyword"></div>
+      <div class="field"><label for="researchCategory">Category</label><select id="researchCategory"><option value="">All categories</option></select></div>
+      <div class="field"><label for="researchStatus">Source status</label><select id="researchStatus"><option value="">All sources</option><option value="source-checked">Source checked</option><option value="candidate">Candidates</option></select></div>
+    </div>
+    <div class="resultsBar"><p class="note resultCount" id="researchCount" role="status" aria-live="polite">Open Research to load sources.</p><button type="button" class="textbtn" id="researchClear">Clear filters</button></div>
+    <div class="list" id="researchResults"></div>
   </section>
 </main>
 
@@ -595,7 +607,7 @@ function renderMeta(){
 }
 
 /* tabs */
-const VIEWS=["week","bills","people","news","act","past"];
+const VIEWS=["week","bills","people","news","act","past","research"];
 function show(v){
   if(!VIEWS.includes(v))v="week";
   for(const id of VIEWS){$("#"+id).hidden=id!==v;const tab=$("#t-"+id);tab.setAttribute("aria-selected",String(id===v));tab.tabIndex=id===v?0:-1}
@@ -981,5 +993,6 @@ window.addEventListener("appinstalled",()=>{ib.hidden=true});
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
 }
 </script>
+<script src="policy-library.js" defer></script>
 </body>
 </html>
