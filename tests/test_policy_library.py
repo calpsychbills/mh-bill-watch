@@ -49,6 +49,23 @@ class PolicyLibraryTests(unittest.TestCase):
             self.assertRegex(p["published"], r"^\d{4}(-\d{2}(-\d{2})?)?$")
             self.assertTrue(p["topics"])
             self.assertIsInstance(p["related_bills"], list)
+            tracker = json.loads((ROOT / "data.json").read_text())
+            bills = {(b["session"], b["id"]): b for b in tracker["bills"]}
+            for group in tracker["pastSessions"]:
+                bills.update({(group["session"], b["id"]): b for b in group["bills"]})
+            seen = set()
+            for link in p["related_bills"]:
+                key = (link["session"], link["bill_id"])
+                self.assertNotIn(key, seen)
+                seen.add(key)
+                self.assertEqual(link["relationship"], "Topic context")
+                self.assertTrue(link["rationale"].strip())
+                date.fromisoformat(link["reviewed_on"])
+                self.assertIn(key, bills)
+                bill = bills[key]
+                self.assertEqual(link["number"], bill["number"])
+                self.assertIn(link["url"], [s["url"] for s in bill["sources"]])
+                self.assertEqual(urlsplit(link["url"]).scheme, "https")
 
     def test_ui_contract(self):
         html = (ROOT / "index.html").read_text()
