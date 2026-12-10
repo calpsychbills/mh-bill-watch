@@ -85,6 +85,29 @@ class PolicyLibraryTests(unittest.TestCase):
                 if day > date.fromisoformat(p["checked_on"]):
                     self.assertTrue(m["kind"].startswith("Scheduled"))
 
+    def test_policy_briefs(self):
+        publications = {p["id"] for p in self.registry["publications"]}
+        implementation = {p["id"] for p in self.registry.get("implementation", [])}
+        seen = set()
+        for brief in self.registry.get("briefs", []):
+            self.assertNotIn(brief["id"], seen)
+            seen.add(brief["id"])
+            for key in ("title", "question", "summary"):
+                self.assertTrue(brief[key].strip())
+            self.assertTrue(brief["unknowns"])
+            self.assertTrue(brief["observations"])
+            date.fromisoformat(brief["reviewed_on"])
+            for item in [brief] + brief["observations"]:
+                pids = set(item.get("publication_ids", []))
+                iids = set(item.get("implementation_ids", []))
+                self.assertTrue(pids or iids)
+                self.assertLessEqual(pids, publications)
+                self.assertLessEqual(iids, implementation)
+                if item is not brief:
+                    self.assertTrue(item["text"].strip())
+                    self.assertLessEqual(pids, set(brief["publication_ids"]))
+                    self.assertLessEqual(iids, set(brief["implementation_ids"]))
+
     def test_ui_contract(self):
         html = (ROOT / "index.html").read_text()
         js = (ROOT / "policy-library.js").read_text()
