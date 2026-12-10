@@ -1,4 +1,4 @@
-# Policy intelligence and research — editions 1–5
+# Policy intelligence and research — editions 1–6
 
 The app's Research tab is a discovery directory. It includes a curated seed of publisher-page reviewed research, not an automated feed and does not assert that organizations endorse particular bills.
 
@@ -21,3 +21,6 @@ Each curated link is scoped to a session and a stable bill identifier. Topic con
 
 ## Implementation tracking
 Separate administrative milestones from observed service outcomes. Every milestone requires a date, type, description and primary agency link; future dates must be labeled scheduled. Approval, effective dates, rollout, compliance and impact are not interchangeable. Track what to watch next rather than promising coverage or clinic readiness. Retain original milestone dates when adding new developments and reverify changed deadlines. The seed records are curated, not automatically monitored.
+
+## Policy synthesis
+Curated briefs reference stable publication and implementation IDs. Observations must reference the specific records that support them, and each brief must state unknowns. Distinguish evidence type, geography, dates, agency actions and outcomes. A source-page check may be scoped to an organization homepage, publication page or data portal; it is not a full report audit. Publication filtering by evidence type and geography is available. Do not infer causal effects or endorsements. These briefs are not systematic reviews.

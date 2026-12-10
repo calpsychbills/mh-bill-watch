@@ -148,11 +148,13 @@
     },
     {
       "name": "Department of Corrections and Rehabilitation",
-      "url": "https://www.cdcr.ca.gov/",
+      "url": "https://www.cdcr.ca.gov/insidecdcr/2025/12/22/2025-year-in-review/",
       "category": "Government & regulation",
-      "focus": "Correctional mental health",
+      "focus": "2025 correctional health and mental health monitoring activity",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication-page"
     },
     {
       "name": "California Civil Rights Department",
@@ -174,11 +176,13 @@
     },
     {
       "name": "Covered California",
-      "url": "https://www.coveredca.com/",
+      "url": "https://www.coveredca.com/account/using-your-plan/mental-health",
       "category": "Government & regulation",
-      "focus": "Insurance access",
+      "focus": "Mental health coverage and timely access guidance",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication-page"
     },
     {
       "name": "Office of Administrative Law",
@@ -415,11 +419,13 @@
     },
     {
       "name": "UC Davis MIND Institute",
-      "url": "https://health.ucdavis.edu/mind-institute/",
+      "url": "https://health.ucdavis.edu/mind-institute/research/",
       "category": "Research & foundations",
-      "focus": "Neurodevelopment",
+      "focus": "Neurodevelopmental research programs",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication-page"
     },
     {
       "name": "Stanford Center for Health Policy",
@@ -443,9 +449,11 @@
       "name": "RAND",
       "url": "https://www.rand.org/",
       "category": "Research & foundations",
-      "focus": "Policy evaluation",
+      "focus": "Independent research and public policy analysis",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "organization-homepage"
     },
     {
       "name": "California Wellness Foundation",
@@ -556,9 +564,11 @@
       "name": "California Community Foundation",
       "url": "https://www.calfund.org/",
       "category": "Research & foundations",
-      "focus": "Los Angeles health",
+      "focus": "Los Angeles County community philanthropy and reports",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "organization-homepage"
     },
     {
       "name": "Conrad N. Hilton Foundation",
@@ -806,17 +816,21 @@
       "name": "Justice in Aging",
       "url": "https://justiceinaging.org/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Older adults",
+      "focus": "Medicaid, Medicare, long-term services and older adult rights",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "organization-homepage"
     },
     {
       "name": "Drug Policy Alliance",
       "url": "https://drugpolicy.org/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Substance use policy",
+      "focus": "Substance use policy advocacy and resource library",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "organization-homepage"
     },
     {
       "name": "Mental Health Advocacy Services",
@@ -848,17 +862,21 @@
       "name": "California Alliance of Child and Family Services",
       "url": "https://www.cacfs.org/",
       "category": "Children & families",
-      "focus": "Child and family care",
+      "focus": "Child and family service provider policy updates",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "organization-homepage"
     },
     {
       "name": "National Center for Youth Law",
       "url": "https://youthlaw.org/",
       "category": "Children & families",
-      "focus": "Youth rights",
+      "focus": "Youth rights policy and legal advocacy",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "organization-homepage"
     },
     {
       "name": "California School-Based Health Alliance",
@@ -889,25 +907,31 @@
       "name": "KidsData",
       "url": "https://www.kidsdata.org/",
       "category": "Children & families",
-      "focus": "Child wellbeing",
+      "focus": "California child well-being data by region and demographic",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "data-portal"
     },
     {
       "name": "ACEs Aware",
-      "url": "https://www.acesaware.org/",
+      "url": "https://www.acesaware.org/data-reports/",
       "category": "Children & families",
-      "focus": "Trauma-informed care",
+      "focus": "ACEs screening and training reports",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "data-portal"
     },
     {
       "name": "WestEd",
       "url": "https://www.wested.org/",
       "category": "Children & families",
-      "focus": "Education data",
+      "focus": "Education research and evaluation",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "organization-homepage"
     },
     {
       "name": "Child Mind Institute",
@@ -1194,11 +1218,13 @@
     },
     {
       "name": "NIMH",
-      "url": "https://www.nimh.nih.gov/",
+      "url": "https://www.nimh.nih.gov/health/statistics",
       "category": "Federal & national policy",
-      "focus": "Mental health research",
+      "focus": "National mental health prevalence and treatment statistics",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication-page"
     },
     {
       "name": "NIDA",
@@ -1236,11 +1262,13 @@
     },
     {
       "name": "MedPAC",
-      "url": "https://www.medpac.gov/",
+      "url": "https://www.medpac.gov/document/june-2026-report-to-the-congress-medicare-and-the-health-care-delivery-system/",
       "category": "Federal & national policy",
-      "focus": "Medicare payments",
+      "focus": "Medicare payment and delivery system report",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication-page"
     },
     {
       "name": "GAO",
@@ -1334,9 +1362,11 @@
       "name": "Health Affairs",
       "url": "https://www.healthaffairs.org/",
       "category": "Policy journalism",
-      "focus": "Health policy analysis",
+      "focus": "Health policy research and commentary",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publisher-confirmed"
     },
     {
       "name": "California Behavioral Health Planning Council • Reports",
@@ -1427,6 +1457,36 @@
       "cadence": "weekly",
       "status": "source-checked",
       "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • BHSA performance measures",
+      "url": "https://www.dhcs.ca.gov/behavioral-health-transformation/behavioral-health-services-act/behavioral-health-performance-measures/",
+      "category": "Government & regulation",
+      "focus": "Population and person-level behavioral health measures",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "data or guidance page"
+    },
+    {
+      "name": "DHCS • Integrated Plan FAQ",
+      "url": "https://www.dhcs.ca.gov/behavioral-health-transformation/integrated-plan-county-portal-frequently-asked-questions/",
+      "category": "Government & regulation",
+      "focus": "County planning and implementation guidance",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "data or guidance page"
+    },
+    {
+      "name": "Covered California • Behavioral health quality dashboard",
+      "url": "https://hbex.coveredca.com/data-research/plan-performance-reports/qrs-dashboard-behavioral-health/",
+      "category": "Counties & health plans",
+      "focus": "Marketplace plan behavioral health quality measures",
+      "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "data or guidance page"
     }
   ],
   "publications": [
@@ -1604,6 +1664,99 @@
       "reviewed_on": "2026-12-09",
       "review_scope": "Publisher page review",
       "related_bills": []
+    },
+    {
+      "id": "chcf-workforce-almanac-2024",
+      "title": "California’s Health Care Workforce Almanac — 2024 Edition",
+      "publisher": "California Health Care Foundation",
+      "published": "2024-11-19",
+      "type": "Data reference",
+      "url": "https://www.chcf.org/resource/2024/11/19/californias-health-care-workforce-almanac/",
+      "topics": [
+        "Workforce",
+        "mental health",
+        "training"
+      ],
+      "summary": "The almanac compiles California healthcare workforce information and includes a separate quick reference on mental health professionals.",
+      "limitations": "Historical data reference; use the underlying observation years rather than assuming 2024 publication means current counts.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2027–28",
+          "bill_id": "sb35",
+          "number": "SB 35",
+          "title": "UC medical school branch campus in Kern County: feasibility study",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB35",
+          "source_label": "Bill page (leginfo)",
+          "relationship": "Topic context",
+          "rationale": "Workforce data provide background for the proposed medical school feasibility study; they do not evaluate the proposal.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "chcf-lay-counselor-2025",
+      "title": "Strengthening the Behavioral Health Workforce: Evaluation of the Lay Counselor Academy",
+      "publisher": "California Health Care Foundation",
+      "published": "2025-04-18",
+      "type": "Evaluation",
+      "url": "https://www.chcf.org/resource/2025/04/18/strengthening-the-behavioral-health-workforce-evaluation-of-the-lay-counselor-academy/",
+      "topics": [
+        "Workforce",
+        "training",
+        "community health"
+      ],
+      "summary": "CHCF commissioned an evaluation of a training program intended to expand counseling skills among community health workers, case managers, first responders and other workers.",
+      "limitations": "The publisher overview identifies the program and evaluation; no causal or statewide impact claim is made here.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2025–26",
+          "bill_id": "ab96",
+          "number": "AB 96",
+          "title": "Peer support specialist certification",
+          "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab96",
+          "source_label": "Bill page (Digital Democracy)",
+          "relationship": "Topic context",
+          "rationale": "Training and paraprofessional roles provide context for peer certification, not evidence about the effects of this law.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "chcf-nonfinancial-2024",
+      "title": "Addressing Medi-Cal Behavioral Health Workforce Shortages Through Non-financial Incentives",
+      "publisher": "California Health Care Foundation",
+      "published": "2024-05-31",
+      "type": "Policy analysis",
+      "url": "https://www.chcf.org/resource/2024/05/31/addressing-medi-cal-behavioral-health-workforce-shortages-through-non-financial-incentives/",
+      "topics": [
+        "Workforce",
+        "Medi-Cal",
+        "access"
+      ],
+      "summary": "Examines nonfinancial approaches to workforce shortages that limit access to mental health and substance use services.",
+      "limitations": "Policy options are not evidence that a particular approach has been implemented or proven effective.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2025–26",
+          "bill_id": "ab2511",
+          "number": "AB 2511",
+          "title": "Behavioral health provider comparable worth study",
+          "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2511",
+          "source_label": "Bill page (Digital Democracy)",
+          "relationship": "Topic context",
+          "rationale": "Workforce shortages provide context for the provider comparable worth study; nonfinancial incentives are distinct from payment policy.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
     }
   ],
   "implementation": [
@@ -1625,11 +1778,11 @@
           "date": "2026-04-06",
           "kind": "Federal approval",
           "description": "CMS approved CA-25-0009.",
-          "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?f%5B0%5D=topics%3A751&f%5B1%5D=topics%3A761&f%5B2%5D=topics%3A8461&items_per_page=10&page=43&sort_by=field_approval_date&sort_order=DESC"
+          "url": "https://www.dhcs.ca.gov/forms-laws-publications/laws-and-regulations/2025-approved-state-plan-amendments/"
         }
       ],
-      "watch": "Billing guidance, clinic credentialing and actual claims payment; verify requirements before billing.",
-      "source_url": "https://www.dhcs.ca.gov/services/medi-cal-resources/federally-qualified-health-centers-and-rural-health-clinics/",
+      "watch": "Check the approved SPA and current billing guidance, registration and supervision, clinic credentialing and actual claims payment. Approval does not establish clinic readiness.",
+      "source_url": "https://www.dhcs.ca.gov/forms-laws-publications/laws-and-regulations/2025-approved-state-plan-amendments/",
       "checked_on": "2026-12-09"
     },
     {
@@ -1667,7 +1820,17 @@
       ],
       "watch": "County plans, expenditure and service utilization reports, performance measures and disparities.",
       "source_url": "https://www.dhcs.ca.gov/behavioral-health-transformation/behavioral-health-services-act/behavioral-health-services-act-county-portal/behavioral-health-services-act-policy-manual/",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "resources": [
+        {
+          "title": "Behavioral Health Performance Measures",
+          "url": "https://www.dhcs.ca.gov/behavioral-health-transformation/behavioral-health-services-act/behavioral-health-performance-measures/"
+        },
+        {
+          "title": "County Integrated Plans",
+          "url": "https://www.dhcs.ca.gov/services/mental-health-services-division-default/integrated-plans/"
+        }
+      ]
     },
     {
       "id": "bh-connect",
@@ -1712,6 +1875,78 @@
       "watch": "Petition counts, case dispositions, service access and independent outcome evaluations.",
       "source_url": "https://courts.ca.gov/news-reference/research-data/care-act-implementation-california-courts",
       "checked_on": "2026-12-09"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "workforce-access",
+      "title": "Behavioral health workforce and access",
+      "question": "How can workforce capacity and reimbursement affect access?",
+      "summary": "Workforce supply, distribution and training are distinct from authorization to bill. Research describes workforce gaps and training approaches; AB 2703 reimbursement is a specific administrative change, not proof that access has improved.",
+      "publication_ids": [
+        "chcf-workforce-almanac-2024",
+        "chcf-lay-counselor-2025",
+        "chcf-nonfinancial-2024",
+        "ucsf-aanhpi-workforce-2026"
+      ],
+      "implementation_ids": [
+        "ab2703-pps",
+        "bh-connect"
+      ],
+      "observations": [
+        {
+          "text": "CHCF publishes workforce data and an evaluation of a training program; these are different evidence types.",
+          "publication_ids": [
+            "chcf-workforce-almanac-2024",
+            "chcf-lay-counselor-2025"
+          ]
+        },
+        {
+          "text": "DHCS lists an approved state plan amendment adding eligible psychological associate visits to PPS reimbursement.",
+          "implementation_ids": [
+            "ab2703-pps"
+          ]
+        }
+      ],
+      "unknowns": [
+        "How many clinics have credentialed associates and successfully submitted claims?",
+        "How are workforce gains distributed by county, language and payer?"
+      ],
+      "reviewed_on": "2026-12-09"
+    },
+    {
+      "id": "bhsa-accountability",
+      "title": "Behavioral health transformation and accountability",
+      "question": "How can California distinguish service implementation from measured outcomes?",
+      "summary": "BHSA county plans describe intended funding and services. CHCF's reporting landscape and data exchange research identify information gaps. Administrative reporting and rollout are not substitutes for evidence that care access or outcomes improved.",
+      "publication_ids": [
+        "chcf-data-landscape-2024",
+        "chcf-data-exchange-2026"
+      ],
+      "implementation_ids": [
+        "bhsa",
+        "care-act"
+      ],
+      "observations": [
+        {
+          "text": "County plans and statewide performance measures are administrative mechanisms for planning and accountability.",
+          "implementation_ids": [
+            "bhsa"
+          ]
+        },
+        {
+          "text": "CHCF's historical reporting landscape and data exchange analysis describe data limitations, not post-reform outcome estimates.",
+          "publication_ids": [
+            "chcf-data-landscape-2024",
+            "chcf-data-exchange-2026"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Which measures are comparable across counties and over time?",
+        "What independent evidence shows changes in access, service quality or patient outcomes?"
+      ],
+      "reviewed_on": "2026-12-09"
     }
   ]
 }
