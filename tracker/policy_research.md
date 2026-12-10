@@ -38,3 +38,6 @@ Choosing a topic on Today or Research opens a titled topic overview, with the si
 
 ## Research-only navigation
 The topic explorer is now restricted to Research; Today returns to its original at-a-glance and daily readout layout. Topic summaries appear directly in view, and Read full record expands in place rather than jumping down the page. Explicit result-count shortcuts still provide access to the complete matching collections. Landing-page navigation redesign is deferred. Browser checks verify a visible focused heading, inline record expansion and return to the topic map at three viewport sizes.
+
+## Inline topic selection
+Research topics remain visible in their original groups. Selecting a topic places its results directly beneath its group without calling scrollIntoView, moving focus, or changing tabs. When switching between groups, a scroll-anchor correction compensates for the previous pane shrinking above the tapped control, preserving its visual position rather than navigating to a different location. Selecting another topic in the same group updates the same panel in place. All matching records can be revealed in that panel; individual records expand inline. The selected topic's purple heading distinguishes results from controls. The lower unfiltered library is available again when the topic is cleared. Landing-page behavior is unchanged.

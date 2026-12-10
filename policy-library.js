@@ -93,12 +93,9 @@ function renderBriefs(){
 briefQuery.addEventListener("input",renderBriefs);
 const topicPanel=document.getElementById("researchTopicGroups"),topicSummary=document.getElementById("researchTopicSummary"),topicLinks=document.getElementById("researchTopicLinks"),topicClear=document.getElementById("researchTopicClear"),topicFocus=document.getElementById("topicFocus"),topicTitle=document.getElementById("topicFocusTitle"),topicPreview=document.getElementById("topicPreview");
 function clearSectionFilters(){q.value=category.value=status.value=pubQuery.value=implQuery.value=briefQuery.value="";document.getElementById("publicationType").value=document.getElementById("publicationGeography").value="";selectedBill=null}
-function chooseTopic(label,terms){
- selectedTopic=selectedTopic&&selectedTopic.label===label?null:{label,terms};
+function chooseTopic(label,terms,group){
+ selectedTopic=selectedTopic&&selectedTopic.label===label?null:{label,terms,group};
  clearSectionFilters();if(loaded){render();renderPublications();renderImplementation();renderBriefs()}renderTopicNavigator();
-}
-function focusTopicHeading(){
- requestAnimationFrame(()=>{if(root.hidden)return;const h=selectedTopic?topicTitle:document.getElementById("researchTopicTitle");h.setAttribute("tabindex","-1");(selectedTopic?topicFocus:topicPanel.closest("section")).scrollIntoView({block:"start",behavior:"instant"});h.focus({preventScroll:true})});
 }
 function jumpTo(id){
  const target=document.getElementById(id);if(!target)return;
@@ -115,6 +112,7 @@ function renderTopicNavigator(){
  return;
  }
  topicTitle.textContent=selectedTopic.label;
+ if(selectedTopic.group&&topicFocus.parentElement!==selectedTopic.group)selectedTopic.group.append(topicFocus);
  if(!loaded){topicSummary.textContent="Loading material for "+selectedTopic.label+"…";return}
  const groups=[
  {label:"Policy briefs",rows:briefs.filter(b=>topicMatch(briefText(b))),section:"briefResults",limit:1,item:b=>({title:b.title,meta:"Editorial synthesis · "+b.reviewed_on,summary:b.summary,id:"topic-brief-"+b.id})},
@@ -124,18 +122,25 @@ function renderTopicNavigator(){
  const total=groups.reduce((n,g)=>n+g.rows.length,0);
  topicSummary.textContent=total?total+" matching resources across the library. Keyword matches are not verified topical coverage.":"No matching resources yet. This does not mean that no relevant evidence exists.";
  for(const g of groups){
- const b=node("button",g.label+" ("+g.rows.length+")","chip");b.type="button";b.addEventListener("click",()=>jumpTo(g.section));topicLinks.append(b);
  if(!g.rows.length)continue;
  const section=node("section","","topicPreviewGroup");section.append(node("h3",g.label+" · "+g.rows.length));
- for(const row of g.rows.slice(0,g.limit)){const x=g.item(row),card=node("article","","topicPreviewCard"),more=node("details","","topicInlineRecord"),summary=node("summary","Read full record"),original=document.getElementById(x.id);more.append(summary);more.addEventListener("toggle",()=>{if(!more.open||more.children.length>1||!original)return;const copy=original.cloneNode(true);copy.removeAttribute("id");for(const child of copy.querySelectorAll("[id]"))child.removeAttribute("id");more.append(copy)});card.append(node("div",x.meta,"note"),node("h4",x.title),node("p",x.summary),more);section.append(card)}
- if(g.rows.length>g.limit){const all=node("button","View all "+g.rows.length+" "+g.label.toLowerCase(),"textbtn");all.type="button";all.addEventListener("click",()=>jumpTo(g.section));section.append(all)}
+ function appendRow(row){
+ const x=g.item(row),card=node("article","","topicPreviewCard"),more=node("details","","topicInlineRecord"),summary=node("summary"),original=document.getElementById(x.id),copyText=node("span","","topicResultText");
+ const icon=node("span",({"Policy briefs":"▤","Implementation":"✓","Publications":"▣","Sources":"◇"})[g.label],"topicResultIcon");icon.setAttribute("aria-hidden","true");
+ const chevron=node("span","›","topicResultChevron");chevron.setAttribute("aria-hidden","true");
+ copyText.append(node("span",x.meta,"note"),node("strong",x.title),node("span",x.summary,"topicResultExcerpt"));summary.append(icon,copyText,chevron);more.append(summary);
+ more.addEventListener("toggle",()=>{if(!more.open||more.children.length>1||!original)return;const copy=original.cloneNode(true);copy.removeAttribute("id");for(const child of copy.querySelectorAll("[id]"))child.removeAttribute("id");more.append(copy)});
+ card.append(more);section.append(card)
+ }
+ for(const row of g.rows.slice(0,g.limit))appendRow(row);
+ if(g.rows.length>g.limit){const all=node("button","Show all "+g.rows.length+" "+g.label.toLowerCase(),"textbtn");all.type="button";all.setAttribute("aria-expanded","false");all.addEventListener("click",()=>{const expanded=all.getAttribute("aria-expanded")==="true";if(expanded){while(section.querySelectorAll(".topicPreviewCard").length>g.limit)section.querySelectorAll(".topicPreviewCard")[g.limit].remove();all.textContent="Show all "+g.rows.length+" "+g.label.toLowerCase();all.setAttribute("aria-expanded","false")}else{all.remove();for(const row of g.rows.slice(g.limit))appendRow(row);section.append(all);all.textContent="Show fewer "+g.label.toLowerCase();all.setAttribute("aria-expanded","true")}});section.append(all)}
  topicPreview.append(section);
  }
  for(const [result,g] of [[briefResults,groups[0]],[implResults,groups[1]],[pubResults,groups[2]]])result.closest("details").open=g.rows.length>0;
 }
 function initTopicNavigator(){
- for(const panel of [topicPanel]){for(const [label,topics] of TOPIC_GROUPS){const row=node("div","","researchTopicGroup"),heading=node("h3",label),buttons=node("div","","researchTopicButtons");for(const entry of topics.split(";")){const terms=entry.split("|"),topic=terms[0],b=node("button",topic,"researchTopicButton");b.type="button";b.dataset.policyTopic=topic;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{chooseTopic(topic,terms);focusTopicHeading()});buttons.append(b)}row.append(heading,buttons);panel.append(row)}}
- topicClear.addEventListener("click",()=>{selectedTopic=null;clearSectionFilters();renderTopicNavigator();if(loaded){render();renderPublications();renderImplementation();renderBriefs()}focusTopicHeading()});
+ for(const panel of [topicPanel]){for(const [label,topics] of TOPIC_GROUPS){const row=node("div","","researchTopicGroup"),heading=node("h3",label),buttons=node("div","","researchTopicButtons");for(const entry of topics.split(";")){const terms=entry.split("|"),topic=terms[0],b=node("button",topic,"researchTopicButton");b.type="button";b.dataset.policyTopic=topic;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{const switchingGroup=selectedTopic&&selectedTopic.group!==row,top=b.getBoundingClientRect().top;chooseTopic(topic,terms,row);if(switchingGroup){const delta=b.getBoundingClientRect().top-top;if(Math.abs(delta)>1)window.scrollBy({top:delta,behavior:"instant"})}});buttons.append(b)}row.append(heading,buttons);panel.append(row)}}
+ topicClear.addEventListener("click",()=>{selectedTopic=null;clearSectionFilters();renderTopicNavigator();if(loaded){render();renderPublications();renderImplementation();renderBriefs()}});
  renderTopicNavigator();
 }
 function renderFreshness(){
@@ -163,7 +168,7 @@ async function load(){
  briefs=(Array.isArray(data.briefs)?data.briefs:[]).filter(b=>b&&typeof b.title==="string"&&typeof b.question==="string"&&typeof b.summary==="string"&&Array.isArray(b.observations)&&Array.isArray(b.unknowns));
  for(const [id,key] of [["publicationType","type"],["publicationGeography","geography"]]){const select=document.getElementById(id);for(const value of [...new Set(publications.map(p=>p[key]).filter(Boolean))].sort()){const opt=node("option",value);opt.value=value;select.append(opt)}}
  render();renderPublications();renderImplementation();renderBriefs();renderFreshness();loaded=true;renderTopicNavigator();
- }catch{count.textContent="Research directory unavailable. Try again when connected.";if(selectedTopic)topicSummary.textContent="Research unavailable. Reconnect and retry using the source directory below.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";briefCount.textContent="Unavailable";document.getElementById("researchFreshness").textContent="Freshness data unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
+ }catch{count.textContent="Research directory unavailable. Try again when connected.";if(selectedTopic){topicSummary.textContent="Research unavailable. Reconnect and retry.";const retry=node("button","Retry research","textbtn");retry.type="button";retry.addEventListener("click",load);topicPreview.replaceChildren(retry)}if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";briefCount.textContent="Unavailable";document.getElementById("researchFreshness").textContent="Freshness data unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
  finally{loading=false}
 }
 for(const e of [q,category,status])e.addEventListener(e===q?"input":"change",()=>{if(loaded)render()});
