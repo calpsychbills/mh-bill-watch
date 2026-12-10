@@ -296,6 +296,7 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
 #topicFocus{margin:12px 0 0;min-width:0;overflow-anchor:none}.topicHero{padding:14px 16px}.topicHero h2{font-size:clamp(22px,5vw,30px)}.topicBack{margin:8px 0 0;min-height:40px}.topicJump{margin:10px 0 0}.researchTopicGroup .researchTopicButtons{overflow-anchor:auto}.researchTopicGroup:has(#topicFocus:not([hidden])){padding-bottom:14px}.topicPreviewGroup .textbtn{display:block}.researchTopicButton[aria-pressed=true]{background:#3b2457;color:#fff;border-color:#3b2457}.topicResultExcerpt{overflow-wrap:anywhere}
 /* Independent inline topic panels. No moving, hiding or scrolling the surrounding page. */
 #research{overflow-anchor:none}.topicStationaryPanel{margin:12px 0 0;min-width:0}.topicStationaryPanel .topicHero{padding:14px 16px}.topicStationaryPanel .topicHero h2{font-size:clamp(22px,5vw,30px);margin:4px 0}.topicStationaryPanel .topicResultExcerpt{overflow-wrap:anywhere}.topicStationaryPanel .topicPreviewGroup{margin-top:12px}.topicStationaryPanel .topicResultText{min-width:0}.topicStationaryPanel .topicMore{min-height:44px;margin:4px 0}.topicStationaryPanel .topicInlineRecord>summary{cursor:pointer}.topicStationaryPanel .policyCard{overflow-wrap:anywhere}
+.peopleSection{margin:16px 0 24px}.peopleSection h3{font-size:18px;margin:0 0 6px}.peopleSection .person h4{font-size:16px;margin:0 0 4px}.authorBills{display:grid;gap:4px}.authorBills .linkbtn{text-align:left;white-space:normal;overflow-wrap:anywhere;line-height:1.4;padding:6px 0;min-height:36px}.peopleSection #authorMore{margin-top:10px}.authorProfile{min-width:0}.peopleSection .field{max-width:520px}
 </style>
 </head>
 <body>
@@ -365,13 +366,27 @@ w.addEventListener("click",done);setTimeout(done,900)})();
   </section>
 
   <section class="view" id="people" role="tabpanel" aria-labelledby="t-people" hidden>
-    <div class="tools" id="pfilters" role="group" aria-label="Filter people">
+    <h2 style="margin:0 0 6px">Key people and organizations</h2>
+    <p class="note" id="peopleFreshness">Loading directory information…</p>
+    <section class="peopleSection" aria-labelledby="currentAuthorsTitle">
+      <h3 id="currentAuthorsTitle">Current bill authors</h3>
+      <p class="note">Automatically drawn from the current tracked bills. Authorship is not a general policy endorsement or an advocacy ranking.</p>
+      <div class="field"><label for="authorSearch">Find an author or bill</label><input type="search" id="authorSearch" placeholder="Name, bill number or topic"></div>
+      <p class="note" id="authorCount" role="status"></p>
+      <div id="authorList" class="people"></div>
+      <button class="btn ghost" type="button" id="authorMore" hidden>Show all authors</button>
+    </section>
+    <section class="peopleSection" aria-labelledby="curatedPeopleTitle">
+    <h3 id="curatedPeopleTitle">Leadership and stakeholder profiles</h3>
+    <p class="note">Editorial background, including prior-session activity. Verify current roles and bill-specific positions before acting.</p>
+    <div class="tools" id="pfilters" role="group" aria-label="Filter editorial profiles">
       <button class="chip" data-p="all" aria-pressed="true">Everyone</button>
-      <button class="chip" data-p="for">Supporting</button>
-      <button class="chip" data-p="against">Opposing</button>
+      <button class="chip" data-p="for">Historical support</button>
+      <button class="chip" data-p="against">Historical opposition</button>
       <button class="chip" data-p="decide">Decision-makers</button>
     </div>
     <div class="people" id="peopleList"><div class="empty">Loading people…</div></div>
+    </section>
   </section>
   <section class="view" id="news" role="tabpanel" aria-labelledby="t-news" hidden>
     <div class="newsFilters"><div class="field"><label for="newsBill">News by bill</label><select id="newsBill"></select></div>
@@ -515,14 +530,35 @@ function renderBills(){
   $("#billList").innerHTML=rows.length?rows.map(billCard).join(""):`<div class="empty">${state.bills.length?"No matching bills. Try a different search or clear filters.":"No bills loaded yet. Check the connection or try again."}</div>`;
 }
 
+let showAllAuthors=false;
+function renderAuthors(){
+  const groups=new Map();
+  for(const b of state.bills){
+    const author=String(b.author||"").trim();
+    if(!author||!b.id||!b.number)continue;
+    if(!groups.has(author))groups.set(author,[]);
+    groups.get(author).push(b);
+  }
+  const query=$("#authorSearch").value.trim().toLocaleLowerCase();
+  const rows=[...groups].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0])).filter(([name,bills])=>!query||[name,...bills.flatMap(b=>[b.number,b.title,...arr(b.topics)])].join(" ").toLocaleLowerCase().includes(query));
+  $("#authorCount").textContent=rows.length+" of "+groups.size+" recorded authors · "+state.bills.length+" tracked bills";
+  const limit=query||showAllAuthors?rows.length:8;
+  $("#authorList").innerHTML=rows.length?rows.slice(0,limit).map(([name,bills])=>`<article class="person authorProfile"><h4>${esc(name)}</h4><div class="role">${bills.length} tracked bill${bills.length===1?"":"s"}</div><div class="authorBills">${bills.map(b=>`<button class="linkbtn" data-goto="${esc(b.id)}">${esc(b.number)} · ${esc(b.title)}</button>`).join("")}</div></article>`).join(""):`<div class="empty">No matching authors.</div>`;
+  const more=$("#authorMore");more.hidden=!!query||rows.length<=8;more.textContent=showAllAuthors?"Show fewer authors":"Show all "+rows.length+" authors";
+}
+$("#authorSearch").addEventListener("input",renderAuthors);
+$("#authorMore").addEventListener("click",()=>{showAllAuthors=!showAllAuthors;renderAuthors()});
 function renderPeople(){
+  renderAuthors();
+  const reviewed=state.meta?.leadersReviewedOn;
+  $("#peopleFreshness").textContent="Bill data: "+(state.meta?.updated||"date unavailable")+" · Leadership profiles: "+(reviewed?"last reviewed "+reviewed:"review date not recorded");
   const f=state.pfilter;
   const rows=state.leaders.filter(p=>f==="all"||p.stance===f||(f==="decide"&&p.stance==="decide"));
   $("#peopleList").innerHTML=rows.length?rows.map(p=>`<article class="person">
     <h3>${esc(p.name)}</h3>
     <div class="role">${esc(p.role)}</div>
     <p>${esc(p.dossier)}</p>
-    <div class="tags">${arr(p.positions).map(x=>`<button class="tag ${x.side==="for"?"t-for":x.side==="against"?"t-against":"t-mixed"}" data-goto="${esc(x.billId)}">${esc(x.label)}</button>`).join("")}</div>
+    <div class="tags">${arr(p.positions).filter(x=>state.bills.some(b=>b.id===x.billId)).map(x=>`<button class="tag ${x.side==="for"?"t-for":x.side==="against"?"t-against":"t-mixed"}" data-goto="${esc(x.billId)}">${esc(x.label)}</button>`).join("")}</div>
   </article>`).join(""):`<div class="empty">No one listed yet.</div>`;
 }
 
@@ -979,7 +1015,7 @@ async function load(){
     state.bills=arr(d.bills).sort((a,b)=>(ORDER[String(a.psychImpactLevel).toLowerCase()]??3)-(ORDER[String(b.psychImpactLevel).toLowerCase()]??3)||String(a.number).localeCompare(String(b.number),undefined,{numeric:true}));
     state.leaders=arr(d.leaders).sort((a,b)=>(Number(a.rank)||99)-(Number(b.rank)||99));
     state.digest=arr(d.readouts).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0]||null;
-    state.meta={updated:d.updated};
+    state.meta={updated:d.updated,leadersReviewedOn:d.leadersReviewedOn};
     state.past=arr(d.pastSessions);
     renderBills();renderPeople();renderTodaySummary();renderDigest();renderPast();renderMeta();renderSince();renderNews();if(state.profile&&!state.editing)renderMe();if(!document.querySelector(".draft"))renderAct();else{const b=state.bills.find(x=>x.id===state.actId);if(b&&state.actRevision!==actionRevision(b)){const warning=$("#actRefresh");if(warning){warning.hidden=false;warning.textContent="Bill information changed since this guide was opened. Copy any edited draft and refresh the guide before acting.";if(!warning.nextElementSibling?.matches("[data-refresh-act]"))warning.insertAdjacentHTML("afterend",'<button class="btn ghost" data-refresh-act>Refresh action guide</button>')}}}
     if(!state.seenSaved){state.seenSaved=true;store.set("lastSeen",today())}
