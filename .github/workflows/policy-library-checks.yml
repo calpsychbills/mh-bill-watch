@@ -55,6 +55,7 @@ jobs:
                   page.add_init_script("sessionStorage.setItem('mhbwWelcome','1')")
                   page.route("**/data.json?*", lambda route: route.fulfill(status=200, content_type="application/json", body=open("data.json").read()))
                   page.goto('http://localhost:8765/')
+                  assert page.locator("nav.tabs .tab").evaluate_all("(tabs) => tabs.map(t => t.id)")[-2:] == ["t-research", "t-past"]
                   page.locator('#todaySummary .todayStats').wait_for(timeout=15000)
                   assert page.locator('#week').is_visible()
                   assert page.locator('#week [data-policy-topic]').count() == 0
