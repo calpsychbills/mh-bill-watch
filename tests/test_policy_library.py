@@ -115,7 +115,7 @@ class PolicyLibraryTests(unittest.TestCase):
         for id_ in ("t-research", "research", "researchQuery", "researchCategory", "researchStatus", "researchResults", "researchCount", "researchClear"):
             self.assertEqual(html.count('id="' + id_ + '"'), 1)
         self.assertIn('"past","research"', html)
-        self.assertIn('src="policy-library.js" defer', html)
+        self.assertRegex(html, r'src="policy-library\.js\?v=\d+" defer')
         self.assertIn("policy_sources.json", sw)
         self.assertIn("policy-library.js", sw)
         self.assertNotIn("innerHTML", js)
