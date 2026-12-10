@@ -84,6 +84,19 @@ function renderBriefs(){
  }
 }
 briefQuery.addEventListener("input",renderBriefs);
+function renderFreshness(){
+ const target=document.getElementById("researchFreshness");
+ const date=new Date(), today=Date.UTC(date.getFullYear(),date.getMonth(),date.getDate()), cadence={daily:1,weekly:7,monthly:30,quarterly:90};
+ const candidates=sources.filter(s=>s.status!=="source-checked").length;
+ const directory=sources.filter(s=>s.status==="source-checked"&&(s.verification_scope||"").startsWith("directory-confirmed")).length;
+ const earlier=sources.filter(s=>s.status==="source-checked"&&(!(s.verification_scope)||s.verification_scope.startsWith("Earlier source check"))).length;
+ const direct=sources.length-candidates-directory-earlier;
+ const due=sources.filter(s=>s.status==="source-checked"&&s.checked_on&&Date.parse(s.checked_on)+86400000*(cadence[s.cadence]||30)<=today).length;
+ target.replaceChildren();
+ const grid=node("div","","researchFreshnessGrid");
+ for(const [label,n] of [["Direct check recorded",direct],["Directory confirmed",directory],["Earlier check, scope missing",earlier],["Unverified candidates",candidates]]){const item=node("div");item.append(node("strong",String(n)),node("span",label,"note"));grid.append(item)}
+ target.append(grid,node("p",due+" checked entries have reached their suggested review interval. This does not mean their information is incorrect.","note"),node("p","Scope follow-up is required for directory-confirmed and earlier checks. Counts are calculated from the registry, not a live link scan.","note"));
+}
 async function load(){
  if(loaded||loading)return;loading=true;count.textContent="Loading policy sources…";
  try{
@@ -95,8 +108,8 @@ async function load(){
  implementation=(Array.isArray(data.implementation)?data.implementation:[]).filter(p=>p&&safeUrl(p.source_url)&&["title","agency","scope","status","summary","watch","checked_on"].every(k=>typeof p[k]==="string")&&Array.isArray(p.milestones)&&p.milestones.every(m=>safeUrl(m.url)&&["date","kind","description"].every(k=>typeof m[k]==="string")));
  briefs=(Array.isArray(data.briefs)?data.briefs:[]).filter(b=>b&&typeof b.title==="string"&&typeof b.question==="string"&&typeof b.summary==="string"&&Array.isArray(b.observations)&&Array.isArray(b.unknowns));
  for(const [id,key] of [["publicationType","type"],["publicationGeography","geography"]]){const select=document.getElementById(id);for(const value of [...new Set(publications.map(p=>p[key]).filter(Boolean))].sort()){const opt=node("option",value);opt.value=value;select.append(opt)}}
- loaded=true;render();renderPublications();renderImplementation();renderBriefs();
- }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";briefCount.textContent="Unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
+ loaded=true;render();renderPublications();renderImplementation();renderBriefs();renderFreshness();
+ }catch{count.textContent="Research directory unavailable. Try again when connected.";if(pubCount)pubCount.textContent="Unavailable";implCount.textContent="Unavailable";briefCount.textContent="Unavailable";document.getElementById("researchFreshness").textContent="Freshness data unavailable";list.replaceChildren();const b=node("button","Retry","btn ghost");b.type="button";b.addEventListener("click",load);list.append(b)}
  finally{loading=false}
 }
 for(const e of [q,category,status])e.addEventListener(e===q?"input":"change",()=>{if(loaded)render()});

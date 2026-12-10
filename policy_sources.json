@@ -9,7 +9,8 @@
       "focus": "Official Medi-Cal guidance and notices",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • County and provider monitoring",
@@ -18,7 +19,8 @@
       "focus": "County compliance and service oversight",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DMHC • Public reports",
@@ -27,7 +29,8 @@
       "focus": "Parity, investigations and timely access",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "HCAI • Behavioral health data",
@@ -36,7 +39,8 @@
       "focus": "Workforce, cost and utilization",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "HCAI • Workforce data",
@@ -45,7 +49,8 @@
       "focus": "Workforce supply and demand",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "CalHHS",
@@ -54,7 +59,8 @@
       "focus": "Mental Health for All — statewide behavioral health transformation",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Department of Insurance",
@@ -63,7 +69,8 @@
       "focus": "Health insurance guide; mental health and substance use coverage",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Department of Public Health",
@@ -72,7 +79,8 @@
       "focus": "Suicide and self-harm data and dashboards",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Behavioral Health Services Oversight and Accountability Commission",
@@ -81,7 +89,8 @@
       "focus": "Commission for Behavioral Health; transparency and oversight data",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of State Hospitals",
@@ -90,7 +99,8 @@
       "focus": "State hospital reports and data",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Developmental Services",
@@ -99,7 +109,8 @@
       "focus": "Mental health resources for developmental disability services",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Rehabilitation",
@@ -108,7 +119,8 @@
       "focus": "Vocational rehabilitation for people with psychiatric disabilities",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Social Services",
@@ -117,7 +129,8 @@
       "focus": "Social services research and data",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Aging",
@@ -126,7 +139,8 @@
       "focus": "Older adult behavioral health research and stakeholder resources",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Education",
@@ -135,7 +149,8 @@
       "focus": "Student mental health guidance",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Housing and Community Development",
@@ -144,7 +159,8 @@
       "focus": "Housing and homelessness data",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Corrections and Rehabilitation",
@@ -163,7 +179,8 @@
       "focus": "Civil rights laws, reports and statistics",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Office of the Surgeon General",
@@ -172,7 +189,8 @@
       "focus": "ACEs, toxic stress and health reports",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Covered California",
@@ -191,7 +209,8 @@
       "focus": "California Regulatory Notice Register",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Board of Psychology",
@@ -200,7 +219,8 @@
       "focus": "Licensing statutes, regulations and legislative advisories",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Board of Behavioral Sciences",
@@ -209,7 +229,8 @@
       "focus": "Law changes and regulations for behavioral sciences",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Medical Board",
@@ -218,7 +239,8 @@
       "focus": "Medical Board annual reports",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Board of Registered Nursing",
@@ -227,7 +249,8 @@
       "focus": "Nursing workforce reports",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Legislative Information",
@@ -244,7 +267,8 @@
       "focus": "California budget and independent legislative analysis",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Department of Finance",
@@ -253,7 +277,8 @@
       "focus": "State fiscal and demographic reports",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "State Auditor",
@@ -262,7 +287,8 @@
       "focus": "Social services audits",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Little Hoover Commission",
@@ -271,7 +297,8 @@
       "focus": "Government oversight report library",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Judicial Council",
@@ -280,7 +307,8 @@
       "focus": "CARE Act court implementation data",
       "cadence": "daily",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "CHCF • California Health Care Almanac",
@@ -289,7 +317,8 @@
       "focus": "Mental health, access and costs",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "CHCF • Mental Health in California (2022)",
@@ -298,7 +327,8 @@
       "focus": "Historical data; not current estimates",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "CHCF • Health Care Workforce Almanac (2024)",
@@ -307,7 +337,8 @@
       "focus": "Workforce reference data",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "CHCF • California Health Policy Survey (2026)",
@@ -316,7 +347,8 @@
       "focus": "Statewide public experiences and views",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UCLA • Mental Health Program",
@@ -325,7 +357,8 @@
       "focus": "Population mental health and disparities",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UCLA • California Health Interview Survey (CHIS)",
@@ -334,7 +367,8 @@
       "focus": "Annual survey and data access",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UCSF Healthforce Center • Research publications",
@@ -343,7 +377,8 @@
       "focus": "Workforce and policy evaluations",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "The California Endowment",
@@ -352,7 +387,8 @@
       "focus": "Health equity and community health",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "KFF • California health policy archive",
@@ -361,7 +397,8 @@
       "focus": "Insurance and policy research; includes historical materials",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UCSF Philip R. Lee Institute",
@@ -370,7 +407,8 @@
       "focus": "Health policy and health services publications",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UCSF Benioff Homelessness and Housing Initiative",
@@ -379,7 +417,8 @@
       "focus": "Policy-oriented homelessness research and studies",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UC Berkeley Petris Center",
@@ -388,7 +427,8 @@
       "focus": "Health economics research center; organization overview",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UC Berkeley Labor Center",
@@ -397,7 +437,8 @@
       "focus": "Healthcare workforce, coverage and economics",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Policy Lab",
@@ -406,7 +447,8 @@
       "focus": "Health research including serious mental illness and homelessness",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UC Davis Center for Reducing Health Disparities",
@@ -415,7 +457,8 @@
       "focus": "Health equity research publications",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "UC Davis MIND Institute",
@@ -434,7 +477,8 @@
       "focus": "Health policy and services research",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "USC Schaeffer Center",
@@ -443,7 +487,8 @@
       "focus": "Health policy and economics research center",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "RAND",
@@ -462,7 +507,8 @@
       "focus": "Health equity and prevention grantmaking and strategy",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Blue Shield of California Foundation",
@@ -471,7 +517,8 @@
       "focus": "Health equity, domestic violence prevention and public opinion research",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Sierra Health Foundation",
@@ -480,7 +527,8 @@
       "focus": "Community health publications and evaluation reports",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Steinberg Institute",
@@ -489,7 +537,8 @@
       "focus": "Behavioral health policy research and systems reform",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Public Policy Institute of California",
@@ -498,7 +547,8 @@
       "focus": "California youth mental health and education policy research",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Budget & Policy Center",
@@ -507,7 +557,8 @@
       "focus": "State budget and health policy research and analyses",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Prevention Institute",
@@ -516,7 +567,8 @@
       "focus": "Community prevention, health equity and wellbeing",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Commonwealth Fund",
@@ -525,7 +577,8 @@
       "focus": "California healthcare performance indicators",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Milbank Memorial Fund",
@@ -534,7 +587,8 @@
       "focus": "Behavioral health policy research archive",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "SCAN Foundation",
@@ -585,7 +639,8 @@
       "focus": "Psychology advocacy and federal policy updates",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Association of Marriage and Family Therapists",
@@ -594,7 +649,8 @@
       "focus": "Legislative updates; some materials may require membership",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "NASW California",
@@ -603,7 +659,8 @@
       "focus": "Social work advocacy and stakeholder policy positions",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Medical Association",
@@ -620,7 +677,8 @@
       "focus": "Community health center data and quality reports",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Hospital Association",
@@ -629,7 +687,8 @@
       "focus": "Hospital policy and legislation",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Association of Public Hospitals",
@@ -638,7 +697,8 @@
       "focus": "State policy and public safety-net health systems",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Rural Health Association",
@@ -687,7 +747,8 @@
       "focus": "Telehealth research, state laws and reimbursement policy reports",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "NAMI California",
@@ -696,7 +757,8 @@
       "focus": "State of the Community reports and policy platform",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Cal Voices",
@@ -705,7 +767,8 @@
       "focus": "Consumer and peer mental health policy resource links",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Disability Rights California",
@@ -714,7 +777,8 @@
       "focus": "Disability rights and mental health policy positions",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "CAMHPRO",
@@ -731,7 +795,8 @@
       "focus": "Provider stakeholder advocacy and policy platform",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Pan-Ethnic Health Network",
@@ -740,7 +805,8 @@
       "focus": "Health equity research, policy briefs and stakeholder recommendations",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Black Health Network",
@@ -757,7 +823,8 @@
       "focus": "Latino health equity policy and community initiatives",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Rural Indian Health Board",
@@ -766,7 +833,8 @@
       "focus": "Tribal health programs and prevention resources",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Consortium for Urban Indian Health",
@@ -775,7 +843,8 @@
       "focus": "Urban Indigenous health research and reports",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Immigrant Policy Center",
@@ -792,7 +861,8 @@
       "focus": "Legal advocacy, Medicaid and healthcare access",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Western Center on Law & Poverty",
@@ -801,7 +871,8 @@
       "focus": "Stakeholder position on Medi-Cal policy; not official guidance",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Health Access California",
@@ -810,7 +881,8 @@
       "focus": "Consumer advocacy and legislative positions",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Justice in Aging",
@@ -847,7 +919,8 @@
       "focus": "Child well-being research and county scorecards",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "The Children's Partnership",
@@ -856,7 +929,8 @@
       "focus": "Youth and family health equity research",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Alliance of Child and Family Services",
@@ -885,7 +959,8 @@
       "focus": "School health policy and advocacy",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California School Boards Association",
@@ -948,7 +1023,8 @@
       "focus": "All county specialty mental health plans",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • Managed care plan directory",
@@ -957,7 +1033,8 @@
       "focus": "County Medi-Cal plans",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • Managed care plan report cards",
@@ -966,7 +1043,8 @@
       "focus": "Health plan quality",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Local Health Plans of California • Member plans",
@@ -975,7 +1053,8 @@
       "focus": "17 local health plans directory",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "County Behavioral Health Directors Association",
@@ -984,7 +1063,8 @@
       "focus": "County behavioral health policy, publications and resources",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Mental Health Services Authority",
@@ -993,7 +1073,8 @@
       "focus": "County implementation, quality improvement and behavioral health infrastructure",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Association of Health Plans",
@@ -1002,7 +1083,8 @@
       "focus": "Health plan policy and stakeholder resources",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California State Association of Counties",
@@ -1011,7 +1093,8 @@
       "focus": "County health and human services policy",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "Rural County Representatives of California",
@@ -1041,81 +1124,111 @@
       "name": "L.A. Care",
       "url": "https://www.lacare.org/",
       "category": "Counties & health plans",
-      "focus": "Medi-Cal",
+      "focus": "Local Medi-Cal plan — Los Angeles",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Inland Empire Health Plan",
       "url": "https://www.iehp.org/",
       "category": "Counties & health plans",
-      "focus": "Regional access",
+      "focus": "Local Medi-Cal plan — Riverside and San Bernardino",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Partnership HealthPlan",
-      "url": "https://www.partnershiphp.org/",
+      "url": "https://www.partnershiphp.org/phc",
       "category": "Counties & health plans",
-      "focus": "Northern California",
+      "focus": "Local Medi-Cal plan — Northern California",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Alameda Alliance",
       "url": "https://alamedaalliance.org/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — Alameda",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Health Plan of San Mateo",
       "url": "https://www.hpsm.org/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — San Mateo",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "CalOptima Health",
       "url": "https://www.caloptima.org/",
       "category": "Counties & health plans",
-      "focus": "Orange County",
+      "focus": "Local Medi-Cal plan — Orange",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Central California Alliance for Health",
       "url": "https://thealliance.health/",
       "category": "Counties & health plans",
-      "focus": "Regional Medi-Cal",
+      "focus": "Local Medi-Cal plan — Central Coast and inland counties",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "CenCal Health",
       "url": "https://www.cencalhealth.org/",
       "category": "Counties & health plans",
-      "focus": "Regional Medi-Cal",
+      "focus": "Local Medi-Cal plan — San Luis Obispo and Santa Barbara",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "San Francisco Health Plan",
       "url": "https://www.sfhp.org/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — San Francisco",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Santa Clara Family Health Plan",
       "url": "https://www.scfhp.com/",
       "category": "Counties & health plans",
-      "focus": "Local Medi-Cal",
+      "focus": "Local Medi-Cal plan — Santa Clara",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
     },
     {
       "name": "Kaiser Permanente",
@@ -1151,11 +1264,14 @@
     },
     {
       "name": "California Housing Partnership",
-      "url": "https://chpc.net/",
+      "url": "https://calhousingpartnership.org/publications/",
       "category": "Housing, justice & social determinants",
-      "focus": "Housing affordability",
+      "focus": "Housing needs reports and policy analysis",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication or data portal",
+      "verification_url": "https://calhousingpartnership.org/publications/"
     },
     {
       "name": "Vera Institute of Justice",
@@ -1196,7 +1312,8 @@
       "focus": "Federal mental health parity guidance",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "SAMHSA",
@@ -1205,7 +1322,8 @@
       "focus": "National mental health and substance use data",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "HRSA",
@@ -1214,7 +1332,8 @@
       "focus": "Health workforce projections",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "NIMH",
@@ -1228,11 +1347,14 @@
     },
     {
       "name": "NIDA",
-      "url": "https://nida.nih.gov/",
+      "url": "https://datashare.nida.nih.gov/divisions/ctn",
       "category": "Federal & national policy",
-      "focus": "Addiction research",
+      "focus": "Substance use clinical trials data repository",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication or data portal",
+      "verification_url": "https://datashare.nida.nih.gov/divisions/ctn"
     },
     {
       "name": "CDC",
@@ -1241,15 +1363,19 @@
       "focus": "National and state suicide data",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "AHRQ",
-      "url": "https://www.ahrq.gov/",
+      "url": "https://integrationacademy.ahrq.gov/products/literature-collection/about",
       "category": "Federal & national policy",
-      "focus": "Healthcare quality",
+      "focus": "Integrated behavioral health and primary care literature",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "publication or data portal",
+      "verification_url": "https://integrationacademy.ahrq.gov/products/literature-collection/about"
     },
     {
       "name": "MACPAC",
@@ -1258,7 +1384,8 @@
       "focus": "Federal Medicaid behavioral health policy analysis",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "MedPAC",
@@ -1375,7 +1502,8 @@
       "focus": "Council studies and policy briefs",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Behavioral Health Planning Council • Recommendations",
@@ -1384,7 +1512,8 @@
       "focus": "BHSA implementation recommendations and public comments",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California State Association of Psychiatrists",
@@ -1393,7 +1522,8 @@
       "focus": "Psychiatric stakeholder policy priorities",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Agency Reports • Reports due",
@@ -1402,7 +1532,8 @@
       "focus": "State-mandated reporting obligations across agencies",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "California Association of Local Behavioral Health Boards and Commissions • Reports",
@@ -1411,7 +1542,8 @@
       "focus": "County and state oversight report discovery",
       "cadence": "monthly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • Integrated county plans",
@@ -1420,7 +1552,8 @@
       "focus": "County BHSA plans and implementation",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • BHSA county policy manual",
@@ -1429,7 +1562,8 @@
       "focus": "County implementation policy",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • Approved state plan amendments",
@@ -1438,7 +1572,8 @@
       "focus": "Approved Medicaid state plan changes (2025 submission year)",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • Waivers and federal changes",
@@ -1447,7 +1582,8 @@
       "focus": "Waiver status and changes in federal authority",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • Pending state plan amendments",
@@ -1456,7 +1592,8 @@
       "focus": "Pending Medicaid state plan submissions",
       "cadence": "weekly",
       "status": "source-checked",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "verification_scope": "Earlier source check; scope not recorded"
     },
     {
       "name": "DHCS • BHSA performance measures",
@@ -1487,6 +1624,127 @@
       "status": "source-checked",
       "checked_on": "2026-12-09",
       "verification_scope": "data or guidance page"
+    },
+    {
+      "name": "CalViva Health",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://calvivahealth.org/",
+      "focus": "Local Medi-Cal plan — Fresno, Kings and Madera",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Community Health Group",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.chgsd.com/",
+      "focus": "Local Medi-Cal plan — San Diego",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Community Health Plan of Imperial County",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://chpiv.org/",
+      "focus": "Local Medi-Cal plan — Imperial",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Contra Costa Health Plan",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.cchealth.org/",
+      "focus": "Local Medi-Cal plan — Contra Costa",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Gold Coast Health Plan",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.goldcoasthealthplan.org/",
+      "focus": "Local Medi-Cal plan — Ventura",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Health Plan of San Joaquin / Mountain Valley Health Plan",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.hpsj.com/",
+      "focus": "Local Medi-Cal plan — Alpine, El Dorado, San Joaquin and Stanislaus",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "Kern Health Systems",
+      "category": "Counties & health plans",
+      "cadence": "monthly",
+      "url": "https://www.kernfamilyhealthcare.com/",
+      "focus": "Local Medi-Cal plan — Kern",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "directory-confirmed; destination not independently checked",
+      "verification_url": "https://www.lhpc.org/local-member-plans/"
+    },
+    {
+      "name": "CalHHS • 988 California",
+      "url": "https://www.chhs.ca.gov/988california/",
+      "category": "Government & regulation",
+      "focus": "Crisis system implementation and coordination",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.chhs.ca.gov/988california/"
+    },
+    {
+      "name": "DHCS • Community and Crisis Care Programs",
+      "url": "https://www.dhcs.ca.gov/community-and-crisis-care-programs-branch/",
+      "category": "Government & regulation",
+      "focus": "Crisis services, assisted outpatient treatment and oversight",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.dhcs.ca.gov/community-and-crisis-care-programs-branch/"
+    },
+    {
+      "name": "DHCS • CalAIM behavioral health initiative",
+      "url": "https://www.dhcs.ca.gov/calaim-behavioral-health-initiative/",
+      "category": "Government & regulation",
+      "focus": "Implementation guidance for Medi-Cal behavioral health services",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.dhcs.ca.gov/calaim-behavioral-health-initiative/"
+    },
+    {
+      "name": "DHCS • Behavioral health transformation",
+      "url": "https://www.dhcs.ca.gov/behavioral-health-transformation/",
+      "category": "Government & regulation",
+      "focus": "BHSA guidance and implementation updates",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09",
+      "verification_scope": "agency guidance page",
+      "verification_url": "https://www.dhcs.ca.gov/behavioral-health-transformation/"
     }
   ],
   "publications": [
@@ -1757,6 +2015,70 @@
           "reviewed_on": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "cpehn-access-2026",
+      "title": "New Report: California Failed to Improve Behavioral Health Access for Medi-Cal Members between 2020-2023; Racial & Ethnic Disparities Persist",
+      "publisher": "California Pan-Ethnic Health Network",
+      "published": "2026-07-31",
+      "type": "Stakeholder research summary",
+      "url": "https://cpehn.org/about-us/blog/landscape-of-access-release/",
+      "topics": [
+        "Medi-Cal",
+        "access",
+        "equity",
+        "behavioral health"
+      ],
+      "summary": "CPEHN reports relatively unchanged service access and engagement rates in the two Medi-Cal mental health systems during 2020–2023, with differences by race, language and county.",
+      "limitations": "Publisher release summarizing historical administrative data; advocacy recommendations are distinct from measured findings. Not a post-BHSA evaluation.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2025–26",
+          "bill_id": "ab2011",
+          "number": "AB 2011",
+          "title": "Mental health parity: nonquantitative treatment limitations",
+          "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2011",
+          "source_label": "Bill page (Digital Democracy)",
+          "relationship": "Topic context",
+          "rationale": "Access disparities provide background for parity and network standards, not evidence of the effect of this law.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "dhcs-network-2026",
+      "title": "California Takes Action to Improve Timely Access to Behavioral Health Care",
+      "publisher": "DHCS",
+      "published": "2026-08-12",
+      "type": "Agency announcement",
+      "url": "https://www.dhcs.ca.gov/news/california-takes-action-to-improve-timely-access-to-behavioral-health-care/",
+      "topics": [
+        "network adequacy",
+        "Medi-Cal",
+        "access",
+        "accountability"
+      ],
+      "summary": "DHCS reports ten behavioral health plans had unresolved deficiencies over at least two years in the 2025–26 certification cycle and describes temporary funding withholding.",
+      "limitations": "Administrative enforcement announcement; not an independent outcome evaluation or proof that deficiencies have been resolved.",
+      "geography": "California",
+      "reviewed_on": "2026-12-09",
+      "review_scope": "Publisher page review",
+      "related_bills": [
+        {
+          "session": "2025–26",
+          "bill_id": "ab2011",
+          "number": "AB 2011",
+          "title": "Mental health parity: nonquantitative treatment limitations",
+          "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2011",
+          "source_label": "Bill page (Digital Democracy)",
+          "relationship": "Topic context",
+          "rationale": "Network standards are a shared topic; county Medi-Cal certification and the bill's insurance parity provisions are distinct regulatory mechanisms.",
+          "reviewed_on": "2026-12-09"
+        }
+      ]
     }
   ],
   "implementation": [
@@ -1875,6 +2197,31 @@
       "watch": "Petition counts, case dispositions, service access and independent outcome evaluations.",
       "source_url": "https://courts.ca.gov/news-reference/research-data/care-act-implementation-california-courts",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "network-adequacy-2026",
+      "title": "Medi-Cal behavioral health network adequacy enforcement",
+      "agency": "DHCS",
+      "scope": "County behavioral health plans",
+      "status": "Implementation underway",
+      "summary": "DHCS announced temporary funding withholding for ten plans with persistent network deficiencies in the 2025–26 certification cycle.",
+      "milestones": [
+        {
+          "date": "2026-08-12",
+          "kind": "State announcement",
+          "description": "DHCS described certification findings and enforcement action.",
+          "url": "https://www.dhcs.ca.gov/news/california-takes-action-to-improve-timely-access-to-behavioral-health-care/"
+        }
+      ],
+      "watch": "Subsequent certification results and corrective actions for Merced, San Mateo, Santa Clara, Shasta, Tehama, Ventura, Napa, Fresno, Tulare and San Francisco; timely access and independent evidence of improved patient access.",
+      "source_url": "https://www.dhcs.ca.gov/news/california-takes-action-to-improve-timely-access-to-behavioral-health-care/",
+      "checked_on": "2026-12-09",
+      "resources": [
+        {
+          "title": "DHCS behavioral health services",
+          "url": "https://www.dhcs.ca.gov/services/behavioral-health-services/"
+        }
+      ]
     }
   ],
   "briefs": [
@@ -1945,6 +2292,43 @@
       "unknowns": [
         "Which measures are comparable across counties and over time?",
         "What independent evidence shows changes in access, service quality or patient outcomes?"
+      ],
+      "reviewed_on": "2026-12-09"
+    },
+    {
+      "id": "medi-cal-access-equity",
+      "title": "Medi-Cal behavioral health access and equity",
+      "question": "What do service access data and network enforcement tell us?",
+      "summary": "Historical access data and recent enforcement actions offer different evidence about barriers to behavioral health care. Neither establishes that recent reforms improved patient outcomes.",
+      "publication_ids": [
+        "cpehn-access-2026",
+        "dhcs-network-2026",
+        "chcf-data-landscape-2024"
+      ],
+      "implementation_ids": [
+        "network-adequacy-2026",
+        "bhsa"
+      ],
+      "observations": [
+        {
+          "text": "CPEHN reports disparities in service access and engagement in 2020–2023.",
+          "publication_ids": [
+            "cpehn-access-2026"
+          ]
+        },
+        {
+          "text": "DHCS identified persistent network deficiencies and announced funding withholding in August 2026.",
+          "publication_ids": [
+            "dhcs-network-2026"
+          ],
+          "implementation_ids": [
+            "network-adequacy-2026"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Have corrective actions improved wait times and network availability?",
+        "Have disparities narrowed since the historical data period?"
       ],
       "reviewed_on": "2026-12-09"
     }
