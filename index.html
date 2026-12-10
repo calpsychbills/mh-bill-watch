@@ -294,6 +294,8 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
 #research.topic-focused>.policyIntro,#research.topic-focused>.researchTopicPanel{display:block}
 #research.topic-focused>details,#research.topic-focused>#researchSourceHeading,#research.topic-focused>.policyFilters,#research.topic-focused>.resultsBar,#research.topic-focused>#researchResults{display:none}
 #topicFocus{margin:12px 0 0;min-width:0;overflow-anchor:none}.topicHero{padding:14px 16px}.topicHero h2{font-size:clamp(22px,5vw,30px)}.topicBack{margin:8px 0 0;min-height:40px}.topicJump{margin:10px 0 0}.researchTopicGroup .researchTopicButtons{overflow-anchor:auto}.researchTopicGroup:has(#topicFocus:not([hidden])){padding-bottom:14px}.topicPreviewGroup .textbtn{display:block}.researchTopicButton[aria-pressed=true]{background:#3b2457;color:#fff;border-color:#3b2457}.topicResultExcerpt{overflow-wrap:anywhere}
+/* Independent inline topic panels. No moving, hiding or scrolling the surrounding page. */
+#research{overflow-anchor:none}.topicStationaryPanel{margin:12px 0 0;min-width:0}.topicStationaryPanel .topicHero{padding:14px 16px}.topicStationaryPanel .topicHero h2{font-size:clamp(22px,5vw,30px);margin:4px 0}.topicStationaryPanel .topicResultExcerpt{overflow-wrap:anywhere}.topicStationaryPanel .topicPreviewGroup{margin-top:12px}.topicStationaryPanel .topicResultText{min-width:0}.topicStationaryPanel .topicMore{min-height:44px;margin:4px 0}.topicStationaryPanel .topicInlineRecord>summary{cursor:pointer}.topicStationaryPanel .policyCard{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -393,7 +395,6 @@ w.addEventListener("click",done);setTimeout(done,900)})();
     <div id="pastList"><div class="empty">Loading…</div></div>
   </section>
   <section class="view" id="research" role="tabpanel" aria-labelledby="t-research" hidden>
-    <section id="topicFocus" hidden aria-labelledby="topicFocusTitle"><button class="textbtn topicBack" id="researchTopicClear" type="button">Clear selection</button><div class="topicHero"><div class="eyebrow">Policy explorer</div><h2 id="topicFocusTitle" tabindex="-1"></h2><p id="researchTopicSummary" role="status" aria-live="polite"></p></div><div id="topicPreview"></div><div class="researchTopicButtons topicJump" id="researchTopicLinks" aria-label="Show all matching records"></div></section>
     <div class="digest policyIntro"><div class="eyebrow">Policy intelligence · Source directory</div><h2>Policy &amp; Research Library</h2><p class="lead">Explore the organizations, data and official guidance shaping California mental health care.</p><p class="note">Source checked includes direct page checks, directory confirmations and earlier checks with incomplete scope records. None establishes that every claim or report is verified. Suggested review intervals support review planning; they do not guarantee source monitoring. Publications are summarized from their original publisher pages; review scope and limitations are shown.</p></div>
     <section class="topicPanel researchTopicPanel" aria-labelledby="researchTopicTitle"><h2 id="researchTopicTitle" style="font-size:18px;margin:12px 14px">Explore by policy topic</h2><div class="researchTopicBody"><p class="note">Choose a topic to find relevant material in the library.</p><div id="researchTopicGroups"></div></div></section>
     <details class="topicPanel"><summary>Evidence freshness and source coverage</summary><div style="padding:0 12px 12px" id="researchFreshness" aria-live="polite">Loading source status…</div></details>
@@ -1006,6 +1007,6 @@ window.addEventListener("appinstalled",()=>{ib.hidden=true});
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
 }
 </script>
-<script src="policy-library.js?v=27" defer></script>
+<script src="policy-library.js?v=28" defer></script>
 </body>
 </html>
