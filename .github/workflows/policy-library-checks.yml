@@ -11,7 +11,7 @@ on:
       - '.github/workflows/policy-review-queue.yml'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish]
 permissions:
   contents: read
 jobs:
@@ -72,6 +72,9 @@ jobs:
                   assert page.locator('#researchTopicLinks button').count() == 4
                   assert page.locator('#topicFocusTitle').inner_text() == 'Workforce'
                   assert page.locator('#topicPreview .topicPreviewCard').count() > 0
+                  assert page.locator('#topicRecent .chip[aria-pressed="true"]').inner_text() == 'Workforce'
+                  assert page.locator('#topicPreview .topicInlineRecord summary strong').count() > 0
+                  assert page.locator('.topicHero').evaluate("(el) => getComputedStyle(el).backgroundColor") == 'rgb(59, 36, 87)'
                   assert not page.locator('#researchTopicGroups').is_visible()
                   page.wait_for_function("document.activeElement.id === 'topicFocusTitle'")
                   assert page.evaluate("document.getElementById('topicFocusTitle').getBoundingClientRect().top >= document.querySelector('.tabbar').getBoundingClientRect().bottom - 1 && document.getElementById('topicFocusTitle').getBoundingClientRect().bottom <= innerHeight")
