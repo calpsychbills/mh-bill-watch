@@ -1,4 +1,92 @@
 {
+ "amendments_pending": {},
+ "amendments_reviewed": {},
+ "decision_history": [
+  {
+   "decision": "include",
+   "leginfoId": "202720280AB56",
+   "reason": "Close call: educational opportunity can affect child wellbeing; intent language only.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB5699INT"
+  },
+  {
+   "decision": "include",
+   "leginfoId": "202720280AB57",
+   "reason": "Community disaster preparedness and protection of people at risk.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB5799INT"
+  },
+  {
+   "decision": "include",
+   "leginfoId": "202720280AB60",
+   "reason": "Reproductive grief, workplace support and financial security.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB6099INT"
+  },
+  {
+   "decision": "include",
+   "leginfoId": "202720280SB36",
+   "reason": "Privacy, surveillance and civil rights; intent language only.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270SB3699INT"
+  },
+  {
+   "decision": "include",
+   "leginfoId": "202720280SB38",
+   "reason": "Immigrant privacy and housing security.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270SB3899INT"
+  },
+  {
+   "decision": "include",
+   "leginfoId": "202720280SB39",
+   "reason": "Close call: explicit household affordability and basic security, not merely infrastructure mechanics.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270SB3999INT"
+  },
+  {
+   "decision": "exclude",
+   "leginfoId": "202720280AB53",
+   "reason": "Narrow technical change to pesticide notification timing; no specific mental health or access provision.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB5399INT"
+  },
+  {
+   "decision": "exclude",
+   "leginfoId": "202720280AB54",
+   "reason": "Utility tax and charge intent proposal; primarily rate and tax mechanics without a defined vulnerable-population or care provision.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB5499INT"
+  },
+  {
+   "decision": "exclude",
+   "leginfoId": "202720280AB55",
+   "reason": "Specific highway off-ramp closure and community consultation; infrastructure mechanics.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB5599INT"
+  },
+  {
+   "decision": "exclude",
+   "leginfoId": "202720280AB58",
+   "reason": "Wildlife habitat incentives; no substantive mental health, access or vulnerable-population provision.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB5899INT"
+  },
+  {
+   "decision": "exclude",
+   "leginfoId": "202720280AB59",
+   "reason": "Narrow increase from 36 to 38 training hours for long-term care ombudspeople, without substantive access or protection changes.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270AB5999INT"
+  },
+  {
+   "decision": "exclude",
+   "leginfoId": "202720280SB37",
+   "reason": "General digital advertising intent proposal; no specific AI, privacy, health or vulnerable-population provision yet.",
+   "reviewedAt": "2026-12-09",
+   "version": "20270SB3799INT"
+  }
+ ],
  "tracked": {
   "202720280AB1": {
    "hearings": [],
@@ -270,6 +358,24 @@
    ],
    "version": "20270AB5199INT"
   },
+  "202720280AB56": {
+   "hearings": [],
+   "history_len": 2,
+   "last_action": [
+    "2026-12-09",
+    "From printer.  May be heard in committee  January  8."
+   ],
+   "version": "20270AB5699INT"
+  },
+  "202720280AB57": {
+   "hearings": [],
+   "history_len": 2,
+   "last_action": [
+    "2026-12-09",
+    "From printer.  May be heard in committee  January  8."
+   ],
+   "version": "20270AB5799INT"
+  },
   "202720280AB6": {
    "hearings": [],
    "history_len": 2,
@@ -278,6 +384,15 @@
     "From printer.  May be heard in committee  January  7."
    ],
    "version": "20270AB699INT"
+  },
+  "202720280AB60": {
+   "hearings": [],
+   "history_len": 2,
+   "last_action": [
+    "2026-12-09",
+    "From printer.  May be heard in committee  January  8."
+   ],
+   "version": "20270AB6099INT"
   },
   "202720280AB7": {
    "hearings": [],
@@ -467,6 +582,33 @@
     "From printer. May be acted upon on or after January  7."
    ],
    "version": "20270SB3599INT"
+  },
+  "202720280SB36": {
+   "hearings": [],
+   "history_len": 2,
+   "last_action": [
+    "2026-12-09",
+    "From printer. May be acted upon on or after January  8."
+   ],
+   "version": "20270SB3699INT"
+  },
+  "202720280SB38": {
+   "hearings": [],
+   "history_len": 2,
+   "last_action": [
+    "2026-12-09",
+    "From printer. May be acted upon on or after January  8."
+   ],
+   "version": "20270SB3899INT"
+  },
+  "202720280SB39": {
+   "hearings": [],
+   "history_len": 2,
+   "last_action": [
+    "2026-12-09",
+    "From printer. May be acted upon on or after January  8."
+   ],
+   "version": "20270SB3999INT"
   },
   "202720280SB4": {
    "hearings": [],
@@ -902,65 +1044,65 @@
   "202720280AB53": {
    "decision": "exclude",
    "measure": "AB 53",
+   "reason": "Narrow technical change to pesticide notification timing; no specific mental health or access provision.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5399INT",
-   "reason": "Narrow technical change to pesticide notification timing; no specific mental health or access provision.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB5399INT"
   },
   "202720280AB54": {
    "decision": "exclude",
    "measure": "AB 54",
+   "reason": "Utility tax and charge intent proposal; primarily rate and tax mechanics without a defined vulnerable-population or care provision.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5499INT",
-   "reason": "Utility tax and charge intent proposal; primarily rate and tax mechanics without a defined vulnerable-population or care provision.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB5499INT"
   },
   "202720280AB55": {
    "decision": "exclude",
    "measure": "AB 55",
+   "reason": "Specific highway off-ramp closure and community consultation; infrastructure mechanics.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5599INT",
-   "reason": "Specific highway off-ramp closure and community consultation; infrastructure mechanics.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB5599INT"
   },
   "202720280AB56": {
    "decision": "include",
    "measure": "AB 56",
+   "reason": "Close call: educational opportunity can affect child wellbeing; intent language only.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5699INT",
-   "reason": "Close call: educational opportunity can affect child wellbeing; intent language only.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB5699INT"
   },
   "202720280AB57": {
    "decision": "include",
    "measure": "AB 57",
+   "reason": "Community disaster preparedness and protection of people at risk.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5799INT",
-   "reason": "Community disaster preparedness and protection of people at risk.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB5799INT"
   },
   "202720280AB58": {
    "decision": "exclude",
    "measure": "AB 58",
+   "reason": "Wildlife habitat incentives; no substantive mental health, access or vulnerable-population provision.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5899INT",
-   "reason": "Wildlife habitat incentives; no substantive mental health, access or vulnerable-population provision.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB5899INT"
   },
   "202720280AB59": {
    "decision": "exclude",
    "measure": "AB 59",
+   "reason": "Narrow increase from 36 to 38 training hours for long-term care ombudspeople, without substantive access or protection changes.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB5999INT",
-   "reason": "Narrow increase from 36 to 38 training hours for long-term care ombudspeople, without substantive access or protection changes.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB5999INT"
   },
   "202720280AB6": {
    "decision": "include",
@@ -973,11 +1115,74 @@
   "202720280AB60": {
    "decision": "include",
    "measure": "AB 60",
+   "reason": "Reproductive grief, workplace support and financial security.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270AB6099INT",
-   "reason": "Reproductive grief, workplace support and financial security.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270AB6099INT"
+  },
+  "202720280AB61": {
+   "decision": "pending",
+   "measure": "AB 61",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270AB6199INT"
+  },
+  "202720280AB62": {
+   "decision": "pending",
+   "measure": "AB 62",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270AB6299INT"
+  },
+  "202720280AB63": {
+   "decision": "pending",
+   "measure": "AB 63",
+   "score": 1.0,
+   "since": "2026-12-10",
+   "version": "20270AB6399INT"
+  },
+  "202720280AB64": {
+   "decision": "pending",
+   "measure": "AB 64",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270AB6499INT"
+  },
+  "202720280AB65": {
+   "decision": "pending",
+   "measure": "AB 65",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270AB6599INT"
+  },
+  "202720280AB66": {
+   "decision": "pending",
+   "measure": "AB 66",
+   "score": 9.0,
+   "since": "2026-12-10",
+   "version": "20270AB6699INT"
+  },
+  "202720280AB67": {
+   "decision": "pending",
+   "measure": "AB 67",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270AB6799INT"
+  },
+  "202720280AB68": {
+   "decision": "pending",
+   "measure": "AB 68",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270AB6899INT"
+  },
+  "202720280AB69": {
+   "decision": "pending",
+   "measure": "AB 69",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270AB6999INT"
   },
   "202720280AB7": {
    "decision": "include",
@@ -1238,38 +1443,38 @@
   "202720280SB36": {
    "decision": "include",
    "measure": "SB 36",
+   "reason": "Privacy, surveillance and civil rights; intent language only.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3699INT",
-   "reason": "Privacy, surveillance and civil rights; intent language only.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270SB3699INT"
   },
   "202720280SB37": {
    "decision": "exclude",
    "measure": "SB 37",
+   "reason": "General digital advertising intent proposal; no specific AI, privacy, health or vulnerable-population provision yet.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3799INT",
-   "reason": "General digital advertising intent proposal; no specific AI, privacy, health or vulnerable-population provision yet.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270SB3799INT"
   },
   "202720280SB38": {
    "decision": "include",
    "measure": "SB 38",
+   "reason": "Immigrant privacy and housing security.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3899INT",
-   "reason": "Immigrant privacy and housing security.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270SB3899INT"
   },
   "202720280SB39": {
    "decision": "include",
    "measure": "SB 39",
+   "reason": "Close call: explicit household affordability and basic security, not merely infrastructure mechanics.",
+   "reviewedAt": "2026-12-09",
    "score": 0,
    "since": "2026-12-09",
-   "version": "20270SB3999INT",
-   "reason": "Close call: explicit household affordability and basic security, not merely infrastructure mechanics.",
-   "reviewedAt": "2026-12-09"
+   "version": "20270SB3999INT"
   },
   "202720280SB4": {
    "decision": "include",
@@ -1278,6 +1483,13 @@
    "score": 1.5,
    "since": "2026-12-08",
    "version": "20270SB499INT"
+  },
+  "202720280SB40": {
+   "decision": "pending",
+   "measure": "SB 40",
+   "score": 0.0,
+   "since": "2026-12-10",
+   "version": "20270SB4099INT"
   },
   "202720280SB5": {
    "decision": "include",
@@ -1319,93 +1531,5 @@
    "since": "2026-12-08",
    "version": "20270SB999INT"
   }
- },
- "decision_history": [
-  {
-   "leginfoId": "202720280AB56",
-   "version": "20270AB5699INT",
-   "decision": "include",
-   "reason": "Close call: educational opportunity can affect child wellbeing; intent language only.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280AB57",
-   "version": "20270AB5799INT",
-   "decision": "include",
-   "reason": "Community disaster preparedness and protection of people at risk.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280AB60",
-   "version": "20270AB6099INT",
-   "decision": "include",
-   "reason": "Reproductive grief, workplace support and financial security.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280SB36",
-   "version": "20270SB3699INT",
-   "decision": "include",
-   "reason": "Privacy, surveillance and civil rights; intent language only.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280SB38",
-   "version": "20270SB3899INT",
-   "decision": "include",
-   "reason": "Immigrant privacy and housing security.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280SB39",
-   "version": "20270SB3999INT",
-   "decision": "include",
-   "reason": "Close call: explicit household affordability and basic security, not merely infrastructure mechanics.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280AB53",
-   "version": "20270AB5399INT",
-   "decision": "exclude",
-   "reason": "Narrow technical change to pesticide notification timing; no specific mental health or access provision.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280AB54",
-   "version": "20270AB5499INT",
-   "decision": "exclude",
-   "reason": "Utility tax and charge intent proposal; primarily rate and tax mechanics without a defined vulnerable-population or care provision.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280AB55",
-   "version": "20270AB5599INT",
-   "decision": "exclude",
-   "reason": "Specific highway off-ramp closure and community consultation; infrastructure mechanics.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280AB58",
-   "version": "20270AB5899INT",
-   "decision": "exclude",
-   "reason": "Wildlife habitat incentives; no substantive mental health, access or vulnerable-population provision.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280AB59",
-   "version": "20270AB5999INT",
-   "decision": "exclude",
-   "reason": "Narrow increase from 36 to 38 training hours for long-term care ombudspeople, without substantive access or protection changes.",
-   "reviewedAt": "2026-12-09"
-  },
-  {
-   "leginfoId": "202720280SB37",
-   "version": "20270SB3799INT",
-   "decision": "exclude",
-   "reason": "General digital advertising intent proposal; no specific AI, privacy, health or vulnerable-population provision yet.",
-   "reviewedAt": "2026-12-09"
-  }
- ],
- "amendments_pending": {},
- "amendments_reviewed": {}
+ }
 }

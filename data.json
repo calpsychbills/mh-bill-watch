@@ -1,5 +1,5 @@
 {
- "updated": "Dec. 9, 2026",
+ "updated": "Dec. 10, 2026",
  "bills": [
   {
    "id": "sb1",
@@ -2355,6 +2355,20 @@
   }
  ],
  "readouts": [
+  {
+   "date": "2026-12-10",
+   "dateLabel": "Thursday, Dec. 10, 2026",
+   "headline": "No new action on tracked bills",
+   "summary": "Official legislative records show no new action on tracked bills since the last update. New bills are being reviewed for the tracker.",
+   "items": [],
+   "next": [
+    "Jan. 1, 2027: most 2026 laws take effect, including AB 1979, AB 2011 and SB 934",
+    "Jan. 4, 2027: the Legislature reconvenes and Governor-elect Becerra is sworn in",
+    "Jan. 10, 2027: the governor's proposed 2027–28 budget is due",
+    "Jan. 15, 2027: last day to submit bill requests to Legislative Counsel (tentative calendar)",
+    "Feb. 12, 2027: last day to introduce bills (tentative calendar)"
+   ]
+  },
   {
    "date": "2026-12-09",
    "dateLabel": "Wednesday, Dec. 9, 2026",
