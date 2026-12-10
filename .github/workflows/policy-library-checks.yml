@@ -56,22 +56,26 @@ jobs:
                   page.route("**/data.json?*", lambda route: route.fulfill(status=200, content_type="application/json", body=open("data.json").read()))
                   page.goto('http://localhost:8765/')
                   page.locator('#todaySummary .todayStats').wait_for(timeout=15000)
-                  page.locator('#todayResearch').click()
+                  assert page.locator('#todayPolicyGroups .researchTopicGroup').count() == 6
+                  assert page.locator('#todayPolicyGroups [data-policy-topic="Workforce"]').is_visible()
+                  page.locator('#todayPolicyGroups [data-policy-topic="Workforce"]').click()
                   assert page.locator('#research').is_visible()
                   assert page.locator('.researchTopicPanel').is_visible()
-                  page.locator('#researchResults .policyCard').first.wait_for(timeout=15000)
+                  page.locator('#publicationResults .publicationCard').first.wait_for(timeout=15000)
+                  assert page.locator('#researchTopicSummary').inner_text().startswith('Exploring Workforce')
+                  page.locator('#researchTopicClear').click()
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
-                  assert page.locator('.researchTopicGroup').count() == 6
-                  page.locator('[data-topic="Workforce"]').click()
-                  assert page.locator('[data-topic="Workforce"]').get_attribute('aria-pressed') == 'true'
+                  assert page.locator('#researchTopicGroups .researchTopicGroup').count() == 6
+                  page.locator('#researchTopicGroups [data-policy-topic="Workforce"]').click()
+                  assert page.locator('#researchTopicGroups [data-policy-topic="Workforce"]').get_attribute('aria-pressed') == 'true'
                   assert 0 < page.locator('#publicationResults .publicationCard').count() < len(registry['publications'])
                   assert page.locator('#researchTopicLinks button').count() == 4
                   assert page.locator('#researchTopicSummary').inner_text().startswith('Exploring Workforce')
                   page.locator('#researchTopicLinks button').nth(1).click()
                   assert page.locator('details:has(#implementationResults)').get_attribute('open') is not None
                   page.locator('details:has(#implementationResults) summary').click()
-                  page.locator('[data-topic="AI"]').click()
+                  page.locator('#researchTopicGroups [data-policy-topic="AI"]').click()
                   assert page.locator('#publicationResults .publicationCard').count() == 0
                   page.locator('#researchTopicClear').click()
                   assert page.locator('#researchResults .policyCard').count() == count
