@@ -298,6 +298,26 @@ nav.tabs{gap:0;padding-top:4px;overflow:visible}
 #research{overflow-anchor:none}.topicStationaryPanel{margin:12px 0 0;min-width:0}.topicStationaryPanel .topicHero{padding:14px 16px}.topicStationaryPanel .topicHero h2{font-size:clamp(22px,5vw,30px);margin:4px 0}.topicStationaryPanel .topicResultExcerpt{overflow-wrap:anywhere}.topicStationaryPanel .topicPreviewGroup{margin-top:12px}.topicStationaryPanel .topicResultText{min-width:0}.topicStationaryPanel .topicMore{min-height:44px;margin:4px 0}.topicStationaryPanel .topicInlineRecord>summary{cursor:pointer}.topicStationaryPanel .policyCard{overflow-wrap:anywhere}
 #peopleBill{width:100%;min-width:0;max-width:100%}.peopleBillHeading{margin:12px 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--brand-soft);overflow-wrap:anywhere}.peopleBillHeading h3{margin:0 0 6px;font-size:18px}.peopleBillHeading p{margin:0 0 6px}.peopleRoleTabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.peopleRoleTabs .chip{min-height:44px}.peopleRoleTabs .chip[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}#peopleRoleResults{min-height:240px;overflow-wrap:anywhere}#peopleRoleResults h4{margin:10px 0 6px;font-size:18px}.peopleActorList{display:grid;gap:8px}.peopleActor{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--panel)}.peopleActor p{margin:4px 0}.peopleActor .role{font-size:13px;color:var(--mute)}.peopleSection{margin:16px 0 24px}.peopleSection h3{font-size:18px;margin:0 0 6px}.peopleSection .person h4{font-size:16px;margin:0 0 4px}.authorBills{display:grid;gap:4px}.authorBills .linkbtn{text-align:left;white-space:normal;overflow-wrap:anywhere;line-height:1.4;padding:6px 0;min-height:36px}.peopleSection #authorMore{margin-top:10px}.authorProfile{min-width:0}.peopleSection .field{max-width:520px}
 .peopleCoverage{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;background:var(--panel)}.peopleCoverage p{margin:4px 0 0}.peopleHistorical{margin:12px 0}.peopleHistorical summary{cursor:pointer;padding:10px 0}
+/* Compact calendar overview: controls stay in place; teal is independent of selection. */
+#legislativeRoadmap{border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:16px;margin:0 0 14px;--road-teal:#11796f;--road-teal-text:light-dark(#08695e,#75dfcd)}
+.roadmapHeader{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}.roadmapHeader h2{font-size:19px;margin:0 0 2px}.roadmapHeader p{margin:0}
+.roadmapSwitch{display:flex;gap:5px;flex-wrap:wrap}.roadmapSwitch .chip{font-size:13px;min-height:40px;padding:0 12px}
+.roadmapNext{font-size:13px;font-weight:700;color:var(--road-teal-text);margin:10px 0 2px}#roadmapRecess{margin:0 0 8px}#roadmapRecess:empty{display:none}
+.roadmapHouse{font-size:13px;font-weight:700;color:var(--brand);margin:10px 0 2px}
+.roadmapGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.roadmapStep{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;border:0;background:transparent;color:var(--ink);padding:2px 2px 7px;cursor:pointer;font:inherit;text-align:center}
+.roadmapStep:before{content:"";position:absolute;left:0;right:0;top:45px;height:2px;background:var(--line);z-index:-1}.roadmapStep:first-child:before{left:50%}.roadmapStep:last-child:before{right:50%}
+.roadmapMarker{height:19px;line-height:19px;font-size:9px;letter-spacing:.01em;font-weight:800;color:var(--road-teal-text);white-space:nowrap}
+.roadmapCircle{width:44px;height:44px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex:none}.roadmapCircle svg{width:23px;height:23px}
+.roadmapSelected .roadmapCircle{background:#563579;color:#fff;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--brand)}
+.roadmapCurrent .roadmapCircle{background:var(--road-teal);color:#fff}.roadmapCurrent .roadmapLabel{color:var(--road-teal-text)}
+.roadmapPast:not(.roadmapSelected) .roadmapCircle{opacity:.65}.roadmapPast .roadmapDate:after{content:" ✓"}
+.roadmapStep:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}.roadmapLabel{font-size:12px;font-weight:700;line-height:1.25;min-height:30px;display:flex;align-items:center;justify-content:center}.roadmapDate{font-size:11px;color:var(--mute);line-height:1.3}
+.roadmapCross{font-size:12px;text-align:center;color:var(--mute);margin:3px 0}.roadmapCross span:first-child{font-size:17px;color:var(--brand)}
+.roadmapLegend{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--mute);margin:6px 0 10px}.roadmapLegend span{display:inline-flex;align-items:center;gap:5px}.roadmapLegend i{display:inline-block;width:10px;height:10px;border-radius:50%}.roadmapLegendCurrent{background:#11796f}.roadmapLegendSelected{background:#563579}
+.roadmapExplainer{padding:10px 12px;border-radius:10px;background:var(--panel);min-height:100px;overflow-anchor:none}.roadmapExplainer h3{font-size:14px;color:var(--brand);margin:0 0 4px}.roadmapExplainer p{font-size:13px;margin:0}
+.roadmapOutline{font-size:13px;color:var(--mute);margin:10px 0 6px}.roadmapSources{font-size:11px;margin:0;overflow-wrap:anywhere}
+@media(max-width:600px){#legislativeRoadmap{padding:12px}.roadmapHeader{gap:7px}.roadmapSwitch .chip{min-height:44px}.roadmapLabel{font-size:11px}.roadmapDate{font-size:10px}.roadmapMarker{font-size:8px}.roadmapCircle{width:40px;height:40px}.roadmapStep:before{top:43px}.roadmapExplainer{min-height:130px}}
 </style>
 </head>
 <body>
@@ -336,8 +356,8 @@ w.addEventListener("click",done);setTimeout(done,900)})();
       <button class="tab" role="tab" id="t-people" aria-controls="people"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 4.8a3.2 3.2 0 0 1 0 6.4M17.5 14.7c2.1.6 3.5 2.5 3.5 5.3"/></svg><span>Key people</span></button>
       <button class="tab" role="tab" id="t-news" aria-controls="news"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="15" height="16" rx="2"/><path d="M18 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-4 0M7 8h7M7 12h7M7 16h4"/></svg><span>News</span></button>
       <button class="tab" role="tab" id="t-act" aria-controls="act"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h3l6 4V5L7 9H4a1 1 0 0 0-1 1z"/><path d="M17 9a4 4 0 0 1 0 6M19.5 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Take action</span></button>
-      <button class="tab" role="tab" id="t-past" aria-controls="past"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg><span>Past<span class="lgonly"> sessions</span></span></button>
       <button class="tab" role="tab" id="t-research" aria-controls="research"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a2 2 0 0 1 2 2v13a3 3 0 0 0-3-2H4zM13 7a2 2 0 0 1 2-2h5v13h-5a2 2 0 0 0-2 2"/></svg><span>Research</span></button>
+      <button class="tab" role="tab" id="t-past" aria-controls="past"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg><span>Past<span class="lgonly"> sessions</span></span></button>
     </nav>
   </div>
 </div>
@@ -345,6 +365,25 @@ w.addEventListener("click",done);setTimeout(done,900)})();
 <main class="wrap">
   <section class="view" id="week" role="tabpanel" aria-labelledby="t-week">
     <div id="todaySummary"></div>
+    <section id="legislativeRoadmap" aria-labelledby="roadmapTitle">
+      <div class="roadmapHeader"><div><h2 id="roadmapTitle">2027 legislative roadmap</h2><p class="note">California · Tentative calendar</p></div><div class="roadmapSwitch" role="group" aria-label="Bill's originating chamber"><button type="button" class="chip" data-roadmap-house="Assembly" aria-pressed="true">Assembly bills</button><button type="button" class="chip" data-roadmap-house="Senate" aria-pressed="false">Senate bills</button></div></div>
+      <p id="roadmapNext" class="roadmapNext" role="status"></p><p id="roadmapRecess" class="note"></p>
+      <div class="roadmapHouse" id="roadmapOrigin">Assembly · House of origin</div>
+      <div class="roadmapGrid" role="group" aria-labelledby="roadmapOrigin"><button type="button" class="roadmapStep" data-roadmap-step="0" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button>
+<button type="button" class="roadmapStep" data-roadmap-step="1" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button>
+<button type="button" class="roadmapStep" data-roadmap-step="2" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button>
+<button type="button" class="roadmapStep" data-roadmap-step="3" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button></div>
+      <div class="roadmapCross"><span aria-hidden="true">↓</span> <span id="roadmapCross">Crosses to the Senate</span></div>
+      <div class="roadmapHouse" id="roadmapSecond">Senate · Second chamber</div>
+      <div class="roadmapGrid" role="group" aria-labelledby="roadmapSecond"><button type="button" class="roadmapStep" data-roadmap-step="4" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button>
+<button type="button" class="roadmapStep" data-roadmap-step="5" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button>
+<button type="button" class="roadmapStep" data-roadmap-step="6" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button>
+<button type="button" class="roadmapStep" data-roadmap-step="7" aria-pressed="false"><span class="roadmapMarker"></span><span class="roadmapCircle"></span><span class="roadmapLabel"></span><span class="roadmapDate"></span></button></div>
+      <div class="roadmapLegend"><span><i class="roadmapLegendCurrent"></i>Current phase</span><span><i class="roadmapLegendSelected"></i>Exploring</span></div>
+      <div class="roadmapExplainer" aria-live="polite"><h3 id="roadmapDetailTitle">Introduction</h3><p id="roadmapDetail"></p></div>
+      <p class="roadmapOutline">Bills generally move through policy committees, fiscal review when required, and floor votes in both chambers before reaching the Governor. The teal marker shows the general calendar phase; select a milestone to explore its purpose and deadline.</p>
+      <p class="note roadmapSources">Calendar checked Dec 10, 2026 · Dates subject to change · Individual bills may move earlier or have exceptions. <a id="roadmapCalendarSource" href="https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-11/2027-assembly-legislative-calendar.pdf" target="_blank" rel="noopener">Assembly calendar</a> · <a href="https://www.senate.ca.gov/legislative-deadlines" target="_blank" rel="noopener">Senate calendar</a></p>
+    </section>
     <div id="digest"><div class="empty">Loading today's readout…</div></div>
     <div id="since"></div>
     <div id="me"></div>
@@ -768,7 +807,7 @@ function renderMeta(){
 }
 
 /* tabs */
-const VIEWS=["week","bills","people","news","act","past","research"];
+const VIEWS=["week","bills","people","news","act","research","past"];
 function show(v){
   if(!VIEWS.includes(v))v="week";
   for(const id of VIEWS){$("#"+id).hidden=id!==v;const tab=$("#t-"+id);tab.setAttribute("aria-selected",String(id===v));tab.tabIndex=id===v?0:-1}
@@ -1156,5 +1195,6 @@ if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.se
 }
 </script>
 <script src="policy-library.js?v=28" defer></script>
+<script src="legislative-roadmap.js?v=31" defer></script>
 </body>
 </html>

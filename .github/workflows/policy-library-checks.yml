@@ -4,6 +4,7 @@ on:
     paths:
       - 'policy_sources.json'
       - 'policy-library.js'
+      - 'legislative-roadmap.js'
       - 'index.html'
       - 'sw.js'
       - 'tests/**'
@@ -25,6 +26,8 @@ jobs:
       - name: JavaScript syntax
         run: |
           node --check policy-library.js
+          node --check legislative-roadmap.js
+          node tests/test_legislative_roadmap.js
           node --check sw.js
       - name: Install browser test dependency
         run: |
@@ -54,9 +57,28 @@ jobs:
                   page.on('pageerror', lambda error: errors.append(str(error)))
                   page.add_init_script("sessionStorage.setItem('mhbwWelcome','1')")
                   page.route("**/data.json?*", lambda route: route.fulfill(status=200, content_type="application/json", body=open("data.json").read()))
+                  page.clock.set_fixed_time(__import__('datetime').datetime(2026,12,10,20,0,tzinfo=__import__('datetime').timezone.utc))
                   page.goto('http://localhost:8765/')
                   page.locator('#todaySummary .todayStats').wait_for(timeout=15000)
                   assert page.locator('#week').is_visible()
+                  assert page.locator("nav.tabs .tab").evaluate_all("(tabs) => tabs.map(t => t.id)")[-2:] == ["t-research", "t-past"]
+                  roadmap = page.locator('#legislativeRoadmap')
+                  assert roadmap.is_visible()
+                  assert roadmap.locator('[data-roadmap-step]').count() == 8
+                  assert roadmap.locator('.roadmapCurrent').count() == 1
+                  assert roadmap.locator('#roadmapOrigin').inner_text().startswith('Assembly')
+                  assert roadmap.locator('[data-roadmap-step="0"] .roadmapDate').inner_text() == 'Feb 12'
+                  marker = roadmap.locator('.roadmapCurrent').get_attribute('data-roadmap-step')
+                  roadmap.locator('[data-roadmap-step="7"]').click()
+                  assert roadmap.locator('.roadmapCurrent').get_attribute('data-roadmap-step') == marker
+                  assert roadmap.locator('#roadmapDetailTitle').inner_text().startswith('Governor')
+                  assert 'Oct 10' in roadmap.locator('#roadmapDetailTitle').inner_text()
+                  roadmap.locator('[data-roadmap-house="Senate"]').click()
+                  assert roadmap.locator('#roadmapOrigin').inner_text().startswith('Senate')
+                  assert roadmap.locator('#roadmapSecond').inner_text().startswith('Assembly')
+                  assert roadmap.locator('[data-roadmap-step="0"] .roadmapDate').inner_text() == 'Feb 19'
+                  assert roadmap.locator('[data-roadmap-step="1"] .roadmapDate').inner_text() == 'Apr 30 / May 7'
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
                   assert page.locator('#week [data-policy-topic]').count() == 0
                   page.locator('#t-research').click()
                   assert page.locator('#research').is_visible()
