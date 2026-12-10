@@ -103,11 +103,12 @@
     },
     {
       "name": "Department of Rehabilitation",
-      "url": "https://www.dor.ca.gov/",
+      "url": "https://www.dor.ca.gov/Home/CppMentalHealth",
       "category": "Government & regulation",
-      "focus": "Disability and employment",
+      "focus": "Vocational rehabilitation for people with psychiatric disabilities",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Social Services",
@@ -120,11 +121,12 @@
     },
     {
       "name": "Department of Aging",
-      "url": "https://aging.ca.gov/",
+      "url": "https://aging.ca.gov/Older_Adult_Behavioral_Health_Resources_for_Stakeholders/",
       "category": "Government & regulation",
-      "focus": "Older adults",
+      "focus": "Older adult behavioral health research and stakeholder resources",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Department of Education",
@@ -377,11 +379,12 @@
     },
     {
       "name": "UC Berkeley Petris Center",
-      "url": "https://petris.org/",
+      "url": "https://petris.org/about/",
       "category": "Research & foundations",
-      "focus": "Health economics",
+      "focus": "Health economics research center; organization overview",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "UC Berkeley Labor Center",
@@ -403,11 +406,12 @@
     },
     {
       "name": "UC Davis Center for Reducing Health Disparities",
-      "url": "https://health.ucdavis.edu/crhd/",
+      "url": "https://health.ucdavis.edu/crhd/publications",
       "category": "Research & foundations",
-      "focus": "Culturally responsive care",
+      "focus": "Health equity research publications",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "UC Davis MIND Institute",
@@ -419,19 +423,21 @@
     },
     {
       "name": "Stanford Center for Health Policy",
-      "url": "https://healthpolicy.fsi.stanford.edu/",
+      "url": "https://healthpolicy.fsi.stanford.edu/publications",
       "category": "Research & foundations",
-      "focus": "Health systems",
+      "focus": "Health policy and services research",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "USC Schaeffer Center",
-      "url": "https://healthpolicy.usc.edu/",
+      "url": "https://schaeffer.usc.edu/programs/center-for-health-policy-and-economics/",
       "category": "Research & foundations",
-      "focus": "Health economics",
+      "focus": "Health policy and economics research center",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "RAND",
@@ -506,19 +512,21 @@
     },
     {
       "name": "Commonwealth Fund",
-      "url": "https://www.commonwealthfund.org/",
+      "url": "https://www.commonwealthfund.org/datacenter/california",
       "category": "Research & foundations",
-      "focus": "Health system performance",
+      "focus": "California healthcare performance indicators",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Milbank Memorial Fund",
-      "url": "https://www.milbank.org/",
+      "url": "https://www.milbank.org/quarterly-topic/behavioral-health/",
       "category": "Research & foundations",
-      "focus": "State health policy",
+      "focus": "Behavioral health policy research archive",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "SCAN Foundation",
@@ -778,19 +786,21 @@
     },
     {
       "name": "Western Center on Law & Poverty",
-      "url": "https://wclp.org/",
+      "url": "https://wclp.org/health-consumer-organizations-release-principles-for-medi-cal-2030-person-centered-accountable-sustainable/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Safety net",
+      "focus": "Stakeholder position on Medi-Cal policy; not official guidance",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Health Access California",
-      "url": "https://health-access.org/",
+      "url": "https://health-access.org/legislation/",
       "category": "Advocacy, equity & lived experience",
-      "focus": "Coverage and affordability",
+      "focus": "Consumer advocacy and legislative positions",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Justice in Aging",
@@ -827,11 +837,12 @@
     },
     {
       "name": "The Children's Partnership",
-      "url": "https://childrenspartnership.org/",
+      "url": "https://childrenspartnership.org/research/",
       "category": "Children & families",
-      "focus": "Children's health equity",
+      "focus": "Youth and family health equity research",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "California Alliance of Child and Family Services",
@@ -971,11 +982,12 @@
     },
     {
       "name": "California State Association of Counties",
-      "url": "https://www.counties.org/",
+      "url": "https://www.counties.org/policy-issues/health-and-human-services/",
       "category": "Counties & health plans",
-      "focus": "County governance",
+      "focus": "County health and human services policy",
       "cadence": "monthly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "Rural County Representatives of California",
@@ -1155,11 +1167,12 @@
     },
     {
       "name": "CMS",
-      "url": "https://www.cms.gov/",
+      "url": "https://www.cms.gov/marketplace/private-health-insurance/mental-health-parity-addiction-equity",
       "category": "Federal & national policy",
-      "focus": "Medicaid, Medicare, waivers",
+      "focus": "Federal mental health parity guidance",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "SAMHSA",
@@ -1172,11 +1185,12 @@
     },
     {
       "name": "HRSA",
-      "url": "https://www.hrsa.gov/",
+      "url": "https://bhw.hrsa.gov/data-research/projecting-health-workforce-supply-demand",
       "category": "Federal & national policy",
-      "focus": "FQHCs and workforce",
+      "focus": "Health workforce projections",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "NIMH",
@@ -1196,11 +1210,12 @@
     },
     {
       "name": "CDC",
-      "url": "https://www.cdc.gov/",
+      "url": "https://www.cdc.gov/suicide/data/",
       "category": "Federal & national policy",
-      "focus": "Population health and suicide data",
+      "focus": "National and state suicide data",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
     },
     {
       "name": "AHRQ",
@@ -1365,6 +1380,51 @@
       "category": "Counties & health plans",
       "focus": "County and state oversight report discovery",
       "cadence": "monthly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • Integrated county plans",
+      "url": "https://www.dhcs.ca.gov/services/mental-health-services-division-default/integrated-plans/",
+      "category": "Counties & health plans",
+      "focus": "County BHSA plans and implementation",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • BHSA county policy manual",
+      "url": "https://www.dhcs.ca.gov/behavioral-health-transformation/behavioral-health-services-act/behavioral-health-services-act-county-portal/behavioral-health-services-act-policy-manual/",
+      "category": "Government & regulation",
+      "focus": "County implementation policy",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • Approved state plan amendments",
+      "url": "https://www.dhcs.ca.gov/forms-laws-publications/laws-and-regulations/2025-approved-state-plan-amendments/",
+      "category": "Government & regulation",
+      "focus": "Approved Medicaid state plan changes (2025 submission year)",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • Waivers and federal changes",
+      "url": "https://www.dhcs.ca.gov/waivers/",
+      "category": "Government & regulation",
+      "focus": "Waiver status and changes in federal authority",
+      "cadence": "weekly",
+      "status": "source-checked",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "name": "DHCS • Pending state plan amendments",
+      "url": "https://www.dhcs.ca.gov/forms-laws-publications/laws-and-regulations/pending-state-plan-amendments/",
+      "category": "Government & regulation",
+      "focus": "Pending Medicaid state plan submissions",
+      "cadence": "weekly",
       "status": "source-checked",
       "checked_on": "2026-12-09"
     }
@@ -1544,6 +1604,114 @@
       "reviewed_on": "2026-12-09",
       "review_scope": "Publisher page review",
       "related_bills": []
+    }
+  ],
+  "implementation": [
+    {
+      "id": "ab2703-pps",
+      "title": "Psychological associate reimbursement — AB 2703",
+      "agency": "DHCS / CMS",
+      "scope": "Eligible FQHCs, RHCs and Tribal FQHCs",
+      "status": "Approved",
+      "summary": "SPA CA-25-0009 adds eligible psychological associate encounters as prospective payment system billable visits. Federal approval is not proof that an individual clinic has implemented billing.",
+      "milestones": [
+        {
+          "date": "2025-01-01",
+          "kind": "Effective date",
+          "description": "Approved state plan change effective retroactively.",
+          "url": "https://www.dhcs.ca.gov/forms-laws-publications/laws-and-regulations/2025-approved-state-plan-amendments/"
+        },
+        {
+          "date": "2026-04-06",
+          "kind": "Federal approval",
+          "description": "CMS approved CA-25-0009.",
+          "url": "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?f%5B0%5D=topics%3A751&f%5B1%5D=topics%3A761&f%5B2%5D=topics%3A8461&items_per_page=10&page=43&sort_by=field_approval_date&sort_order=DESC"
+        }
+      ],
+      "watch": "Billing guidance, clinic credentialing and actual claims payment; verify requirements before billing.",
+      "source_url": "https://www.dhcs.ca.gov/services/medi-cal-resources/federally-qualified-health-centers-and-rural-health-clinics/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "bhsa",
+      "title": "Behavioral Health Services Act — Proposition 1",
+      "agency": "CalHHS / DHCS / counties",
+      "scope": "California statewide",
+      "status": "Implementation underway",
+      "summary": "California announced the transition to BHSA across all 58 counties in July 2026. Integrated plans and outcome reporting are distinct from actual delivery and effectiveness.",
+      "milestones": [
+        {
+          "date": "2026-06-30",
+          "kind": "Reporting deadline",
+          "description": "Initial county integrated plan submission deadline.",
+          "url": "https://www.dhcs.ca.gov/services/mental-health-services-division-default/integrated-plans/"
+        },
+        {
+          "date": "2026-07-01",
+          "kind": "Effective date",
+          "description": "First county integrated plans effective.",
+          "url": "https://policy-manual.mes.dhcs.ca.gov/behavioral-health-services-act-county-policy-manual/LIVE/2-behavioral-health-transformation"
+        },
+        {
+          "date": "2026-07-02",
+          "kind": "State announcement",
+          "description": "CalHHS reported the statewide BHSA transition.",
+          "url": "https://www.chhs.ca.gov/blog/2026/07/02/california-reaches-major-milestone-in-modernizing-behavioral-healthcare-proposition-1-goes-into-effect-statewide/"
+        },
+        {
+          "date": "2028-01-30",
+          "kind": "Scheduled reporting deadline",
+          "description": "Draft FY 2026–27 county behavioral health outcomes, accountability and transparency report due; verify later updates.",
+          "url": "https://policy-manual.mes.dhcs.ca.gov/behavioral-health-services-act-county-policy-manual/LIVE/2-behavioral-health-transformation"
+        }
+      ],
+      "watch": "County plans, expenditure and service utilization reports, performance measures and disparities.",
+      "source_url": "https://www.dhcs.ca.gov/behavioral-health-transformation/behavioral-health-services-act/behavioral-health-services-act-county-portal/behavioral-health-services-act-policy-manual/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "bh-connect",
+      "title": "BH-CONNECT Medicaid demonstration",
+      "agency": "DHCS / CMS",
+      "scope": "California Medi-Cal",
+      "status": "Implementation underway",
+      "summary": "The demonstration began in 2025 and authorizes specified community-based behavioral health services. Federal policy changes affect some workforce components; do not assume all originally proposed components remain authorized.",
+      "milestones": [
+        {
+          "date": "2025-01-01",
+          "kind": "Effective date",
+          "description": "Demonstration implementation period begins.",
+          "url": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/frequently-asked-questions/"
+        },
+        {
+          "date": "2029-12-31",
+          "kind": "Scheduled end date",
+          "description": "Current approved demonstration period ends unless extended or amended.",
+          "url": "https://www.dhcs.ca.gov/waivers/"
+        }
+      ],
+      "watch": "County uptake, amended waiver authority, service access, quality and federal monitoring reports.",
+      "source_url": "https://www.dhcs.ca.gov/waivers/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "care-act",
+      "title": "CARE Act statewide implementation",
+      "agency": "Judicial Council / DHCS / counties",
+      "scope": "All 58 counties",
+      "status": "Statewide rollout documented",
+      "summary": "California courts announced that petitions were accepted in every county in December 2024. Court filings and hearings measure activity, not clinical effectiveness.",
+      "milestones": [
+        {
+          "date": "2024-12-02",
+          "kind": "State announcement",
+          "description": "Judicial Council confirmed statewide petition acceptance.",
+          "url": "https://newsroom.courts.ca.gov/news/california-courts-implement-care-act-statewide"
+        }
+      ],
+      "watch": "Petition counts, case dispositions, service access and independent outcome evaluations.",
+      "source_url": "https://courts.ca.gov/news-reference/research-data/care-act-implementation-california-courts",
+      "checked_on": "2026-12-09"
     }
   ]
 }
