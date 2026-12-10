@@ -31,3 +31,6 @@ Report stale downloads, missing pending tasks, inconsistent decision totals, mis
 - data.json updated timestamp describes mechanical update, not necessarily editorial verification.
 - matcher threshold is zero, so recall alone no longer measures editorial quality.
 - Do not add a paid AI API to resolve these issues.
+
+## Key people maintenance
+The current-author directory derives from the same current bill records as Bills, so it changes whenever published bill authors change. Curated leadership/stakeholder profiles remain editorial, separate from authorship. Every management run must check leadership freshness and new roles/committee assignments; Sundays conduct a full source review, especially during session and administration transitions. Use official Legislature, committee, agency and organization pages and documented bill positions. Propose dated changes with source URLs; never infer broad stance from authorship. Set optional top-level data.json `leadersReviewedOn` (ISO date) only after a complete profile review; retain individual `reviewedOn` and `sources` when verified. No unattended writes before the existing cutover gates are met.
