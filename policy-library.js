@@ -98,7 +98,7 @@ function chooseTopic(label,terms){
  clearSectionFilters();if(loaded){render();renderPublications();renderImplementation();renderBriefs()}renderTopicNavigator();
 }
 function focusTopicHeading(){
- requestAnimationFrame(()=>{if(root.hidden)return;const h=selectedTopic?topicTitle:document.getElementById("researchTopicTitle");h.setAttribute("tabindex","-1");(selectedTopic?topicFocus:h).scrollIntoView({block:"start",behavior:"instant"});h.focus({preventScroll:true})});
+ requestAnimationFrame(()=>{if(root.hidden)return;const h=selectedTopic?topicTitle:document.getElementById("researchTopicTitle");h.setAttribute("tabindex","-1");(selectedTopic?topicFocus:topicPanel.closest("section")).scrollIntoView({block:"start",behavior:"instant"});h.focus({preventScroll:true})});
 }
 function jumpTo(id){
  const target=document.getElementById(id);if(!target)return;
@@ -127,14 +127,14 @@ function renderTopicNavigator(){
  const b=node("button",g.label+" ("+g.rows.length+")","chip");b.type="button";b.addEventListener("click",()=>jumpTo(g.section));topicLinks.append(b);
  if(!g.rows.length)continue;
  const section=node("section","","topicPreviewGroup");section.append(node("h3",g.label+" · "+g.rows.length));
- for(const row of g.rows.slice(0,g.limit)){const x=g.item(row),card=node("article","","topicPreviewCard"),more=node("button","Read full record","textbtn");more.type="button";more.addEventListener("click",()=>jumpTo(x.id));card.append(node("div",x.meta,"note"),node("h4",x.title),node("p",x.summary),more);section.append(card)}
+ for(const row of g.rows.slice(0,g.limit)){const x=g.item(row),card=node("article","","topicPreviewCard"),more=node("details","","topicInlineRecord"),summary=node("summary","Read full record"),original=document.getElementById(x.id);more.append(summary);more.addEventListener("toggle",()=>{if(!more.open||more.children.length>1||!original)return;const copy=original.cloneNode(true);copy.removeAttribute("id");for(const child of copy.querySelectorAll("[id]"))child.removeAttribute("id");more.append(copy)});card.append(node("div",x.meta,"note"),node("h4",x.title),node("p",x.summary),more);section.append(card)}
  if(g.rows.length>g.limit){const all=node("button","View all "+g.rows.length+" "+g.label.toLowerCase(),"textbtn");all.type="button";all.addEventListener("click",()=>jumpTo(g.section));section.append(all)}
  topicPreview.append(section);
  }
  for(const [result,g] of [[briefResults,groups[0]],[implResults,groups[1]],[pubResults,groups[2]]])result.closest("details").open=g.rows.length>0;
 }
 function initTopicNavigator(){
- for(const panel of [document.getElementById("todayPolicyGroups"),topicPanel]){for(const [label,topics] of TOPIC_GROUPS){const row=node("div","","researchTopicGroup"),heading=node("h3",label),buttons=node("div","","researchTopicButtons");for(const entry of topics.split(";")){const terms=entry.split("|"),topic=terms[0],b=node("button",topic,"researchTopicButton");b.type="button";b.dataset.policyTopic=topic;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{if(panel!==topicPanel){selectedTopic=null;chooseTopic(topic,terms);document.getElementById("t-research").click()}else chooseTopic(topic,terms);focusTopicHeading()});buttons.append(b)}row.append(heading,buttons);panel.append(row)}}
+ for(const panel of [topicPanel]){for(const [label,topics] of TOPIC_GROUPS){const row=node("div","","researchTopicGroup"),heading=node("h3",label),buttons=node("div","","researchTopicButtons");for(const entry of topics.split(";")){const terms=entry.split("|"),topic=terms[0],b=node("button",topic,"researchTopicButton");b.type="button";b.dataset.policyTopic=topic;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{chooseTopic(topic,terms);focusTopicHeading()});buttons.append(b)}row.append(heading,buttons);panel.append(row)}}
  topicClear.addEventListener("click",()=>{selectedTopic=null;clearSectionFilters();renderTopicNavigator();if(loaded){render();renderPublications();renderImplementation();renderBriefs()}focusTopicHeading()});
  renderTopicNavigator();
 }

@@ -35,3 +35,6 @@ The full six-group navigator is rendered on Today without opening any panel, and
 
 ## Focused topic destination
 Choosing a topic on Today or Research opens a titled topic overview, with the six-category map hidden until All policy topics is selected. It previews matching briefs, implementation, publications and sources from existing registry data (no generated claims), opens relevant full collections, and provides direct links to full records. Counts are keyword matches, not reviewed topic classifications. Existing bill-specific research continues using session-scoped matching. Browser checks verify visible overview, immediate content and return path.
+
+## Research-only navigation
+The topic explorer is now restricted to Research; Today returns to its original at-a-glance and daily readout layout. Topic summaries appear directly in view, and Read full record expands in place rather than jumping down the page. Explicit result-count shortcuts still provide access to the complete matching collections. Landing-page navigation redesign is deferred. Browser checks verify a visible focused heading, inline record expansion and return to the topic map at three viewport sizes.
