@@ -6,13 +6,16 @@ on:
   pull_request:
     paths:
       - 'scripts/bill_evidence_cache.py'
+      - 'scripts/stakeholder_discovery.py'
       - 'tests/test_bill_evidence_cache.py'
+      - 'tests/test_stakeholder_discovery.py'
       - '.github/workflows/bill-evidence-cache.yml'
       - 'tracker/bill_people_reviews.json'
   push:
     branches: [main]
     paths:
       - 'scripts/bill_evidence_cache.py'
+      - 'scripts/stakeholder_discovery.py'
       - '.github/workflows/bill-evidence-cache.yml'
       - 'tracker/bill_people_reviews.json'
 permissions:
@@ -23,13 +26,15 @@ concurrency:
 jobs:
   cache:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
       - name: Test cache logic
-        run: python3 -m unittest discover -s tests -p 'test_bill_evidence_cache.py'
+        run: |
+          python3 -m unittest discover -s tests -p 'test_bill_evidence_cache.py'
+          python3 -m unittest discover -s tests -p 'test_stakeholder_discovery.py'
       - name: Fetch official public bulk data
         if: github.event_name != 'pull_request'
         continue-on-error: true
@@ -37,7 +42,9 @@ jobs:
         run: python3 scripts/tracker.py fetch --dest "$RUNNER_TEMP/pubinfo.zip"
       - name: Build cache and durable review queue
         run: |
-          python3 scripts/bill_evidence_cache.py \
+          extra=()
+          if [ "$GITHUB_EVENT_NAME" != "pull_request" ]; then extra+=(--search-stakeholders); fi
+          python3 scripts/bill_evidence_cache.py "${extra[@]}" \
             --today "$(TZ=America/Los_Angeles date +%F)" \
             --commit "$(git rev-parse HEAD)" \
             --official-zip "$RUNNER_TEMP/pubinfo.zip" \
