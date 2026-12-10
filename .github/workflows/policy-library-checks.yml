@@ -46,13 +46,19 @@ jobs:
           checked = sum(s['status'] == 'source-checked' for s in registry['sources'])
           with sync_playwright() as p:
               browser = p.chromium.launch()
-              for width, height in [(1280, 800), (390, 844)]:
+              for width, height in [(1280, 800), (390, 844), (320, 700)]:
                   page = browser.new_page(viewport={'width': width, 'height': height}, reduced_motion='reduce')
                   errors = []
                   page.on('pageerror', lambda error: errors.append(str(error)))
                   page.goto('http://localhost:8765/#research')
                   page.locator('#researchResults .policyCard').first.wait_for(timeout=15000)
                   assert page.locator('#researchResults .policyCard').count() == count
+                  assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
+                  page.locator('#publicationQuery').fill('wildfire')
+                  assert page.locator('#publicationResults .publicationCard').count() >= 1
+                  page.locator('#publicationQuery').fill('no-such-publication-xyz')
+                  assert page.locator('#publicationResults .empty').is_visible()
+                  page.locator('#publicationQuery').fill('')
                   page.locator('#researchStatus').select_option('source-checked')
                   assert page.locator('#researchResults .policyCard').count() == checked
                   page.locator('#researchQuery').fill('psychology')
@@ -68,7 +74,7 @@ jobs:
                   assert page.locator('#bills').is_visible()
                   page.locator('#t-research').click()
                   assert page.locator('#research').is_visible()
-                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1 && [...document.querySelectorAll("nav.tabs .tab")].every(x=>x.getBoundingClientRect().right<=innerWidth+2)')
                   assert not errors, errors
                   page.close()
               browser.close()
