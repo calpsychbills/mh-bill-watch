@@ -1,4 +1,4 @@
-# Policy intelligence and research — editions 1–4
+# Policy intelligence and research — editions 1–5
 
 The app's Research tab is a discovery directory. It includes a curated seed of publisher-page reviewed research, not an automated feed and does not assert that organizations endorse particular bills.
 
@@ -18,3 +18,6 @@ Run `python3 -m unittest discover -s tests -p 'test_policy_library.py'` and the 
 
 ## Legislative connections
 Each curated link is scoped to a session and a stable bill identifier. Topic context is an editorial relevance judgment, not evidence of bill efficacy, causation, organizational endorsement, or direct discussion of the bill by the publisher. The bill link uses an existing tracker source; the source label is displayed. Links should be reviewed again after amendments. Do not match a bill number across different sessions. No automatic association or advocacy recommendation is generated.
+
+## Implementation tracking
+Separate administrative milestones from observed service outcomes. Every milestone requires a date, type, description and primary agency link; future dates must be labeled scheduled. Approval, effective dates, rollout, compliance and impact are not interchangeable. Track what to watch next rather than promising coverage or clinic readiness. Retain original milestone dates when adding new developments and reverify changed deadlines. The seed records are curated, not automatically monitored.
