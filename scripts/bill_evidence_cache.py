@@ -120,7 +120,11 @@ def build(root, today, commit, official=None, official_error=None):
         pending = lid in state.get("amendments_pending", {})
         facts = {k: b.get(k) for k in ("number", "title", "author", "session", "status", "stage", "topics", "nextStep")}
         snap = (official or {}).get(lid)
-        last_official = snap or prev.get("official")
+        previous_official = prev.get("official")
+        # Never replace a newer retained snapshot with an older download.
+        if snap and previous_official and str(snap.get("source_modified") or "") < str(previous_official.get("source_modified") or ""):
+            snap = None
+        last_official = snap or previous_official
         official_current = bool(snap and snap.get("version") and snap["version"] == version and valid_age(snap.get("source_modified"), today, 2))
         if not snap and last_official:
             official_current = False
@@ -187,7 +191,8 @@ def build(root, today, commit, official=None, official_error=None):
                        "official": last_official, "official_current_at_build": official_current,
                        "headlines": leads, "reviewed_articles": linked, "published_claim_history": claim_history[-24:],
                        "news_scan": {"updated": news.get("updated"), "usable": news_usable, "log": log},
-                       "people_review": {"reviewed_on": review.get("reviewed_on"), "current_at_build": reviewed_current},
+                       "people_review": {"reviewed_on": review.get("reviewed_on"), "current_at_build": reviewed_current,
+                                         "editor_record": review or None},
                        "review_reasons": reasons}
         if reasons:
             queue.append({"leginfoId": lid, "number": b["number"], "title": b["title"], "version": version,
@@ -239,6 +244,9 @@ def main():
         (a.output_dir / Path(name).name).write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(json.dumps({k: v for k, v in queue.items() if k != "queue"}, ensure_ascii=False))
     print("BILL_EVIDENCE_QUEUE=" + json.dumps(queue, ensure_ascii=False, separators=(",", ":")))
+    if queue["warnings"]:
+        for warning in queue["warnings"]:
+            print("Warning: " + warning)
 
 
 if __name__ == "__main__":
