@@ -11,7 +11,7 @@ on:
       - '.github/workflows/policy-review-queue.yml'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish, research-stationary-panels]
 permissions:
   contents: read
 jobs:
@@ -29,7 +29,7 @@ jobs:
       - name: Install browser test dependency
         run: |
           python3 -m pip install playwright
-          python3 -m playwright install --with-deps chromium
+          python3 -m playwright install --with-deps chromium webkit
       - name: Desktop and mobile browser smoke tests
         run: |
           python3 -m http.server 8765 > /tmp/policy-http.log 2>&1 &
@@ -66,33 +66,48 @@ jobs:
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
                   assert page.locator('#researchTopicGroups .researchTopicGroup').count() == 6
-                  workforce = page.locator('#researchTopicGroups [data-policy-topic="Workforce"]')
+                  # Test actual click events, including a delayed layout frame and a cross-category switch.
+                  page.evaluate("""() => { window.topicScrollCalls = []; for(const name of ['scrollTo','scrollBy']) { const original=window[name]; window[name]=function(...args){window.topicScrollCalls.push(name);return original.apply(this,args)} } const original=Element.prototype.scrollIntoView; Element.prototype.scrollIntoView=function(...args){window.topicScrollCalls.push('scrollIntoView');return original.apply(this,args)} }""")
+                  workforce = page.locator('[data-policy-topic="Workforce"]')
+                  group = workforce.locator('xpath=ancestor::div[contains(@class,"researchTopicGroup")]')
+                  panel = group.locator('.topicStationaryPanel')
                   workforce.scroll_into_view_if_needed()
                   top = workforce.evaluate("(el) => el.getBoundingClientRect().top")
                   scroll = page.evaluate("window.scrollY")
                   workforce.click()
-                  assert workforce.get_attribute('aria-pressed') == 'true'
-                  assert page.locator('#researchTopicGroups').is_visible()
-                  assert page.locator('#topicFocusTitle').inner_text() == 'Workforce'
-                  assert page.locator('#topicPreview .topicPreviewCard').count() > 0
-                  assert workforce.evaluate("(el) => el.closest('.researchTopicGroup').contains(document.getElementById('topicFocus'))")
+                  page.wait_for_timeout(250)
+                  assert panel.is_visible() and panel.locator('h2').inner_text() == 'Workforce'
+                  assert panel.locator('.topicPreviewCard').count() > 0
                   assert abs(workforce.evaluate("(el) => el.getBoundingClientRect().top") - top) <= 2
                   assert abs(page.evaluate("window.scrollY") - scroll) <= 2
-                  assert page.locator('.topicHero').evaluate("(el) => getComputedStyle(el).backgroundColor") == 'rgb(59, 36, 87)'
-                  supervision = page.locator('#researchTopicGroups [data-policy-topic="Supervision"]')
+                  assert panel.locator('.topicHero').evaluate("(el) => getComputedStyle(el).backgroundColor") == 'rgb(59, 36, 87)'
+                  supervision = page.locator('[data-policy-topic="Supervision"]')
+                  supervision.scroll_into_view_if_needed()
+                  scroll = page.evaluate("window.scrollY")
+                  top = supervision.evaluate("(el) => el.getBoundingClientRect().top")
                   supervision.click()
-                  assert page.locator('#topicFocusTitle').inner_text() == 'Supervision'
-                  assert supervision.get_attribute('aria-pressed') == 'true'
-                  assert abs(workforce.evaluate("(el) => el.getBoundingClientRect().top") - top) <= 2
+                  page.wait_for_timeout(250)
+                  assert panel.locator('h2').inner_text() == 'Supervision'
+                  assert abs(supervision.evaluate("(el) => el.getBoundingClientRect().top") - top) <= 2
                   assert abs(page.evaluate("window.scrollY") - scroll) <= 2
                   workforce.click()
-                  page.locator('#topicPreview .topicInlineRecord summary').first.click()
-                  page.locator('#topicPreview .topicInlineRecord[open] .policyCard').first.wait_for(timeout=5000)
-                  assert page.locator('#researchTopicGroups').is_visible()
-                  page.locator('#topicPreview .topicInlineRecord summary').first.click()
-                  page.locator('#researchTopicGroups [data-policy-topic="AI"]').click()
-                  assert page.locator('#publicationResults .publicationCard').count() == 0
-                  page.locator('#researchTopicClear').click()
+                  panel.locator('.topicInlineRecord summary').first.click()
+                  panel.locator('.topicInlineRecord[open] .policyCard').first.wait_for(timeout=5000)
+                  panel.locator('.topicInlineRecord summary').first.click()
+                  ai = page.locator('[data-policy-topic="AI"]')
+                  ai.scroll_into_view_if_needed()
+                  scroll = page.evaluate("window.scrollY")
+                  top = ai.evaluate("(el) => el.getBoundingClientRect().top")
+                  ai.click()
+                  page.wait_for_timeout(250)
+                  assert panel.is_visible()
+                  assert page.locator('.topicStationaryPanel:visible h2').all_text_contents() == ['Workforce', 'AI']
+                  assert abs(ai.evaluate("(el) => el.getBoundingClientRect().top") - top) <= 2
+                  assert abs(page.evaluate("window.scrollY") - scroll) <= 2
+                  assert page.evaluate("window.topicScrollCalls") == []
+                  ai.click()
+                  workforce.click()
+                  assert page.locator('.topicStationaryPanel:visible').count() == 0
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
                   page.locator('details:has(#researchFreshness) summary').click()
@@ -159,5 +174,27 @@ jobs:
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1 && [...document.querySelectorAll("nav.tabs .tab")].every(x=>x.getBoundingClientRect().right<=innerWidth+2)')
                   assert not errors, errors
                   page.close()
+              browser.close()
+              # WebKit provides a closer browser-engine approximation to iPhone Safari.
+              browser = p.webkit.launch()
+              page = browser.new_page(viewport={'width':390,'height':844}, is_mobile=True, has_touch=True, reduced_motion='reduce')
+              page.add_init_script("sessionStorage.setItem('mhbwWelcome','1')")
+              page.goto('http://localhost:8765/#research')
+              page.locator('#publicationResults .publicationCard').first.wait_for(timeout=15000)
+              workforce = page.locator('[data-policy-topic="Workforce"]')
+              workforce.scroll_into_view_if_needed()
+              before = workforce.evaluate("(el) => el.getBoundingClientRect().top")
+              workforce.tap()
+              page.wait_for_timeout(300)
+              assert abs(workforce.evaluate("(el) => el.getBoundingClientRect().top")-before) <= 2
+              assert page.locator('.topicStationaryPanel:visible h2').inner_text() == 'Workforce'
+              supervision = page.locator('[data-policy-topic="Supervision"]')
+              supervision.scroll_into_view_if_needed()
+              before = supervision.evaluate("(el) => el.getBoundingClientRect().top")
+              supervision.tap()
+              page.wait_for_timeout(300)
+              assert abs(supervision.evaluate("(el) => el.getBoundingClientRect().top")-before) <= 2
+              assert page.locator('.topicStationaryPanel:visible h2').inner_text() == 'Supervision'
+              assert page.locator('#researchTopicGroups').is_visible()
               browser.close()
           PY
