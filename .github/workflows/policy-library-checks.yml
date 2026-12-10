@@ -1,0 +1,75 @@
+name: Policy library checks
+on:
+  pull_request:
+    paths:
+      - 'policy_sources.json'
+      - 'policy-library.js'
+      - 'index.html'
+      - 'sw.js'
+      - 'tests/**'
+      - '.github/workflows/policy-library-checks.yml'
+  push:
+    branches: [policy-library-v1]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Registry and existing regression tests
+        run: python3 -m unittest discover -s tests
+      - name: JavaScript syntax
+        run: |
+          node --check policy-library.js
+          node --check sw.js
+      - name: Install browser test dependency
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Desktop and mobile browser smoke tests
+        run: |
+          python3 -m http.server 8765 > /tmp/policy-http.log 2>&1 &
+          python3 - <<'PY'
+          import json, time
+          from playwright.sync_api import sync_playwright
+          from urllib.request import urlopen
+          for i in range(20):
+              try:
+                  urlopen('http://localhost:8765/', timeout=1).close()
+                  break
+              except OSError:
+                  time.sleep(0.3)
+          registry = json.load(open('policy_sources.json'))
+          count = len(registry['sources'])
+          checked = sum(s['status'] == 'source-checked' for s in registry['sources'])
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for width, height in [(1280, 800), (390, 844)]:
+                  page = browser.new_page(viewport={'width': width, 'height': height}, reduced_motion='reduce')
+                  errors = []
+                  page.on('pageerror', lambda error: errors.append(str(error)))
+                  page.goto('http://localhost:8765/#research')
+                  page.locator('#researchResults .policyCard').first.wait_for(timeout=15000)
+                  assert page.locator('#researchResults .policyCard').count() == count
+                  page.locator('#researchStatus').select_option('source-checked')
+                  assert page.locator('#researchResults .policyCard').count() == checked
+                  page.locator('#researchQuery').fill('psychology')
+                  assert 0 < page.locator('#researchResults .policyCard').count() < checked
+                  page.locator('#researchClear').click()
+                  assert page.locator('#researchResults .policyCard').count() == count
+                  page.locator('#researchQuery').fill('no-match-policy-test-xyz')
+                  assert page.locator('#researchResults .empty').is_visible()
+                  page.locator('#researchClear').click()
+                  page.locator('#researchCategory').select_option('Government & regulation')
+                  assert page.locator('#researchResults .policyCard').count() == sum(s['category'] == 'Government & regulation' for s in registry['sources'])
+                  page.locator('#t-bills').click()
+                  assert page.locator('#bills').is_visible()
+                  page.locator('#t-research').click()
+                  assert page.locator('#research').is_visible()
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                  assert not errors, errors
+                  page.close()
+              browser.close()
+          PY
