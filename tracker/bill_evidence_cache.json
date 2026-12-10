@@ -686,9 +686,22 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [
+     "0c2bfea0da5b56950b89fad7db876c79cc59ab92b9837bbd8ee41919e4a72072",
+     "20b1e2734dade6a53920257010529f7029abaa3d9b3b69872213c701180a84c4",
+     "5e1471ee43c981d03485e4e9949f3f9612a0682afa2cdc2ce6f4938c3cd4adf9",
+     "600b5543ec845723fc6b45838b6d400e52c807641d8cfdda1ea3db49b1dc5b17",
+     "6550212c0afc87718652df1b7c035780e8702f9de054ad6875b1c00ecdc2e299",
+     "6e72075786bb8541ff504c7fc195e678fbb2cefb4ea9842c1142e3928778ceff",
+     "6f827a114e79bee441fa01e26cc2f5f7bdbca4348971bcb334b0ae89e8323b1b",
+     "780e7ad8bd8c7b153b130c96bdb06d34a81815011e99554164d51795d30e160c",
+     "aa4a1fa7dfceb84bc1645b35b093526bc3bd7a3e1aa993a9fc6e72d4928927ca",
+     "b7f5675f3cc72522ff714c9393676994fbab68f6c84a6d17eebbb087d1eae643",
+     "d7b4d448a18b390f0fd7f18179aac609865c8d425997d717b06caa78e280b07a"
+    ],
     "version": "20270AB199INT"
    },
-   "evidence_fingerprint": "d812d00c0ffadaf30c943466fe48bd998537bbc899ebfb1dc6efa1d3c0c20aa2",
+   "evidence_fingerprint": "c529790bd02a304cff39d0e76176951706cd6b741f0e95d1b030da011cf121e6",
    "headlines": [
     {
      "date": "2026-12-08",
@@ -764,6 +777,148 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "FOX40",
+      "query_group": "stakeholder",
+      "title": "‘Gold standard’: California lawmakers push to regulate AI - FOX40",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQ3RsRTIzTTNtWFRmRUdhUmRFZjMzYzAyUkdFbWU3czctRmZzR2ZpWkh3WHMySFo3cm80NS1hcDlmdVEzY0FQNXpMOUt1T0RUbkhZWnFhdjVFUEttdkp3Ui1DcUVQMlBfRFJCTmMtbnlRNkVuWG9kVmlCZnHSAYIBQVVfeXFMTWVMMTNaemVzYmt6YmNCVFd4OFZvMGxxWm5heFgxTXVyZ1ZoSkVxekZqVVJnZVpQNGQ3UzljY1JxQmhZQW5kSmJ0ZEg1bkdxQkd2a1Q4N0NpcUQ3M25KTUtnWVoydHJKb2FDeFNDVVBNTk8wcldQSFpEU3ZibkZISGV2QQ?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Politico",
+      "query_group": "stakeholder",
+      "title": "Sacramento tees off on AI - Politico",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkUwbDRlY0JmRkctZWQta2VjTFlsQXMtVm1WZkE5d3ZHNjRTdzZCZUw4R0dwT24yTThpbVJVbHlDYjQyVU9CdFU2dXhMSlVzQkNxX250aUtSZ1c5S1lOXzd1TFRXN1NoNTJhbS1CV3BqUXYxVUhRUTZjYU5Lc0gwLWF6c1FKV1RtX2dLQUd1M0RZZ2FSNldVTEEtVXNVbnFtdjVFeA?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "NeoTeo",
+      "query_group": "stakeholder",
+      "title": "California's two AI proposals put oversight powers in focus as OpenAI and Anthropic debate progress metrics - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXNFZ1l6OS1qWFBkb1U0YjlaNVAxczhUVFhxdHdBLVUtWjFzblpVMG1ZX0lBVEFERWFXREU0OFhsMGV3azhMSUV4a3N1YkFYUzl6dTNVYm1yRjVmaUg2UkZDRUFLUUpPUXRtbXh1TUZNRnY4N0FKVm9tNlhnajlMQVZGd0V1elQybE1MRGhtVkItM3F1dFFvdUJrbzFMUUY3TmpiWXRQa2dya3RnZGVpNlBHaGk3MnhJSHg0UW1Zc1ZfTlFOVzlybmlvYmk?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-09",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "StateScoop",
+      "query_group": "stakeholder",
+      "title": "California lawmakers propose sweeping new safeguards for advanced AI systems - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "CASRAI",
+      "query_group": "stakeholder",
+      "title": "California lawmakers introduce bills to cap AI self-improvement compute and embed state auditors in labs - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzIwNllQYjlWS1A3T1NaODdCaUduVjBaaEcyRXRkVGh1RDVBME02bXFsZ3Q3VXF6VUdFalplQ2FaWkxIOFA0aG9OUEN5NjlEdzNBMEtUUzFWNXh4YktmQUQ0OWlXT21BaFN1S3N4ekxGTWZlRGhjeUFfVU1pTkZCTnFLYldzN0lvVnBRYzYyZm8?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-07",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Common Dreams",
+      "query_group": "stakeholder",
+      "title": "California Moves to Rein In Runaway AI Development 'While There's Still Time' - Common Dreams",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wZEhVY2ZQOEZvUHEwWHFWc0hDUFBwTkQySWdTZDUzMDN0dTZZN3VoWTU5NmI1NXdzWjA5cFptTmpBZ2JNWVdOOHMzUFpXcVgySWNTb1Viak1FOFNva09Qa2hR?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "PYMNTS.com",
+      "query_group": "stakeholder",
+      "title": "California Bill Would Put Safety Auditors Inside AI Labs - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeXF4M0QxQVBGYlhUQVN5aWNsUm9YWTY5ZEJNSUJNTUNkTm0zZDJ1YmhBRVV3ejdmV2ZDSVdTTDBUdmxoODNmX3dZSDhjY25LYWMyeHhySUd1alZJQ05pWFQ5cWh5ZkVXSjJLYW9Mc1JYUFVDeTZJakY5WUpweElhN0dtOVIwRVFyQkdMdWNNZWxvR0tBbTNfd3hwaEhrczJwVkdVZ25Ycms1U2hoRTVlRWFCMDI?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Tech Times",
+      "query_group": "stakeholder",
+      "title": "California AI Auditor Bill Introduced: State-Assigned Evaluators Would Sit Inside OpenAI, Anthropic - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSGZScmJOeU0tWjRHQ3VNVUwyNkFOcnJXNVozQ3djQnA0SkhMMmJlcjRIajN1MTE1M3VySUxpS21lN293bjgyeGpSNHpKQjZpV0pSR2NUeFA4SG94WUxCeWdUeTYweTN5YVBTclk0eENoU2ZIZEs3cDNkRDZKMC1rcURmcGRPQ2lCbmxkUzFpWjQzRjlJZk1tNklqNXV6WnV2bzVMQWpmWW9HUmxOSHBlejBuaFVEcU5nUHFNdk1sVDRxNDZ5QUE4ZU16YjVkT1JEUnBRdld6LTUtZEtKZDl5VjFtZVllU2s?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-07",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "State of California - Department of Justice (.gov)",
+      "query_group": "official",
+      "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health - State of California - Department of Justice (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSV9aektWSEVLVEFVcUxLall2cmxleFpORWJyOUlIbFBwaEY5RERaS1lNNlVaemJ2QV9MSkhfWW5qU2lMRjg4d2c0R3hCVVJRa25WX0ZvY2k4X1VXVW9ER2phRlI2NkZURkR6TlVpV2tlMml4c1RDQ1pJNkdoX3ZsNm5aR0hfSDMzY29aZFdYUVNSa1o5c2RWdjhwQWRkNXprbExJTWlYSmZ6bkh5Mnd6SEFoZG5ZMWhHNmc?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Contra Costa News",
+      "query_group": "stakeholder",
+      "title": "Asm Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act - Contra Costa News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmlJamUyeU9fNTFsUTh0U0Q5amhCRGFQaGd3QWRpbXNINEN5NFJiSzhZTFVncnhxMldFVGxHVWtjQTlnRS1TZU9KcDlwVnNXZzE1bEhGdVZzU1RtSzRndWxRSWVjN2RjbUEyUjdGaS1EWkNmZFJPRUd3UUxfSnhhZEtKYXRmT3VCVVc5SEpkaC1ON0s5ZEFpTGtINHJzd01UNW0xUnJwd1U1SENhWVlzMXU0d2NQMnZOSnJIY3F3aVlVU0Q0Sm9vVmR4YUV1MFU?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "MLQ.ai",
+      "query_group": "stakeholder",
+      "title": "Amodei welcomes California AI bills that would let the state halt models - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDRzMjZFRWl3cDBaZVVJSjZoaHNpNHNVTFRMU1QtX0NjNVlocy01TXRiTEE0N2Y3LUJQNzNsVHphcXJHY0lQRlY1MlZ4eHRNY3ZFdXpSNEd5dGhnTnNQcGlvNFd5ZWNJZ3ZWLURILUtPMWhjYkxLQnpMQ3pnQUpnRUg5ZjByemhVWk9RUGFuYVNMbkZLNF9YVEFka0hZemZTSmhfODVHVWhZSzQzRWZJM3ZMVF82Q1BrVzk2SXFIemxHel9nd3lPd0JjbHpYT2l2VW5FcWt3?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 1,
+      "query": "California \"AB 1\" \"Bauer-Kahan\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB199INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 10,
+      "query": "California \"AB 1\" \"Bauer-Kahan\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB199INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 1\" \"Bauer-Kahan\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB199INT"
+     }
+    },
+    "version": "20270AB199INT"
+   },
    "version": "20270AB199INT"
   },
   "202720280AB11": {
@@ -814,9 +969,16 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [
+     "20b1e2734dade6a53920257010529f7029abaa3d9b3b69872213c701180a84c4",
+     "780e7ad8bd8c7b153b130c96bdb06d34a81815011e99554164d51795d30e160c",
+     "7dc90656d8458e8f96572faac8c5fe3fcc8ea06df2e13d9b1a8803ea5ae46c55",
+     "b3166345c99ae0f7da5b1a952b90fee074ef67d093589437a1c8d3705094952a",
+     "d18c462e25b99cf5bb989eb3f495068566ab02e6eb46b2b039086f28372fc238"
+    ],
     "version": "20270AB1199INT"
    },
-   "evidence_fingerprint": "b5af93553aae5dcf2d26d76b9eba67023a1f0a1d22ffa4073d6c589999f6f062",
+   "evidence_fingerprint": "2874276f8c6d2af3c848084a32c1097ac08b809b7a31d64e37265f19d7386dbe",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -873,6 +1035,88 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Newsweek",
+      "query_group": "stakeholder",
+      "title": "California Unveils AI Bills as States Tighten Rules - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTlaekowdmVsWlRxWF9ycVlOdC11LVpuMzFGYV9xZ0ZEV2FMWVBhVnhDaTIzck1hS1puQXB4bnpUWl9wbVUzTTNGckNfWXI3d3kyUkx2SGZGMDVnaHk1WGVFY09fbnhQTzFnTDFoUDFRQ0tVdnJCeDFKbW44N1QzTVdR?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "JournalArta",
+      "query_group": "stakeholder",
+      "title": "California Lawmakers Unveil AI Bills as Federal Draft Looms - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSTlfSUFidjZmeGlUcldoNHB0aElSaUtRTDRoMllJX1dNSlVwSUs1TExZUlNHQXdiQzl2VUI1Zk44aHA3Slc3OFdyN1ZlTVktOFVTd0o4SkZyT2lDVVRCcVp6Z3NCbXRKX2pqWEo1N29zYW9FX2JSdk1CYTE1eFU2MDZicXZ3ak1yREE1UEw3YU5nZVE?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-07",
+      "discovered_version": "20270AB1199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "State of California - Department of Justice (.gov)",
+      "query_group": "official",
+      "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health - State of California - Department of Justice (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSV9aektWSEVLVEFVcUxLall2cmxleFpORWJyOUlIbFBwaEY5RERaS1lNNlVaemJ2QV9MSkhfWW5qU2lMRjg4d2c0R3hCVVJRa25WX0ZvY2k4X1VXVW9ER2phRlI2NkZURkR6TlVpV2tlMml4c1RDQ1pJNkdoX3ZsNm5aR0hfSDMzY29aZFdYUVNSa1o5c2RWdjhwQWRkNXprbExJTWlYSmZ6bkh5Mnd6SEFoZG5ZMWhHNmc?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "MLQ.ai",
+      "query_group": "stakeholder",
+      "title": "Amodei welcomes California AI bills that would let the state halt models - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDRzMjZFRWl3cDBaZVVJSjZoaHNpNHNVTFRMU1QtX0NjNVlocy01TXRiTEE0N2Y3LUJQNzNsVHphcXJHY0lQRlY1MlZ4eHRNY3ZFdXpSNEd5dGhnTnNQcGlvNFd5ZWNJZ3ZWLURILUtPMWhjYkxLQnpMQ3pnQUpnRUg5ZjByemhVWk9RUGFuYVNMbkZLNF9YVEFka0hZemZTSmhfODVHVWhZSzQzRWZJM3ZMVF82Q1BrVzk2SXFIemxHel9nd3lPd0JjbHpYT2l2VW5FcWt3?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1199INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Digital Democracy | CalMatters",
+      "query_group": "testimony",
+      "title": "AB 11: California Consumer Privacy Act of 2018: personal information. - Digital Democracy | CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83SHhyLXpHYVA3Z0pIS0d0V19kMHhWQ1hNMkJVWWNqZ21Xa0JOVm9NQVF3cGs2elFWcnlOSElJbnczRkUwNHBiU2VhRzdWQ2RGb2pBakotVU9ieFBIQm5GbnVQdlI?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 1,
+      "query": "California \"AB 11\" \"Ward\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB1199INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 3,
+      "query": "California \"AB 11\" \"Ward\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB1199INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 1,
+      "query": "California \"AB 11\" \"Ward\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB1199INT"
+     }
+    },
+    "version": "20270AB1199INT"
+   },
    "version": "20270AB1199INT"
   },
   "202720280AB13": {
@@ -924,9 +1168,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB1399INT"
    },
-   "evidence_fingerprint": "ed8cf91ccb7628453ea5f4048c1768089ab63179809ed31a885ef354a0f89a49",
+   "evidence_fingerprint": "6b463c705accd3e6a36355e20a505a73415e7c8d09753c5476081a84ad6253bb",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -983,6 +1228,37 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 13\" \"Ransom\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB1399INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 13\" \"Ransom\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB1399INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 13\" \"Ransom\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB1399INT"
+     }
+    },
+    "version": "20270AB1399INT"
+   },
    "version": "20270AB1399INT"
   },
   "202720280AB15": {
@@ -1039,9 +1315,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [
+     "f2912850b1ab1e77af87a9f82d6f70b1dee94c97be750c8f0e22a81d073fe06b"
+    ],
     "version": "20270AB1599INT"
    },
-   "evidence_fingerprint": "acc771197e0a4eb592461281d41b28ea0d84069d913639cd110e419a7744a84d",
+   "evidence_fingerprint": "798cd5dfd3b0dc65bed948c20e3931632ee01268332b63972edb8f2de9b20d45",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1103,6 +1382,48 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1599INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Davis Vanguard",
+      "query_group": "stakeholder",
+      "title": "Lawmakers Demand Coordinated Strategy to Combat Youth Housing Instability - Davis Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbXJ3bGNHdmo5TmcwT0FuVlU0aV9XR05ncmhqVTNpeERVMzhvTWRFcFkxVVV2Qzd1VkFTNjlCYVgwRUZYV0xqamtvdUgyQzNlVzVMcnpXZVJOdUw5T0l3LXpub1M3YUpkV2NhTFJxTE9HcTlmbkRubWtHbER3bjdROWhWTWE5TEFFaFE?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 15\" \"Caloza\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB1599INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 1,
+      "query": "California \"AB 15\" \"Caloza\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB1599INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 15\" \"Caloza\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB1599INT"
+     }
+    },
+    "version": "20270AB1599INT"
+   },
    "version": "20270AB1599INT"
   },
   "202720280AB16": {
@@ -1154,9 +1475,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [
+     "4f0669b48795531d691c59b898504087b0ffd7fa4f5a20065b0fdb7f89e47fc0"
+    ],
     "version": "20270AB1699INT"
    },
-   "evidence_fingerprint": "a058a612a56730b9bfdf5cd7d633311dd2e448c7222003c815effd11150a452f",
+   "evidence_fingerprint": "91903d2b5a884e728d266deb9d9ad6c3bd562d354d9bf23bae646af1f16ab70b",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1213,6 +1537,48 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1699INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Digital Democracy | CalMatters",
+      "query_group": "testimony",
+      "title": "AB 16: Survivors of gun violence: pilot program. - Digital Democracy | CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETE90TXJsR3NmOHM5aDdmbUpiWmY5WUh6c2FtU0E1cW9mNTZfdkRXMjBNUm9BdzU5MlI4ZndnQzVEU3NBVHRrYkI4cXJDMUZfOUUxUXM5c04wbzNlZEFlQ2lVVno?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 16\" \"Elhawary\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB1699INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 16\" \"Elhawary\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB1699INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 1,
+      "query": "California \"AB 16\" \"Elhawary\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB1699INT"
+     }
+    },
+    "version": "20270AB1699INT"
+   },
    "version": "20270AB1699INT"
   },
   "202720280AB17": {
@@ -1264,9 +1630,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [
+     "37797a5c64e3d8937863f4ad06f571c2cf276d0581ab9ed37a5dc35b79c7b5f5"
+    ],
     "version": "20270AB1799INT"
    },
-   "evidence_fingerprint": "102b362c33030db8ccc7437df6413150fe492bffe5804935f7a788452a3ec41d",
+   "evidence_fingerprint": "71973726073518773345a19add7d275f07e8e8ccdfb0a08b304c8767009ae0ed",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1323,6 +1692,48 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1799INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Digital Democracy | CalMatters",
+      "query_group": "testimony",
+      "title": "AB 17: Sex offenses: registration. - Digital Democracy | CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCM2hRM3pkOHpjR1VIVnRDZUgxT0x3R1pueTIydmZ6akowSks5NmdVR3VRZllzZ2c3eVhzRTZMakhnT0IwcGpuVnRiejhTQU5OSDRPSWJwa2c1d1dVc09LUHhQZks?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 17\" \"Alanis\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB1799INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 17\" \"Alanis\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB1799INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 1,
+      "query": "California \"AB 17\" \"Alanis\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB1799INT"
+     }
+    },
+    "version": "20270AB1799INT"
+   },
    "version": "20270AB1799INT"
   },
   "202720280AB18": {
@@ -1374,9 +1785,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [
+     "c3534a41a8ac521b002d563798d426288894787b23db16ef01b04be7c337c58b"
+    ],
     "version": "20270AB1899INT"
    },
-   "evidence_fingerprint": "f1486f736662e37aef3d8352394cff3d595d3bdf50c51d2519ecca655e9e1829",
+   "evidence_fingerprint": "b2e542da4e7684217078d1306ad325fc6c52e5dd53dbc17d83ffcec7a2d9e468",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1433,6 +1847,48 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB1899INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Digital Democracy | CalMatters",
+      "query_group": "testimony",
+      "title": "AB 18: Child support: compromise of arrears program. - Digital Democracy | CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCa0lvTGFCQ20tdy1JUmZfTnU5RmZleUFueFlRVEZ6ZkVadVlnbzEwR2E0Ykx2ak9sNmJRalo2eHI0dXVMT2dJMTdiREcwLU5ybWVIX2gtWlp6Q2VaY3FIM2x3Ujc?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 18\" \"Sharp-Collins\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB1899INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 18\" \"Sharp-Collins\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB1899INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 1,
+      "query": "California \"AB 18\" \"Sharp-Collins\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB1899INT"
+     }
+    },
+    "version": "20270AB1899INT"
+   },
    "version": "20270AB1899INT"
   },
   "202720280AB19": {
@@ -1484,9 +1940,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB1999INT"
    },
-   "evidence_fingerprint": "95a106e87acbb3a1ed764fdec10f8017024645a3d3f26d156a3608d5e3f9fd08",
+   "evidence_fingerprint": "d1db3244f71783c5b2edd9a04f8fc48ae14d70fea8afeb247fa85efc276f0494",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1543,6 +2000,37 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 19\" \"Ramos\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB1999INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 19\" \"Ramos\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB1999INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 19\" \"Ramos\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB1999INT"
+     }
+    },
+    "version": "20270AB1999INT"
+   },
    "version": "20270AB1999INT"
   },
   "202720280AB2": {
@@ -1596,9 +2084,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB299INT"
    },
-   "evidence_fingerprint": "aa8f3bd43aa8cdcaf0ad15b785ed998e964181831ff0f775e577c819c11998a7",
+   "evidence_fingerprint": "413863ed51bc21ccc1c58e5404685f52348fd6fa78f552e3f83e37a2c5917581",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1655,6 +2144,37 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 2\" \"Aguiar-Curry\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB299INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 2\" \"Aguiar-Curry\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB299INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 2\" \"Aguiar-Curry\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB299INT"
+     }
+    },
+    "version": "20270AB299INT"
+   },
    "version": "20270AB299INT"
   },
   "202720280AB20": {
@@ -1707,9 +2227,14 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [
+     "1ef6b077c4415324414ce2063df7d1bc8008faedd9f10f3fa84c8f720fc1e271",
+     "c45f4d93fd5a8650bbd4c05641ab1a082c1f4b3baf6b04ce2fbd35293c4156de",
+     "e46606a4df900900d581fa7834c9aa3d5abeeb5c12d1ec17293b80548c9b6329"
+    ],
     "version": "20270AB2099INT"
    },
-   "evidence_fingerprint": "f6fc3115aa8c19c1715eeba382d3fd097c742504101d9d6aedbf9155506db3e7",
+   "evidence_fingerprint": "eb91b4fe6230e400a95e581f5ca33ed71097ffe90afcda8b728badbba029c6a9",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1766,6 +2291,68 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [
+     {
+      "date": "2026-12-10",
+      "discovered_version": "20270AB2099INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Wisevoter",
+      "query_group": "stakeholder",
+      "title": "California Bill Would Add a \"Press 4\" Option for Native American Callers to 988 Lifeline - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE9kNk5sbERFOG5tb1FYRmZ3Vmt2OHhXbkpxS3poaVVWRlo4MzZqLXpEcTRPRGxReXhFUmNldHpZTEc4TTZwQlB5ZkpQa3hSaU41ak4tMF9Mb2ludS13MWFsZmJFUkFIUm9KY2d4UW5xM1JnYVh4ZEdNZmpsalVVcDlwXzd3ZFN1LUEwM1lnYXZrZ3M?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-10",
+      "discovered_version": "20270AB2099INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Native News Online",
+      "query_group": "stakeholder",
+      "title": "California Bill Proposes Dedicated 988 Crisis Lifeline Option for Native Americans - Native News Online",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXpVbWtka3BVRVdSM0U2V0hoNVM4UFhTUGpCaFVaMUkzTHFKaUcxUmtfMzVxUloxblJDazlyN0tWMTMzN1BGazVnTjNYejBSNUE2V1FEWE1wcVBFZFVldXBha3BWbjJSaDF6eG1vcERGU1A1NXFWbDE2VHZPbEN0eV9iTXo5VWFuZGlLSmJZc2ZoRDE4enctd2ZUQVpfUnR1SFlJNG1scUprWkk2eXhKY1lYUUFMRXBRUGxJ?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-10",
+      "discovered_version": "20270AB2099INT",
+      "first_seen": "2026-12-10",
+      "publisher": "Lake County News,California",
+      "query_group": "stakeholder",
+      "title": "988 Suicide & Crisis Lifeline targeted for Native American additional response line under new bill - Lake County News,California",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnNMY0NyTEVlQlJOdVcwMmRQRHJ5cUpNbU9tT1Y3cjkwVnFJblFLbG5DMU5nTG5SLTl4VGxURFphcG9Hc09CVEpiOTlBU2pIN1I2cVZzbDNyM0cycUFBNVpvaFE5RlUwcUEzUTVCUTZiSi1aMExhZU5FZ2l3NEl4bFNnMTJFdnJkZms4T0EyS3FReUZBTnhHZjZEM0dkRVZBaWJSQkU4SmRUTjBzekh2NEI5WXJNUFRmR2htWTA3R2E1U0ZCSXoyNmZPTXY?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 20\" \"Ramos\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2099INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 3,
+      "query": "California \"AB 20\" \"Ramos\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2099INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 20\" \"Ramos\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2099INT"
+     }
+    },
+    "version": "20270AB2099INT"
+   },
    "version": "20270AB2099INT"
   },
   "202720280AB21": {
@@ -1816,9 +2403,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB2199INT"
    },
-   "evidence_fingerprint": "9efba7b82fb89255c4f1e9ad4cade788d530a2a0695c164636dcd28a7f16fcae",
+   "evidence_fingerprint": "5a12eab12ff630da87961cd832b86b2ec823847c77b03e3dca2b02a6badb1589",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1875,6 +2463,37 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 21\" \"Papan\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2199INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 21\" \"Papan\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2199INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 21\" \"Papan\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2199INT"
+     }
+    },
+    "version": "20270AB2199INT"
+   },
    "version": "20270AB2199INT"
   },
   "202720280AB22": {
@@ -1926,9 +2545,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB2299INT"
    },
-   "evidence_fingerprint": "68a042a68f994327bcaed154835650169eed9aa3695d695b646e0e6cff1f543a",
+   "evidence_fingerprint": "fa865de9a843ef7e5bf7a71b473dbf31536839f3ede792669d600412cf46a7d0",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -1985,6 +2605,37 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": "2026-12-10",
+    "leads": [],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 22\" \"Alvarez\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2299INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 22\" \"Alvarez\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2299INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-10",
+      "completed_on": "2026-12-10",
+      "count": 0,
+      "query": "California \"AB 22\" \"Alvarez\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2299INT"
+     }
+    },
+    "version": "20270AB2299INT"
+   },
    "version": "20270AB2299INT"
   },
   "202720280AB23": {
@@ -2040,9 +2691,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB2399INT"
    },
-   "evidence_fingerprint": "13ed03eec9ac8565c07b23c7dda36c0e2b86d83cb96c44273ba2e4cf59a009bf",
+   "evidence_fingerprint": "2cad566a557ebd25f3611894ffce7b0369a15e0a537469d71614a46a2c1dc793",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2104,6 +2756,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB2399INT"
+   },
    "version": "20270AB2399INT"
   },
   "202720280AB24": {
@@ -2155,9 +2813,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB2499INT"
    },
-   "evidence_fingerprint": "c9efcdbdcbb0a8b9c6af42a7e3e7db73edd9885233fc5480a9f15015ae18c4c2",
+   "evidence_fingerprint": "e37b214b65ece73aa4f01b9eeee34a97ec2bcd8cea153ec5e5f26a96c8e2f7e1",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2214,6 +2873,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB2499INT"
+   },
    "version": "20270AB2499INT"
   },
   "202720280AB25": {
@@ -2291,9 +2956,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB2599INT"
    },
-   "evidence_fingerprint": "2b0a0554b53bb9a88511fe8d23dd988f623a64689f03266a613a54c25e0e31a4",
+   "evidence_fingerprint": "dc7f25b45b825241003d5eba559ecc4260e3a8ea95cbfdb47ed702dc2ab22f2f",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2375,6 +3041,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB2599INT"
+   },
    "version": "20270AB2599INT"
   },
   "202720280AB26": {
@@ -2426,9 +3098,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB2699INT"
    },
-   "evidence_fingerprint": "e7944e3a7a4f35a14c0e5eae4432810cbd7a1ad8b9454051eb364622cdc6891e",
+   "evidence_fingerprint": "ee950d1fa8a7b91c7a9b124b8a57d047aa761240bf16278a5edf323e20aa1ee5",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2485,6 +3158,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB2699INT"
+   },
    "version": "20270AB2699INT"
   },
   "202720280AB28": {
@@ -2535,9 +3214,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB2899INT"
    },
-   "evidence_fingerprint": "0a5484cb40b2172cfd5c43b8da7673bed51eae271a4a8c1012e9e689b66a4592",
+   "evidence_fingerprint": "b8d76e5a944505c90bcf593a8a530f4fe0664d4420ceb70eacb06732a2678e12",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2594,6 +3274,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB2899INT"
+   },
    "version": "20270AB2899INT"
   },
   "202720280AB3": {
@@ -2646,9 +3332,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB399INT"
    },
-   "evidence_fingerprint": "76a5b0a14423a84852084a09fcfe45fdf789cb234ad55fcb1a8cf36b24b62bc9",
+   "evidence_fingerprint": "23307a006b8bc8920c5ae5cda149a95c30a71ed0dfeab5a1c351b65381133726",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2705,6 +3392,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB399INT"
+   },
    "version": "20270AB399INT"
   },
   "202720280AB31": {
@@ -2756,9 +3449,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB3199INT"
    },
-   "evidence_fingerprint": "f3ef831eada98e19627d720ff93e783a789d7aaff657673a9d0909352c92c984",
+   "evidence_fingerprint": "57800dfe2912396cb5348c589d2e17ae6600f89a360743ffbdfb3c10a01262d5",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2815,6 +3509,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB3199INT"
+   },
    "version": "20270AB3199INT"
   },
   "202720280AB32": {
@@ -2865,9 +3565,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB3299INT"
    },
-   "evidence_fingerprint": "4f5a9cde3fea0b45cdb6828d80dec48c5aad786f83be5f55344641239cfd22e5",
+   "evidence_fingerprint": "18bdd5b205717e0d72ae2b94a56e401bbfc54a6b5a8572adff9313f79d684101",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2924,6 +3625,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB3299INT"
+   },
    "version": "20270AB3299INT"
   },
   "202720280AB36": {
@@ -2976,9 +3683,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB3699INT"
    },
-   "evidence_fingerprint": "d3aaec23016759144861f9da63d4692056c5919b424bfff1559b8e9482f5bfb0",
+   "evidence_fingerprint": "e36596ac94acbb95551659fefcd15754b2555b7e17e1b0d0937d60f147089cdb",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3035,6 +3743,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB3699INT"
+   },
    "version": "20270AB3699INT"
   },
   "202720280AB37": {
@@ -3088,9 +3802,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB3799INT"
    },
-   "evidence_fingerprint": "3b70307ed6adef917635d81bb1ed94d376f0ee8ac8865f0c8b8d5ce530b658a9",
+   "evidence_fingerprint": "b7d07e33eb536f6a013508fc23e6de35ff9547c456e153c69733672ab7bb9004",
    "headlines": [
     {
      "date": "2026-12-10",
@@ -3156,6 +3871,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB3799INT"
+   },
    "version": "20270AB3799INT"
   },
   "202720280AB39": {
@@ -3207,9 +3928,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB3999INT"
    },
-   "evidence_fingerprint": "663fa818fa8cba7df0b3b4043908b3a16d0525cf2a36312d4e57b934ed515f0c",
+   "evidence_fingerprint": "4e9053390073835b77e32d0ff6efaacfb4d3e119a5589fbaf8d7ff8a40d05dc4",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3266,6 +3988,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB3999INT"
+   },
    "version": "20270AB3999INT"
   },
   "202720280AB40": {
@@ -3316,9 +4044,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB4099INT"
    },
-   "evidence_fingerprint": "e1e9f8d83cb56021fabf4d1c1cdafd7896126e2d5d9b7517598ec7e0ba0ecf35",
+   "evidence_fingerprint": "29f9cf325de32d409d69e8f86dec76c2c5a82463c8516ff3e24f895154358f77",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3375,6 +4104,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB4099INT"
+   },
    "version": "20270AB4099INT"
   },
   "202720280AB44": {
@@ -3426,9 +4161,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB4499INT"
    },
-   "evidence_fingerprint": "e3953169ac40279fe706d295a225ace1d1537f76b2227fcc516a93b6d1e4914a",
+   "evidence_fingerprint": "63b29e6353cc003408d230255063aab192c1adbd6d29ef5bc85ca18e85cea0a4",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3485,6 +4221,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB4499INT"
+   },
    "version": "20270AB4499INT"
   },
   "202720280AB46": {
@@ -3536,9 +4278,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB4699INT"
    },
-   "evidence_fingerprint": "245906b81edb027aafeaeb95138e82bea8e9e43fcf1b29bf538ca6cd08a9bdf5",
+   "evidence_fingerprint": "f50e9c1be890c9a61e4c08cbd9685538f49b219d7387b50a4103f46c79d23ca4",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3595,6 +4338,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB4699INT"
+   },
    "version": "20270AB4699INT"
   },
   "202720280AB48": {
@@ -3645,9 +4394,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB4899INT"
    },
-   "evidence_fingerprint": "cf87dc154b1d32ea1fad70dbf6a4960edf7dda1c8d7efcae764a7976e2ec9250",
+   "evidence_fingerprint": "ad7c3431983b91cd7f770d2721ffcb925185d9a3cbbf1b8c4f26ffe2249f8dde",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3704,6 +4454,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB4899INT"
+   },
    "version": "20270AB4899INT"
   },
   "202720280AB5": {
@@ -3755,9 +4511,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB599INT"
    },
-   "evidence_fingerprint": "c78c36416a6054389cfd2b0d0a2ba7478fc65d68ae4f3203e368a69c870a0856",
+   "evidence_fingerprint": "996b397cfe72bcb59ddecf38d7bbe548f81c0b6be50cc9ed6cad775cc71375f0",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3814,6 +4571,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB599INT"
+   },
    "version": "20270AB599INT"
   },
   "202720280AB50": {
@@ -3864,9 +4627,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB5099INT"
    },
-   "evidence_fingerprint": "f1bc2180483256baca7b56aa0f335b0f23cba2ddcf3f7610aa99b58e2ac24997",
+   "evidence_fingerprint": "9bb6da8d41339bd37ee86017d2abcf8e64e4b67ea2ad2f328fad3d18ab1d0bff",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3923,6 +4687,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB5099INT"
+   },
    "version": "20270AB5099INT"
   },
   "202720280AB51": {
@@ -3974,9 +4744,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB5199INT"
    },
-   "evidence_fingerprint": "e148938accef597edbd93d707ae4acd29e694180ddd9887505cf70eaaf32ff21",
+   "evidence_fingerprint": "60f14b64530497725f514f2829bfd2a92adb439ad0f0ab7457b41d29a8378cb4",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -4033,6 +4804,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB5199INT"
+   },
    "version": "20270AB5199INT"
   },
   "202720280AB56": {
@@ -4089,9 +4866,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB5699INT"
    },
-   "evidence_fingerprint": "113be1f9999818141f1837e821aee8ea5f1ffd64d490c743310279d9e23a85b2",
+   "evidence_fingerprint": "c945ca375a491b6e3504f4012c71104e57ea39744993cc650f0bba6315aaeaba",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -4152,6 +4930,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB5699INT"
+   },
    "version": "20270AB5699INT"
   },
   "202720280AB57": {
@@ -4209,9 +4993,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB5799INT"
    },
-   "evidence_fingerprint": "1eea7fff830e7f598f295f61768bf5fa525e0c6513a5280fce48f67c1e0ce1ad",
+   "evidence_fingerprint": "8251b332b47db28aebd0327ecb1ef44ea2f6bea17fd9554f678757a19a3f9c2a",
    "headlines": [
     {
      "date": "2026-12-09",
@@ -4281,6 +5066,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB5799INT"
+   },
    "version": "20270AB5799INT"
   },
   "202720280AB6": {
@@ -4343,9 +5134,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB699INT"
    },
-   "evidence_fingerprint": "47fdd9406eccd4d5dc066265a9103e94b520f1dfa65aa8e288adf236340a3d3e",
+   "evidence_fingerprint": "fe5a550190cdffbcb66e786c6767f52cc9abeba370ef083e82807140682ab9ec",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -4412,6 +5204,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB699INT"
+   },
    "version": "20270AB699INT"
   },
   "202720280AB60": {
@@ -4494,9 +5292,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB6099INT"
    },
-   "evidence_fingerprint": "0ff547da6c88572b63f24b7cbcbf2ec2529af498a7e58e0142e1525edbca1fa3",
+   "evidence_fingerprint": "c81485ce3f7e279cfe9d9bdadab8fd0253fb250160d9aba4ee38a6e698d99791",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -4582,6 +5381,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB6099INT"
+   },
    "version": "20270AB6099INT"
   },
   "202720280AB7": {
@@ -4644,9 +5449,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB799INT"
    },
-   "evidence_fingerprint": "be37b68b52d753481509c69149bd2d7f7c677301ffcd752bd77f05923143110c",
+   "evidence_fingerprint": "0407c4d6fdcebd1b11fe4d5de190e91a6385915595eb81adcf7c6bbe5d85c527",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -4713,6 +5519,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB799INT"
+   },
    "version": "20270AB799INT"
   },
   "202720280AB8": {
@@ -4763,9 +5575,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270AB899INT"
    },
-   "evidence_fingerprint": "315440eadfe056713a721f73a3358f34185d4afd9de7d32f01e3830a7ef76540",
+   "evidence_fingerprint": "8f6c66ce3b6f262a09710011ce68461e877bec9678059c22181cff70782c9c60",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -4822,6 +5635,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270AB899INT"
+   },
    "version": "20270AB899INT"
   },
   "202720280SB1": {
@@ -4875,9 +5694,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB199INT"
    },
-   "evidence_fingerprint": "527ec4be20adc073b60c62adf04db01f802c59418b8e1f13646399bb6c034b5b",
+   "evidence_fingerprint": "33c3a140c262c96f8c812755451c20a5d0396340b7159eea7f94263abd12318a",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -4934,6 +5754,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB199INT"
+   },
    "version": "20270SB199INT"
   },
   "202720280SB11": {
@@ -4984,9 +5810,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB1199INT"
    },
-   "evidence_fingerprint": "ec54eb61b836a86347c3b594d585fbc7020c196868b277e133f5777a9266bf6c",
+   "evidence_fingerprint": "77a563a2e1b85497cd8923a4d566ff09b4e1d5dc0e46fd8345bf3aae80a3d229",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5043,6 +5870,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB1199INT"
+   },
    "version": "20270SB1199INT"
   },
   "202720280SB12": {
@@ -5106,9 +5939,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB1299INT"
    },
-   "evidence_fingerprint": "21dcc4838689a9cd6db1056a02ae5b851b4dc52524c647e352fcf4b25c1ff0e7",
+   "evidence_fingerprint": "88f0c75e261b387e1034073b673dc6692cb6395265d318262b513cdc12082649",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5175,6 +6009,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB1299INT"
+   },
    "version": "20270SB1299INT"
   },
   "202720280SB13": {
@@ -5225,9 +6065,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB1399INT"
    },
-   "evidence_fingerprint": "e94a38cf300ccfe4de114df6608f0dafaac65fb39a8053ccb8f1888ed1736bc8",
+   "evidence_fingerprint": "cf7d9cebdf8e1e2e2584bd8cb39828f7545867edfe36446297efeeff8ad45062",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5284,6 +6125,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB1399INT"
+   },
    "version": "20270SB1399INT"
   },
   "202720280SB15": {
@@ -5335,9 +6182,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB1599INT"
    },
-   "evidence_fingerprint": "a06e9e7428132fe4a08fce7e9941cc8231368cc11de99e62fbf0593b8111011d",
+   "evidence_fingerprint": "5a33ade77b08a24b1c455f431a86ba114df466b7084c58dfaa562032969c6918",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5394,6 +6242,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB1599INT"
+   },
    "version": "20270SB1599INT"
   },
   "202720280SB18": {
@@ -5455,9 +6309,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB1899INT"
    },
-   "evidence_fingerprint": "3667151076b20cf5711e73707df956c3fa93da5bc4857146419169f2261cb93c",
+   "evidence_fingerprint": "bd4f8b4f0d577e9fa60cfc4de7a1d99311f68d237641bded822c9c924f70173b",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5524,6 +6379,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB1899INT"
+   },
    "version": "20270SB1899INT"
   },
   "202720280SB19": {
@@ -5575,9 +6436,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB1999INT"
    },
-   "evidence_fingerprint": "dd2ded91a1a6a18c9f29c86150400b95860537903a6f882a9d319fe9c4fdceeb",
+   "evidence_fingerprint": "b880c202be11978fda2db064c9e75c3abbc29234893d50ab53a6571ac90bc772",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5634,6 +6496,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB1999INT"
+   },
    "version": "20270SB1999INT"
   },
   "202720280SB20": {
@@ -5688,9 +6556,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2099INT"
    },
-   "evidence_fingerprint": "ac67e1c7321584cf384a19bca3bc04dad2ef1bdf7c86e893f8cadabb14b679f2",
+   "evidence_fingerprint": "d83753fdfadb907851c5a2492a78bc7998d2df6a72a247a091160f7954df18e6",
    "headlines": [
     {
      "date": "2026-12-08",
@@ -5756,6 +6625,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2099INT"
+   },
    "version": "20270SB2099INT"
   },
   "202720280SB21": {
@@ -5807,9 +6682,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2199INT"
    },
-   "evidence_fingerprint": "ab5abd82df72c78fdeb60cb99ad84b731a7ac2a4efa2d93ef610a808ca598b9a",
+   "evidence_fingerprint": "d3e3bc6ce31229174e42c06fece845bf58022fcd57b9a7244575569a4caa3905",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5866,6 +6742,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2199INT"
+   },
    "version": "20270SB2199INT"
   },
   "202720280SB23": {
@@ -5922,9 +6804,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2399INT"
    },
-   "evidence_fingerprint": "e6af6600c8bad1bc56d3fc7c03e8a810341bbf7b60eb1efced594951a78aa6ce",
+   "evidence_fingerprint": "a45a121d38818ec01e2708f567e529251cb70d556f829ced06009810e044f6de",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -5986,6 +6869,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2399INT"
+   },
    "version": "20270SB2399INT"
   },
   "202720280SB24": {
@@ -6036,9 +6925,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2499INT"
    },
-   "evidence_fingerprint": "0362ee4d77d3f8a35b75f41d82297f71d57ee07dd42028d889967aace762dc13",
+   "evidence_fingerprint": "a47eac81f62f32bf782af238281ec6b324e248740cf587858e4bde878467bb86",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6095,6 +6985,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2499INT"
+   },
    "version": "20270SB2499INT"
   },
   "202720280SB26": {
@@ -6147,9 +7043,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2699INT"
    },
-   "evidence_fingerprint": "8f4af28cf7d5c5a6f695838086ec68de3b18aecf0f206109f074410aae84ed75",
+   "evidence_fingerprint": "56567b1c3866b97c593340f698b74f3fa480e33717eaf8bf5c45d958011b6787",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6206,6 +7103,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2699INT"
+   },
    "version": "20270SB2699INT"
   },
   "202720280SB27": {
@@ -6256,9 +7159,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2799INT"
    },
-   "evidence_fingerprint": "786293dc61ef213d3b9f96fec26d89d69ca9c6bc2de30b9e83230a845d694241",
+   "evidence_fingerprint": "911b35859a23259a59dddc15036ec6949a2deaa35be49cc8ac7ca8d1d2f0c5df",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6315,6 +7219,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2799INT"
+   },
    "version": "20270SB2799INT"
   },
   "202720280SB28": {
@@ -6366,9 +7276,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2899INT"
    },
-   "evidence_fingerprint": "1513dc8af968815babc210eb8fc28922ef458bb0dbba5ffed5a79e48fb8b8216",
+   "evidence_fingerprint": "47708df078ee32e29a19a693efd932f16daf1cd2de5869a28c77f060900ec2e8",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6425,6 +7336,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2899INT"
+   },
    "version": "20270SB2899INT"
   },
   "202720280SB29": {
@@ -6475,9 +7392,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB2999INT"
    },
-   "evidence_fingerprint": "708bfa3d2dc6e5e6ae05c5483867c2f072d4a353226e61ca56d665cc300c719b",
+   "evidence_fingerprint": "7a1c97f87dfa2e278012b6883c7299892492f1c52d0f6d5e02cc6a8652a2cf2d",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6534,6 +7452,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB2999INT"
+   },
    "version": "20270SB2999INT"
   },
   "202720280SB30": {
@@ -6586,9 +7510,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB3099INT"
    },
-   "evidence_fingerprint": "3de480e2bd048980be61c84e2a470511a74f356530cf21e767334380b6a23042",
+   "evidence_fingerprint": "8940e5755915bec7d4cf4b3e291fe6475cd6008df9aef9639ec2852856ba8293",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6645,6 +7570,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB3099INT"
+   },
    "version": "20270SB3099INT"
   },
   "202720280SB33": {
@@ -6696,9 +7627,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB3399INT"
    },
-   "evidence_fingerprint": "49015491672f7b71fa7989ee469248419449c4059c9442f2357b10d30c14fc1e",
+   "evidence_fingerprint": "d179981ebf7673e1b108a143974c7e8924d59a1d8f070a6b69311a56170bd800",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6755,6 +7687,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB3399INT"
+   },
    "version": "20270SB3399INT"
   },
   "202720280SB34": {
@@ -6806,9 +7744,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB3499INT"
    },
-   "evidence_fingerprint": "d5c0aa096e8e507b474c8bb044fcdf59ecf85910b8f7641bfb229331616ba68b",
+   "evidence_fingerprint": "fdf69114125e2220fb87a07e79bfae32acd728429b319a886342441b83025e56",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6865,6 +7804,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB3499INT"
+   },
    "version": "20270SB3499INT"
   },
   "202720280SB35": {
@@ -6916,9 +7861,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB3599INT"
    },
-   "evidence_fingerprint": "cd9b8c3c313ceb9e77dd0d38a02b72515e65385c17229d7f410e961e89422f78",
+   "evidence_fingerprint": "b470d314e1d69126715e7d556739ba310dd6c132d2d17878362935fcd7249115",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -6975,6 +7921,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB3599INT"
+   },
    "version": "20270SB3599INT"
   },
   "202720280SB36": {
@@ -7031,9 +7983,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB3699INT"
    },
-   "evidence_fingerprint": "85cea3cbdaa820052ca5b3c933756a2616e6896c817ae660f26673ae99044eec",
+   "evidence_fingerprint": "5e11ce0d60cf5575bd135ea14bb67b5b17aa4c6ddcabe475ea3c1fec8084cd8c",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -7094,6 +8047,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB3699INT"
+   },
    "version": "20270SB3699INT"
   },
   "202720280SB38": {
@@ -7151,9 +8110,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB3899INT"
    },
-   "evidence_fingerprint": "33ac33fe0bd573815175b970a40f1960ba55f21e7d5ad83306794f10a2f51ba5",
+   "evidence_fingerprint": "bbeb49ed9bb0c4d3218a98a93da4105da561cfc1e6ba43478c1bed0588faa316",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -7214,6 +8174,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB3899INT"
+   },
    "version": "20270SB3899INT"
   },
   "202720280SB39": {
@@ -7269,9 +8235,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB3999INT"
    },
-   "evidence_fingerprint": "d31a23da677076cc9c12a71f3262072753b016d3f764b680b907e66727eb288d",
+   "evidence_fingerprint": "501e340466cad7a3ca490b34b6e186846b6408630026deb2cdf547dd9d98c8f8",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -7332,6 +8299,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB3999INT"
+   },
    "version": "20270SB3999INT"
   },
   "202720280SB4": {
@@ -7439,9 +8412,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB499INT"
    },
-   "evidence_fingerprint": "f8986acb4d67832d29be897f456b52365d122489a10a6fe21510a1bf071ff4e6",
+   "evidence_fingerprint": "af9c6a6e151ab4cde3d19e15430bc104290675ffe3549d3bda3283c97c04ea4a",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -7553,6 +8527,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB499INT"
+   },
    "version": "20270SB499INT"
   },
   "202720280SB5": {
@@ -7614,9 +8594,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB599INT"
    },
-   "evidence_fingerprint": "cddddebc58bf55aab2e024f1ee60fa4be85a563e97d7844f0baef45c11519863",
+   "evidence_fingerprint": "ce5cbeea313f12b3067a4b1989bf084c8df0dc4ee2a01b99f613385b127769c9",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -7683,6 +8664,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB599INT"
+   },
    "version": "20270SB599INT"
   },
   "202720280SB6": {
@@ -7733,9 +8720,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB699INT"
    },
-   "evidence_fingerprint": "233050fbfa0bf69676a4f5919b3f22d506d8206dfd3abdd3b99905abbb91c8e6",
+   "evidence_fingerprint": "49e4af12b5182b08efb809ceb5aa8c0b89c50717ed0c75129a316372360d25b2",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -7792,6 +8780,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB699INT"
+   },
    "version": "20270SB699INT"
   },
   "202720280SB8": {
@@ -7844,9 +8838,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB899INT"
    },
-   "evidence_fingerprint": "71532193c8f69a818e90ed57141c96efbc15b17e16bac133d5895592b43c0d63",
+   "evidence_fingerprint": "6e26fa3c7cb023ae2f5b86ace81156d0970ea324cf05c9bf550978b25e340a1b",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -7903,6 +8898,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB899INT"
+   },
    "version": "20270SB899INT"
   },
   "202720280SB9": {
@@ -7955,9 +8956,10 @@
      "supporters": []
     },
     "reviewed_articles": [],
+    "stakeholder_lead_keys": [],
     "version": "20270SB999INT"
    },
-   "evidence_fingerprint": "d2efaad3efc10f48539e797683b316f7477c159725520a54e09f4658d280a6bf",
+   "evidence_fingerprint": "f2630c9b8153ce08bfa254c90c68a37445199d257f5152eec6418a86d7f8c2d1",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -8014,6 +9016,12 @@
    ],
    "reviewed_articles": [],
    "session": "2027–28",
+   "stakeholder_discovery": {
+    "last_attempt": null,
+    "leads": [],
+    "scans": {},
+    "version": "20270SB999INT"
+   },
    "version": "20270SB999INT"
   }
  },
@@ -8033,6 +9041,11 @@
  "review_ledger_hash": "a4da5feae640be02c50f85cfed07fc510d2f1929ee7538201477bc3185a3d841",
  "reviewed_news_updated": "2026-12-09",
  "schema": 1,
- "source_commit": "2495b862d970c43f66833c9869751060fce28297",
+ "source_commit": "e02e4662e5882ecd1bd87681e2d3bf09b2e0ae24",
+ "stakeholder_discovery_stats": {
+  "attempted_today": 12,
+  "failed_scans": 0,
+  "leads": 23
+ },
  "warnings": []
 }
