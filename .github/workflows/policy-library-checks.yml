@@ -11,7 +11,7 @@ on:
       - '.github/workflows/policy-review-queue.yml'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish, research-stationary-panels, people-bill-explorer]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7, policy-topic-navigator-v8, policy-topic-destination, research-navigation-only, research-topic-visual-polish, research-stationary-panels, people-bill-explorer, stakeholder-discovery-release]
 permissions:
   contents: read
 jobs:
@@ -172,6 +172,7 @@ jobs:
                   top = support.evaluate("(el) => el.getBoundingClientRect().top")
                   support.click()
                   assert 'No supporters recorded' in page.locator('#peopleRoleResults').inner_text()
+                  assert 'Research pending' in page.locator('#peopleRoleResults .peopleCoverage').inner_text()
                   assert abs(support.evaluate("(el) => el.getBoundingClientRect().top")-top) <= 2
                   page.locator('[data-people-role="sponsor"]').click()
                   assert 'No organizational sponsors recorded' in page.locator('#peopleRoleResults').inner_text()
