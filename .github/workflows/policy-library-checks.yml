@@ -7,9 +7,11 @@ on:
       - 'index.html'
       - 'sw.js'
       - 'tests/**'
+      - 'scripts/policy_review_queue.py'
+      - '.github/workflows/policy-review-queue.yml'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6, policy-monitoring-v7]
 permissions:
   contents: read
 jobs:
@@ -54,6 +56,9 @@ jobs:
                   page.locator('#researchResults .policyCard').first.wait_for(timeout=15000)
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
+                  page.locator('details:has(#researchFreshness) summary').click()
+                  assert page.locator('.researchFreshnessGrid strong').count() == 4
+                  assert sum(int(x) for x in page.locator('.researchFreshnessGrid strong').all_text_contents()) == count
                   page.locator('#publicationGeography').select_option('United States')
                   assert page.locator('#publicationResults .publicationCard').count() == sum(p['geography']=='United States' for p in registry['publications'])
                   page.locator('#publicationGeography').select_option('')
