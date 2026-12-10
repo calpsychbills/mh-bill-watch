@@ -1,0 +1,30 @@
+name: Policy research review queue
+on:
+  schedule:
+    - cron: '35 16 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate read-only review queue
+        run: |
+          python3 scripts/policy_review_queue.py > policy-review-queue.json
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          x=json.load(open('policy-review-queue.json'))
+          print("## Policy research review queue")
+          print(f"As of {x['as_of']}: {x['queue_count']} of {x['source_count']} sources require review or scope follow-up.")
+          print("This is review planning, not an automated source verification or publication update.")
+          for s in x['queue'][:20]:
+              print(f"- {s['name']} — {s['reason']}")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: policy-review-queue
+          path: policy-review-queue.json
+          retention-days: 14
