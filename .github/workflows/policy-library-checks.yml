@@ -9,7 +9,7 @@ on:
       - 'tests/**'
       - '.github/workflows/policy-library-checks.yml'
   push:
-    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5]
+    branches: [policy-library-v1, policy-connections-v4, policy-implementation-v5, policy-synthesis-v6]
 permissions:
   contents: read
 jobs:
@@ -54,6 +54,20 @@ jobs:
                   page.locator('#researchResults .policyCard').first.wait_for(timeout=15000)
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
+                  page.locator('#publicationGeography').select_option('United States')
+                  assert page.locator('#publicationResults .publicationCard').count() == sum(p['geography']=='United States' for p in registry['publications'])
+                  page.locator('#publicationGeography').select_option('')
+                  page.locator('#publicationType').select_option('Evaluation')
+                  assert page.locator('#publicationResults .publicationCard').count() == sum(p['type']=='Evaluation' for p in registry['publications'])
+                  page.locator('#publicationType').select_option('')
+                  page.locator('details:has(#briefResults) summary').click()
+                  assert page.locator('.briefCard').count() == len(registry['briefs'])
+                  page.locator('#briefQuery').fill('accountability')
+                  assert page.locator('.briefCard').count() >= 1
+                  assert page.locator('.briefCard a').count() >= 2
+                  page.locator('#briefQuery').fill('no-policy-brief-xyz')
+                  assert page.locator('#briefResults .empty').is_visible()
+                  page.locator('#briefQuery').fill('')
                   page.locator('details:has(#implementationResults) summary').click()
                   assert page.locator('.implementationCard').count() == len(registry['implementation'])
                   page.locator('#implementationQuery').fill('AB 2703')
@@ -93,7 +107,7 @@ jobs:
                   page.locator('#t-past').click()
                   page.locator('[data-research-bill="ab96"]').click()
                   assert page.locator('#researchBillFilter').is_visible()
-                  assert page.locator('#publicationResults .publicationCard').count() == 1
+                  assert page.locator('#publicationResults .publicationCard').count() == sum(any(b['bill_id']=='ab96' and b['session']=='2025–26' for b in p['related_bills']) for p in registry['publications'])
                   page.locator('#researchBillClear').click()
                   page.locator('#t-research').click()
                   assert page.locator('#research').is_visible()
