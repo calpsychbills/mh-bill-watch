@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 10:12 PT",
+ "updated": "2026-12-10 06:45 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -35,7 +35,14 @@
   "sb29": [],
   "ab22": [],
   "sb4": [],
-  "ab37": [],
+  "ab37": [
+   {
+    "title": "Assemblymember Harabedian Introduces AB 37 to Create California Commission on MENA American Affairs",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRFVoLW1UYzdfd1JWRlpXcTI1ekRrRWVwUDAwclNPYnlRQ0dORXpIcldNaDNRakFyQUlZREV5ZEtEY3F5UWgzTWxlbXI0b2xvY0ZxbzBDS3ZqM1M3eUNHeHo5YkdNWFRhbHRSWVliaUpZT1MybmJ1OG1ySkg3OTNGeGZQSWV0YWcxTFdnTVUwQm56YnVwTlBtY2tVcm1CcFNWd3dWVEZqUExwTF9DeHFYc1U3VTdBdkxUeFQ5REJ4VG5pQQ?oc=5",
+    "source": "Oragark",
+    "date": "2026-12-10"
+   }
+  ],
   "sb20": [
    {
     "title": "Senator Alexandra Duarte Sworn into Office – Introduces SB 20 to Protect Our Kids",
@@ -71,7 +78,20 @@
   "sb34": [],
   "sb35": [],
   "sb5": [],
-  "sb9": []
+  "sb9": [],
+  "ab56": [],
+  "ab57": [
+   {
+    "title": "Assemblymember Steve Bennett Introduces AB 57 to Establish Statewide California Wildfire Preparedness Strategy",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlY5MHN2cjhoTmFfU3lKNy1aT3pDY3k3NVpJdWJ2anlnX1dIaVRQcVlpOFIzU1pLWWo3NnNWUTJVaDY0S3JkSjAwc0llMExxVnAzelh3TEJSbjYwaFBDRy1idDR4bGV1ODJ0TmxXeWVXOVMxRkVoMXE1UTdKUGUtdDJSX1JxVnhURktNQUIxNFNsNUlEb0pFdUtOckpzYUJ5bktqMXhQeWZGQQ?oc=5",
+    "source": "edhat",
+    "date": "2026-12-09"
+   }
+  ],
+  "ab60": [],
+  "sb36": [],
+  "sb38": [],
+  "sb39": []
  },
  "log": {
   "sb1": {
@@ -210,7 +230,7 @@
    "failed": 0
   },
   "ab37": {
-   "articles": 0,
+   "articles": 1,
    "searches": 2,
    "failed": 0
   },
@@ -358,9 +378,48 @@
    "articles": 0,
    "searches": 2,
    "failed": 0
+  },
+  "ab56": {
+   "articles": 0,
+   "searches": 2,
+   "failed": 0
+  },
+  "ab57": {
+   "articles": 1,
+   "searches": 2,
+   "failed": 0
+  },
+  "ab60": {
+   "articles": 0,
+   "searches": 2,
+   "failed": 0
+  },
+  "sb36": {
+   "articles": 0,
+   "searches": 2,
+   "failed": 0
+  },
+  "sb38": {
+   "articles": 0,
+   "searches": 2,
+   "failed": 0
+  },
+  "sb39": {
+   "articles": 0,
+   "searches": 2,
+   "failed": 0
   }
  },
  "context": [
+  {
+   "title": "California Bill Would Add a \"Press 4\" Option for Native American Callers to 988 Lifeline",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE9kNk5sbERFOG5tb1FYRmZ3Vmt2OHhXbkpxS3poaVVWRlo4MzZqLXpEcTRPRGxReXhFUmNldHpZTEc4TTZwQlB5ZkpQa3hSaU41ak4tMF9Mb2ludS13MWFsZmJFUkFIUm9KY2d4UW5xM1JnYVh4ZEdNZmpsalVVcDlwXzd3ZFN1LUEwM1lnYXZrZ3M?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-10",
+   "category": "crisis",
+   "kind": "context",
+   "verification": "headline"
+  },
   {
    "title": "Uncovering California’s long-hidden population of homeless youth",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRG51a0huTlpyeGhEek5OQVNuWWQ5SWJWeU1BSEFYMjVLLTBJSWpJZ1RXYlh1OVBxdlFmNHZiMmZEMWZnUXVmOGxnR011akQtbnlPcHJWeDlNTGg0R2xQdVpRRl9fbnFzUUdyS0JJR2R2ZUFHczl6Ylh1Qk54UGhsZXBUc1VkNWNmVUgzMHBSTnlWQ1Fvd2Y4dVZhNmNSc3l0bzRZZXlub1hMNTZwcjFGaEdjRm9ZQ0RKTWRkbg?oc=5",
@@ -479,6 +538,24 @@
    "verification": "headline"
   },
   {
+   "title": "California Enacts New Safeguards For Clinical AI And Health Care Chatbot Privacy",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPam5tcGVXTUJxcTZBV21oa29LcGlITFZ2S1AwS2hNcXZ4WnpvQ2RDOURJYjEtTnItaDZPeTN6TmR2bnlWeG9kck1aTWZrWDBaLWlYeGNDeFRvbTFwdWxWeUNTX0JqU0FKWFdKYmFwTUlzTWRZZzV6dUlqZGhkcGRoR0NjRzZZRDd6dTN0RlhnZkVlVERrN1FVR2JxLW9SV0tJWUhYcGxOc3otTDlPbVBsT3NvZHM5T2hybjAyTXpXaHE0UHJOWUx3NTBRZVZCaGJaUkIxVlB0TkU5VmlpSHpQdmNCNXI5TXFQUE00MS1XcGF0UEpSbUZPai1FUks?oc=5",
+   "source": "Legal 500",
+   "date": "2026-11-25",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Three Key Health Organizations Deliver Roadmap to Improving Behavioral Health Care in California to Governor-Elect Becerra",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUTRLS2dDMUpyVjhLZm1SZE94TnRaT0t5Q0g4VDhFenlGV29KeXQzQWFONy0yUHdOVXU2RGU1elRnWVZOSHBxV0IzbFRQTDlCMlFLVktoVENaTjhUMzZiMVM5cVpfUFVMcEJYYU9pdHRsZmV6ZXZOX0hXcml3ME1UNW5sTmk?oc=5",
+   "source": "Davis Vanguard",
+   "date": "2026-11-22",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "Gavin Newsom releases rogue AI report, calls for giving California the power to pull the plug",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMS1SbFdIVnMtSDM5UDU3VHdDVktMU3pqem9YSXFlM3hoUnJxVzdFLXA1cmwxVlU1d29TVVJHcHhJbXJoaU0xbGx5UXl4a3JNY2tYcW8wbEtEamk0LTNjR050VkJRUURIbWFBc2xZVGNFYXpqb2d3ZV9ELUN0ZlE0dm50TVRWX2tUZkZVZDQzd3EyQm4tcE5z?oc=5",
    "source": "New York Post",
@@ -500,6 +577,6 @@
  "context_log": {
   "searches": 7,
   "failed": [],
-  "articles": 15
+  "articles": 18
  }
 }
