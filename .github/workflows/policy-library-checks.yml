@@ -66,26 +66,30 @@ jobs:
                   assert page.locator('#researchResults .policyCard').count() == count
                   assert page.locator('#publicationResults .publicationCard').count() == len(registry['publications'])
                   assert page.locator('#researchTopicGroups .researchTopicGroup').count() == 6
-                  page.locator('#researchTopicGroups [data-policy-topic="Workforce"]').click()
-                  assert page.locator('#researchTopicGroups [data-policy-topic="Workforce"]').get_attribute('aria-pressed') == 'true'
-                  assert 0 < page.locator('#publicationResults .publicationCard').count() < len(registry['publications'])
-                  assert page.locator('#researchTopicLinks button').count() == 4
+                  workforce = page.locator('#researchTopicGroups [data-policy-topic="Workforce"]')
+                  workforce.scroll_into_view_if_needed()
+                  top = workforce.evaluate("(el) => el.getBoundingClientRect().top")
+                  scroll = page.evaluate("window.scrollY")
+                  workforce.click()
+                  assert workforce.get_attribute('aria-pressed') == 'true'
+                  assert page.locator('#researchTopicGroups').is_visible()
                   assert page.locator('#topicFocusTitle').inner_text() == 'Workforce'
                   assert page.locator('#topicPreview .topicPreviewCard').count() > 0
-                  assert page.locator('#topicRecent .chip[aria-pressed="true"]').inner_text() == 'Workforce'
-                  assert page.locator('#topicPreview .topicInlineRecord summary strong').count() > 0
+                  assert workforce.evaluate("(el) => el.closest('.researchTopicGroup').contains(document.getElementById('topicFocus'))")
+                  assert abs(workforce.evaluate("(el) => el.getBoundingClientRect().top") - top) <= 2
+                  assert abs(page.evaluate("window.scrollY") - scroll) <= 2
                   assert page.locator('.topicHero').evaluate("(el) => getComputedStyle(el).backgroundColor") == 'rgb(59, 36, 87)'
-                  assert not page.locator('#researchTopicGroups').is_visible()
-                  page.wait_for_function("document.activeElement.id === 'topicFocusTitle'")
-                  assert page.evaluate("document.getElementById('topicFocusTitle').getBoundingClientRect().top >= document.querySelector('.tabbar').getBoundingClientRect().bottom - 1 && document.getElementById('topicFocusTitle').getBoundingClientRect().bottom <= innerHeight")
+                  supervision = page.locator('#researchTopicGroups [data-policy-topic="Supervision"]')
+                  supervision.click()
+                  assert page.locator('#topicFocusTitle').inner_text() == 'Supervision'
+                  assert supervision.get_attribute('aria-pressed') == 'true'
+                  assert abs(workforce.evaluate("(el) => el.getBoundingClientRect().top") - top) <= 2
+                  assert abs(page.evaluate("window.scrollY") - scroll) <= 2
+                  workforce.click()
                   page.locator('#topicPreview .topicInlineRecord summary').first.click()
                   page.locator('#topicPreview .topicInlineRecord[open] .policyCard').first.wait_for(timeout=5000)
-                  assert page.locator('#topicFocus').is_visible()
+                  assert page.locator('#researchTopicGroups').is_visible()
                   page.locator('#topicPreview .topicInlineRecord summary').first.click()
-                  page.locator('#researchTopicLinks button').nth(1).click()
-                  assert page.locator('details:has(#implementationResults)').get_attribute('open') is not None
-                  page.locator('details:has(#implementationResults) summary').click()
-                  page.locator('#researchTopicClear').click()
                   page.locator('#researchTopicGroups [data-policy-topic="AI"]').click()
                   assert page.locator('#publicationResults .publicationCard').count() == 0
                   page.locator('#researchTopicClear').click()
