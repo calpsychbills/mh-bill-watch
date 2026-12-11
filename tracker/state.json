@@ -1192,6 +1192,55 @@
    "since": "2026-12-08",
    "version": "20270AB799INT"
   },
+  "202720280AB70": {
+   "decision": "pending",
+   "measure": "AB 70",
+   "score": 0.0,
+   "since": "2026-12-11",
+   "version": "20270AB7099INT"
+  },
+  "202720280AB71": {
+   "decision": "pending",
+   "measure": "AB 71",
+   "score": 0.0,
+   "since": "2026-12-11",
+   "version": "20270AB7199INT"
+  },
+  "202720280AB72": {
+   "decision": "pending",
+   "measure": "AB 72",
+   "score": 0.0,
+   "since": "2026-12-11",
+   "version": "20270AB7299INT"
+  },
+  "202720280AB73": {
+   "decision": "pending",
+   "measure": "AB 73",
+   "score": 0.0,
+   "since": "2026-12-11",
+   "version": "20270AB7399INT"
+  },
+  "202720280AB74": {
+   "decision": "pending",
+   "measure": "AB 74",
+   "score": 1.5,
+   "since": "2026-12-11",
+   "version": "20270AB7499INT"
+  },
+  "202720280AB75": {
+   "decision": "pending",
+   "measure": "AB 75",
+   "score": 0.0,
+   "since": "2026-12-11",
+   "version": "20270AB7599INT"
+  },
+  "202720280AB76": {
+   "decision": "pending",
+   "measure": "AB 76",
+   "score": 0.0,
+   "since": "2026-12-11",
+   "version": "20270AB7699INT"
+  },
   "202720280AB8": {
    "decision": "include",
    "measure": "AB 8",
