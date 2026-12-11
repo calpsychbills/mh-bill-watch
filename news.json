@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 06:45 PT",
+ "updated": "2026-12-11 06:35 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -26,7 +26,20 @@
   "ab13": [],
   "sb13": [],
   "sb6": [],
-  "sb27": [],
+  "sb27": [
+   {
+    "title": "SB 27 Explained: How California Could Cap AI Labs’ Compute",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdDN3hhQU81aFJhM3NJZmxOLWZpX2tidm95b21RWGs0MEVwMFVsZlFRTk5UQS1URlc0VllwblVTckd4SkRCaFVWZTdKbWd4WlVHLUJFdmh6clo3QzhoaUtlUW8yR1FnZHBFMktGRjlkUm9QV1lWeFZxZ0twbDVWWHJfUTZDOUgtOHFoOQ?oc=5",
+    "source": "FourWeekMBA",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "5 AI Labs Could Face California Compute Caps Under SB 27",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEdIYkhRcUVOaWRjYlFRU2p5TFJyTjk0RXFhTTFpMVlFNHUtSHA3T2Mxd2RXS2MwM0k3OExBRzI1Q2lDbFhWbVNDQndmdURxcy1SbFJCMnhuQ1ZvRVN0ZTRuUmE1UWFlV0xBLUF6ZTR4NWpRSU8wdG9zUW9qNXBLZmx1a1EwSTFOVHhMNg?oc=5",
+    "source": "FourWeekMBA",
+    "date": "2026-12-10"
+   }
+  ],
   "ab21": [],
   "ab24": [],
   "sb11": [],
@@ -57,7 +70,14 @@
   "ab19": [],
   "ab23": [],
   "ab26": [],
-  "ab3": [],
+  "ab3": [
+   {
+    "title": "California Lawmaker Revives State Social Housing Push With AB 3",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVJmUUQ4bFNWdncwQl8zcXJJVWYzOVhYTlBzZU10XzFfcnl3T204TmwydWdnVVJZTFFsVF9aY2c5NFBYSUE1aklKZXlKcmZHVllEZ3U0WEZpLUFFVGJtNlVqWU8zdjJLT05rOEpRZG5IcGlObG5yWllKb0oxcFZwZWo2UVczeE1qNDAybmpmcWFNTGZaZ0tCNmpjaG9NZXJwSWZfX1RHenByUQ?oc=5",
+    "source": "Dosya Haber",
+    "date": "2026-12-09"
+   }
+  ],
   "ab31": [],
   "ab32": [],
   "ab36": [],
@@ -82,10 +102,16 @@
   "ab56": [],
   "ab57": [
    {
+    "title": "Assemblymember Bennett Introduces AB 57 on Statewide Wildfire Home Hardening",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDNPRmswRHVvSzFOMDN2T3ZrSmNQVnk0X1NyeDZFM3UzRUdfUXhZX25YQ0NiLVExeTFtaDk2Qmo2LTVqUkZfcllVMmNpUmdGeUFnVEFTREluTDM3NHg0aWJBaFJKZVl3NGhIUTItbHA5bFFtZHFEZ1JndWNPczhFRWNRZnNIc1BPdGc?oc=5",
+    "source": "Wisevoter",
+    "date": "2026-12-10"
+   },
+   {
     "title": "Assemblymember Steve Bennett Introduces AB 57 to Establish Statewide California Wildfire Preparedness Strategy",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlY5MHN2cjhoTmFfU3lKNy1aT3pDY3k3NVpJdWJ2anlnX1dIaVRQcVlpOFIzU1pLWWo3NnNWUTJVaDY0S3JkSjAwc0llMExxVnAzelh3TEJSbjYwaFBDRy1idDR4bGV1ODJ0TmxXeWVXOVMxRkVoMXE1UTdKUGUtdDJSX1JxVnhURktNQUIxNFNsNUlEb0pFdUtOckpzYUJ5bktqMXhQeWZGQQ?oc=5",
     "source": "edhat",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    }
   ],
   "ab60": [],
@@ -185,7 +211,7 @@
    "failed": 0
   },
   "sb27": {
-   "articles": 0,
+   "articles": 2,
    "searches": 2,
    "failed": 0
   },
@@ -270,7 +296,7 @@
    "failed": 0
   },
   "ab3": {
-   "articles": 0,
+   "articles": 1,
    "searches": 2,
    "failed": 0
   },
@@ -385,7 +411,7 @@
    "failed": 0
   },
   "ab57": {
-   "articles": 1,
+   "articles": 2,
    "searches": 2,
    "failed": 0
   },
@@ -411,6 +437,42 @@
   }
  },
  "context": [
+  {
+   "title": "California's Lake County Fills Mental Health Jobs by Training Peers in Recovery Amid a Severe Provider Shortage",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazJsNElpSEw1MWdGT2FYRHl5YmFSM3dYVmg2N3V6LVJJVVd4Mzl2SS1DWEtHMWxram15Tnh6TklMUVBvQkNBZDFDQXlqWGE0NTRSN29TM05BWVI1bE9XajZsLTlQTGZWaGdXVmFLd19JaGZpZENUZXRyZE5pUjVWR184Rkd2SkIzb0JWbk9LT2Z6elAwVTJJbTRnYzJ5S0VxQUprd2VHWHNKQmdPa0JVbC1hbGZrakdtcWZxQU5JZHZDV3RHNU5INDBtNk5GRGNvaEE?oc=5",
+   "source": "inkl",
+   "date": "2026-12-10",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Counties Face Growing Demand as More Californians Lose Health Coverage",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTBDUkpyVXdHMjR4VHdXaENEblNzM3dPQXpMc0FNVlhnU2xtSlJFX3JwbGxCN0pqbUZWLTRIa0ZUd0prenAwQkxyRUVTUWlpdkduT1l3S3NBeHhpMWVYQzQ5akVKcjhMcEg0Wm1oYXRtNjRkSlpCYTJkRENaaVBFTzRtRXN4bzF3emdoak1OQ3RWcmRYR3N4NUtVOGdlVHYzeWtZVVpR?oc=5",
+   "source": "California Health Care Foundation",
+   "date": "2026-12-10",
+   "category": "access",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California Teachers Demand Statewide AI Pause in Schools",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGJEWG1MQ2ZzSW4xcmZoWThlT3NxWjRRNWQ4YnpEVGs4YWx5d29zSDE4T2tGa05Nc195XzRkZHlZcDhLSDd1WkZmcUNxYXJNVC1yWjJ4NGtabFFuT1d1dkJnZzhyWFRITm91WFVGNEdwaGQ4V0ExRHVFMHlUeVV5amEtRngwQmhDbmhjUDV1cWRmdw?oc=5",
+   "source": "Santa Monica Daily Press",
+   "date": "2026-12-10",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "With AI fears rising, California legislators take lead on bills to address safety measures, create 'guardrails' for developers",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0RHN1N4Y3JxZXVaSFF0M3hHMmJNX0poWHdRM19YUmxYT0hsN0dBSmxmLUZPemYxSjZGaElYOWoxZ0JpaENZaHcxcV85V29Wa0d1cmRMY25BRjVENjQwb05xbkxDQlhQUUFYbktZaGQtaUI1b2xYeVZjVFhlYVZhY2oxMHlibGZ1SjRPenZrZXFFcGpvdTRHeEE4WFJsTDJLaGhMSg?oc=5",
+   "source": "Times of San Diego",
+   "date": "2026-12-10",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
   {
    "title": "California Bill Would Add a \"Press 4\" Option for Native American Callers to 988 Lifeline",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE9kNk5sbERFOG5tb1FYRmZ3Vmt2OHhXbkpxS3poaVVWRlo4MzZqLXpEcTRPRGxReXhFUmNldHpZTEc4TTZwQlB5ZkpQa3hSaU41ak4tMF9Mb2ludS13MWFsZmJFUkFIUm9KY2d4UW5xM1JnYVh4ZEdNZmpsalVVcDlwXzd3ZFN1LUEwM1lnYXZrZ3M?oc=5",
@@ -547,15 +609,6 @@
    "verification": "headline"
   },
   {
-   "title": "Three Key Health Organizations Deliver Roadmap to Improving Behavioral Health Care in California to Governor-Elect Becerra",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUTRLS2dDMUpyVjhLZm1SZE94TnRaT0t5Q0g4VDhFenlGV29KeXQzQWFONy0yUHdOVXU2RGU1elRnWVZOSHBxV0IzbFRQTDlCMlFLVktoVENaTjhUMzZiMVM5cVpfUFVMcEJYYU9pdHRsZmV6ZXZOX0hXcml3ME1UNW5sTmk?oc=5",
-   "source": "Davis Vanguard",
-   "date": "2026-11-22",
-   "category": "care",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
    "title": "Gavin Newsom releases rogue AI report, calls for giving California the power to pull the plug",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMS1SbFdIVnMtSDM5UDU3VHdDVktMU3pqem9YSXFlM3hoUnJxVzdFLXA1cmwxVlU1d29TVVJHcHhJbXJoaU0xbGx5UXl4a3JNY2tYcW8wbEtEamk0LTNjR050VkJRUURIbWFBc2xZVGNFYXpqb2d3ZV9ELUN0ZlE0dm50TVRWX2tUZkZVZDQzd3EyQm4tcE5z?oc=5",
    "source": "New York Post",
@@ -577,6 +630,6 @@
  "context_log": {
   "searches": 7,
   "failed": [],
-  "articles": 18
+  "articles": 21
  }
 }
