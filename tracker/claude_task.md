@@ -1,8 +1,8 @@
-# Bill Watch tasks for 2026-12-11
+# Bill Watch tasks for 2026-12-12
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
-## B. Candidate bills to triage (17 of 17 pending, highest-scoring first)
+## B. Candidate bills to triage (23 of 23 pending, highest-scoring first)
 
 Every new bill is listed here, so many will be off-topic. For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read it first, including its calibration examples: they are the site owner's own decisions. Mental health is read broadly there (care, AI and technology, the legal system, and people's safety, rights, belonging and basic security). When unsure, include and rate Low.
 
@@ -19,6 +19,26 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB66
 
 > Existing law establishes various public assistance programs to provide protection, care, and assistance to the people of the state who are in need of those services.This bill would state the intent of the Legislature to enact legislation that would impose mandatory work requirements for public assistance recipients and require citizenship for welfare eligibility, as provided. The bill would state that the measure would also allow homelessness programs to establish substance abuse and mental health requirements.
+
+### AB 82 — Health care coverage: colorectal cancer screening.
+- leginfoId: `202720280AB82` · suggested id: `ab82` · session: 2027–28
+- version: `20270AB8299INT`
+- lead author: Asm. Aguiar-Curry
+- status: Introduced (stage 1) · matcher score 9.0 (medium) · suggested topics: insurance, schools
+- why flagged: subject: health care coverage|health coverage|hea; 'health care service plan|disability insu' in digest; 'pupil|school' in digest
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB82
+
+> Existing law, the Knox-Keene Health Care Service Plan Act of 1975, provides for the licensure and regulation of health care service plans by the Department of Managed Health Care, and makes a willful violation of the act a crime. Existing law provides for the regulation of health insurers by the Department of Insurance. Existing law generally requires a health care service plan contract or a health insurance policy issued, amended, or renewed on or after January 1, 2022, to provide coverage without cost sharing for a colorectal cancer screening test assigned either a grade of A or a grade of B by the United States Preventive Services Task Force and for a required colonoscopy for a positive result on a test with those grades.This bill would additionally require that coverage if the screening test is approved by the United States Food and Drug Administration and is included in the most recently published guidelines from the American Cancer Society. Because a violation of the bill by a health care service plan would be a crime, the bill would impose a state-mandated local program.The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.This bill would provide that no reimbursement is required by this act for a specified reason.
+
+### AB 79 — Department of Technology: high-risk automated decision systems: inventory.
+- leginfoId: `202720280AB79` · suggested id: `ab79` · session: 2027–28
+- version: `20270AB7999INT`
+- lead author: Asm. Ward
+- status: Introduced (stage 1) · matcher score 4.8 (medium) · suggested topics: ai, licensing
+- why flagged: subject: artificial intelligence|automated decisi; 'artificial intelligence' in body; 'healing arts|licensing board|department ' in body
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB79
+
+> Existing law establishes the Department of Technology within the Government Operations Agency and requires the Director of Technology to supervise the Department of Technology and report directly to the Governor on issues relating to information technology.Existing law requires the department, in coordination with other interagency bodies, to conduct, on or before September 1, 2024, a comprehensive inventory of all high-risk automated decision systems, as defined, that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, state agencies, as defined. Existing law requires the comprehensive inventory to include a description of, among other things, the categories of data and personal information the automated decision system uses to make its decisions. On or before January 1, 2025, and annually thereafter, existing law requires the department to submit a report of the above-described comprehensive inventory to specified committees of the Legislature. Existing law makes this reporting requirement inoperative on January 1, 2029.This bill would, instead, require the department to submit the above-described report annually until January 1, 2034, as provided.
 
 ### AB 74 — Pupil instruction: democracy.
 - leginfoId: `202720280AB74` · suggested id: `ab74` · session: 2027–28
@@ -169,6 +189,46 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB76
 
 > The Public Utilities Act vests the Public Utilities Commission with regulatory authority over public utilities, including electrical corporations. The act defines “electrical corporation” to include every corporation or person owning, controlling, operating, or managing an electric plant, as defined, for compensation within this state, except as specified.This bill would make nonsubstantive changes to the definition of “electrical corporation.”
+
+### AB 77 — Elections: ballot measures: ballot titles. 
+- leginfoId: `202720280AB77` · suggested id: `ab77` · session: 2027–28
+- version: `20270AB7799INT`
+- lead author: Asm. DeMaio
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB77
+
+> Existing law establishes procedures and requirements for the preparation of ballot titles for statewide and local ballot measures. For statewide ballot measures, the ballot title is prepared by the Attorney General. For local ballot measures, the ballot title is prepared by specified local officials. Existing law specifies additional requirements for the form and content of the ballot title that appears on the ballot provided to voters.This bill states the intent of the Legislature to enact legislation that would 1) transfer responsibility for writing ballot titles from elected officials to the nonpartisan Legislative Analyst’s Office; 2) establish an independent review process for ballot titles that involves a retired judge selected at random and representatives from both major political parties; 3) require ballot titles for local ballot measures to be accurate and not argumentative; and 4) require any ballot measure that proposes a tax increase to begin with the words “TAX INCREASE.”
+
+### AB 78 — Surveillance pricing.
+- leginfoId: `202720280AB78` · suggested id: `ab78` · session: 2027–28
+- version: `20270AB7899INT`
+- lead author: Asm. Ward
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB78
+
+> Existing law, the California Consumer Privacy Act of 2018 (CCPA), grants a consumer various rights with respect to personal information that is collected or sold by a business, as defined, including the right to direct a business that sells or shares personal information about the consumer to third parties not to sell or share the consumer’s personal information, as specified. Existing law, the California Privacy Rights Act of 2020, approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA and established the California Privacy Protection Agency and vested the agency with full administrative power, authority, and jurisdiction to enforce those provisions.Existing law requires a retail grocery store or grocery department within a general retail merchandise store that uses a point-of-sale system to have a clearly readable price indicated on 85% of the total number of packaged consumer commodities offered for sale, subject to specified exemptions.This bill would state the intent of the Legislature to pass legislation to prohibit surveillance pricing and would make related findings and declarations.
+
+### AB 80 — Political Reform Act of 1974: conflicts of interest.
+- leginfoId: `202720280AB80` · suggested id: `ab80` · session: 2027–28
+- version: `20270AB8099INT`
+- lead author: Asm. DeMaio
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB80
+
+> The Political Reform Act of 1974 generally prohibits a public official at any level of state or local government from making, participating in making, or in any way attempting to use the public official’s official position to influence a governmental decision in which the official knows or has reason to know the official has a financial interest. The act specifies additional procedures and requirements that implement this prohibition. This bill states the intent of the Legislature to enact legislation that would 1) prohibit conflicts of interest, financial dealings, and special privileges for elected officials, while strengthening government transparency, and 2) prevent elected officials from personally benefiting from their positions through activities such as trading stocks and participating in prediction markets.
+
+### AB 81 — Civil law.
+- leginfoId: `202720280AB81` · suggested id: `ab81` · session: 2027–28
+- version: `20270AB8199INT`
+- lead author: Asm. Ahrens
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB81
+
+> Existing law, the Automobile Sales Finance Act, regulates the sale or bailment of an automobile between a buyer and seller under a conditional sales contract, as defined. Existing law requires that the conditional sales contract be signed by the buyer or the buyer’s authorized representative. This bill would make a nonsubstantive change to that provision.
 
 ### SB 40 — Connected consumer products.
 - leginfoId: `202720280SB40` · suggested id: `sb40` · session: 2027–28
