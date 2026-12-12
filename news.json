@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 06:35 PT",
+ "updated": "2026-12-12 06:08 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -17,8 +17,14 @@
   "ab28": [],
   "ab1": [
    {
+    "title": "California’s AB 1 Would Embed AI Evaluators at $100M+ Labs",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmhLUW9Scy1DM0lzV2ZKWlE0SWNmb09BSDNEdHBzTHB6R28wejE0dkdCT3hJZkVZTGJhZ1pVa2pjMUNqUzZwQWRTTlptTlU2S1BOUkdMd0lCa0pBTHVHc3RtLUZkckltbWJJNG5qc0hNbFlVYTJuWmZyN2hjZUlDOE4ybDYzMFJmS0xr?oc=5",
+    "source": "FourWeekMBA",
+    "date": "2026-12-12"
+   },
+   {
     "title": "Asm Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmlJamUyeU9fNTFsUTh0U0Q5amhCRGFQaGd3QWRpbXNINEN5NFJiSzhZTFVncnhxMldFVGxHVWtjQTlnRS1TZU9KcDlwVnNXZzE1bEhGdVZzU1RtSzRndWxRSWVjN2RjbUEyUjdGaS1EWkNmZFJPRUd3UUxfSnhhZEtKYXRmT3VCVVc5SEpkaC1ON0s5ZEFpTGtINHJzd01UNW0xUnJwd1U1SENhWVlzMXU0d2NQMnZOSnJIY3F3aVlVU0Q0Sm9vVmR4YUV1MFU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlhqdVdoN1JONVBpVmJEYmNSbWRwdWR6QnZ0YmxvZ2JTWlljYS02aGRoTTdRWm1SNEFhU0RBcWc2eWpzdUE3S1d5TEZBZ0FnRGNTd1dBVUZfS2s0Nk9WeVo0cnI1MWN1bTBZQWJaMUFWeVlNYkVTcEs0Uk5sSTRVc2ZHbmdrM2tlWTFxR2lKNkwwRjJfZTQxbkt3bTY2Mmw0a1NWREJFRzcxaE8xMG1ya04tbGNnNHRINGt1b25QcTl2OWEzZkhwYkt6OVRXbTlPYk4wSQ?oc=5",
     "source": "Contra Costa News",
     "date": "2026-12-08"
    }
@@ -97,7 +103,14 @@
   "sb33": [],
   "sb34": [],
   "sb35": [],
-  "sb5": [],
+  "sb5": [
+   {
+    "title": "California Senate Bill 5 could drop legal blood alcohol limit for drivers to 0.05%",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcHNsVlh3THpJN0Zsenphd2FIUExiSE10Y250cGVfWUM3Z0x6eUdvOUowRG5DQVlRS1F2aFBKMWc4b1VJaHZUWENQT2dfTTk2Sll4bHFwTFJ4Ql9NVWZSZjFJT2VHbVJ1QXR3cXlKS3QtU3czY0RrXzlfV0lTalFreW4wWkRVcmNLQWUtVjhGQUFBSGxYUlNMVVQzRVJzRF81NV9wSFlZR3Q0MWd6MDdn?oc=5",
+    "source": "KRCR",
+    "date": "2026-12-12"
+   }
+  ],
   "sb9": [],
   "ab56": [],
   "ab57": [
@@ -111,7 +124,7 @@
     "title": "Assemblymember Steve Bennett Introduces AB 57 to Establish Statewide California Wildfire Preparedness Strategy",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlY5MHN2cjhoTmFfU3lKNy1aT3pDY3k3NVpJdWJ2anlnX1dIaVRQcVlpOFIzU1pLWWo3NnNWUTJVaDY0S3JkSjAwc0llMExxVnAzelh3TEJSbjYwaFBDRy1idDR4bGV1ODJ0TmxXeWVXOVMxRkVoMXE1UTdKUGUtdDJSX1JxVnhURktNQUIxNFNsNUlEb0pFdUtOckpzYUJ5bktqMXhQeWZGQQ?oc=5",
     "source": "edhat",
-    "date": "2026-12-10"
+    "date": "2026-12-09"
    }
   ],
   "ab60": [],
@@ -191,7 +204,7 @@
    "failed": 0
   },
   "ab1": {
-   "articles": 1,
+   "articles": 2,
    "searches": 2,
    "failed": 0
   },
@@ -396,7 +409,7 @@
    "failed": 0
   },
   "sb5": {
-   "articles": 0,
+   "articles": 1,
    "searches": 2,
    "failed": 0
   },
@@ -466,6 +479,15 @@
   },
   {
    "title": "With AI fears rising, California legislators take lead on bills to address safety measures, create 'guardrails' for developers",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0RHN1N4Y3JxZXVaSFF0M3hHMmJNX0poWHdRM19YUmxYT0hsN0dBSmxmLUZPemYxSjZGaElYOWoxZ0JpaENZaHcxcV85V29Wa0d1cmRMY25BRjVENjQwb05xbkxDQlhQUUFYbktZaGQtaUI1b2xYeVZjVFhlYVZhY2oxMHlibGZ1SjRPenZrZXFFcGpvdTRHeEE4WFJsTDJLaGhMSg?oc=5",
+   "source": "Times of San Diego",
+   "date": "2026-12-10",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "With AI fears rising, California legislators take lead on bills to address safety measures, create 'guardrails'",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0RHN1N4Y3JxZXVaSFF0M3hHMmJNX0poWHdRM19YUmxYT0hsN0dBSmxmLUZPemYxSjZGaElYOWoxZ0JpaENZaHcxcV85V29Wa0d1cmRMY25BRjVENjQwb05xbkxDQlhQUUFYbktZaGQtaUI1b2xYeVZjVFhlYVZhY2oxMHlibGZ1SjRPenZrZXFFcGpvdTRHeEE4WFJsTDJLaGhMSg?oc=5",
    "source": "Times of San Diego",
    "date": "2026-12-10",
@@ -591,10 +613,10 @@
    "verification": "headline"
   },
   {
-   "title": "Building California’s School-Based Behavioral Health Future",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNSdC1zZldjQW1KQmdtWU04c2Fubmc5UW5lc1RvS3o3cGNPQ3RycjhDNVF5S1BoMlQtV1luZzJ3cU0wUTNtcU5YTEg5VDFmVW90Mm5wWDRWTk1GTUxvSk9pZG11QWc5eDNiZi1JZHhxa19UdVl4Z3JlWDZmTWRyNUU4SlFuMUpWeVM4Yl9DakYtdDY3?oc=5",
-   "source": "LA School Report",
-   "date": "2026-11-25",
+   "title": "Newsom still has time to address California’s psychiatric bed shortage",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnlOUXlxUFNDVG9qN09WQ2xldGVhZXl3NXk5VU1SazZqYU1wbWktRzRhOURrN0lyNEo4RmFQX1VJSXZNdzZIZldPd2x1ekZBdEl5TXpUWHlaRk1PS0Y0aDduYXFfSF9vOVJMdmF5aXJKSWFPY0VULWhkdW8zclhfNF9ZNW9uOUwxb2FaUy0yRTgzdkRId0hFcjBtN04?oc=5",
+   "source": "Capitol Weekly",
+   "date": "2026-11-27",
    "category": "care",
    "kind": "context",
    "verification": "headline"
@@ -604,15 +626,6 @@
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPam5tcGVXTUJxcTZBV21oa29LcGlITFZ2S1AwS2hNcXZ4WnpvQ2RDOURJYjEtTnItaDZPeTN6TmR2bnlWeG9kck1aTWZrWDBaLWlYeGNDeFRvbTFwdWxWeUNTX0JqU0FKWFdKYmFwTUlzTWRZZzV6dUlqZGhkcGRoR0NjRzZZRDd6dTN0RlhnZkVlVERrN1FVR2JxLW9SV0tJWUhYcGxOc3otTDlPbVBsT3NvZHM5T2hybjAyTXpXaHE0UHJOWUx3NTBRZVZCaGJaUkIxVlB0TkU5VmlpSHpQdmNCNXI5TXFQUE00MS1XcGF0UEpSbUZPai1FUks?oc=5",
    "source": "Legal 500",
    "date": "2026-11-25",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "Gavin Newsom releases rogue AI report, calls for giving California the power to pull the plug",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMS1SbFdIVnMtSDM5UDU3VHdDVktMU3pqem9YSXFlM3hoUnJxVzdFLXA1cmwxVlU1d29TVVJHcHhJbXJoaU0xbGx5UXl4a3JNY2tYcW8wbEtEamk0LTNjR050VkJRUURIbWFBc2xZVGNFYXpqb2d3ZV9ELUN0ZlE0dm50TVRWX2tUZkZVZDQzd3EyQm4tcE5z?oc=5",
-   "source": "New York Post",
-   "date": "2026-11-18",
    "category": "technology",
    "kind": "context",
    "verification": "headline"
