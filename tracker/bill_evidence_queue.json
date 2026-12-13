@@ -1,16 +1,16 @@
 {
  "active_count": 63,
- "as_of": "2026-12-10",
- "bill_data_updated": "Dec. 10, 2026",
- "ingestion_date": "2026-12-10",
+ "as_of": "2026-12-13",
+ "bill_data_updated": "Dec. 13, 2026",
+ "ingestion_date": "2026-12-13",
  "input_hashes": {
-  "data.json": "bf609c1e3e163849d9b0df860bb9b07e146bdc6fa712a5e803217f32daece43a",
-  "news.json": "e6d096758e8f806f119ea697ec6dacab3f39d5c5c489d6aa3e0ecaa09b406241",
+  "data.json": "400aaf4924394d74a235c812e4eede7ee7c6651a753ea85f9717dbb7f076166b",
+  "news.json": "1fbd211b544a908eadebb320209b70d3e473996dfc3b4b248216de9fc742ada8",
   "news_intelligence.json": "824a6dd5501b755c0f0e584fb6992477b538f3603f98525cc87dbf62a1a67661",
-  "tracker/last_run.json": "9bd19c4230e835751678bf3172a1c23b46906fda8d851a9a7da556a7b58e7650",
-  "tracker/state.json": "cc16c51f63d56d7ca6a89d42b3d116a417a5b9f32804bebd939307a24484d2f9"
+  "tracker/last_run.json": "e0b38c2a96a4e3bfe9185be5c7f22d9e77d47edd26c1769ceb8455b784618768",
+  "tracker/state.json": "9904ef62b3e29a38b390ac3d6963933b2f132750890c368277607f9eee36a7c4"
  },
- "news_updated": "2026-12-10 06:45 PT",
+ "news_updated": "2026-12-13 06:12 PT",
  "official_current_count": 63,
  "qualification": "Mechanical evidence index; not new verified stakeholder positions.",
  "queue": [
@@ -18,10 +18,10 @@
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1",
    "changed_fields": [
-    "stakeholder_lead_keys"
+    "headline_keys"
    ],
-   "evidence_fingerprint": "c529790bd02a304cff39d0e76176951706cd6b741f0e95d1b030da011cf121e6",
-   "headline_count": 1,
+   "evidence_fingerprint": "30c94b65648f9be693ed359d73d7bff2636fd2bbd4d1eed0a1cf8291ffe115c8",
+   "headline_count": 2,
    "leginfoId": "202720280AB1",
    "number": "AB 1",
    "reasons": [
@@ -59,19 +59,87 @@
   },
   {
    "analysis_count": 0,
+   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB3",
+   "changed_fields": [
+    "headline_keys"
+   ],
+   "evidence_fingerprint": "b4f979597c72a76bdbcf635c8f948d5acb96553c2073501ba02f46c77f1c38f7",
+   "headline_count": 1,
+   "leginfoId": "202720280AB3",
+   "number": "AB 3",
+   "reasons": [
+    "never_people_reviewed"
+   ],
+   "stakeholder_lead_count": 0,
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 3\" \"Lee\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB399INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 3\" \"Lee\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB399INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 3\" \"Lee\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB399INT"
+    }
+   },
+   "title": "Social Housing Act",
+   "version": "20270AB399INT"
+  },
+  {
+   "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB37",
    "changed_fields": [
     "stakeholder_lead_keys"
    ],
-   "evidence_fingerprint": "b7d07e33eb536f6a013508fc23e6de35ff9547c456e153c69733672ab7bb9004",
+   "evidence_fingerprint": "4b42f32be47226b71c9747c3ef1036f9099cec8771e9d843568d2ca3ae092ba3",
    "headline_count": 1,
    "leginfoId": "202720280AB37",
    "number": "AB 37",
    "reasons": [
     "never_people_reviewed"
    ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_lead_count": 1,
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 37\" \"Harabedian\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB3799INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 1,
+     "query": "California \"AB 37\" \"Harabedian\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB3799INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 37\" \"Harabedian\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB3799INT"
+    }
+   },
    "title": "Commission on Middle Eastern and North African American Affairs",
    "version": "20270AB3799INT"
   },
@@ -79,10 +147,10 @@
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB57",
    "changed_fields": [
-    "stakeholder_lead_keys"
+    "headline_keys"
    ],
-   "evidence_fingerprint": "8251b332b47db28aebd0327ecb1ef44ea2f6bea17fd9554f678757a19a3f9c2a",
-   "headline_count": 1,
+   "evidence_fingerprint": "275dc581d45dcbcb70c08f92dcca400ce24c0fd6be9cb33b8057a0d97a7543a6",
+   "headline_count": 2,
    "leginfoId": "202720280AB57",
    "number": "AB 57",
    "reasons": [
@@ -96,9 +164,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB20",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "d83753fdfadb907851c5a2492a78bc7998d2df6a72a247a091160f7954df18e6",
    "headline_count": 1,
    "leginfoId": "202720280SB20",
@@ -113,10 +179,44 @@
   },
   {
    "analysis_count": 0,
-   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB11",
+   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27",
    "changed_fields": [
-    "stakeholder_lead_keys"
+    "headline_keys"
    ],
+   "evidence_fingerprint": "813e9276e3453590a29ebc7bb4e71e80d0cb30b8cd0351a12b2f6385c6c1188c",
+   "headline_count": 2,
+   "leginfoId": "202720280SB27",
+   "number": "SB 27",
+   "reasons": [
+    "never_people_reviewed"
+   ],
+   "stakeholder_lead_count": 0,
+   "stakeholder_scans": {},
+   "title": "Monthly reports from the largest AI developers",
+   "version": "20270SB2799INT"
+  },
+  {
+   "analysis_count": 0,
+   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB5",
+   "changed_fields": [
+    "headline_keys"
+   ],
+   "evidence_fingerprint": "4e2230f0ffecb96eafb3993382e215d12547a5edb9a915d6784deae8dab24e93",
+   "headline_count": 1,
+   "leginfoId": "202720280SB5",
+   "number": "SB 5",
+   "reasons": [
+    "never_people_reviewed"
+   ],
+   "stakeholder_lead_count": 0,
+   "stakeholder_scans": {},
+   "title": "Lowering the DUI limit to 0.05% blood alcohol",
+   "version": "20270SB599INT"
+  },
+  {
+   "analysis_count": 0,
+   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB11",
+   "changed_fields": [],
    "evidence_fingerprint": "2874276f8c6d2af3c848084a32c1097ac08b809b7a31d64e37265f19d7386dbe",
    "headline_count": 0,
    "leginfoId": "202720280AB11",
@@ -157,9 +257,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB13",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "6b463c705accd3e6a36355e20a505a73415e7c8d09753c5476081a84ad6253bb",
    "headline_count": 0,
    "leginfoId": "202720280AB13",
@@ -200,9 +298,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB15",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "798cd5dfd3b0dc65bed948c20e3931632ee01268332b63972edb8f2de9b20d45",
    "headline_count": 0,
    "leginfoId": "202720280AB15",
@@ -243,9 +339,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB16",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "91903d2b5a884e728d266deb9d9ad6c3bd562d354d9bf23bae646af1f16ab70b",
    "headline_count": 0,
    "leginfoId": "202720280AB16",
@@ -286,9 +380,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB17",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "71973726073518773345a19add7d275f07e8e8ccdfb0a08b304c8767009ae0ed",
    "headline_count": 0,
    "leginfoId": "202720280AB17",
@@ -329,9 +421,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB18",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "b2e542da4e7684217078d1306ad325fc6c52e5dd53dbc17d83ffcec7a2d9e468",
    "headline_count": 0,
    "leginfoId": "202720280AB18",
@@ -372,9 +462,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB19",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "d1db3244f71783c5b2edd9a04f8fc48ae14d70fea8afeb247fa85efc276f0494",
    "headline_count": 0,
    "leginfoId": "202720280AB19",
@@ -415,9 +503,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB2",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "413863ed51bc21ccc1c58e5404685f52348fd6fa78f552e3f83e37a2c5917581",
    "headline_count": 0,
    "leginfoId": "202720280AB2",
@@ -458,9 +544,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB20",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "eb91b4fe6230e400a95e581f5ca33ed71097ffe90afcda8b728badbba029c6a9",
    "headline_count": 0,
    "leginfoId": "202720280AB20",
@@ -501,9 +585,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB21",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "5a12eab12ff630da87961cd832b86b2ec823847c77b03e3dca2b02a6badb1589",
    "headline_count": 0,
    "leginfoId": "202720280AB21",
@@ -544,9 +626,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB22",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "fa865de9a843ef7e5bf7a71b473dbf31536839f3ede792669d600412cf46a7d0",
    "headline_count": 0,
    "leginfoId": "202720280AB22",
@@ -590,15 +670,40 @@
    "changed_fields": [
     "stakeholder_lead_keys"
    ],
-   "evidence_fingerprint": "2cad566a557ebd25f3611894ffce7b0369a15e0a537469d71614a46a2c1dc793",
+   "evidence_fingerprint": "2616afba3f9af7e69fa9f0d6d1ab78fcba5de6356e32792ee294cb94390e859e",
    "headline_count": 0,
    "leginfoId": "202720280AB23",
    "number": "AB 23",
    "reasons": [
     "never_people_reviewed"
    ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_lead_count": 1,
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 23\" \"Schiavo\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB2399INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 23\" \"Schiavo\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB2399INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 1,
+     "query": "California \"AB 23\" \"Schiavo\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB2399INT"
+    }
+   },
    "title": "Los Angeles County Department of Public Health: audit recommendations",
    "version": "20270AB2399INT"
   },
@@ -608,15 +713,40 @@
    "changed_fields": [
     "stakeholder_lead_keys"
    ],
-   "evidence_fingerprint": "e37b214b65ece73aa4f01b9eeee34a97ec2bcd8cea153ec5e5f26a96c8e2f7e1",
+   "evidence_fingerprint": "a0525a40a228d03eb39ae15de09c4f01273085d73602f4148bf435caf7ab3149",
    "headline_count": 0,
    "leginfoId": "202720280AB24",
    "number": "AB 24",
    "reasons": [
     "never_people_reviewed"
    ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_lead_count": 4,
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 1,
+     "query": "California \"AB 24\" \"Krell\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB2499INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 3,
+     "query": "California \"AB 24\" \"Krell\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB2499INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 24\" \"Krell\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB2499INT"
+    }
+   },
    "title": "AI actions treated as the developer's acts in AG lawsuits",
    "version": "20270AB2499INT"
   },
@@ -626,24 +756,47 @@
    "changed_fields": [
     "stakeholder_lead_keys"
    ],
-   "evidence_fingerprint": "dc7f25b45b825241003d5eba559ecc4260e3a8ea95cbfdb47ed702dc2ab22f2f",
+   "evidence_fingerprint": "ec530c0b932a48c4ddbafdc969d078fa2c552d77136ac7e27bba589699b1e283",
    "headline_count": 0,
    "leginfoId": "202720280AB25",
    "number": "AB 25",
    "reasons": [
     "never_people_reviewed"
    ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_lead_count": 3,
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 25\" \"Ward\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB2599INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 2,
+     "query": "California \"AB 25\" \"Ward\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB2599INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 1,
+     "query": "California \"AB 25\" \"Ward\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB2599INT"
+    }
+   },
    "title": "Worker data: no sale, no AI training to replace workers",
    "version": "20270AB2599INT"
   },
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB26",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "ee950d1fa8a7b91c7a9b124b8a57d047aa761240bf16278a5edf323e20aa1ee5",
    "headline_count": 0,
    "leginfoId": "202720280AB26",
@@ -652,16 +805,39 @@
     "never_people_reviewed"
    ],
    "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 26\" \"Krell\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB2699INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 26\" \"Krell\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB2699INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 26\" \"Krell\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB2699INT"
+    }
+   },
    "title": "Crimes committed using AI: liability as a party",
    "version": "20270AB2699INT"
   },
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB28",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "b8d76e5a944505c90bcf593a8a530f4fe0664d4420ceb70eacb06732a2678e12",
    "headline_count": 0,
    "leginfoId": "202720280AB28",
@@ -670,27 +846,34 @@
     "never_people_reviewed"
    ],
    "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 28\" \"Bonta\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB2899INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 28\" \"Bonta\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB2899INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 28\" \"Bonta\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB2899INT"
+    }
+   },
    "title": "Affordable health care coverage",
    "version": "20270AB2899INT"
-  },
-  {
-   "analysis_count": 0,
-   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB3",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
-   "evidence_fingerprint": "23307a006b8bc8920c5ae5cda149a95c30a71ed0dfeab5a1c351b65381133726",
-   "headline_count": 0,
-   "leginfoId": "202720280AB3",
-   "number": "AB 3",
-   "reasons": [
-    "never_people_reviewed"
-   ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
-   "title": "Social Housing Act",
-   "version": "20270AB399INT"
   },
   {
    "analysis_count": 0,
@@ -698,15 +881,40 @@
    "changed_fields": [
     "stakeholder_lead_keys"
    ],
-   "evidence_fingerprint": "57800dfe2912396cb5348c589d2e17ae6600f89a360743ffbdfb3c10a01262d5",
+   "evidence_fingerprint": "89cd334447414c0983ef026836fca5213da52421180cb5e41d7e61779b9a5291",
    "headline_count": 0,
    "leginfoId": "202720280AB31",
    "number": "AB 31",
    "reasons": [
     "never_people_reviewed"
    ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_lead_count": 1,
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 31\" \"Wilson\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB3199INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 31\" \"Wilson\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB3199INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 1,
+     "query": "California \"AB 31\" \"Wilson\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB3199INT"
+    }
+   },
    "title": "Misdemeanor diversion: DMV notice",
    "version": "20270AB3199INT"
   },
@@ -716,24 +924,45 @@
    "changed_fields": [
     "stakeholder_lead_keys"
    ],
-   "evidence_fingerprint": "18bdd5b205717e0d72ae2b94a56e401bbfc54a6b5a8572adff9313f79d684101",
+   "evidence_fingerprint": "3d2f6f1288c6b66be39a49a866aca55b8305994438b76ec953599451f29417ea",
    "headline_count": 0,
    "leginfoId": "202720280AB32",
    "number": "AB 32",
    "reasons": [
     "never_people_reviewed"
    ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_lead_count": 1,
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 1,
+     "query": "California \"AB 32\" \"Schiavo\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB3299INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 32\" \"Schiavo\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB3299INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "error": "HTTPError",
+     "query": "California \"AB 32\" \"Schiavo\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "failed"
+    }
+   },
    "title": "Chiquita Canyon landfill disaster: support for residents",
    "version": "20270AB3299INT"
   },
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB36",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "e36596ac94acbb95551659fefcd15754b2555b7e17e1b0d0937d60f147089cdb",
    "headline_count": 0,
    "leginfoId": "202720280AB36",
@@ -742,16 +971,39 @@
     "never_people_reviewed"
    ],
    "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 36\" \"Lowenthal\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB3699INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 36\" \"Lowenthal\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB3699INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 36\" \"Lowenthal\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB3699INT"
+    }
+   },
    "title": "Parents' liability for minors' willful misconduct (placeholder)",
    "version": "20270AB3699INT"
   },
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB39",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "4e9053390073835b77e32d0ff6efaacfb4d3e119a5589fbaf8d7ff8a40d05dc4",
    "headline_count": 0,
    "leginfoId": "202720280AB39",
@@ -760,16 +1012,39 @@
     "never_people_reviewed"
    ],
    "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 39\" \"Haney\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB3999INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 39\" \"Haney\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB3999INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 39\" \"Haney\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB3999INT"
+    }
+   },
    "title": "Public Safety Data Integrity and Accountability Act: license plate reader data",
    "version": "20270AB3999INT"
   },
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB40",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "29f9cf325de32d409d69e8f86dec76c2c5a82463c8516ff3e24f895154358f77",
    "headline_count": 0,
    "leginfoId": "202720280AB40",
@@ -778,16 +1053,39 @@
     "never_people_reviewed"
    ],
    "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
+   "stakeholder_scans": {
+    "official": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 40\" \"Calderon\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+     "status": "completed",
+     "version": "20270AB4099INT"
+    },
+    "stakeholder": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 40\" \"Calderon\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+     "status": "completed",
+     "version": "20270AB4099INT"
+    },
+    "testimony": {
+     "attempted_on": "2026-12-13",
+     "completed_on": "2026-12-13",
+     "count": 0,
+     "query": "California \"AB 40\" \"Calderon\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+     "status": "completed",
+     "version": "20270AB4099INT"
+    }
+   },
    "title": "Disaster assistance for food banks and community organizations",
    "version": "20270AB4099INT"
   },
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB44",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "63b29e6353cc003408d230255063aab192c1adbd6d29ef5bc85ca18e85cea0a4",
    "headline_count": 0,
    "leginfoId": "202720280AB44",
@@ -803,9 +1101,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB46",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "f50e9c1be890c9a61e4c08cbd9685538f49b219d7387b50a4103f46c79d23ca4",
    "headline_count": 0,
    "leginfoId": "202720280AB46",
@@ -821,9 +1117,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB48",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "ad7c3431983b91cd7f770d2721ffcb925185d9a3cbbf1b8c4f26ffe2249f8dde",
    "headline_count": 0,
    "leginfoId": "202720280AB48",
@@ -839,9 +1133,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB5",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "996b397cfe72bcb59ddecf38d7bbe548f81c0b6be50cc9ed6cad775cc71375f0",
    "headline_count": 0,
    "leginfoId": "202720280AB5",
@@ -857,9 +1149,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB50",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "9bb6da8d41339bd37ee86017d2abcf8e64e4b67ea2ad2f328fad3d18ab1d0bff",
    "headline_count": 0,
    "leginfoId": "202720280AB50",
@@ -875,9 +1165,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB51",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "60f14b64530497725f514f2829bfd2a92adb439ad0f0ab7457b41d29a8378cb4",
    "headline_count": 0,
    "leginfoId": "202720280AB51",
@@ -893,9 +1181,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB56",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "c945ca375a491b6e3504f4012c71104e57ea39744993cc650f0bba6315aaeaba",
    "headline_count": 0,
    "leginfoId": "202720280AB56",
@@ -911,9 +1197,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB6",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "fe5a550190cdffbcb66e786c6767f52cc9abeba370ef083e82807140682ab9ec",
    "headline_count": 0,
    "leginfoId": "202720280AB6",
@@ -929,9 +1213,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB60",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "c81485ce3f7e279cfe9d9bdadab8fd0253fb250160d9aba4ee38a6e698d99791",
    "headline_count": 0,
    "leginfoId": "202720280AB60",
@@ -947,9 +1229,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB7",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "0407c4d6fdcebd1b11fe4d5de190e91a6385915595eb81adcf7c6bbe5d85c527",
    "headline_count": 0,
    "leginfoId": "202720280AB7",
@@ -965,9 +1245,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB8",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "8f6c66ce3b6f262a09710011ce68461e877bec9678059c22181cff70782c9c60",
    "headline_count": 0,
    "leginfoId": "202720280AB8",
@@ -983,9 +1261,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB1",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "33c3a140c262c96f8c812755451c20a5d0396340b7159eea7f94263abd12318a",
    "headline_count": 0,
    "leginfoId": "202720280SB1",
@@ -1001,9 +1277,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB11",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "77a563a2e1b85497cd8923a4d566ff09b4e1d5dc0e46fd8345bf3aae80a3d229",
    "headline_count": 0,
    "leginfoId": "202720280SB11",
@@ -1019,9 +1293,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB12",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "88f0c75e261b387e1034073b673dc6692cb6395265d318262b513cdc12082649",
    "headline_count": 0,
    "leginfoId": "202720280SB12",
@@ -1037,9 +1309,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB13",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "cf7d9cebdf8e1e2e2584bd8cb39828f7545867edfe36446297efeeff8ad45062",
    "headline_count": 0,
    "leginfoId": "202720280SB13",
@@ -1055,9 +1325,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB15",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "5a33ade77b08a24b1c455f431a86ba114df466b7084c58dfaa562032969c6918",
    "headline_count": 0,
    "leginfoId": "202720280SB15",
@@ -1073,9 +1341,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB18",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "bd4f8b4f0d577e9fa60cfc4de7a1d99311f68d237641bded822c9c924f70173b",
    "headline_count": 0,
    "leginfoId": "202720280SB18",
@@ -1091,9 +1357,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB19",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "b880c202be11978fda2db064c9e75c3abbc29234893d50ab53a6571ac90bc772",
    "headline_count": 0,
    "leginfoId": "202720280SB19",
@@ -1109,9 +1373,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB21",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "d3e3bc6ce31229174e42c06fece845bf58022fcd57b9a7244575569a4caa3905",
    "headline_count": 0,
    "leginfoId": "202720280SB21",
@@ -1127,9 +1389,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB23",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "a45a121d38818ec01e2708f567e529251cb70d556f829ced06009810e044f6de",
    "headline_count": 0,
    "leginfoId": "202720280SB23",
@@ -1145,9 +1405,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB24",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "a47eac81f62f32bf782af238281ec6b324e248740cf587858e4bde878467bb86",
    "headline_count": 0,
    "leginfoId": "202720280SB24",
@@ -1163,9 +1421,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB26",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "56567b1c3866b97c593340f698b74f3fa480e33717eaf8bf5c45d958011b6787",
    "headline_count": 0,
    "leginfoId": "202720280SB26",
@@ -1180,28 +1436,8 @@
   },
   {
    "analysis_count": 0,
-   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
-   "evidence_fingerprint": "911b35859a23259a59dddc15036ec6949a2deaa35be49cc8ac7ca8d1d2f0c5df",
-   "headline_count": 0,
-   "leginfoId": "202720280SB27",
-   "number": "SB 27",
-   "reasons": [
-    "never_people_reviewed"
-   ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
-   "title": "Monthly reports from the largest AI developers",
-   "version": "20270SB2799INT"
-  },
-  {
-   "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB28",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "47708df078ee32e29a19a693efd932f16daf1cd2de5869a28c77f060900ec2e8",
    "headline_count": 0,
    "leginfoId": "202720280SB28",
@@ -1217,9 +1453,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB29",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "7a1c97f87dfa2e278012b6883c7299892492f1c52d0f6d5e02cc6a8652a2cf2d",
    "headline_count": 0,
    "leginfoId": "202720280SB29",
@@ -1235,9 +1469,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB30",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "8940e5755915bec7d4cf4b3e291fe6475cd6008df9aef9639ec2852856ba8293",
    "headline_count": 0,
    "leginfoId": "202720280SB30",
@@ -1253,9 +1485,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB33",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "d179981ebf7673e1b108a143974c7e8924d59a1d8f070a6b69311a56170bd800",
    "headline_count": 0,
    "leginfoId": "202720280SB33",
@@ -1271,9 +1501,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB34",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "fdf69114125e2220fb87a07e79bfae32acd728429b319a886342441b83025e56",
    "headline_count": 0,
    "leginfoId": "202720280SB34",
@@ -1289,9 +1517,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB35",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "b470d314e1d69126715e7d556739ba310dd6c132d2d17878362935fcd7249115",
    "headline_count": 0,
    "leginfoId": "202720280SB35",
@@ -1307,9 +1533,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB36",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "5e11ce0d60cf5575bd135ea14bb67b5b17aa4c6ddcabe475ea3c1fec8084cd8c",
    "headline_count": 0,
    "leginfoId": "202720280SB36",
@@ -1325,9 +1549,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB38",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "bbeb49ed9bb0c4d3218a98a93da4105da561cfc1e6ba43478c1bed0588faa316",
    "headline_count": 0,
    "leginfoId": "202720280SB38",
@@ -1343,9 +1565,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB39",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "501e340466cad7a3ca490b34b6e186846b6408630026deb2cdf547dd9d98c8f8",
    "headline_count": 0,
    "leginfoId": "202720280SB39",
@@ -1361,9 +1581,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB4",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "af9c6a6e151ab4cde3d19e15430bc104290675ffe3549d3bda3283c97c04ea4a",
    "headline_count": 0,
    "leginfoId": "202720280SB4",
@@ -1378,28 +1596,8 @@
   },
   {
    "analysis_count": 0,
-   "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB5",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
-   "evidence_fingerprint": "ce5cbeea313f12b3067a4b1989bf084c8df0dc4ee2a01b99f613385b127769c9",
-   "headline_count": 0,
-   "leginfoId": "202720280SB5",
-   "number": "SB 5",
-   "reasons": [
-    "never_people_reviewed"
-   ],
-   "stakeholder_lead_count": 0,
-   "stakeholder_scans": {},
-   "title": "Lowering the DUI limit to 0.05% blood alcohol",
-   "version": "20270SB599INT"
-  },
-  {
-   "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB6",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "49e4af12b5182b08efb809ceb5aa8c0b89c50717ed0c75129a316372360d25b2",
    "headline_count": 0,
    "leginfoId": "202720280SB6",
@@ -1415,9 +1613,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB8",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "6e26fa3c7cb023ae2f5b86ace81156d0970ea324cf05c9bf550978b25e340a1b",
    "headline_count": 0,
    "leginfoId": "202720280SB8",
@@ -1433,9 +1629,7 @@
   {
    "analysis_count": 0,
    "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB9",
-   "changed_fields": [
-    "stakeholder_lead_keys"
-   ],
+   "changed_fields": [],
    "evidence_fingerprint": "f2630c9b8153ce08bfa254c90c68a37445199d257f5152eec6418a86d7f8c2d1",
    "headline_count": 0,
    "leginfoId": "202720280SB9",
@@ -1454,11 +1648,13 @@
  "review_ledger_hash": "a4da5feae640be02c50f85cfed07fc510d2f1929ee7538201477bc3185a3d841",
  "reviewed_news_updated": "2026-12-09",
  "schema": 1,
- "source_commit": "e02e4662e5882ecd1bd87681e2d3bf09b2e0ae24",
+ "source_commit": "d3b8f011aebb6f6e705fd38a7ac7ad43751b5d88",
  "stakeholder_discovery_stats": {
   "attempted_today": 12,
-  "failed_scans": 0,
-  "leads": 23
+  "failed_scans": 1,
+  "leads": 34
  },
- "warnings": []
+ "warnings": [
+  "Stakeholder search failures remain in the discovery records; prior leads retained"
+ ]
 }

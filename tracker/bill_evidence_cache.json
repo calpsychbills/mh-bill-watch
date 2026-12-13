@@ -1,6 +1,6 @@
 {
  "active_count": 63,
- "as_of": "2026-12-10",
+ "as_of": "2026-12-13",
  "author_index": {
   "Aguiar-Curry": [
    {
@@ -624,7 +624,7 @@
    }
   ]
  },
- "bill_data_updated": "Dec. 10, 2026",
+ "bill_data_updated": "Dec. 13, 2026",
  "bills": {
   "202720280AB1": {
    "active": true,
@@ -644,7 +644,8 @@
      ]
     },
     "headline_keys": [
-     "asm bauer kahan introduces ab 1 the ai safety standards uniform review and enforcement assure act contra costa news"
+     "asm bauer kahan introduces ab 1 the ai safety standards uniform review and enforcement assure act contra costa news",
+     "california s ab 1 would embed ai evaluators at 100m labs fourweekmba"
     ],
     "official": {
      "analyses": [],
@@ -669,8 +670,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB199INT"
     },
     "published_claims": {
@@ -701,8 +702,16 @@
     ],
     "version": "20270AB199INT"
    },
-   "evidence_fingerprint": "c529790bd02a304cff39d0e76176951706cd6b741f0e95d1b030da011cf121e6",
+   "evidence_fingerprint": "30c94b65648f9be693ed359d73d7bff2636fd2bbd4d1eed0a1cf8291ffe115c8",
    "headlines": [
+    {
+     "date": "2026-12-12",
+     "first_seen": "2026-12-13 06:12 PT",
+     "source": "FourWeekMBA",
+     "title": "California’s AB 1 Would Embed AI Evaluators at $100M+ Labs",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmhLUW9Scy1DM0lzV2ZKWlE0SWNmb09BSDNEdHBzTHB6R28wejE0dkdCT3hJZkVZTGJhZ1pVa2pjMUNqUzZwQWRTTlptTlU2S1BOUkdMd0lCa0pBTHVHc3RtLUZkckltbWJJNG5qc0hNbFlVYTJuWmZyN2hjZUlDOE4ybDYzMFJmS0xr?oc=5",
+     "verification": "headline_candidate"
+    },
     {
      "date": "2026-12-08",
      "first_seen": "2026-12-10 06:45 PT",
@@ -714,11 +723,11 @@
    ],
    "news_scan": {
     "log": {
-     "articles": 1,
+     "articles": 2,
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -744,8 +753,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB199INT"
    },
    "official_current_at_build": true,
@@ -952,8 +961,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB11",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB1199INT"
     },
     "published_claims": {
@@ -986,7 +995,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -1002,8 +1011,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB11",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB1199INT"
    },
    "official_current_at_build": true,
@@ -1151,8 +1160,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB13",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB1399INT"
     },
     "published_claims": {
@@ -1179,7 +1188,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -1195,8 +1204,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB13",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB1399INT"
    },
    "official_current_at_build": true,
@@ -1298,8 +1307,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB15",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB1599INT"
     },
     "published_claims": {
@@ -1328,7 +1337,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -1349,8 +1358,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB15",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB1599INT"
    },
    "official_current_at_build": true,
@@ -1458,8 +1467,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB16",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB1699INT"
     },
     "published_claims": {
@@ -1488,7 +1497,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -1504,8 +1513,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB16",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB1699INT"
    },
    "official_current_at_build": true,
@@ -1613,8 +1622,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB17",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB1799INT"
     },
     "published_claims": {
@@ -1643,7 +1652,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -1659,8 +1668,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB17",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB1799INT"
    },
    "official_current_at_build": true,
@@ -1768,8 +1777,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB18",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB1899INT"
     },
     "published_claims": {
@@ -1798,7 +1807,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -1814,8 +1823,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB18",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB1899INT"
    },
    "official_current_at_build": true,
@@ -1923,8 +1932,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB19",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB1999INT"
     },
     "published_claims": {
@@ -1951,7 +1960,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -1967,8 +1976,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB19",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB1999INT"
    },
    "official_current_at_build": true,
@@ -2067,8 +2076,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB2",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB299INT"
     },
     "published_claims": {
@@ -2095,7 +2104,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -2111,8 +2120,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB2",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB299INT"
    },
    "official_current_at_build": true,
@@ -2210,8 +2219,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB20",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2099INT"
     },
     "published_claims": {
@@ -2242,7 +2251,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -2258,8 +2267,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB20",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2099INT"
    },
    "official_current_at_build": true,
@@ -2386,8 +2395,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB21",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2199INT"
     },
     "published_claims": {
@@ -2414,7 +2423,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -2430,8 +2439,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB21",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2199INT"
    },
    "official_current_at_build": true,
@@ -2528,8 +2537,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB22",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2299INT"
     },
     "published_claims": {
@@ -2556,7 +2565,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -2572,8 +2581,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB22",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2299INT"
    },
    "official_current_at_build": true,
@@ -2674,8 +2683,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB23",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2399INT"
     },
     "published_claims": {
@@ -2691,10 +2700,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
-    "stakeholder_lead_keys": [],
+    "stakeholder_lead_keys": [
+     "c11c2105b0956563b1af8b9f8c2c6262a63d29bcc0618f137d94630c1ff719ec"
+    ],
     "version": "20270AB2399INT"
    },
-   "evidence_fingerprint": "2cad566a557ebd25f3611894ffce7b0369a15e0a537469d71614a46a2c1dc793",
+   "evidence_fingerprint": "2616afba3f9af7e69fa9f0d6d1ab78fcba5de6356e32792ee294cb94390e859e",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2702,7 +2713,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -2723,8 +2734,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB23",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2399INT"
    },
    "official_current_at_build": true,
@@ -2757,9 +2768,45 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
-    "leads": [],
-    "scans": {},
+    "last_attempt": "2026-12-13",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB2399INT",
+      "first_seen": "2026-12-13",
+      "publisher": "Digital Democracy | CalMatters",
+      "query_group": "testimony",
+      "title": "AB 23: Counties: Los Angeles County Department of Public Health. - Digital Democracy | CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93TTdrU2t2dHFIaVp3LWdxQ3dyTTgwbEEzdFFveW51QUpfejJPaXdLWkJZSWNwcUlPaThUNmttbmRGSDJWdWNHQ0k1Qk5tbTYzdVVzUzlJQUg0LTliZExCVkE1bDY?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 23\" \"Schiavo\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2399INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 23\" \"Schiavo\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2399INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 1,
+      "query": "California \"AB 23\" \"Schiavo\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2399INT"
+     }
+    },
     "version": "20270AB2399INT"
    },
    "version": "20270AB2399INT"
@@ -2796,8 +2843,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB24",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2499INT"
     },
     "published_claims": {
@@ -2813,10 +2860,15 @@
      "supporters": []
     },
     "reviewed_articles": [],
-    "stakeholder_lead_keys": [],
+    "stakeholder_lead_keys": [
+     "0c2bfea0da5b56950b89fad7db876c79cc59ab92b9837bbd8ee41919e4a72072",
+     "20b1e2734dade6a53920257010529f7029abaa3d9b3b69872213c701180a84c4",
+     "24ad4d80d143bc1a27089e7888945628a290d361130ab001bee0f3e0b422d2f1",
+     "780e7ad8bd8c7b153b130c96bdb06d34a81815011e99554164d51795d30e160c"
+    ],
     "version": "20270AB2499INT"
    },
-   "evidence_fingerprint": "e37b214b65ece73aa4f01b9eeee34a97ec2bcd8cea153ec5e5f26a96c8e2f7e1",
+   "evidence_fingerprint": "a0525a40a228d03eb39ae15de09c4f01273085d73602f4148bf435caf7ab3149",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2824,7 +2876,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -2840,8 +2892,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB24",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2499INT"
    },
    "official_current_at_build": true,
@@ -2874,9 +2926,75 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
-    "leads": [],
-    "scans": {},
+    "last_attempt": "2026-12-13",
+    "leads": [
+     {
+      "date": "2026-12-11",
+      "discovered_version": "20270AB2499INT",
+      "first_seen": "2026-12-13",
+      "publisher": "JournalArta",
+      "query_group": "stakeholder",
+      "title": "California Wants State Monitors Inside Every Major AI Lab - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEwxNExPU3RaTzlpdHdNQTQ0dkFOY0pOZmhTT0NscFh3eFFfdmtCSGxwTEpZZndLX2VxUW5WMnFiampTWnZNdlVHZEdPdlJOeHBUSVFZSEpIbUc0Q2xremVTakJCU0w1dU5IUXMxLXJXLXlQVGk3MTVFYmFMUFJib0dNUkc2SUlYWFA3V3ljaGlXNFU?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-07",
+      "discovered_version": "20270AB2499INT",
+      "first_seen": "2026-12-13",
+      "publisher": "Common Dreams",
+      "query_group": "stakeholder",
+      "title": "California Moves to Rein In Runaway AI Development 'While There's Still Time' - Common Dreams",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wZEhVY2ZQOEZvUHEwWHFWc0hDUFBwTkQySWdTZDUzMDN0dTZZN3VoWTU5NmI1NXdzWjA5cFptTmpBZ2JNWVdOOHMzUFpXcVgySWNTb1Viak1FOFNva09Qa2hR?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-07",
+      "discovered_version": "20270AB2499INT",
+      "first_seen": "2026-12-13",
+      "publisher": "State of California - Department of Justice (.gov)",
+      "query_group": "official",
+      "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health - State of California - Department of Justice (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSV9aektWSEVLVEFVcUxLall2cmxleFpORWJyOUlIbFBwaEY5RERaS1lNNlVaemJ2QV9MSkhfWW5qU2lMRjg4d2c0R3hCVVJRa25WX0ZvY2k4X1VXVW9ER2phRlI2NkZURkR6TlVpV2tlMml4c1RDQ1pJNkdoX3ZsNm5aR0hfSDMzY29aZFdYUVNSa1o5c2RWdjhwQWRkNXprbExJTWlYSmZ6bkh5Mnd6SEFoZG5ZMWhHNmc?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB2499INT",
+      "first_seen": "2026-12-13",
+      "publisher": "MLQ.ai",
+      "query_group": "stakeholder",
+      "title": "Amodei welcomes California AI bills that would let the state halt models - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDRzMjZFRWl3cDBaZVVJSjZoaHNpNHNVTFRMU1QtX0NjNVlocy01TXRiTEE0N2Y3LUJQNzNsVHphcXJHY0lQRlY1MlZ4eHRNY3ZFdXpSNEd5dGhnTnNQcGlvNFd5ZWNJZ3ZWLURILUtPMWhjYkxLQnpMQ3pnQUpnRUg5ZjByemhVWk9RUGFuYVNMbkZLNF9YVEFka0hZemZTSmhfODVHVWhZSzQzRWZJM3ZMVF82Q1BrVzk2SXFIemxHel9nd3lPd0JjbHpYT2l2VW5FcWt3?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 1,
+      "query": "California \"AB 24\" \"Krell\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2499INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 3,
+      "query": "California \"AB 24\" \"Krell\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2499INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 24\" \"Krell\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2499INT"
+     }
+    },
     "version": "20270AB2499INT"
    },
    "version": "20270AB2499INT"
@@ -2939,8 +3057,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB25",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2599INT"
     },
     "published_claims": {
@@ -2956,10 +3074,14 @@
      "supporters": []
     },
     "reviewed_articles": [],
-    "stakeholder_lead_keys": [],
+    "stakeholder_lead_keys": [
+     "0525af373de15156ead720e2b1840529465a537054fe0c9794528568536aea6d",
+     "1e24719ec0210c6f18c16bb1cc2197444e15fa7345e6991bf6986550f5342e12",
+     "7dc90656d8458e8f96572faac8c5fe3fcc8ea06df2e13d9b1a8803ea5ae46c55"
+    ],
     "version": "20270AB2599INT"
    },
-   "evidence_fingerprint": "dc7f25b45b825241003d5eba559ecc4260e3a8ea95cbfdb47ed702dc2ab22f2f",
+   "evidence_fingerprint": "ec530c0b932a48c4ddbafdc969d078fa2c552d77136ac7e27bba589699b1e283",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -2967,7 +3089,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3008,8 +3130,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB25",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2599INT"
    },
    "official_current_at_build": true,
@@ -3042,9 +3164,65 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
-    "leads": [],
-    "scans": {},
+    "last_attempt": "2026-12-13",
+    "leads": [
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB2599INT",
+      "first_seen": "2026-12-13",
+      "publisher": "JournalArta",
+      "query_group": "stakeholder",
+      "title": "California Lawmakers Unveil AI Bills as Federal Draft Looms - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSTlfSUFidjZmeGlUcldoNHB0aElSaUtRTDRoMllJX1dNSlVwSUs1TExZUlNHQXdiQzl2VUI1Zk44aHA3Slc3OFdyN1ZlTVktOFVTd0o4SkZyT2lDVVRCcVp6Z3NCbXRKX2pqWEo1N29zYW9FX2JSdk1CYTE1eFU2MDZicXZ3ak1yREE1UEw3YU5nZVE?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB2599INT",
+      "first_seen": "2026-12-13",
+      "publisher": "Contra Costa News",
+      "query_group": "stakeholder",
+      "title": "Asm Chris Ward Introduces Day One Legislation Protect Californians in the Digital Age - Contra Costa News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGg3WmtHTUJRMEltQWl5bEtTWVAzV0Y1ZmZyQU50TC1kTmRuVzZ2bVJSTUg2V0dXWTdGV2todlJWbURRRkFyOG1HdHprU1U5VzRLS2dsdHlTS3R4V014akRMSXN1VkN0TUNKT2tMY0N2VGpTU09Xd1hGWXdnY1V0T1ZWVzZ5c2xlQUliTGFrQ196bUNGQU9HUC1UMDRsTkxSTy1uNm1iMi1VcDcyX1dsbUNFU3Vqc0RSMGpoLVJFOA?oc=5",
+      "verification": "unreviewed_lead"
+     },
+     {
+      "date": "2026-12-08",
+      "discovered_version": "20270AB2599INT",
+      "first_seen": "2026-12-13",
+      "publisher": "Digital Democracy | CalMatters",
+      "query_group": "testimony",
+      "title": "AB 25: Worker data: prohibitions: artificial intelligence. - Digital Democracy | CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90R055UkJmOGoyX1QydWo5cnkzMlp6V1ZkMDZUZ09qSE05N3U5U0hXTTNmWWQ0S2RLLTV1c2VjTTRKZ212eFVsdzEwWG9WLVNSWXlXVFNmdk9WeU92aEdYNlYwUmw?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 25\" \"Ward\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2599INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 2,
+      "query": "California \"AB 25\" \"Ward\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2599INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 1,
+      "query": "California \"AB 25\" \"Ward\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2599INT"
+     }
+    },
     "version": "20270AB2599INT"
    },
    "version": "20270AB2599INT"
@@ -3081,8 +3259,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB26",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2699INT"
     },
     "published_claims": {
@@ -3109,7 +3287,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3125,8 +3303,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB26",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2699INT"
    },
    "official_current_at_build": true,
@@ -3159,9 +3337,34 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
+    "last_attempt": "2026-12-13",
     "leads": [],
-    "scans": {},
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 26\" \"Krell\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2699INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 26\" \"Krell\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2699INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 26\" \"Krell\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2699INT"
+     }
+    },
     "version": "20270AB2699INT"
    },
    "version": "20270AB2699INT"
@@ -3197,8 +3400,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB28",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB2899INT"
     },
     "published_claims": {
@@ -3225,7 +3428,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3241,8 +3444,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB28",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB2899INT"
    },
    "official_current_at_build": true,
@@ -3275,9 +3478,34 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
+    "last_attempt": "2026-12-13",
     "leads": [],
-    "scans": {},
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 28\" \"Bonta\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB2899INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 28\" \"Bonta\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB2899INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 28\" \"Bonta\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB2899INT"
+     }
+    },
     "version": "20270AB2899INT"
    },
    "version": "20270AB2899INT"
@@ -3301,7 +3529,9 @@
       "economic security"
      ]
     },
-    "headline_keys": [],
+    "headline_keys": [
+     "california lawmaker revives state social housing push with ab 3 dosya haber"
+    ],
     "official": {
      "analyses": [],
      "analysis_committees": [],
@@ -3315,8 +3545,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB3",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB399INT"
     },
     "published_claims": {
@@ -3335,15 +3565,24 @@
     "stakeholder_lead_keys": [],
     "version": "20270AB399INT"
    },
-   "evidence_fingerprint": "23307a006b8bc8920c5ae5cda149a95c30a71ed0dfeab5a1c351b65381133726",
-   "headlines": [],
+   "evidence_fingerprint": "b4f979597c72a76bdbcf635c8f948d5acb96553c2073501ba02f46c77f1c38f7",
+   "headlines": [
+    {
+     "date": "2026-12-09",
+     "first_seen": "2026-12-13 06:12 PT",
+     "source": "Dosya Haber",
+     "title": "California Lawmaker Revives State Social Housing Push With AB 3",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVJmUUQ4bFNWdncwQl8zcXJJVWYzOVhYTlBzZU10XzFfcnl3T204TmwydWdnVVJZTFFsVF9aY2c5NFBYSUE1aklKZXlKcmZHVllEZ3U0WEZpLUFFVGJtNlVqWU8zdjJLT05rOEpRZG5IcGlObG5yWllKb0oxcFZwZWo2UVczeE1qNDAybmpmcWFNTGZaZ0tCNmpjaG9NZXJwSWZfX1RHenByUQ?oc=5",
+     "verification": "headline_candidate"
+    }
+   ],
    "news_scan": {
     "log": {
-     "articles": 0,
+     "articles": 1,
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3359,8 +3598,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB3",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB399INT"
    },
    "official_current_at_build": true,
@@ -3393,9 +3632,34 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
+    "last_attempt": "2026-12-13",
     "leads": [],
-    "scans": {},
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 3\" \"Lee\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB399INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 3\" \"Lee\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB399INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 3\" \"Lee\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB399INT"
+     }
+    },
     "version": "20270AB399INT"
    },
    "version": "20270AB399INT"
@@ -3432,8 +3696,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB31",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB3199INT"
     },
     "published_claims": {
@@ -3449,10 +3713,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
-    "stakeholder_lead_keys": [],
+    "stakeholder_lead_keys": [
+     "dc89af3c8ea9cbed615df614523fc2f1e10e28addb8b0c685bc5988fc3790fdb"
+    ],
     "version": "20270AB3199INT"
    },
-   "evidence_fingerprint": "57800dfe2912396cb5348c589d2e17ae6600f89a360743ffbdfb3c10a01262d5",
+   "evidence_fingerprint": "89cd334447414c0983ef026836fca5213da52421180cb5e41d7e61779b9a5291",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3460,7 +3726,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3476,8 +3742,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB31",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB3199INT"
    },
    "official_current_at_build": true,
@@ -3510,9 +3776,45 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
-    "leads": [],
-    "scans": {},
+    "last_attempt": "2026-12-13",
+    "leads": [
+     {
+      "date": "2026-12-07",
+      "discovered_version": "20270AB3199INT",
+      "first_seen": "2026-12-13",
+      "publisher": "Digital Democracy | CalMatters",
+      "query_group": "testimony",
+      "title": "AB 31: Misdemeanor diversion. - Digital Democracy | CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tMTRtT1BtN2hlLTlPME03aHNrWEtsR1Y4eDRTTWo4Z1ZRRVFNbW5rV2c3d3psZmdmc1ZFR284MVZodVVGZmstMTJ1ak1NOHFfRFBoeDVKWXFOMjZ2UlZjMUVTUlA?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 31\" \"Wilson\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB3199INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 31\" \"Wilson\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB3199INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 1,
+      "query": "California \"AB 31\" \"Wilson\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB3199INT"
+     }
+    },
     "version": "20270AB3199INT"
    },
    "version": "20270AB3199INT"
@@ -3548,8 +3850,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB32",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB3299INT"
     },
     "published_claims": {
@@ -3565,10 +3867,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
-    "stakeholder_lead_keys": [],
+    "stakeholder_lead_keys": [
+     "0ff79fcbb6bb92dd7ecbe3db4fbf28a351579d67d2effe1dd4147789a04e1fe5"
+    ],
     "version": "20270AB3299INT"
    },
-   "evidence_fingerprint": "18bdd5b205717e0d72ae2b94a56e401bbfc54a6b5a8572adff9313f79d684101",
+   "evidence_fingerprint": "3d2f6f1288c6b66be39a49a866aca55b8305994438b76ec953599451f29417ea",
    "headlines": [],
    "news_scan": {
     "log": {
@@ -3576,7 +3880,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3592,8 +3896,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB32",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB3299INT"
    },
    "official_current_at_build": true,
@@ -3626,9 +3930,43 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
-    "leads": [],
-    "scans": {},
+    "last_attempt": "2026-12-13",
+    "leads": [
+     {
+      "date": "2026-12-07",
+      "discovered_version": "20270AB3299INT",
+      "first_seen": "2026-12-13",
+      "publisher": "California State Portal | CA.gov",
+      "query_group": "official",
+      "title": "Senate Bill 237 Assessment - California State Portal | CA.gov",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTXFEVWNlYWNncmgydWZ2TDNEV1ZMaGpJQXF1WXpUVVJjRlh1bWY5U3NucFBTajdkZzJERjY4bC1fZE5UMnFHZ0tJRTl6RnZtRGJ1YlBWY0l5WDV6Yjd2REZ4akdYek1PM3FDMmM4UWM5VUhKaXdkeDFnbGlWblRXSVpCYmY4Zm9r?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 1,
+      "query": "California \"AB 32\" \"Schiavo\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB3299INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 32\" \"Schiavo\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB3299INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "error": "HTTPError",
+      "query": "California \"AB 32\" \"Schiavo\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "failed"
+     }
+    },
     "version": "20270AB3299INT"
    },
    "version": "20270AB3299INT"
@@ -3666,8 +4004,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB36",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB3699INT"
     },
     "published_claims": {
@@ -3694,7 +4032,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3710,8 +4048,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB36",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB3699INT"
    },
    "official_current_at_build": true,
@@ -3744,9 +4082,34 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
+    "last_attempt": "2026-12-13",
     "leads": [],
-    "scans": {},
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 36\" \"Lowenthal\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB3699INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 36\" \"Lowenthal\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB3699INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 36\" \"Lowenthal\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB3699INT"
+     }
+    },
     "version": "20270AB3699INT"
    },
    "version": "20270AB3699INT"
@@ -3785,8 +4148,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB37",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB3799INT"
     },
     "published_claims": {
@@ -3802,10 +4165,12 @@
      "supporters": []
     },
     "reviewed_articles": [],
-    "stakeholder_lead_keys": [],
+    "stakeholder_lead_keys": [
+     "8a54604a9efa45b1c11e53088eccb926091fc7cceac9e2fa4cf305159d342a23"
+    ],
     "version": "20270AB3799INT"
    },
-   "evidence_fingerprint": "b7d07e33eb536f6a013508fc23e6de35ff9547c456e153c69733672ab7bb9004",
+   "evidence_fingerprint": "4b42f32be47226b71c9747c3ef1036f9099cec8771e9d843568d2ca3ae092ba3",
    "headlines": [
     {
      "date": "2026-12-10",
@@ -3822,7 +4187,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3838,8 +4203,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB37",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB3799INT"
    },
    "official_current_at_build": true,
@@ -3872,9 +4237,45 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
-    "leads": [],
-    "scans": {},
+    "last_attempt": "2026-12-13",
+    "leads": [
+     {
+      "date": "2026-12-10",
+      "discovered_version": "20270AB3799INT",
+      "first_seen": "2026-12-13",
+      "publisher": "Oragark",
+      "query_group": "stakeholder",
+      "title": "Assemblymember Harabedian Introduces AB 37 to Create California Commission on MENA American Affairs - Oragark",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRFVoLW1UYzdfd1JWRlpXcTI1ekRrRWVwUDAwclNPYnlRQ0dORXpIcldNaDNRakFyQUlZREV5ZEtEY3F5UWgzTWxlbXI0b2xvY0ZxbzBDS3ZqM1M3eUNHeHo5YkdNWFRhbHRSWVliaUpZT1MybmJ1OG1ySkg3OTNGeGZQSWV0YWcxTFdnTVUwQm56YnVwTlBtY2tVcm1CcFNWd3dWVEZqUExwTF9DeHFYc1U3VTdBdkxUeFQ5REJ4VG5pQQ?oc=5",
+      "verification": "unreviewed_lead"
+     }
+    ],
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 37\" \"Harabedian\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB3799INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 1,
+      "query": "California \"AB 37\" \"Harabedian\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB3799INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 37\" \"Harabedian\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB3799INT"
+     }
+    },
     "version": "20270AB3799INT"
    },
    "version": "20270AB3799INT"
@@ -3911,8 +4312,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB39",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB3999INT"
     },
     "published_claims": {
@@ -3939,7 +4340,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -3955,8 +4356,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB39",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB3999INT"
    },
    "official_current_at_build": true,
@@ -3989,9 +4390,34 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
+    "last_attempt": "2026-12-13",
     "leads": [],
-    "scans": {},
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 39\" \"Haney\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB3999INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 39\" \"Haney\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB3999INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 39\" \"Haney\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB3999INT"
+     }
+    },
     "version": "20270AB3999INT"
    },
    "version": "20270AB3999INT"
@@ -4027,8 +4453,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB40",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB4099INT"
     },
     "published_claims": {
@@ -4055,7 +4481,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4071,8 +4497,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB40",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB4099INT"
    },
    "official_current_at_build": true,
@@ -4105,9 +4531,34 @@
    "reviewed_articles": [],
    "session": "2027–28",
    "stakeholder_discovery": {
-    "last_attempt": null,
+    "last_attempt": "2026-12-13",
     "leads": [],
-    "scans": {},
+    "scans": {
+     "official": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 40\" \"Calderon\" after:2026-12-01 (site:assembly.ca.gov OR site:senate.ca.gov OR site:ca.gov)",
+      "status": "completed",
+      "version": "20270AB4099INT"
+     },
+     "stakeholder": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 40\" \"Calderon\" after:2026-12-01 (sponsor OR sponsored OR supports OR opposition OR opposes OR coalition OR testimony)",
+      "status": "completed",
+      "version": "20270AB4099INT"
+     },
+     "testimony": {
+      "attempted_on": "2026-12-13",
+      "completed_on": "2026-12-13",
+      "count": 0,
+      "query": "California \"AB 40\" \"Calderon\" after:2026-12-01 site:calmatters.digitaldemocracy.org",
+      "status": "completed",
+      "version": "20270AB4099INT"
+     }
+    },
     "version": "20270AB4099INT"
    },
    "version": "20270AB4099INT"
@@ -4144,8 +4595,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB44",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB4499INT"
     },
     "published_claims": {
@@ -4172,7 +4623,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4188,8 +4639,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB44",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB4499INT"
    },
    "official_current_at_build": true,
@@ -4261,8 +4712,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB46",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB4699INT"
     },
     "published_claims": {
@@ -4289,7 +4740,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4305,8 +4756,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB46",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB4699INT"
    },
    "official_current_at_build": true,
@@ -4377,8 +4828,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB48",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB4899INT"
     },
     "published_claims": {
@@ -4405,7 +4856,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4421,8 +4872,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB48",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB4899INT"
    },
    "official_current_at_build": true,
@@ -4494,8 +4945,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB5",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB599INT"
     },
     "published_claims": {
@@ -4522,7 +4973,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4538,8 +4989,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB5",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB599INT"
    },
    "official_current_at_build": true,
@@ -4610,8 +5061,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB50",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB5099INT"
     },
     "published_claims": {
@@ -4638,7 +5089,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4654,8 +5105,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB50",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB5099INT"
    },
    "official_current_at_build": true,
@@ -4727,8 +5178,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB51",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB5199INT"
     },
     "published_claims": {
@@ -4755,7 +5206,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4771,8 +5222,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB51",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB5199INT"
    },
    "official_current_at_build": true,
@@ -4845,8 +5296,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB56",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB5699INT"
     },
     "published_claims": {
@@ -4877,7 +5328,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -4893,8 +5344,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB56",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB5699INT"
    },
    "official_current_at_build": true,
@@ -4957,6 +5408,7 @@
      ]
     },
     "headline_keys": [
+     "assemblymember bennett introduces ab 57 on statewide wildfire home hardening wisevoter",
      "assemblymember steve bennett introduces ab 57 to establish statewide california wildfire preparedness strategy edhat"
     ],
     "official": {
@@ -4972,8 +5424,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB57",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB5799INT"
     },
     "published_claims": {
@@ -4996,8 +5448,16 @@
     "stakeholder_lead_keys": [],
     "version": "20270AB5799INT"
    },
-   "evidence_fingerprint": "8251b332b47db28aebd0327ecb1ef44ea2f6bea17fd9554f678757a19a3f9c2a",
+   "evidence_fingerprint": "275dc581d45dcbcb70c08f92dcca400ce24c0fd6be9cb33b8057a0d97a7543a6",
    "headlines": [
+    {
+     "date": "2026-12-10",
+     "first_seen": "2026-12-13 06:12 PT",
+     "source": "Wisevoter",
+     "title": "Assemblymember Bennett Introduces AB 57 on Statewide Wildfire Home Hardening",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDNPRmswRHVvSzFOMDN2T3ZrSmNQVnk0X1NyeDZFM3UzRUdfUXhZX25YQ0NiLVExeTFtaDk2Qmo2LTVqUkZfcllVMmNpUmdGeUFnVEFTREluTDM3NHg0aWJBaFJKZVl3NGhIUTItbHA5bFFtZHFEZ1JndWNPczhFRWNRZnNIc1BPdGc?oc=5",
+     "verification": "headline_candidate"
+    },
     {
      "date": "2026-12-09",
      "first_seen": "2026-12-10 06:45 PT",
@@ -5009,11 +5469,11 @@
    ],
    "news_scan": {
     "log": {
-     "articles": 1,
+     "articles": 2,
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5029,8 +5489,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB57",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB5799INT"
    },
    "official_current_at_build": true,
@@ -5117,8 +5577,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB6",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB699INT"
     },
     "published_claims": {
@@ -5145,7 +5605,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5171,8 +5631,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB6",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB699INT"
    },
    "official_current_at_build": true,
@@ -5271,8 +5731,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB60",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB6099INT"
     },
     "published_claims": {
@@ -5303,7 +5763,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5344,8 +5804,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB60",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB6099INT"
    },
    "official_current_at_build": true,
@@ -5432,8 +5892,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB7",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB799INT"
     },
     "published_claims": {
@@ -5460,7 +5920,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5486,8 +5946,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB7",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB799INT"
    },
    "official_current_at_build": true,
@@ -5558,8 +6018,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB8",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270AB899INT"
     },
     "published_claims": {
@@ -5586,7 +6046,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5602,8 +6062,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB8",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270AB899INT"
    },
    "official_current_at_build": true,
@@ -5677,8 +6137,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB1",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB199INT"
     },
     "published_claims": {
@@ -5705,7 +6165,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5721,8 +6181,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB1",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB199INT"
    },
    "official_current_at_build": true,
@@ -5793,8 +6253,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB11",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB1199INT"
     },
     "published_claims": {
@@ -5821,7 +6281,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5837,8 +6297,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB11",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB1199INT"
    },
    "official_current_at_build": true,
@@ -5922,8 +6382,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB12",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB1299INT"
     },
     "published_claims": {
@@ -5950,7 +6410,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -5976,8 +6436,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB12",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB1299INT"
    },
    "official_current_at_build": true,
@@ -6048,8 +6508,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB13",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB1399INT"
     },
     "published_claims": {
@@ -6076,7 +6536,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6092,8 +6552,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB13",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB1399INT"
    },
    "official_current_at_build": true,
@@ -6165,8 +6625,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB15",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB1599INT"
     },
     "published_claims": {
@@ -6193,7 +6653,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6209,8 +6669,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB15",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB1599INT"
    },
    "official_current_at_build": true,
@@ -6292,8 +6752,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB18",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB1899INT"
     },
     "published_claims": {
@@ -6320,7 +6780,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6346,8 +6806,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB18",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB1899INT"
    },
    "official_current_at_build": true,
@@ -6419,8 +6879,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB19",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB1999INT"
     },
     "published_claims": {
@@ -6447,7 +6907,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6463,8 +6923,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB19",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB1999INT"
    },
    "official_current_at_build": true,
@@ -6539,8 +6999,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB20",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2099INT"
     },
     "published_claims": {
@@ -6576,7 +7036,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6592,8 +7052,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB20",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2099INT"
    },
    "official_current_at_build": true,
@@ -6665,8 +7125,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB21",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2199INT"
     },
     "published_claims": {
@@ -6693,7 +7153,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6709,8 +7169,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB21",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2199INT"
    },
    "official_current_at_build": true,
@@ -6787,8 +7247,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB23",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2399INT"
     },
     "published_claims": {
@@ -6815,7 +7275,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6836,8 +7296,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB23",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2399INT"
    },
    "official_current_at_build": true,
@@ -6908,8 +7368,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB24",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2499INT"
     },
     "published_claims": {
@@ -6936,7 +7396,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -6952,8 +7412,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB24",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2499INT"
    },
    "official_current_at_build": true,
@@ -7026,8 +7486,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB26",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2699INT"
     },
     "published_claims": {
@@ -7054,7 +7514,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7070,8 +7530,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB26",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2699INT"
    },
    "official_current_at_build": true,
@@ -7128,7 +7588,10 @@
       "ai"
      ]
     },
-    "headline_keys": [],
+    "headline_keys": [
+     "5 ai labs could face california compute caps under sb 27 fourweekmba",
+     "sb 27 explained how california could cap ai labs compute fourweekmba"
+    ],
     "official": {
      "analyses": [],
      "analysis_committees": [],
@@ -7142,8 +7605,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2799INT"
     },
     "published_claims": {
@@ -7162,15 +7625,32 @@
     "stakeholder_lead_keys": [],
     "version": "20270SB2799INT"
    },
-   "evidence_fingerprint": "911b35859a23259a59dddc15036ec6949a2deaa35be49cc8ac7ca8d1d2f0c5df",
-   "headlines": [],
+   "evidence_fingerprint": "813e9276e3453590a29ebc7bb4e71e80d0cb30b8cd0351a12b2f6385c6c1188c",
+   "headlines": [
+    {
+     "date": "2026-12-10",
+     "first_seen": "2026-12-13 06:12 PT",
+     "source": "FourWeekMBA",
+     "title": "SB 27 Explained: How California Could Cap AI Labs’ Compute",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdDN3hhQU81aFJhM3NJZmxOLWZpX2tidm95b21RWGs0MEVwMFVsZlFRTk5UQS1URlc0VllwblVTckd4SkRCaFVWZTdKbWd4WlVHLUJFdmh6clo3QzhoaUtlUW8yR1FnZHBFMktGRjlkUm9QV1lWeFZxZ0twbDVWWHJfUTZDOUgtOHFoOQ?oc=5",
+     "verification": "headline_candidate"
+    },
+    {
+     "date": "2026-12-10",
+     "first_seen": "2026-12-13 06:12 PT",
+     "source": "FourWeekMBA",
+     "title": "5 AI Labs Could Face California Compute Caps Under SB 27",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEdIYkhRcUVOaWRjYlFRU2p5TFJyTjk0RXFhTTFpMVlFNHUtSHA3T2Mxd2RXS2MwM0k3OExBRzI1Q2lDbFhWbVNDQndmdURxcy1SbFJCMnhuQ1ZvRVN0ZTRuUmE1UWFlV0xBLUF6ZTR4NWpRSU8wdG9zUW9qNXBLZmx1a1EwSTFOVHhMNg?oc=5",
+     "verification": "headline_candidate"
+    }
+   ],
    "news_scan": {
     "log": {
-     "articles": 0,
+     "articles": 2,
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7186,8 +7666,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2799INT"
    },
    "official_current_at_build": true,
@@ -7259,8 +7739,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB28",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2899INT"
     },
     "published_claims": {
@@ -7287,7 +7767,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7303,8 +7783,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB28",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2899INT"
    },
    "official_current_at_build": true,
@@ -7375,8 +7855,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB29",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB2999INT"
     },
     "published_claims": {
@@ -7403,7 +7883,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7419,8 +7899,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB29",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB2999INT"
    },
    "official_current_at_build": true,
@@ -7493,8 +7973,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB30",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB3099INT"
     },
     "published_claims": {
@@ -7521,7 +8001,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7537,8 +8017,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB30",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB3099INT"
    },
    "official_current_at_build": true,
@@ -7610,8 +8090,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB33",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB3399INT"
     },
     "published_claims": {
@@ -7638,7 +8118,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7654,8 +8134,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB33",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB3399INT"
    },
    "official_current_at_build": true,
@@ -7727,8 +8207,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB34",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB3499INT"
     },
     "published_claims": {
@@ -7755,7 +8235,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7771,8 +8251,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB34",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB3499INT"
    },
    "official_current_at_build": true,
@@ -7844,8 +8324,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB35",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB3599INT"
     },
     "published_claims": {
@@ -7872,7 +8352,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -7888,8 +8368,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB35",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB3599INT"
    },
    "official_current_at_build": true,
@@ -7962,8 +8442,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB36",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB3699INT"
     },
     "published_claims": {
@@ -7994,7 +8474,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8010,8 +8490,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB36",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB3699INT"
    },
    "official_current_at_build": true,
@@ -8089,8 +8569,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB38",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB3899INT"
     },
     "published_claims": {
@@ -8121,7 +8601,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8137,8 +8617,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB38",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB3899INT"
    },
    "official_current_at_build": true,
@@ -8214,8 +8694,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB39",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB3999INT"
     },
     "published_claims": {
@@ -8246,7 +8726,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8262,8 +8742,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB39",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB3999INT"
    },
    "official_current_at_build": true,
@@ -8395,8 +8875,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB4",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB499INT"
     },
     "published_claims": {
@@ -8423,7 +8903,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8494,8 +8974,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB4",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB499INT"
    },
    "official_current_at_build": true,
@@ -8553,7 +9033,9 @@
       "criminal justice"
      ]
     },
-    "headline_keys": [],
+    "headline_keys": [
+     "california senate bill 5 could drop legal blood alcohol limit for drivers to 0 05 krcr"
+    ],
     "official": {
      "analyses": [],
      "analysis_committees": [],
@@ -8577,8 +9059,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB5",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB599INT"
     },
     "published_claims": {
@@ -8597,15 +9079,24 @@
     "stakeholder_lead_keys": [],
     "version": "20270SB599INT"
    },
-   "evidence_fingerprint": "ce5cbeea313f12b3067a4b1989bf084c8df0dc4ee2a01b99f613385b127769c9",
-   "headlines": [],
+   "evidence_fingerprint": "4e2230f0ffecb96eafb3993382e215d12547a5edb9a915d6784deae8dab24e93",
+   "headlines": [
+    {
+     "date": "2026-12-12",
+     "first_seen": "2026-12-13 06:12 PT",
+     "source": "KRCR",
+     "title": "California Senate Bill 5 could drop legal blood alcohol limit for drivers to 0.05%",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcHNsVlh3THpJN0Zsenphd2FIUExiSE10Y250cGVfWUM3Z0x6eUdvOUowRG5DQVlRS1F2aFBKMWc4b1VJaHZUWENQT2dfTTk2Sll4bHFwTFJ4Ql9NVWZSZjFJT2VHbVJ1QXR3cXlKS3QtU3czY0RrXzlfV0lTalFreW4wWkRVcmNLQWUtVjhGQUFBSGxYUlNMVVQzRVJzRF81NV9wSFlZR3Q0MWd6MDdn?oc=5",
+     "verification": "headline_candidate"
+    }
+   ],
    "news_scan": {
     "log": {
-     "articles": 0,
+     "articles": 1,
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8631,8 +9122,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB5",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB599INT"
    },
    "official_current_at_build": true,
@@ -8703,8 +9194,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB6",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB699INT"
     },
     "published_claims": {
@@ -8731,7 +9222,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8747,8 +9238,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB6",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB699INT"
    },
    "official_current_at_build": true,
@@ -8821,8 +9312,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB8",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB899INT"
     },
     "published_claims": {
@@ -8849,7 +9340,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8865,8 +9356,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB8",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB899INT"
    },
    "official_current_at_build": true,
@@ -8939,8 +9430,8 @@
      "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB9",
      "current_location": null,
      "hearings": [],
-     "source_modified": "2026-12-10T12:20:10+00:00",
-     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+     "source_modified": "2026-12-13T12:20:08+00:00",
+     "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
      "version": "20270SB999INT"
     },
     "published_claims": {
@@ -8967,7 +9458,7 @@
      "failed": 0,
      "searches": 2
     },
-    "updated": "2026-12-10 06:45 PT",
+    "updated": "2026-12-13 06:12 PT",
     "usable": true
    },
    "official": {
@@ -8983,8 +9474,8 @@
     "bill_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB9",
     "current_location": null,
     "hearings": [],
-    "source_modified": "2026-12-10T12:20:10+00:00",
-    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Thu.zip",
+    "source_modified": "2026-12-13T12:20:08+00:00",
+    "source_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Sun.zip",
     "version": "20270SB999INT"
    },
    "official_current_at_build": true,
@@ -9025,15 +9516,15 @@
    "version": "20270SB999INT"
   }
  },
- "ingestion_date": "2026-12-10",
+ "ingestion_date": "2026-12-13",
  "input_hashes": {
-  "data.json": "bf609c1e3e163849d9b0df860bb9b07e146bdc6fa712a5e803217f32daece43a",
-  "news.json": "e6d096758e8f806f119ea697ec6dacab3f39d5c5c489d6aa3e0ecaa09b406241",
+  "data.json": "400aaf4924394d74a235c812e4eede7ee7c6651a753ea85f9717dbb7f076166b",
+  "news.json": "1fbd211b544a908eadebb320209b70d3e473996dfc3b4b248216de9fc742ada8",
   "news_intelligence.json": "824a6dd5501b755c0f0e584fb6992477b538f3603f98525cc87dbf62a1a67661",
-  "tracker/last_run.json": "9bd19c4230e835751678bf3172a1c23b46906fda8d851a9a7da556a7b58e7650",
-  "tracker/state.json": "cc16c51f63d56d7ca6a89d42b3d116a417a5b9f32804bebd939307a24484d2f9"
+  "tracker/last_run.json": "e0b38c2a96a4e3bfe9185be5c7f22d9e77d47edd26c1769ceb8455b784618768",
+  "tracker/state.json": "9904ef62b3e29a38b390ac3d6963933b2f132750890c368277607f9eee36a7c4"
  },
- "news_updated": "2026-12-10 06:45 PT",
+ "news_updated": "2026-12-13 06:12 PT",
  "official_current_count": 63,
  "qualification": "Mechanical evidence index; not new verified stakeholder positions.",
  "retained_inactive_count": 0,
@@ -9041,11 +9532,13 @@
  "review_ledger_hash": "a4da5feae640be02c50f85cfed07fc510d2f1929ee7538201477bc3185a3d841",
  "reviewed_news_updated": "2026-12-09",
  "schema": 1,
- "source_commit": "e02e4662e5882ecd1bd87681e2d3bf09b2e0ae24",
+ "source_commit": "d3b8f011aebb6f6e705fd38a7ac7ad43751b5d88",
  "stakeholder_discovery_stats": {
   "attempted_today": 12,
-  "failed_scans": 0,
-  "leads": 23
+  "failed_scans": 1,
+  "leads": 34
  },
- "warnings": []
+ "warnings": [
+  "Stakeholder search failures remain in the discovery records; prior leads retained"
+ ]
 }
