@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 06:08 PT",
+ "updated": "2026-12-13 06:12 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -24,7 +24,7 @@
    },
    {
     "title": "Asm Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlhqdVdoN1JONVBpVmJEYmNSbWRwdWR6QnZ0YmxvZ2JTWlljYS02aGRoTTdRWm1SNEFhU0RBcWc2eWpzdUE3S1d5TEZBZ0FnRGNTd1dBVUZfS2s0Nk9WeVo0cnI1MWN1bTBZQWJaMUFWeVlNYkVTcEs0Uk5sSTRVc2ZHbmdrM2tlWTFxR2lKNkwwRjJfZTQxbkt3bTY2Mmw0a1NWREJFRzcxaE8xMG1ya04tbGNnNHRINGt1b25QcTl2OWEzZkhwYkt6OVRXbTlPYk4wSQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmlJamUyeU9fNTFsUTh0U0Q5amhCRGFQaGd3QWRpbXNINEN5NFJiSzhZTFVncnhxMldFVGxHVWtjQTlnRS1TZU9KcDlwVnNXZzE1bEhGdVZzU1RtSzRndWxRSWVjN2RjbUEyUjdGaS1EWkNmZFJPRUd3UUxfSnhhZEtKYXRmT3VCVVc5SEpkaC1ON0s5ZEFpTGtINHJzd01UNW0xUnJwd1U1SENhWVlzMXU0d2NQMnZOSnJIY3F3aVlVU0Q0Sm9vVmR4YUV1MFU?oc=5",
     "source": "Contra Costa News",
     "date": "2026-12-08"
    }
@@ -124,7 +124,7 @@
     "title": "Assemblymember Steve Bennett Introduces AB 57 to Establish Statewide California Wildfire Preparedness Strategy",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlY5MHN2cjhoTmFfU3lKNy1aT3pDY3k3NVpJdWJ2anlnX1dIaVRQcVlpOFIzU1pLWWo3NnNWUTJVaDY0S3JkSjAwc0llMExxVnAzelh3TEJSbjYwaFBDRy1idDR4bGV1ODJ0TmxXeWVXOVMxRkVoMXE1UTdKUGUtdDJSX1JxVnhURktNQUIxNFNsNUlEb0pFdUtOckpzYUJ5bktqMXhQeWZGQQ?oc=5",
     "source": "edhat",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    }
   ],
   "ab60": [],
@@ -451,9 +451,27 @@
  },
  "context": [
   {
+   "title": "California gets first net-zero behavioral health campus",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkFteGNyMHVHcHJRUVA2V0JuSklkMjVBQjZIOVowcTVYSkxxMFVnOVhiYUhJQzlZLVlOTmdpYkNOM1N1bWZLeEpXVE81M3pmY1RRa0NUVGhiUUJzTnFNcGJ1ZlRVdEYzaGhNOEJVd1oyQ0V4VGlTVDlsWFlJeUg1VDU1RjFjajZuUlBEeTctRnZLekg3OEpwWDNR?oc=5",
+   "source": "The Construction Specifier",
+   "date": "2026-12-12",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "California's Lake County Fills Mental Health Jobs by Training Peers in Recovery Amid a Severe Provider Shortage",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazJsNElpSEw1MWdGT2FYRHl5YmFSM3dYVmg2N3V6LVJJVVd4Mzl2SS1DWEtHMWxram15Tnh6TklMUVBvQkNBZDFDQXlqWGE0NTRSN29TM05BWVI1bE9XajZsLTlQTGZWaGdXVmFLd19JaGZpZENUZXRyZE5pUjVWR184Rkd2SkIzb0JWbk9LT2Z6elAwVTJJbTRnYzJ5S0VxQUprd2VHWHNKQmdPa0JVbC1hbGZrakdtcWZxQU5JZHZDV3RHNU5INDBtNk5GRGNvaEE?oc=5",
    "source": "inkl",
+   "date": "2026-12-10",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Merakey to Close 4 California Locations, Layoffs Begin",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVd0QTRvcm5zTFdLQWVaZ3A0bWotUDlDTXVNYnRTZHI0SDVYSWVkaTd1Ui14TGE1OUJBYXhqRFlOeV85T0VmSm0zZllrTmc2R0FqcGhwdkZ3QXc4SjMxVWFPUFJnUFRlaGtHOXdiY2tkb09DdERDclowanNmQW9OYm1aMzA2VmFXeERYSnREano1dw?oc=5",
+   "source": "Behavioral Health Business",
    "date": "2026-12-10",
    "category": "care",
    "kind": "context",
@@ -505,6 +523,15 @@
    "verification": "headline"
   },
   {
+   "title": "California Risks Losing Thousands of Homeless Housing Units, Report Says",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakhIZ3NrYW5iYXFMS2VOWXozaXZVM3VOZ1dMU3VST3hMdk0zZHF4Z19xR2hHc0xGTUpLV2l2a1VUaGlJM2xsRmhCblFVdTJ5LUpMZ2FZVENlSm1JZXJScGhTZklxYzN5Z2FBV3JiNUdQbWR5VVpybGM1OWFsS0FpRkFqUDZqOURkMVhRVXNST081WmJCRlNzWVJNYlo0WWs?oc=5",
+   "source": "Capital & Main",
+   "date": "2026-12-10",
+   "category": "social",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "Uncovering California’s long-hidden population of homeless youth",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRG51a0huTlpyeGhEek5OQVNuWWQ5SWJWeU1BSEFYMjVLLTBJSWpJZ1RXYlh1OVBxdlFmNHZiMmZEMWZnUXVmOGxnR011akQtbnlPcHJWeDlNTGg0R2xQdVpRRl9fbnFzUUdyS0JJR2R2ZUFHczl6Ylh1Qk54UGhsZXBUc1VkNWNmVUgzMHBSTnlWQ1Fvd2Y4dVZhNmNSc3l0bzRZZXlub1hMNTZwcjFGaEdjRm9ZQ0RKTWRkbg?oc=5",
    "source": "UC Berkeley School of Public Health",
@@ -550,6 +577,15 @@
    "verification": "headline"
   },
   {
+   "title": "Innovation Is Helping to Ease California’s Shortage of Mental Health Workers. 5 Things to Know",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnY0eXBkTE9PcExnZWFEU2VRQlo0Skx3ZUFNb01meVlyc28taHFidnplbko4THE1VGE5Z05jRF9XejJoaHNIdkVxVjBCLVVVWTh0Y015Z25xeFpXUG13Z20taVBKUXQ0WThYNEo0S0laLTdEcmpSUmwwWGdoRGpQQmZsUmFuU0tFSHhTLVVoQTB1dXQxUDk3ODR3?oc=5",
+   "source": "MindSite News",
+   "date": "2026-12-08",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "California Assemblymember introduces AI Safety Bill",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51aTVnczQxU0Y1Ti1nb1k0MHZuZktUS09PVkgtbWtncVE4SnJnWVIyNVUwRTZBMEdkTGhTc0wxcUtSdjNadmlRakpoMG5zTXdpMDd1d2ljQ0Z5VE1oNTJWazJSVTFpVU1ZeHVCcmlVaw?oc=5",
    "source": "Digital Watch Observatory",
@@ -577,29 +613,11 @@
    "verification": "headline"
   },
   {
-   "title": "‘I Was in Fear’: Why Maternal Mental Health Screenings Aren’t Working for Many California Moms",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTd3NDExQ0tTWnNyZ00xN09ZcjJmLUFJZU1sUHExbUJ5M3FQdDZQS21FQXZRNGNjZ3ZXZF81ZEk4YTJacmJDZWdxdVc4WjcwV1U1LW5Jd0pvaGtEaE84ZkdJQjNKS1NQUkw2UnRWWW5GUFV5MHZrZDY3S1BlTXVzcWJiMW16elBsUE8tb2VTOFlLRUpCWHZKRmRWWk9ISmppV3ZBY1Y0MC1iX19SRGltQVYwY2lkSWYzbFRkWkRyUjY3NXM?oc=5",
-   "source": "KQED",
-   "date": "2026-12-06",
-   "category": "care",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
    "title": "Gavin Newsom took on homelessness. As he exits, California’s crisis remains.",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXV6cDFSTnJmV3hSQjFiQTRkR0lOZlkzdnFTQXZBX05qak5ON1lkR3hxZ0xaTkVZMWlxRWcxbnRjdFBJRERFaGl5ckNuRjJKMWYtbjZvckNyRW9OdnNMUWdFdjAzTmRQUUw2ZzlpYVU2ZUlsOUZaQkVieWlIR1BpeE5XQXFCcU9fU3JFRHV4UUlFQkpfaFhXUzVuUUJTb2RyR2NFeEk2d0E0M0VtQm1HWUYxTDdaRUdMZmduM0VNdk1vWkxjTk03a1NUNmhNVFVYcnJlWU5OOA?oc=5",
    "source": "Daily Kos",
    "date": "2026-12-05",
    "category": "social",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "Orange County youth mental health shelters face closure over funding gap, Waymakers says",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdk5YUndfRHFBZjd0MXZPUXFrYWRBM1o2SGc2Z0h0VVlKZURkTlFQb2hnb1gzdlE5UU5nM0hqZEZDdGNBNGlOQThiekdhN3ZHdmVLTGRhWko4U3g3aTlQNk16M05wRnI0VS1GMnhPckgyTGVhTnVoZVdfbVpHY3FBQmN6M25WeUVzUUVpUFp4aGZud1QwUEtqY3hBZThTODZNSF8xLXRWN1I0NzZ2aHhqenJRNGZldw?oc=5",
-   "source": "ABC7 Los Angeles",
-   "date": "2026-12-04",
-   "category": "care",
    "kind": "context",
    "verification": "headline"
   },
@@ -613,11 +631,11 @@
    "verification": "headline"
   },
   {
-   "title": "Newsom still has time to address California’s psychiatric bed shortage",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnlOUXlxUFNDVG9qN09WQ2xldGVhZXl3NXk5VU1SazZqYU1wbWktRzRhOURrN0lyNEo4RmFQX1VJSXZNdzZIZldPd2x1ekZBdEl5TXpUWHlaRk1PS0Y0aDduYXFfSF9vOVJMdmF5aXJKSWFPY0VULWhkdW8zclhfNF9ZNW9uOUwxb2FaUy0yRTgzdkRId0hFcjBtN04?oc=5",
-   "source": "Capitol Weekly",
-   "date": "2026-11-27",
-   "category": "care",
+   "title": "California Medical Transportation Association announces Medi-Cal changes",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMy1pU2N6aG9OVDdMMHpNVnJDUkgtQlkyS1M3aE9JTE14bFlZOWF2ODVRVDJ2M0h6Xy01c2xEYUxLQTZ6TzAtVlJNeTZ2NVFteThOS1BGZGd5Yy1vVE1IUkRpZjlBVXpqX0pGSC12dHdJWW1ZZS1KZ2FXM3lBT0tJQ2lSQTJKUk9wN3RHM2dfZm5rQ0V2SWF1dEkyYUJadXlj?oc=5",
+   "source": "Lassen County News",
+   "date": "2026-11-26",
+   "category": "access",
    "kind": "context",
    "verification": "headline"
   },
@@ -643,6 +661,6 @@
  "context_log": {
   "searches": 7,
   "failed": [],
-  "articles": 21
+  "articles": 23
  }
 }
