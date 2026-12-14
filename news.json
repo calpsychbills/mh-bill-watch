@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 06:12 PT",
+ "updated": "2026-12-14 06:45 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -33,6 +33,12 @@
   "sb13": [],
   "sb6": [],
   "sb27": [
+   {
+    "title": "California AI Bill SB 27: What It Would Require",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDdKZHVlZHIteWlvcU5DV1BiUW9QckJPeC0yNzYxb1JkM0dIM0JjNXhqd2hZUzA3dlA1cXh3aXQxOGk3YWNFN1Y3Nm41R2Z2cXZLem1YMG8ySzJDVk5udm50YTFFYkVWNGtPYnotSGgtdnRYaU1LT3g3SmxjdVNzS0QzNGVCR3RIN1c2am83SUU2eVZzTEE?oc=5",
+    "source": "NeoTeo",
+    "date": "2026-12-14"
+   },
    {
     "title": "SB 27 Explained: How California Could Cap AI Labs’ Compute",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdDN3hhQU81aFJhM3NJZmxOLWZpX2tidm95b21RWGs0MEVwMFVsZlFRTk5UQS1URlc0VllwblVTckd4SkRCaFVWZTdKbWd4WlVHLUJFdmh6clo3QzhoaUtlUW8yR1FnZHBFMktGRjlkUm9QV1lWeFZxZ0twbDVWWHJfUTZDOUgtOHFoOQ?oc=5",
@@ -115,15 +121,15 @@
   "ab56": [],
   "ab57": [
    {
-    "title": "Assemblymember Bennett Introduces AB 57 on Statewide Wildfire Home Hardening",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDNPRmswRHVvSzFOMDN2T3ZrSmNQVnk0X1NyeDZFM3UzRUdfUXhZX25YQ0NiLVExeTFtaDk2Qmo2LTVqUkZfcllVMmNpUmdGeUFnVEFTREluTDM3NHg0aWJBaFJKZVl3NGhIUTItbHA5bFFtZHFEZ1JndWNPczhFRWNRZnNIc1BPdGc?oc=5",
-    "source": "Wisevoter",
-    "date": "2026-12-10"
-   },
-   {
     "title": "Assemblymember Steve Bennett Introduces AB 57 to Establish Statewide California Wildfire Preparedness Strategy",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlY5MHN2cjhoTmFfU3lKNy1aT3pDY3k3NVpJdWJ2anlnX1dIaVRQcVlpOFIzU1pLWWo3NnNWUTJVaDY0S3JkSjAwc0llMExxVnAzelh3TEJSbjYwaFBDRy1idDR4bGV1ODJ0TmxXeWVXOVMxRkVoMXE1UTdKUGUtdDJSX1JxVnhURktNQUIxNFNsNUlEb0pFdUtOckpzYUJ5bktqMXhQeWZGQQ?oc=5",
     "source": "edhat",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Assemblymember Bennett Introduces AB 57 on Statewide Wildfire Home Hardening",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDNPRmswRHVvSzFOMDN2T3ZrSmNQVnk0X1NyeDZFM3UzRUdfUXhZX25YQ0NiLVExeTFtaDk2Qmo2LTVqUkZfcllVMmNpUmdGeUFnVEFTREluTDM3NHg0aWJBaFJKZVl3NGhIUTItbHA5bFFtZHFEZ1JndWNPczhFRWNRZnNIc1BPdGc?oc=5",
+    "source": "Wisevoter",
     "date": "2026-12-10"
    }
   ],
@@ -224,7 +230,7 @@
    "failed": 0
   },
   "sb27": {
-   "articles": 2,
+   "articles": 3,
    "searches": 2,
    "failed": 0
   },
@@ -451,6 +457,15 @@
  },
  "context": [
   {
+   "title": "Proposed California bills target licence plate reader data misuse and surveillance deployment",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFRBdEtIQ3Vmdkhvb1lDa0ZDRnBMVS1ObTV1bUxkcTZ5SHJ4WTNmT1E1eUt0bXRpUlFIaVhyakpTd1VSU0xDbURTWklXVXRvMURRSG4tOWhGT1paZ1loQTRieHlPNldtYmlXS0trNktqWU1wWUJ1czNGckpyRExyWQ?oc=5",
+   "source": "Digital Watch Observatory",
+   "date": "2026-12-13",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "California gets first net-zero behavioral health campus",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkFteGNyMHVHcHJRUVA2V0JuSklkMjVBQjZIOVowcTVYSkxxMFVnOVhiYUhJQzlZLVlOTmdpYkNOM1N1bWZLeEpXVE81M3pmY1RRa0NUVGhiUUJzTnFNcGJ1ZlRVdEYzaGhNOEJVd1oyQ0V4VGlTVDlsWFlJeUg1VDU1RjFjajZuUlBEeTctRnZLekg3OEpwWDNR?oc=5",
    "source": "The Construction Specifier",
@@ -636,15 +651,6 @@
    "source": "Lassen County News",
    "date": "2026-11-26",
    "category": "access",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California Enacts New Safeguards For Clinical AI And Health Care Chatbot Privacy",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPam5tcGVXTUJxcTZBV21oa29LcGlITFZ2S1AwS2hNcXZ4WnpvQ2RDOURJYjEtTnItaDZPeTN6TmR2bnlWeG9kck1aTWZrWDBaLWlYeGNDeFRvbTFwdWxWeUNTX0JqU0FKWFdKYmFwTUlzTWRZZzV6dUlqZGhkcGRoR0NjRzZZRDd6dTN0RlhnZkVlVERrN1FVR2JxLW9SV0tJWUhYcGxOc3otTDlPbVBsT3NvZHM5T2hybjAyTXpXaHE0UHJOWUx3NTBRZVZCaGJaUkIxVlB0TkU5VmlpSHpQdmNCNXI5TXFQUE00MS1XcGF0UEpSbUZPai1FUks?oc=5",
-   "source": "Legal 500",
-   "date": "2026-11-25",
-   "category": "technology",
    "kind": "context",
    "verification": "headline"
   },
