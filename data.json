@@ -2231,6 +2231,367 @@
    "updatedAt": "2026-12-09",
    "changeNote": "Added after review of the introduced Legislative Counsel digest.",
    "leginfoId": "202720280SB39"
+  },
+  {
+   "id": "ab63",
+   "number": "AB 63",
+   "title": "Black Health and Human Services Navigator certification",
+   "author": "Asm. Jackson",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "workforce",
+    "health equity",
+    "access"
+   ],
+   "overview": "Would require HCAI to develop criteria and specialized training for a navigator certification and publish certification and employment data at least annually, subject to appropriation.",
+   "psychImpact": "Potentially improves referral and navigation partnerships, but does not establish psychologist licensure or reimbursement changes.",
+   "otherMhImpact": "Navigator training and connections to services may affect access for underserved communities.",
+   "mhImpact": "Could support access to health and human services; actual effects depend on implementation.",
+   "healthImpact": "HCAI would develop criteria and monitor employment, subject to funding.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB63"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB63"
+  },
+  {
+   "id": "ab65",
+   "number": "AB 65",
+   "title": "Early release and SVP residential placement (intent bill)",
+   "author": "Asm. DeMaio",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "forensic",
+    "SVP",
+    "criminal justice"
+   ],
+   "overview": "Expresses intent to propose repeal of certain Proposition 57 provisions and prohibit placement of sexually violent predators in residential communities. No operative changes are yet specified.",
+   "psychImpact": "Forensic psychologists may be affected by future changes to conditional release evaluation and placement; no current duties change.",
+   "otherMhImpact": "Could affect forensic treatment, supervision and discharge planning if substantive provisions follow.",
+   "mhImpact": "Potential implications for community safety, reintegration and access to treatment require review of future text.",
+   "healthImpact": "Future placement and correctional policy could affect public agencies and providers.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB65"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB65"
+  },
+  {
+   "id": "ab66",
+   "number": "AB 66",
+   "title": "Public assistance eligibility and homelessness program requirements (intent bill)",
+   "author": "Asm. DeMaio",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "homelessness",
+    "substance use",
+    "mental health",
+    "public assistance"
+   ],
+   "overview": "Expresses intent to impose work and citizenship requirements for public assistance and allow homelessness programs to establish substance abuse and mental health requirements. The introduced digest does not specify operative criteria.",
+   "psychImpact": "Future provisions could affect patients' eligibility, treatment engagement and housing stability; no new clinical obligation is specified.",
+   "otherMhImpact": "Could affect homelessness service providers and coordination with behavioral health.",
+   "mhImpact": "Potential effects on access and continuity of support are uncertain pending operative language.",
+   "healthImpact": "Future eligibility and program requirements could affect safety-net service delivery.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB66"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB66"
+  },
+  {
+   "id": "ab69",
+   "number": "AB 69",
+   "title": "Housing development approval and local authority (intent bill)",
+   "author": "Asm. DeMaio",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "housing",
+    "homelessness"
+   ],
+   "overview": "Expresses intent to repeal specified housing approval, density, transit-oriented development and environmental review provisions and restore local land-use authority.",
+   "psychImpact": "Indirect relevance through housing availability and stability; no clinical or payment changes specified.",
+   "otherMhImpact": "Housing access may affect case management and community mental health.",
+   "mhImpact": "Housing insecurity is relevant to wellbeing; direction and magnitude of effects are not established.",
+   "healthImpact": "Future land-use legislation could affect housing supply and local approval processes.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB69"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB69"
+  },
+  {
+   "id": "ab70",
+   "number": "AB 70",
+   "title": "Support for homelessness service providers (intent bill)",
+   "author": "Asm. Caloza",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Medium",
+   "topics": [
+    "homelessness",
+    "access",
+    "community care"
+   ],
+   "overview": "Expresses intent to enact legislation concerning resources and support for providers serving people experiencing homelessness.",
+   "psychImpact": "Possible implications for outreach, integrated care and referral relationships; no funding or clinical requirements are specified.",
+   "otherMhImpact": "May affect community behavioral health and homelessness service provider coordination.",
+   "mhImpact": "Future provider support could influence continuity of services for people experiencing homelessness.",
+   "healthImpact": "Implementation details and funding remain unspecified.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB70"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB70"
+  },
+  {
+   "id": "ab74",
+   "number": "AB 74",
+   "title": "Civic education and democratic engagement",
+   "author": "Asm. Jackson",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "schools",
+    "belonging",
+    "education"
+   ],
+   "overview": "Would require consideration of developmentally appropriate annual lessons on civic engagement, civic discord and democratic institutions during the next history-social science framework revision on or after January 1, 2028.",
+   "psychImpact": "Indirect relevance to developmental and school psychology; no clinical or credentialing change.",
+   "otherMhImpact": "May inform school environments and engagement, without requiring mental health services.",
+   "mhImpact": "Potential connection to belonging and constructive civic participation is indirect and not established by the bill.",
+   "healthImpact": "Would change curriculum framework consideration rather than health care delivery.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB74"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB74"
+  },
+  {
+   "id": "ab78",
+   "number": "AB 78",
+   "title": "Surveillance pricing (intent bill)",
+   "author": "Asm. Ward",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "privacy",
+    "surveillance",
+    "technology",
+    "consumer protection"
+   ],
+   "overview": "Expresses intent to prohibit surveillance pricing and makes related findings and declarations. Operative restrictions are not yet specified.",
+   "psychImpact": "Indirect relevance through personal data protection and financial vulnerability; no clinical duties change.",
+   "otherMhImpact": "Potential privacy and affordability implications for clients and communities.",
+   "mhImpact": "Personal-data-based pricing may affect financial security; actual effects depend on future provisions.",
+   "healthImpact": "Future consumer protection requirements may affect businesses; health-sector scope is unspecified.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB78"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB78"
+  },
+  {
+   "id": "ab79",
+   "number": "AB 79",
+   "title": "High-risk automated decision systems: inventory reporting",
+   "author": "Asm. Ward",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "ai",
+    "technology",
+    "accountability"
+   ],
+   "overview": "Would extend annual reporting on the state high-risk automated decision systems inventory from the existing 2029 sunset until January 1, 2034.",
+   "psychImpact": "Indirect relevance if state automated systems affect health or benefit decisions; no clinical AI rules are added by this digest.",
+   "otherMhImpact": "Continued transparency may be relevant to public behavioral health systems using automated decisions.",
+   "mhImpact": "Reporting may support accountability; effects on individuals are not established.",
+   "healthImpact": "Extends existing state reporting rather than creating new substantive clinical standards.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB79"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB79"
+  },
+  {
+   "id": "ab82",
+   "number": "AB 82",
+   "title": "Health coverage: colorectal cancer screening",
+   "author": "Asm. Aguiar-Curry",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "insurance",
+    "preventive care",
+    "behavioral medicine"
+   ],
+   "overview": "Would expand specified no-cost colorectal cancer screening coverage to FDA-approved tests included in current American Cancer Society guidelines.",
+   "psychImpact": "Indirect relevance for health psychologists working on preventive care and screening barriers; no behavioral health benefit changes.",
+   "otherMhImpact": "Could affect interprofessional preventive care, not mental health treatment coverage directly.",
+   "mhImpact": "May reduce certain screening cost barriers; psychological outcomes are not established.",
+   "healthImpact": "Would expand specified preventive screening coverage obligations.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB82"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280AB82"
+  },
+  {
+   "id": "sb40",
+   "number": "SB 40",
+   "title": "Connected consumer products (intent bill)",
+   "author": "Sen. Weber Pierson",
+   "session": "2027–28",
+   "status": "Introduced",
+   "stage": 1,
+   "nextStep": "Await committee referral and any amendments; confirm timing on the official bill page.",
+   "psychImpactLevel": "Low",
+   "topics": [
+    "technology",
+    "privacy",
+    "consumer protection"
+   ],
+   "overview": "Expresses intent to enact subsequent legislation relating to connected consumer products, against a background of existing connected-device security requirements.",
+   "psychImpact": "Potential relevance to privacy of connected technologies used by patients; the current intent language does not establish clinical requirements.",
+   "otherMhImpact": "Possible implications for digital privacy and safety depend on future text.",
+   "mhImpact": "No specific mental health effect can yet be determined.",
+   "healthImpact": "No operative change to connected-device requirements is specified.",
+   "supporters": [],
+   "opponents": [],
+   "actions": [
+    "Monitor official bill history and amendments.",
+    "Do not infer stakeholder positions from the introduced digest."
+   ],
+   "sources": [
+    {
+     "label": "Official bill page (LegInfo)",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB40"
+    }
+   ],
+   "updatedAt": "2026-12-14",
+   "changeNote": "Proposed addition based on introduced official-ingestion digest; full text and stakeholder positions not independently verified.",
+   "leginfoId": "202720280SB40"
   }
  ],
  "leaders": [
@@ -2358,9 +2719,70 @@
   {
    "date": "2026-12-14",
    "dateLabel": "Monday, Dec. 14, 2026",
-   "headline": "No new action on tracked bills",
-   "summary": "Official legislative records show no new action on tracked bills since the last update. New bills are being reviewed for the tracker.",
-   "items": [],
+   "headline": "Editorial review: 10 proposed additions",
+   "summary": "No new action on previously tracked bills was reported by official ingestion. Review of 23 introduced Legislative Counsel digests proposes 10 additions and 13 exclusions under the inclusion rules. Direct bill pages were not independently retrieved.",
+   "items": [
+    {
+     "billId": "ab63",
+     "number": "AB 63",
+     "title": "Added to tracker",
+     "text": "Black Health and Human Services Navigator certification — Workforce navigation and access for underserved populations."
+    },
+    {
+     "billId": "ab65",
+     "number": "AB 65",
+     "title": "Added to tracker",
+     "text": "Early release and SVP residential placement (intent bill) — Explicit SVP conditional release and forensic system relevance."
+    },
+    {
+     "billId": "ab66",
+     "number": "AB 66",
+     "title": "Added to tracker",
+     "text": "Public assistance eligibility and homelessness program requirements (intent bill) — Direct mental health and substance use requirements in homelessness programs; public assistance access."
+    },
+    {
+     "billId": "ab69",
+     "number": "AB 69",
+     "title": "Added to tracker",
+     "text": "Housing development approval and local authority (intent bill) — Close call: broad housing availability and affordability implications, not merely a dimensional zoning adjustment."
+    },
+    {
+     "billId": "ab70",
+     "number": "AB 70",
+     "title": "Added to tracker",
+     "text": "Support for homelessness service providers (intent bill) — Homelessness provider resources and potential behavioral health access."
+    },
+    {
+     "billId": "ab74",
+     "number": "AB 74",
+     "title": "Added to tracker",
+     "text": "Civic education and democratic engagement — Close call: developmental learning, civic participation and belonging."
+    },
+    {
+     "billId": "ab78",
+     "number": "AB 78",
+     "title": "Added to tracker",
+     "text": "Surveillance pricing (intent bill) — Surveillance and personal-data privacy are explicitly within inclusion policy."
+    },
+    {
+     "billId": "ab79",
+     "number": "AB 79",
+     "title": "Added to tracker",
+     "text": "High-risk automated decision systems: inventory reporting — AI governance and accountability, specifically continued high-risk system reporting."
+    },
+    {
+     "billId": "ab82",
+     "number": "AB 82",
+     "title": "Added to tracker",
+     "text": "Health coverage: colorectal cancer screening — Close call: substantive preventive care access expansion rather than merely insurance administration."
+    },
+    {
+     "billId": "sb40",
+     "number": "SB 40",
+     "title": "Added to tracker",
+     "text": "Connected consumer products (intent bill) — Close call: connected-device security and potential personal-data protection; scope not yet defined."
+    }
+   ],
    "next": [
     "Jan. 1, 2027: most 2026 laws take effect, including AB 1979, AB 2011 and SB 934",
     "Jan. 4, 2027: the Legislature reconvenes and Governor-elect Becerra is sworn in",
