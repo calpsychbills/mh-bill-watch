@@ -1,8 +1,8 @@
-# Bill Watch tasks for 2026-12-14
+# Bill Watch tasks for 2026-12-15
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
-## B. Candidate bills to triage (23 of 23 pending, highest-scoring first)
+## B. Candidate bills to triage (30 of 30 pending, highest-scoring first)
 
 Every new bill is listed here, so many will be off-topic. For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read it first, including its calibration examples: they are the site owner's own decisions. Mental health is read broadly there (care, AI and technology, the legal system, and people's safety, rights, belonging and basic security). When unsure, include and rate Low.
 
@@ -40,6 +40,16 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 
 > Existing law establishes the Department of Technology within the Government Operations Agency and requires the Director of Technology to supervise the Department of Technology and report directly to the Governor on issues relating to information technology.Existing law requires the department, in coordination with other interagency bodies, to conduct, on or before September 1, 2024, a comprehensive inventory of all high-risk automated decision systems, as defined, that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, state agencies, as defined. Existing law requires the comprehensive inventory to include a description of, among other things, the categories of data and personal information the automated decision system uses to make its decisions. On or before January 1, 2025, and annually thereafter, existing law requires the department to submit a report of the above-described comprehensive inventory to specified committees of the Legislature. Existing law makes this reporting requirement inoperative on January 1, 2029.This bill would, instead, require the department to submit the above-described report annually until January 1, 2034, as provided.
 
+### AB 86 — Medi-Cal eligibility: assets or resources.
+- leginfoId: `202720280AB86` · suggested id: `ab86` · session: 2027–28
+- version: `20270AB8699INT`
+- lead author: Asm. Schiavo
+- status: Introduced (stage 1) · matcher score 3.0 (medium) · suggested topics: maternal mental health
+- why flagged: 'postpartum|perinatal|maternal mental' in body
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB86
+
+> Existing law establishes the Medi-Cal program, which is administered by the State Department of Health Care Services and under which qualified low-income individuals receive health care services. The Medi-Cal program is in part governed by, and funded pursuant to, federal Medicaid program provisions. Existing law prohibits the use of an assets or resources test for an individual whose income eligibility for Medi-Cal is determined based on the application of a modified adjusted gross income (MAGI).Under existing law, for an applicant or beneficiary whose eligibility is not determined using the MAGI-based financial methods, until July 1, 2027, and subject to the Director of Health Care Services making a determination that systems have been programmed accordingly, the department is required to seek federal approval to implement a disregard of $130,000 in nonexempt property for a case with one member and $65,000 for each additional household member, up to a maximum of 10 members. Existing law, operative on July 1, 2027, and subject to a similar determination by the director, for that non-MAGI applicant or beneficiary, instead requires the department to seek federal approval to implement a resource limit of $21,000 in nonexempt property for a household with one member, $31,000 in nonexempt property for a household with 2 members, and $1,550 for each additional household member, up to a maximum of 10 members.This bill would delete the above-described provisions relating to property or resource limits. The bill would instead prohibit the use of resources, including property or other assets, for Medi-Cal eligibility determination to the extent permitted by federal law. The bill would require the department to seek federal authority to disregard all resources as authorized by the flexibilities provided under certain federal law or other available authorities. By creating new duties for counties relating to Medi-Cal eligibility determinations, the bill would impose a state-mandated local program.The bill would authorize the department to implement these provisions through policy letters or other similar instructions. The bill would require the department, by January 1, 2030, to adopt, amend, or repeal regulations and to update the department’s notices and forms. The bill would make various conforming changes to related provisions. The bill would require the department to provide certain status reports to the Legislature on a semiannual basis until regulations have been adopted.The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.This bill would provide that, if the Commission on State Mandates determines that the bill contains costs mandated by the state, reimbursement for those costs shall be made pursuant to the statutory provisions noted above.This bill would declare that it is to take effect immediately as an urgency statute.
+
 ### AB 74 — Pupil instruction: democracy.
 - leginfoId: `202720280AB74` · suggested id: `ab74` · session: 2027–28
 - version: `20270AB7499INT`
@@ -49,6 +59,16 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB74
 
 > Existing law establishes the Instructional Quality Commission and requires the commission to, among other things, recommend curriculum frameworks to the State Board of Education.This bill would require the commission, when the state board next revises the history-social science curriculum framework on or after January 1, 2028, to consider including in that framework recommendations for school districts, county offices of education, and charter schools to provide annual, developmentally appropriate lessons that include an emphasis on civic engagement, civic discord, and the key components of preserving democracy and its vital institutions, as provided, for each grade level served.
+
+### AB 83 — Health facilities: emergency medical services.
+- leginfoId: `202720280AB83` · suggested id: `ab83` · session: 2027–28
+- version: `20270AB8399INT`
+- lead author: Asm. Alanis
+- status: Introduced (stage 1) · matcher score 1.2 (medium) · suggested topics: -
+- why flagged: 'behavioral health' in body
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB83
+
+> Existing law requires the State Department of Public Health to license and regulate various health facilities, including general acute care hospitals. Existing law requires the department to issue a special permit, in addition to a license, to a health facility to offer one or more special services, such as an emergency center, if specified requirements are met, including that the department finds that the standards of care and services are adequate and appropriate.Existing law requires the department to issue a special permit to allow a general acute care hospital to offer emergency stabilization services at a location that is neither inside nor contiguous to the applicant hospital if the hospital provides satisfactory evidence to the department that, among other things, the hospital has a written transfer agreement with the hospital closest to the location where emergency stabilization services will be provided and satisfactory evidence to the department that this location meets certain requirements, including that the location is in the town of Paradise within the County of Butte and serves the same area previously served by Feather River Hospital.This bill would require the department to issue a waiver, as specified, to a publicly owned and operated general acute care hospital, in collaboration with Del Puerto Health Care District, to operate one rural emergency stabilization care unit and waive designated general acute care hospital licensure requirements if specified conditions are met. The bill would limit the term of the waiver based on prescribed factors, including the completion of a hospital build within a 5-mile radius of the emergency stabilization care unit or within 10 years from the initial issuance of the waiver, except as specified.This bill would make legislative findings and declarations as to the necessity of a special statute for Del Puerto Health Care District.
 
 ### AB 63 — Black Health and Human Services Navigator.
 - leginfoId: `202720280AB63` · suggested id: `ab63` · session: 2027–28
@@ -229,6 +249,56 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB81
 
 > Existing law, the Automobile Sales Finance Act, regulates the sale or bailment of an automobile between a buyer and seller under a conditional sales contract, as defined. Existing law requires that the conditional sales contract be signed by the buyer or the buyer’s authorized representative. This bill would make a nonsubstantive change to that provision.
+
+### AB 84 — Elections: ballots.
+- leginfoId: `202720280AB84` · suggested id: `ab84` · session: 2027–28
+- version: `20270AB8499INT`
+- lead author: Asm. Ahrens
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB84
+
+> Existing law requires county elections officials to provide vote by mail voters with facsimile ballots in their requested language, upon request, if the voter lives in a precinct that requires a facsimile copy of the ballot in that language. County elections officials must also provide instructions on how to request facsimile copies of ballots in the county voter information guide and on the county elections internet website, and must prepare the requested facsimile copies no later than 10 days prior to election day.This bill would make nonsubstantive changes to this provision.
+
+### AB 85 — Motor vehicle fuel.
+- leginfoId: `202720280AB85` · suggested id: `ab85` · session: 2027–28
+- version: `20270AB8599INT`
+- lead author: Asm. Ransom
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB85
+
+> Existing law requires the State Air Resources Board to adopt and implement motor vehicle fuel specifications for the control of air contaminants and sources of air pollution. Existing law prohibits the state board from adopting any regulation that establishes a specification for motor vehicle fuel unless that regulation, and a multimedia evaluation conducted by affected agencies and coordinated by the state board, are reviewed by the California Environmental Policy Council.This bill would state the intent of the Legislature to enact subsequent legislation that expands and expedites the ability to access more affordable motor vehicle fuel options, particularly lower-emission options like E85 fuel.
+
+### AB 87 — Financial institutions.
+- leginfoId: `202720280AB87` · suggested id: `ab87` · session: 2027–28
+- version: `20270AB8799INT`
+- lead author: Asm. Ahrens
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB87
+
+> Existing law, the Financial Code, provides for the licensure and regulation of various types of financial institutions.This bill would make nonsubstantive changes to the provision that names that law.
+
+### AB 88 — Crimes: corruption.
+- leginfoId: `202720280AB88` · suggested id: `ab88` · session: 2027–28
+- version: `20270AB8899INT`
+- lead author: Asm. Krell
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB88
+
+> Existing law makes it a misdemeanor to, by force or threat of force, willfully injure, intimidate, interfere with, oppress, or threaten another person in the free exercise or enjoyment of a right or privilege secured by the Constitution or laws of this state or by the Constitution or laws of the United States, in whole or in part, because of one or more of specified actual or perceived characteristics of the victim, including disability, gender, religion, race, or sexual orientation.This bill would make it a crime for an elected or appointed official, under color of authority, to retaliate or exert political retribution, as defined, against a person for exercising a constitutionally protected right. The bill would make a violation of this crime punishable by forfeiture of office. The bill would specify that these provisions do not apply to the hiring or personnel decisions of elected or appointed officials that are relative to an employee or prospective employee of that elected or appointed official. By creating a new crime, the bill would impose a state-mandated local program.The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.This bill would provide that no reimbursement is required by this act for a specified reason.
+
+### AB 89 — Earthquake insurance.
+- leginfoId: `202720280AB89` · suggested id: `ab89` · session: 2027–28
+- version: `20270AB8999INT`
+- lead author: Asm. Calderon
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB89
+
+> Existing law requires an insurer to offer the named insured coverage for loss or damage caused by the peril of earthquake on the issuance, delivery, or initial renewal of a policy of residential property insurance, and specifies that the earthquake coverage may be provided in the policy of residential property insurance itself. If the offer of earthquake coverage is not accepted, existing law requires the insurer or any affiliated insurer to, on an every other year basis, offer earthquake coverage in connection with any continuation, renewal, or reinstatement of the policy following a lapse, or with respect to any other policy that extends, changes, supersedes, or replaces the policy of residential property insurance.If the offer of earthquake coverage is not accepted, this bill would require the insurer or any affiliated insurer to instead annually offer the named insured earthquake coverage, as described above.
 
 ### SB 40 — Connected consumer products.
 - leginfoId: `202720280SB40` · suggested id: `sb40` · session: 2027–28
