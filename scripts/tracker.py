@@ -16,6 +16,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import datetime as dt
 import email.utils
 import json
@@ -271,12 +272,14 @@ def cmd_run(a):
     # -------- candidates
     tracked_ids = set(tracked)
     queue = []
+    skipped_reason = {}
     for lid, r in recs.items():
         if (lid in tracked_ids and state["triage"].get(lid, {}).get("decision") != "pending") or not re.match(r"^(AB|SB)", r["measure_type"] or ""):
             continue
         stage, _ = infer_status(r, today)
         m = score_bill(r)
         if not m.candidate:
+            skipped_reason[lid] = "matcher_not_candidate"
             continue
         t = state["triage"].get(lid)
         if t:
@@ -287,6 +290,7 @@ def cmd_run(a):
             # Every changed version of an excluded bill gets another review.
             # A low matcher score must never suppress a changed bill under the owner's policy.
         if stage == 7 and not t:
+            skipped_reason[lid] = "final_at_first_sight"
             continue  # don't queue bills that are already dead/final at first sight
         queue.append((m.score, lid, r, m))
     queue.sort(key=lambda x: -x[0])
@@ -309,7 +313,23 @@ def cmd_run(a):
         write_task(data, today, batch, [recs[x] for x in amended], tracked, remaining_candidates, pending_amendments)
     elif os.path.exists(TASK):
         os.remove(TASK)
+    # Reconcile the official denominator: resolutions and other non-bill measures
+    # are not part of the Assembly/Senate bill triage queue.
+    eligible = {lid for lid, r in recs.items()
+                if re.match(r"^(AB|SB)", r.get("measure_type") or "")}
+    covered = eligible & (set(state["triage"]) | tracked_ids)
+    coverage = {
+        "measure_types": dict(Counter(r.get("measure_type") or "unknown" for r in recs.values())),
+        "eligible_bill_count": len(eligible),
+        "non_bill_count": len(recs) - len(eligible),
+        "eligible_represented_count": len(covered),
+        "eligible_unrepresented": [
+            {"leginfoId": lid, "reason": skipped_reason.get(lid, "unexplained")}
+            for lid in sorted(eligible - covered)
+        ],
+    }
     summary = {"date": today.isoformat(), "measures_in_file": len(recs), "sessions": sessions,
+               "coverage": coverage,
                "tracked_changes": changes, "amended": [recs[x]["measure"] for x in amended],
                "candidates_pending": sum(t.get("decision") == "pending" for t in state["triage"].values()), "candidates_in_task": len(batch),
                "amendments_pending": len(pending_amendments), "amendment_ids_pending": sorted(pending_amendments),
