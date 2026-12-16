@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 06:41 PT",
+ "updated": "2026-12-16 05:47 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -457,6 +457,15 @@
  },
  "context": [
   {
+   "title": "California Extends CalAIM Through 2027, but Changes Housing Support for Medi-Cal Patients",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEc2dTc1h4cGNvMGlCWFZ3dXBIaGl3bTdhaEdQR3B2SDdGRzQ5ZU40UUFxY2dFX3dsdmtCRHpCWW1xZE5lS1pPNDZTNF9aMDVuTDdaWC1KLW1FTVJKbURfN3lNc05aRjQyVl9iZ2UwSmxkS3BfY09LNmd0bw?oc=5",
+   "source": "Parriva",
+   "date": "2026-12-16",
+   "category": "access",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "Evaluating California's Behavioral Health Integrated Plans for Older Adults",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT1pvWmIwQlhRZEVSUVR3NHFrc1Z0WF9TalNsWFVkM1V6NGtyMk1hektKRm5Ia2d3Wks0bUFCTDh6WlRBbjFyeG4teWlSNnRPRmxfNWN4Wi1kYjRlOF9jVDZrWERaNjhwR1c2LWpza1pmbG1ObVVNWFM3RWNYUF9PVE1fbw?oc=5",
    "source": "Justice in Aging",
@@ -659,15 +668,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMy1pU2N6aG9OVDdMMHpNVnJDUkgtQlkyS1M3aE9JTE14bFlZOWF2ODVRVDJ2M0h6Xy01c2xEYUxLQTZ6TzAtVlJNeTZ2NVFteThOS1BGZGd5Yy1vVE1IUkRpZjlBVXpqX0pGSC12dHdJWW1ZZS1KZ2FXM3lBT0tJQ2lSQTJKUk9wN3RHM2dfZm5rQ0V2SWF1dEkyYUJadXlj?oc=5",
    "source": "Lassen County News",
    "date": "2026-11-26",
-   "category": "access",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California Requires Background Checks for Patient-Facing Medi-Cal ABA Staff by July 1, 2027",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmdhY2UzRjVCdEg2UExnVFA5c19kZHpSblBXSERfT3hMZHFBeEZCcGRfU1FIYVZZQUp2cnY4VlpSYlB1dW5CRUoxUXFtVDVvMGdLQThLRHF4NmpxMF9COXBqZTA5LXpRWkQtM0oyR3d2RVFfRTBOQzVoUjdrOUFUUUZ3N2taQ1BHM1l3NWp5WF8?oc=5",
-   "source": "Breaking News ABA",
-   "date": "2026-11-16",
    "category": "access",
    "kind": "context",
    "verification": "headline"
