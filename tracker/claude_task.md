@@ -1,14 +1,24 @@
-# Bill Watch tasks for 2026-12-15
+# Bill Watch tasks for 2026-12-16
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
-## B. Candidate bills to triage (30 of 30 pending, highest-scoring first)
+## B. Candidate bills to triage (39 of 39 pending, highest-scoring first)
 
 Every new bill is listed here, so many will be off-topic. For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read it first, including its calibration examples: they are the site owner's own decisions. Mental health is read broadly there (care, AI and technology, the legal system, and people's safety, rights, belonging and basic security). When unsure, include and rate Low.
 
 For every `include`, add a full bill entry to data.json, or verify/update the existing entry without duplicating it (all fields in the schema; status/stage as given below; `updatedAt` today; sources must include the official page) and add it to today's readout. Bills not yet heard can have short impact text; say what is known.
 
 Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "...", "version": "exact version below", "measure": "AB 1", "decision": "include"|"exclude", "reason": "short"}]. Anything you don't decide stays queued for the next run.
+
+### AB 91 — Health care coverage: utilization review. 
+- leginfoId: `202720280AB91` · suggested id: `ab91` · session: 2027–28
+- version: `20270AB9199INT`
+- lead author: Asm. Bonta
+- status: Introduced (stage 1) · matcher score 22.0 (high) · suggested topics: ai, cmia, insurance, medi-cal, prior authorization
+- why flagged: amends HSC 1367.01 (Utilization review); 'confidentiality of medical information|\' in body; subject: health care coverage|health coverage|hea; subject: prior authorization|utilization (?:revie; 'artificial intelligence' in body
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB91
+
+> Existing law, the Knox-Keene Health Care Service Plan Act of 1975, provides for the licensure and regulation of health care service plans by the Department of Managed Health Care. Existing law generally authorizes a health care service plan to use utilization review, under which a licensed physician or a licensed health care professional who is competent to evaluate specific clinical issues may approve, modify, delay, or deny requests for health care services based on medical necessity. For a request prior to or concurrent with the provision of health care services, existing law requires utilization review decisions to be made within 5 business days from the plan’s receipt of the information reasonably necessary and requested by the plan to make the determination, or within 72 hours if the enrollee faces an imminent and serious threat to their health or the normal timeframe would be detrimental to their life or health, as specified.This bill would make technical, nonsubstantive changes to those provisions.
 
 ### AB 66 — Public assistance.
 - leginfoId: `202720280AB66` · suggested id: `ab66` · session: 2027–28
@@ -300,6 +310,76 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 
 > Existing law requires an insurer to offer the named insured coverage for loss or damage caused by the peril of earthquake on the issuance, delivery, or initial renewal of a policy of residential property insurance, and specifies that the earthquake coverage may be provided in the policy of residential property insurance itself. If the offer of earthquake coverage is not accepted, existing law requires the insurer or any affiliated insurer to, on an every other year basis, offer earthquake coverage in connection with any continuation, renewal, or reinstatement of the policy following a lapse, or with respect to any other policy that extends, changes, supersedes, or replaces the policy of residential property insurance.If the offer of earthquake coverage is not accepted, this bill would require the insurer or any affiliated insurer to instead annually offer the named insured earthquake coverage, as described above.
 
+### AB 90 — Gold and silver mining: fees.
+- leginfoId: `202720280AB90` · suggested id: `ab90` · session: 2027–28
+- version: `20270AB9099INT`
+- lead author: Asm. Aguiar-Curry
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB90
+
+> Existing law requires the owner or operator of a mining operation within the state to, among other things, annually report specified information to the Supervisor of Mine Reclamation. Existing law requires the State Mining and Geology Board to collect $5 per ounce of gold and $0.10 per ounce of silver mined within the state, to be deposited into the Abandoned Mine Reclamation and Minerals Fund Subaccount in the Mine Reclamation Account to be expended, upon appropriation by the Legislature, for specified purposes regarding abandoned mines and historic abandoned mines and lands they impact.This bill would increase the fees collected for gold to $50 per ounce and $1 per ounce of silver. The bill would require the gold and silver fees to be adjusted upward, as provided. By increasing the amount of fees on gold and silver mined in the state, the bill would impose a tax.This bill would include a change in state statute that would result in a taxpayer paying a higher tax within the meaning of Section 3 of Article XIIIA of the California Constitution, and thus would require for passage the approval of 23 of the membership of each house of the Legislature.This bill would take effect immediately as a tax levy.
+
+### AB 92 — Special education: services.
+- leginfoId: `202720280AB92` · suggested id: `ab92` · session: 2027–28
+- version: `20270AB9299INT`
+- lead author: Asm. Caloza
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB92
+
+> Existing law sets forth a method for providing special education and related services to individuals with exceptional needs, as defined.This bill would state the intent of the Legislature to enact subsequent legislation relating to eligibility for, and continuity of, special education services.
+
+### AB 93 — Natural gas: appliances.
+- leginfoId: `202720280AB93` · suggested id: `ab93` · session: 2027–28
+- version: `20270AB9399INT`
+- lead author: Asm. DeMaio
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB93
+
+> Existing law requires the State Energy Resources Conservation and Development Commission to prescribe, by regulation, standards for minimum levels of operating efficiency, and authorizes the commission to prescribe other cost-effective measures, including incentive programs, fleet averaging, energy and water consumption labeling not preempted by federal labeling law, and consumer education programs, to promote the use of energy- and water-efficient appliances. Existing law prohibits a new appliance from being sold, rented, imported, distributed, or leased, or offered for sale, rental, importation, distribution, or lease, in the state, unless it is certified by the manufacturer of the appliance to be in compliance with those standards or other cost-effective measures.This bill would state the intent of the Legislature to enact subsequent legislation to prohibit state agencies from banning natural gas appliances and to require any future product bans imposed by state agencies to receive annual approval from both houses of the Legislature.
+
+### AB 94 — Navigation rules.
+- leginfoId: `202720280AB94` · suggested id: `ab94` · session: 2027–28
+- version: `20270AB9499INT`
+- lead author: Asm. Ahrens
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB94
+
+> Existing law prescribes rules for navigating steam and sailing vessels through navigable waters of the state. Existing law provides that these provisions, in so far as they are not in conflict with the admiralty and maritime jurisdiction and laws of the United States, apply to navigation on the navigable waters of the United States and to navigation on the navigable waters of this state.This bill would make nonsubstantive changes to that provision.
+
+### AB 95 — Homelessness services.
+- leginfoId: `202720280AB95` · suggested id: `ab95` · session: 2027–28
+- version: `20270AB9599INT`
+- lead author: Asm. Caloza
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB95
+
+> Existing law requires the Governor to create the Interagency Council on Homelessness to, among other things, identify mainstream resources, benefits, and services that can be accessed to prevent and end homelessness in California, to make policy and procedural recommendations to legislators and other governmental entities, and to serve as a statewide facilitator, coordinator, and policy development resource on ending homelessness in California.This bill would state the intent of the Legislature to enact legislation to improve the accessibility and delivery of homelessness services.
+
+### AB 96 — Distressed Hospital Loan Program.
+- leginfoId: `202720280AB96` · suggested id: `ab96` · session: 2027–28
+- version: `20270AB9699INT`
+- lead author: Asm. Bonta
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB96
+
+> Existing law requires the Department of Health Care Access and Information to administer the Distressed Hospital Loan Program, until January 1, 2032 , which provides loans to not-for-profit hospitals and public hospitals in significant financial distress or to governmental entities representing a closed hospital to prevent the closure of, or facilitate the reopening of, those hospitals. Existing law requires the department, in consultation with the California Health Facilities Financing Authority, and upon approval of the Department of Finance, to develop an application and approval process for loan forgiveness or modification of the terms of the loan. Existing law requires the department to provide loan forgiveness or modification of loan terms to an applicant based upon criteria determined by the department and subject to the approval of the department and the authority. Existing law also requires the department to establish the terms and conditions associated with accepting loan forgiveness or modification of loan terms, subject to approval of the Department of Finance.Existing law requires the department, before any action on a request for forgiveness or modification of any loan that would result in the extension of the payback period by more than one year, and again not later than 60 days after final approval or denial of the forgiveness or modification, to submit to the Joint Legislative Budget Committee and relevant policy and fiscal committees of the Legislature notice of the request and the subsequent action, including a summary of the request and reason for the denial, approval, or modification. Existing law requires a hospital, unless the hospital received loan forgiveness or modification of the loan, to begin making monthly repayments of the loan after the first 18 months and to discharge the loan within 72 months of the date of the loan.This bill would require a hospital, unless loan forgiveness applies, to discharge the loan within 72 months from the date of their first payment. The bill would authorize a hospital loan recipient that has experienced continued financial distress to apply to the department for loan forgiveness for the 48-month period immediately succeeding the date of the department’s approval of the application. The bill would require the hospital loan recipient to satisfy at least one criteria to qualify for loan forgiveness, including, among others, a specified debt service coverage ratio. The bill would authorize a hospital loan recipient seeking loan forgiveness for an additional period beyond the initial 48-month forgiveness period to reapply to the department for additional loan forgiveness if the recipient continues to experience financial distress. The bill would authorize a hospital loan recipient whose application for loan forgiveness is denied by the department to appeal that determination for reconsideration, as specified.This bill would authorize a hospital loan recipient that has been granted loan forgiveness and that sells or transfers the hospital facility to a new operator during the 48-month forgiveness period to retain the benefit of the approved 48-month loan forgiveness for the duration of that period, as specified. The bill would require a hospital loan recipient that has been granted loan forgiveness and that enters into an operating agreement with a third-party operator to provide written notice to the department, as specified. The bill would delete the provisions requiring the department to submit notice to the Joint Legislative Budget Committee and relevant policy and fiscal committees of the Legislature.
+
+### AB 97 — Business.
+- leginfoId: `202720280AB97` · suggested id: `ab97` · session: 2027–28
+- version: `20270AB9799INT`
+- lead author: Asm. Ahrens
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB97
+
+> The Uniform Commercial Code governs, among other things, transactions in goods, negotiable instruments, letters of credit, and funds transfers, and contains provisions applicable to all transactions governed by the code.This bill would make a nonsubstantive change to those provisions.
+
 ### SB 40 — Connected consumer products.
 - leginfoId: `202720280SB40` · suggested id: `sb40` · session: 2027–28
 - version: `20270SB4099INT`
@@ -309,4 +389,14 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB40
 
 > Existing law generally regulates businesses, including by requiring a manufacturer of a connected device, as defined, to equip the device with a reasonable security feature or features, as specified.This bill would state the intent of the Legislature to enact subsequent legislation relating to connected consumer products.
+
+### SB 41 — Unemployment: federal unemployment account advances: repayment.
+- leginfoId: `202720280SB41` · suggested id: `sb41` · session: 2027–28
+- version: `20270SB4199INT`
+- lead author: Sen. Choi
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB41
+
+> Existing law authorizes the Director of Employment Development to apply for an advance to the Unemployment Fund and accept the responsibility for the repayment of the advance in accordance with the conditions specified in Title XII of the Social Security Act, as amended, to secure the advantages available under the provisions of that title. Existing federal law requires the federal government to make advances to the states from the federal unemployment account in the federal Unemployment Trust Fund and requires repayment of those advances, with interest, as specified. Existing federal law authorizes the governor of any state to request that funds be transferred from a state account to the federal unemployment account in repayment of part or all of the balance of advances, as specified.This bill would appropriate to the Employment Department the sum necessary for the purpose of fully repaying, on or before September 30, 2027, all outstanding advances made to the state from the federal unemployment account, as specified. The bill would provide that the Director of Finance may augment that sum, as necessary.This bill would require, within 30 days of completing the repayment, the Director of Finance to submit a report with certain information to the chairpersons of the fiscal committees of each house of the Legislature and the Chairperson of the Joint Legislative Budget Committee, and would require the Director of Employment Development to notify California employers of the completion of the repayment, as specified.This bill would declare that it is to take effect immediately as an urgency statute.
 
