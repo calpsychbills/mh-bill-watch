@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 05:47 PT",
+ "updated": "2026-12-17 05:49 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -457,11 +457,47 @@
  },
  "context": [
   {
+   "title": "Newsom called out ‘massive failures’ in mental health. Will his own policies endure?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmJzTlpUZGJQa0RUSExnY3ZLanBzellPYVlXc0pSRVg4TVpWOUM3eVNLQkNCekNwSVcteU44eEZ4eHRhZ0daYXVxT2hkRExBR05ncDZ1QnJnQm01UnU1bWRsazlnbVh1cDRCTTd4UVR3U0pvNHZucGFJYjdnUk5TaEtCU3c?oc=5",
+   "source": "CalMatters",
+   "date": "2026-12-17",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Google to let schools turn off AI feature in search. ‘We’ve heard clearly from educators’",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jdnN4SkwwNWdQbDV2bG1aLVE1SW9yRS1iLUpkRTRiU0xrSkRSTUQ4eHdCLTFER1d2dFU1cDR4eWdrVklaQ0pPdEtXS18xeDE0b3pvX0prVnhUNXpSSHJFaDFXUFo1YkNJTDRkMlJqOEFNTDktVHfSAX5BVV95cUxOMjc4NFNlbXRyZ1dxZkdZalk5eWo5QmZrZG5XalRJSzFSODQ4M0s5dU9ndnZLWTllZFdGWUZoeVdTc0NiOEJWREJFZkxROWJrbE1pY3oyb2VaOXlQeXlMTGZuS2kzWHhIT1NNS0xuTTVneFFvT2h6em44RmwxYkE?oc=5",
+   "source": "EdSource",
+   "date": "2026-12-17",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "California Extends CalAIM Through 2027, but Changes Housing Support for Medi-Cal Patients",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEc2dTc1h4cGNvMGlCWFZ3dXBIaGl3bTdhaEdQR3B2SDdGRzQ5ZU40UUFxY2dFX3dsdmtCRHpCWW1xZE5lS1pPNDZTNF9aMDVuTDdaWC1KLW1FTVJKbURfN3lNc05aRjQyVl9iZ2UwSmxkS3BfY09LNmd0bw?oc=5",
    "source": "Parriva",
    "date": "2026-12-16",
    "category": "access",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Google scraps AI search requirement for schools in $1-billion FTC settlement",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzh6S0E3M0NVQ2NETkwxNDdwTF9qX1luM3V4ZVFneDlRWlNOMUFvUWt0QzZTTjI0LWxvV3pxV2VWTS02MWpDbWxzeDh1akFSNENULUlOSGhCZjVMelVqdjAtVDgxRUcwQnJKckZxaGJXb2JUVE5vbWZjWXBFN0NPbXpfS1E2YWpUem53?oc=5",
+   "source": "Los Angeles Times",
+   "date": "2026-12-16",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California's Adam's Law Takes Effect January 1, but Chatbot Crisis Referral and Parent Alert Rules Start in July",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXF6WjZOYnprVlFnLS1yTExRRkNfV3lFV2FmMndiVURrQ01YTUQzaVZ1VVk3QzlfUmQ3eVROc2xFS09FdEM1N0tNYVdreXZ1UW1sbTJzUnFrMkZmQ3VwVzdHZ2cxYkxrX3Z5anhUN3FGbV80ZkROYlFHemd1WEYzLXFsMU9zb0hxYkpiMjB3?oc=5",
+   "source": "Medical Daily",
+   "date": "2026-12-16",
+   "category": "technology",
    "kind": "context",
    "verification": "headline"
   },
@@ -565,15 +601,6 @@
    "verification": "headline"
   },
   {
-   "title": "With AI fears rising, California legislators take lead on bills to address safety measures, create 'guardrails'",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0RHN1N4Y3JxZXVaSFF0M3hHMmJNX0poWHdRM19YUmxYT0hsN0dBSmxmLUZPemYxSjZGaElYOWoxZ0JpaENZaHcxcV85V29Wa0d1cmRMY25BRjVENjQwb05xbkxDQlhQUUFYbktZaGQtaUI1b2xYeVZjVFhlYVZhY2oxMHlibGZ1SjRPenZrZXFFcGpvdTRHeEE4WFJsTDJLaGhMSg?oc=5",
-   "source": "Times of San Diego",
-   "date": "2026-12-10",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
    "title": "California Bill Would Add a \"Press 4\" Option for Native American Callers to 988 Lifeline",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE9kNk5sbERFOG5tb1FYRmZ3Vmt2OHhXbkpxS3poaVVWRlo4MzZqLXpEcTRPRGxReXhFUmNldHpZTEc4TTZwQlB5ZkpQa3hSaU41ak4tMF9Mb2ludS13MWFsZmJFUkFIUm9KY2d4UW5xM1JnYVh4ZEdNZmpsalVVcDlwXzd3ZFN1LUEwM1lnYXZrZ3M?oc=5",
    "source": "Wisevoter",
@@ -624,33 +651,6 @@
    "source": "Palo Alto Online",
    "date": "2026-12-08",
    "category": "care",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "Newsom Announces New Behavioral Health Campus as Proposition 1 Expands Treatment Capacity Across California",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdFNkTWRVTXdyZFkyaGVQcHNwOTlvZG5kaEhtU1Bqa3B3Y3Z4eDlxRHFKcU9raWRjUW94Y1JfaHNzM3BVMy1oYjlVcF9fTWp1WHRvZnhCdkt4ZTNpd0Zld01CemRLXzhkOWdkV0ZkM3B3V0pFSVowTDdEaE5ueXFpVmp1UXA?oc=5",
-   "source": "Davis Vanguard",
-   "date": "2026-12-08",
-   "category": "care",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California Assemblymember introduces AI Safety Bill",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51aTVnczQxU0Y1Ti1nb1k0MHZuZktUS09PVkgtbWtncVE4SnJnWVIyNVUwRTZBMEdkTGhTc0wxcUtSdjNadmlRakpoMG5zTXdpMDd1d2ljQ0Z5VE1oNTJWazJSVTFpVU1ZeHVCcmlVaw?oc=5",
-   "source": "Digital Watch Observatory",
-   "date": "2026-12-08",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California Attorney General Backs AI Control Bill",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzFVSUdxRklXcjFiWEh5OEYyQUVBUkJ0Z3VRaVh3T2QtbzdkZWt0V1MzdHhUZ010bm5UTXoxcHQxS0JmUXBCYndLRXByUE5CSnZGT3d3QXpLa1pFZF9GNUVpd3hfZDIzYXN3Sm9pM2JzQnBIcC1PWXVybzFOb2NIcjB3TEVmSHF5?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-08",
-   "category": "technology",
    "kind": "context",
    "verification": "headline"
   },
