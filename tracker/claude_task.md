@@ -1,8 +1,8 @@
-# Bill Watch tasks for 2026-12-16
+# Bill Watch tasks for 2026-12-17
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
-## B. Candidate bills to triage (39 of 39 pending, highest-scoring first)
+## B. Candidate bills to triage (170 of 170 pending, highest-scoring first)
 
 Every new bill is listed here, so many will be off-topic. For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read it first, including its calibration examples: they are the site owner's own decisions. Mental health is read broadly there (care, AI and technology, the legal system, and people's safety, rights, belonging and basic security). When unsure, include and rate Low.
 
@@ -39,6 +39,16 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB82
 
 > Existing law, the Knox-Keene Health Care Service Plan Act of 1975, provides for the licensure and regulation of health care service plans by the Department of Managed Health Care, and makes a willful violation of the act a crime. Existing law provides for the regulation of health insurers by the Department of Insurance. Existing law generally requires a health care service plan contract or a health insurance policy issued, amended, or renewed on or after January 1, 2022, to provide coverage without cost sharing for a colorectal cancer screening test assigned either a grade of A or a grade of B by the United States Preventive Services Task Force and for a required colonoscopy for a positive result on a test with those grades.This bill would additionally require that coverage if the screening test is approved by the United States Food and Drug Administration and is included in the most recently published guidelines from the American Cancer Society. Because a violation of the bill by a health care service plan would be a crime, the bill would impose a state-mandated local program.The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.This bill would provide that no reimbursement is required by this act for a specified reason.
+
+### AB 98 — Financial institutions: artificial intelligence.
+- leginfoId: `202720280AB98` · suggested id: `ab98` · session: 2027–28
+- version: `20270AB9899INT`
+- lead author: Asm. Zbur
+- status: Introduced (stage 1) · matcher score 7.0 (medium) · suggested topics: ai
+- why flagged: subject: artificial intelligence|automated decisi; 'artificial intelligence' in subject
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB98
+
+> Existing law, the Financial Institutions Law, regulates the activities of various financial entities, including commercial banks, industrial banks, trust companies, credit unions, and savings associations. Existing law establishes the Department of Financial Protection and Innovation, which is responsible for the administration and enforcement of specified laws relating to various financial institutions and financial services.This bill would state the intent of the Legislature to enact legislation to regulate financial transactions and account activity initiated, facilitated, or undertaken by an artificial intelligence system or agent, as provided. In this regard, the bill would state the intent that the legislation establish certain requirements related to an artificial intelligence system’s or agent’s ability to authorize financial transactions on a consumer’s account. The bill would state the intent that the legislation establish requirements on artificial intelligence developers to enable financial institutions to discern when interactions involve an artificial intelligence system or agent. The bill would state the intent that the legislation establish safeguards to protect consumers and their financial assets from unauthorized or improper actions by an artificial intelligence system or agent. The bill would make related findings and declarations.
 
 ### AB 79 — Department of Technology: high-risk automated decision systems: inventory.
 - leginfoId: `202720280AB79` · suggested id: `ab79` · session: 2027–28
@@ -89,6 +99,1296 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB63
 
 > Existing law establishes the Department of Health Care Access and Information and requires the department to, among other things, maintain a Health Professions Career Opportunity Program that implements programs at colleges and universities selected by the department and includes pipeline programs that provide comprehensive academic enrichment, career development, mentorship, and advising to support students from underrepresented regions and backgrounds to pursue health careers.This bill would require the department to develop criteria for a specialty certificate program and specialized training requirements for a Black Health and Human Services Navigator certification, as specified. The bill would require the department to collect and regularly publish data, not less than annually, including, but not limited to, the number and corresponding demographic information of individuals certified as, and the number of individuals who are actively employed as, a Black Health and Human Services Navigator. The bill would make these provisions subject to an appropriation by the Legislature.
+
+### AB 100 — Budget Act of 2027.
+- leginfoId: `202720280AB100` · suggested id: `ab100` · session: 2027–28
+- version: `20270AB10099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB100
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 101 — Budget Act of 2027.
+- leginfoId: `202720280AB101` · suggested id: `ab101` · session: 2027–28
+- version: `20270AB10199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB101
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 102 — Budget Act of 2027.
+- leginfoId: `202720280AB102` · suggested id: `ab102` · session: 2027–28
+- version: `20270AB10299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB102
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 103 — Budget Act of 2027.
+- leginfoId: `202720280AB103` · suggested id: `ab103` · session: 2027–28
+- version: `20270AB10399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB103
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 104 — Budget Act of 2027.
+- leginfoId: `202720280AB104` · suggested id: `ab104` · session: 2027–28
+- version: `20270AB10499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB104
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 105 — Budget Act of 2027.
+- leginfoId: `202720280AB105` · suggested id: `ab105` · session: 2027–28
+- version: `20270AB10599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB105
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 106 — Budget Act of 2027.
+- leginfoId: `202720280AB106` · suggested id: `ab106` · session: 2027–28
+- version: `20270AB10699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB106
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 107 — Budget Act of 2027.
+- leginfoId: `202720280AB107` · suggested id: `ab107` · session: 2027–28
+- version: `20270AB10799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB107
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 108 — Budget Act of 2027.
+- leginfoId: `202720280AB108` · suggested id: `ab108` · session: 2027–28
+- version: `20270AB10899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB108
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 109 — Budget Act of 2027.
+- leginfoId: `202720280AB109` · suggested id: `ab109` · session: 2027–28
+- version: `20270AB10999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB109
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 110 — Budget Act of 2027.
+- leginfoId: `202720280AB110` · suggested id: `ab110` · session: 2027–28
+- version: `20270AB11099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB110
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 111 — Budget Act of 2027.
+- leginfoId: `202720280AB111` · suggested id: `ab111` · session: 2027–28
+- version: `20270AB11199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB111
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 112 — Budget Act of 2027.
+- leginfoId: `202720280AB112` · suggested id: `ab112` · session: 2027–28
+- version: `20270AB11299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB112
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 113 — Budget Act of 2027.
+- leginfoId: `202720280AB113` · suggested id: `ab113` · session: 2027–28
+- version: `20270AB11399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB113
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 114 — Budget Act of 2027.
+- leginfoId: `202720280AB114` · suggested id: `ab114` · session: 2027–28
+- version: `20270AB11499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB114
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 115 — Budget Act of 2027.
+- leginfoId: `202720280AB115` · suggested id: `ab115` · session: 2027–28
+- version: `20270AB11599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB115
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 116 — Budget Act of 2027.
+- leginfoId: `202720280AB116` · suggested id: `ab116` · session: 2027–28
+- version: `20270AB11699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB116
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 117 — Budget Act of 2027.
+- leginfoId: `202720280AB117` · suggested id: `ab117` · session: 2027–28
+- version: `20270AB11799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB117
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 118 — Budget Act of 2027.
+- leginfoId: `202720280AB118` · suggested id: `ab118` · session: 2027–28
+- version: `20270AB11899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB118
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 119 — Budget Act of 2027.
+- leginfoId: `202720280AB119` · suggested id: `ab119` · session: 2027–28
+- version: `20270AB11999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB119
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 120 — Budget Act of 2027.
+- leginfoId: `202720280AB120` · suggested id: `ab120` · session: 2027–28
+- version: `20270AB12099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB120
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 121 — Budget Act of 2027.
+- leginfoId: `202720280AB121` · suggested id: `ab121` · session: 2027–28
+- version: `20270AB12199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB121
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 122 — Budget Act of 2027.
+- leginfoId: `202720280AB122` · suggested id: `ab122` · session: 2027–28
+- version: `20270AB12299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB122
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 123 — Budget Act of 2027.
+- leginfoId: `202720280AB123` · suggested id: `ab123` · session: 2027–28
+- version: `20270AB12399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB123
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 124 — Budget Act of 2027.
+- leginfoId: `202720280AB124` · suggested id: `ab124` · session: 2027–28
+- version: `20270AB12499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB124
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 125 — Budget Act of 2027.
+- leginfoId: `202720280AB125` · suggested id: `ab125` · session: 2027–28
+- version: `20270AB12599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB125
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 126 — Budget Act of 2027.
+- leginfoId: `202720280AB126` · suggested id: `ab126` · session: 2027–28
+- version: `20270AB12699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB126
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 127 — Budget Act of 2027.
+- leginfoId: `202720280AB127` · suggested id: `ab127` · session: 2027–28
+- version: `20270AB12799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB127
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 128 — Budget Act of 2027.
+- leginfoId: `202720280AB128` · suggested id: `ab128` · session: 2027–28
+- version: `20270AB12899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB128
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 129 — Budget Act of 2027.
+- leginfoId: `202720280AB129` · suggested id: `ab129` · session: 2027–28
+- version: `20270AB12999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB129
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 130 — Budget Act of 2027.
+- leginfoId: `202720280AB130` · suggested id: `ab130` · session: 2027–28
+- version: `20270AB13099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB130
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 131 — Budget Act of 2027.
+- leginfoId: `202720280AB131` · suggested id: `ab131` · session: 2027–28
+- version: `20270AB13199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB131
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 132 — Budget Act of 2027.
+- leginfoId: `202720280AB132` · suggested id: `ab132` · session: 2027–28
+- version: `20270AB13299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB132
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 133 — Budget Act of 2027.
+- leginfoId: `202720280AB133` · suggested id: `ab133` · session: 2027–28
+- version: `20270AB13399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB133
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 134 — Budget Act of 2027.
+- leginfoId: `202720280AB134` · suggested id: `ab134` · session: 2027–28
+- version: `20270AB13499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB134
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 135 — Budget Act of 2027.
+- leginfoId: `202720280AB135` · suggested id: `ab135` · session: 2027–28
+- version: `20270AB13599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB135
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 136 — Budget Act of 2027.
+- leginfoId: `202720280AB136` · suggested id: `ab136` · session: 2027–28
+- version: `20270AB13699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB136
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 137 — Budget Act of 2027.
+- leginfoId: `202720280AB137` · suggested id: `ab137` · session: 2027–28
+- version: `20270AB13799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB137
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 138 — Budget Act of 2027.
+- leginfoId: `202720280AB138` · suggested id: `ab138` · session: 2027–28
+- version: `20270AB13899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB138
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 139 — Budget Act of 2027.
+- leginfoId: `202720280AB139` · suggested id: `ab139` · session: 2027–28
+- version: `20270AB13999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB139
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 140 — Budget Act of 2027.
+- leginfoId: `202720280AB140` · suggested id: `ab140` · session: 2027–28
+- version: `20270AB14099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB140
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 141 — Budget Act of 2027.
+- leginfoId: `202720280AB141` · suggested id: `ab141` · session: 2027–28
+- version: `20270AB14199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB141
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 142 — Budget Act of 2027.
+- leginfoId: `202720280AB142` · suggested id: `ab142` · session: 2027–28
+- version: `20270AB14299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB142
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 143 — Budget Act of 2027.
+- leginfoId: `202720280AB143` · suggested id: `ab143` · session: 2027–28
+- version: `20270AB14399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB143
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 144 — Budget Act of 2027.
+- leginfoId: `202720280AB144` · suggested id: `ab144` · session: 2027–28
+- version: `20270AB14499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB144
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 145 — Budget Act of 2027.
+- leginfoId: `202720280AB145` · suggested id: `ab145` · session: 2027–28
+- version: `20270AB14599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB145
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 146 — Budget Act of 2027.
+- leginfoId: `202720280AB146` · suggested id: `ab146` · session: 2027–28
+- version: `20270AB14699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB146
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 147 — Budget Act of 2027.
+- leginfoId: `202720280AB147` · suggested id: `ab147` · session: 2027–28
+- version: `20270AB14799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB147
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 148 — Budget Act of 2027.
+- leginfoId: `202720280AB148` · suggested id: `ab148` · session: 2027–28
+- version: `20270AB14899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB148
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 149 — Budget Act of 2027.
+- leginfoId: `202720280AB149` · suggested id: `ab149` · session: 2027–28
+- version: `20270AB14999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB149
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 150 — Budget Act of 2027.
+- leginfoId: `202720280AB150` · suggested id: `ab150` · session: 2027–28
+- version: `20270AB15099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB150
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 151 — Budget Act of 2027.
+- leginfoId: `202720280AB151` · suggested id: `ab151` · session: 2027–28
+- version: `20270AB15199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB151
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 152 — Budget Act of 2027.
+- leginfoId: `202720280AB152` · suggested id: `ab152` · session: 2027–28
+- version: `20270AB15299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB152
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 153 — Budget Act of 2027.
+- leginfoId: `202720280AB153` · suggested id: `ab153` · session: 2027–28
+- version: `20270AB15399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB153
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 154 — Budget Act of 2027.
+- leginfoId: `202720280AB154` · suggested id: `ab154` · session: 2027–28
+- version: `20270AB15499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB154
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 155 — Budget Act of 2027.
+- leginfoId: `202720280AB155` · suggested id: `ab155` · session: 2027–28
+- version: `20270AB15599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB155
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 156 — Budget Act of 2027.
+- leginfoId: `202720280AB156` · suggested id: `ab156` · session: 2027–28
+- version: `20270AB15699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB156
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 157 — Budget Act of 2027.
+- leginfoId: `202720280AB157` · suggested id: `ab157` · session: 2027–28
+- version: `20270AB15799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB157
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 158 — Budget Act of 2027.
+- leginfoId: `202720280AB158` · suggested id: `ab158` · session: 2027–28
+- version: `20270AB15899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB158
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 159 — Budget Act of 2027.
+- leginfoId: `202720280AB159` · suggested id: `ab159` · session: 2027–28
+- version: `20270AB15999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB159
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 160 — Budget Act of 2027.
+- leginfoId: `202720280AB160` · suggested id: `ab160` · session: 2027–28
+- version: `20270AB16099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB160
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 161 — Budget Act of 2027.
+- leginfoId: `202720280AB161` · suggested id: `ab161` · session: 2027–28
+- version: `20270AB16199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB161
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 162 — Budget Act of 2027.
+- leginfoId: `202720280AB162` · suggested id: `ab162` · session: 2027–28
+- version: `20270AB16299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB162
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 163 — Budget Act of 2027.
+- leginfoId: `202720280AB163` · suggested id: `ab163` · session: 2027–28
+- version: `20270AB16399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB163
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 164 — Budget Act of 2027.
+- leginfoId: `202720280AB164` · suggested id: `ab164` · session: 2027–28
+- version: `20270AB16499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB164
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 165 — Budget Act of 2027.
+- leginfoId: `202720280AB165` · suggested id: `ab165` · session: 2027–28
+- version: `20270AB16599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB165
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 166 — Budget Act of 2027.
+- leginfoId: `202720280AB166` · suggested id: `ab166` · session: 2027–28
+- version: `20270AB16699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB166
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 167 — Budget Act of 2027.
+- leginfoId: `202720280AB167` · suggested id: `ab167` · session: 2027–28
+- version: `20270AB16799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB167
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 168 — Budget Act of 2027.
+- leginfoId: `202720280AB168` · suggested id: `ab168` · session: 2027–28
+- version: `20270AB16899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB168
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 169 — Budget Act of 2027.
+- leginfoId: `202720280AB169` · suggested id: `ab169` · session: 2027–28
+- version: `20270AB16999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB169
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 170 — Budget Act of 2027.
+- leginfoId: `202720280AB170` · suggested id: `ab170` · session: 2027–28
+- version: `20270AB17099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB170
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 171 — Budget Act of 2027.
+- leginfoId: `202720280AB171` · suggested id: `ab171` · session: 2027–28
+- version: `20270AB17199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB171
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 172 — Budget Act of 2027.
+- leginfoId: `202720280AB172` · suggested id: `ab172` · session: 2027–28
+- version: `20270AB17299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB172
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 173 — Budget Act of 2027.
+- leginfoId: `202720280AB173` · suggested id: `ab173` · session: 2027–28
+- version: `20270AB17399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB173
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 174 — Budget Act of 2027.
+- leginfoId: `202720280AB174` · suggested id: `ab174` · session: 2027–28
+- version: `20270AB17499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB174
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 175 — Budget Act of 2027.
+- leginfoId: `202720280AB175` · suggested id: `ab175` · session: 2027–28
+- version: `20270AB17599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB175
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 176 — Budget Act of 2027.
+- leginfoId: `202720280AB176` · suggested id: `ab176` · session: 2027–28
+- version: `20270AB17699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB176
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 177 — Budget Act of 2027.
+- leginfoId: `202720280AB177` · suggested id: `ab177` · session: 2027–28
+- version: `20270AB17799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB177
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 178 — Budget Act of 2027.
+- leginfoId: `202720280AB178` · suggested id: `ab178` · session: 2027–28
+- version: `20270AB17899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB178
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 179 — Budget Act of 2027.
+- leginfoId: `202720280AB179` · suggested id: `ab179` · session: 2027–28
+- version: `20270AB17999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB179
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 180 — Budget Act of 2027.
+- leginfoId: `202720280AB180` · suggested id: `ab180` · session: 2027–28
+- version: `20270AB18099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB180
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 181 — Budget Act of 2027.
+- leginfoId: `202720280AB181` · suggested id: `ab181` · session: 2027–28
+- version: `20270AB18199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB181
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 182 — Budget Act of 2027.
+- leginfoId: `202720280AB182` · suggested id: `ab182` · session: 2027–28
+- version: `20270AB18299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB182
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 183 — Budget Act of 2027.
+- leginfoId: `202720280AB183` · suggested id: `ab183` · session: 2027–28
+- version: `20270AB18399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB183
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 184 — Budget Act of 2027.
+- leginfoId: `202720280AB184` · suggested id: `ab184` · session: 2027–28
+- version: `20270AB18499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB184
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 185 — Budget Act of 2027.
+- leginfoId: `202720280AB185` · suggested id: `ab185` · session: 2027–28
+- version: `20270AB18599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB185
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 186 — Budget Act of 2027.
+- leginfoId: `202720280AB186` · suggested id: `ab186` · session: 2027–28
+- version: `20270AB18699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB186
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 187 — Budget Act of 2027.
+- leginfoId: `202720280AB187` · suggested id: `ab187` · session: 2027–28
+- version: `20270AB18799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB187
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 188 — Budget Act of 2027.
+- leginfoId: `202720280AB188` · suggested id: `ab188` · session: 2027–28
+- version: `20270AB18899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB188
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 189 — Budget Act of 2027.
+- leginfoId: `202720280AB189` · suggested id: `ab189` · session: 2027–28
+- version: `20270AB18999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB189
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 190 — Budget Act of 2027.
+- leginfoId: `202720280AB190` · suggested id: `ab190` · session: 2027–28
+- version: `20270AB19099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB190
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 191 — Budget Act of 2027.
+- leginfoId: `202720280AB191` · suggested id: `ab191` · session: 2027–28
+- version: `20270AB19199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB191
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 192 — Budget Act of 2027.
+- leginfoId: `202720280AB192` · suggested id: `ab192` · session: 2027–28
+- version: `20270AB19299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB192
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 193 — Budget Act of 2027.
+- leginfoId: `202720280AB193` · suggested id: `ab193` · session: 2027–28
+- version: `20270AB19399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB193
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 194 — Budget Act of 2027.
+- leginfoId: `202720280AB194` · suggested id: `ab194` · session: 2027–28
+- version: `20270AB19499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB194
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 195 — Budget Act of 2027.
+- leginfoId: `202720280AB195` · suggested id: `ab195` · session: 2027–28
+- version: `20270AB19599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB195
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 196 — Budget Act of 2027.
+- leginfoId: `202720280AB196` · suggested id: `ab196` · session: 2027–28
+- version: `20270AB19699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB196
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 197 — Budget Act of 2027.
+- leginfoId: `202720280AB197` · suggested id: `ab197` · session: 2027–28
+- version: `20270AB19799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB197
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 198 — Budget Act of 2027.
+- leginfoId: `202720280AB198` · suggested id: `ab198` · session: 2027–28
+- version: `20270AB19899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB198
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 199 — Budget Act of 2027.
+- leginfoId: `202720280AB199` · suggested id: `ab199` · session: 2027–28
+- version: `20270AB19999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB199
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 200 — Budget Act of 2027.
+- leginfoId: `202720280AB200` · suggested id: `ab200` · session: 2027–28
+- version: `20270AB20099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB200
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 201 — Budget Act of 2027.
+- leginfoId: `202720280AB201` · suggested id: `ab201` · session: 2027–28
+- version: `20270AB20199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB201
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 202 — Budget Act of 2027.
+- leginfoId: `202720280AB202` · suggested id: `ab202` · session: 2027–28
+- version: `20270AB20299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB202
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 203 — Budget Act of 2027.
+- leginfoId: `202720280AB203` · suggested id: `ab203` · session: 2027–28
+- version: `20270AB20399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB203
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 204 — Budget Act of 2027.
+- leginfoId: `202720280AB204` · suggested id: `ab204` · session: 2027–28
+- version: `20270AB20499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB204
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 205 — Budget Act of 2027.
+- leginfoId: `202720280AB205` · suggested id: `ab205` · session: 2027–28
+- version: `20270AB20599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB205
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 206 — Budget Act of 2027.
+- leginfoId: `202720280AB206` · suggested id: `ab206` · session: 2027–28
+- version: `20270AB20699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB206
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 207 — Budget Act of 2027.
+- leginfoId: `202720280AB207` · suggested id: `ab207` · session: 2027–28
+- version: `20270AB20799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB207
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 208 — Budget Act of 2027.
+- leginfoId: `202720280AB208` · suggested id: `ab208` · session: 2027–28
+- version: `20270AB20899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB208
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 209 — Budget Act of 2027.
+- leginfoId: `202720280AB209` · suggested id: `ab209` · session: 2027–28
+- version: `20270AB20999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB209
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 210 — Budget Act of 2027.
+- leginfoId: `202720280AB210` · suggested id: `ab210` · session: 2027–28
+- version: `20270AB21099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB210
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 211 — Budget Act of 2027.
+- leginfoId: `202720280AB211` · suggested id: `ab211` · session: 2027–28
+- version: `20270AB21199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB211
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 212 — Budget Act of 2027.
+- leginfoId: `202720280AB212` · suggested id: `ab212` · session: 2027–28
+- version: `20270AB21299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB212
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 213 — Budget Act of 2027.
+- leginfoId: `202720280AB213` · suggested id: `ab213` · session: 2027–28
+- version: `20270AB21399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB213
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 214 — Budget Act of 2027.
+- leginfoId: `202720280AB214` · suggested id: `ab214` · session: 2027–28
+- version: `20270AB21499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB214
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 215 — Budget Act of 2027.
+- leginfoId: `202720280AB215` · suggested id: `ab215` · session: 2027–28
+- version: `20270AB21599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB215
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 216 — Budget Act of 2027.
+- leginfoId: `202720280AB216` · suggested id: `ab216` · session: 2027–28
+- version: `20270AB21699INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB216
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 217 — Budget Act of 2027.
+- leginfoId: `202720280AB217` · suggested id: `ab217` · session: 2027–28
+- version: `20270AB21799INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB217
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 218 — Budget Act of 2027.
+- leginfoId: `202720280AB218` · suggested id: `ab218` · session: 2027–28
+- version: `20270AB21899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB218
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 219 — Budget Act of 2027.
+- leginfoId: `202720280AB219` · suggested id: `ab219` · session: 2027–28
+- version: `20270AB21999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB219
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 220 — Budget Act of 2027.
+- leginfoId: `202720280AB220` · suggested id: `ab220` · session: 2027–28
+- version: `20270AB22099INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB220
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 221 — Budget Act of 2027.
+- leginfoId: `202720280AB221` · suggested id: `ab221` · session: 2027–28
+- version: `20270AB22199INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB221
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 222 — Budget Act of 2027.
+- leginfoId: `202720280AB222` · suggested id: `ab222` · session: 2027–28
+- version: `20270AB22299INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB222
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 223 — Budget Act of 2027.
+- leginfoId: `202720280AB223` · suggested id: `ab223` · session: 2027–28
+- version: `20270AB22399INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB223
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 224 — Budget Act of 2027.
+- leginfoId: `202720280AB224` · suggested id: `ab224` · session: 2027–28
+- version: `20270AB22499INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB224
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 225 — Budget Act of 2027.
+- leginfoId: `202720280AB225` · suggested id: `ab225` · session: 2027–28
+- version: `20270AB22599INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB225
+
+> This bill would express the intent of the Legislature to enact statutory changes relating to the Budget Act of 2027.
+
+### AB 226 — Local government finance: property tax revenue allocations: vehicle license fee adjustments.
+- leginfoId: `202720280AB226` · suggested id: `ab226` · session: 2027–28
+- version: `20270AB22699INT`
+- lead author: Asm. Ransom
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB226
+
+> Existing property tax law requires the county auditor, in each fiscal year, to allocate property tax revenue to local jurisdictions in accordance with specified formulas and procedures, and generally provides that each jurisdiction be allocated an amount equal to the total of the amount of revenue allocated to that jurisdiction in the prior fiscal year, subject to certain modifications, and that jurisdiction’s portion of the annual tax increment, as defined.Existing property tax law also requires that, for purposes of determining property tax revenue allocations in each county for the 1992–93 and 1993–94 fiscal years, the amounts of property tax revenue deemed allocated in the prior fiscal year to the county, cities, and special districts be reduced in accordance with certain formulas. It requires that the revenues not allocated to the county, cities, and special districts as a result of these reductions be transferred to the Educational Revenue Augmentation Fund in that county for allocation to school districts, community college districts, and the county office of education.Beginning with the 2004–05 fiscal year and for each fiscal year thereafter, existing property tax law requires that each city, county, and city and county receive additional property tax revenues in the form of a vehicle license fee adjustment amount, as defined, from a Vehicle License Fee Property Tax Compensation Fund that exists in each county treasury. Existing law requires that these additional allocations be funded from ad valorem property tax revenues otherwise required to be allocated to educational entities. Existing property tax law, for the 2006–07 fiscal year, and for each fiscal year thereafter, requires the vehicle license fee adjustment amount to be the sum of the vehicle license fee adjustment amount for the prior fiscal year, if specified provisions did not apply, and the product of the amount as so described and the percentage change from the prior fiscal year in the gross taxable valuation within the jurisdiction of the entity. Existing law establishes a separate vehicle license fee adjustment amount for a city that was incorporated after January 1, 2004, and on or before January 1, 2012.This bill would establish a separate vehicle license fee adjustment amount for a city that was incorporated on or after January 1, 2024, and before January 1, 2025.By imposing additional duties upon local tax officials with respect to the allocation of ad valorem property tax revenues, this bill would impose a state-mandated local program.The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.This bill would provide that, if the Commission on State Mandates determines that the bill contains costs mandated by the state, reimbursement for those costs shall be made pursuant to the statutory provisions noted above.
+
+### AB 227 — Residential property insurance disclosure: flood insurance.
+- leginfoId: `202720280AB227` · suggested id: `ab227` · session: 2027–28
+- version: `20270AB22799INT`
+- lead author: Asm. Calderon
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB227
+
+> Existing law prohibits issuing a residential property insurance policy unless the named insured is provided with a copy of the California Residential Property Insurance Disclosure form and a copy of the California Residential Property Insurance Bill of Rights, which contains specified information a consumer is entitled to receive regarding residential property insurance from their insurance company, including an offer of coverage and premium quote for earthquake coverage, if eligible.This bill would require the Bill of Rights to include information on flood insurance.
+
+### AB 228 — Family law: change in law.
+- leginfoId: `202720280AB228` · suggested id: `ab228` · session: 2027–28
+- version: `20270AB22899INT`
+- lead author: Asm. Ahrens
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB228
+
+> Existing law specifies the applicable law for matters governed by the Family Code when there has been a change in law and generally requires that the new law applies on its operative date to all matters governed by the new law. Existing law further specifies that the law in effect at the time a document or paper is filed governs the contents, execution, and notice of the document or paper, but that proceedings concerning the document or paper that occur after a change in law are governed by the new law, and that the validity of an order or an action on an order is governed by the law in effect at the time the order is made or the action on the order is taken, not by any new law enacted.This bill would make technical, nonsubstantive changes to those provisions.
 
 ### AB 61 — Mobilehome parks.
 - leginfoId: `202720280AB61` · suggested id: `ab61` · session: 2027–28
@@ -379,6 +1679,16 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB97
 
 > The Uniform Commercial Code governs, among other things, transactions in goods, negotiable instruments, letters of credit, and funds transfers, and contains provisions applicable to all transactions governed by the code.This bill would make a nonsubstantive change to those provisions.
+
+### AB 99 — CalWORKs: housing.
+- leginfoId: `202720280AB99` · suggested id: `ab99` · session: 2027–28
+- version: `20270AB9999INT`
+- lead author: Asm. Caloza
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB99
+
+> Existing law establishes the California Work Opportunity and Responsibility to Kids (CalWORKs) program, under which, through a combination of federal, state, and county funds, each county provides cash assistance and other benefits to qualified low-income families. Existing law requires the State Department of Social Services to award funds to counties for the purpose of providing CalWORKs housing supports to CalWORKs recipients who are experiencing homelessness or at risk of homelessness and for whom housing instability would be a barrier to self-sufficiency or child well-being.This bill would state the intent of the Legislature to enact legislation relating to housing stability and homeless assistance for CalWORKs recipients.
 
 ### SB 40 — Connected consumer products.
 - leginfoId: `202720280SB40` · suggested id: `sb40` · session: 2027–28
