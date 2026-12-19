@@ -1,14 +1,24 @@
-# Bill Watch tasks for 2026-12-18
+# Bill Watch tasks for 2026-12-19
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
-## B. Candidate bills to triage (178 of 178 pending, highest-scoring first)
+## B. Candidate bills to triage (184 of 184 pending, highest-scoring first)
 
 Every new bill is listed here, so many will be off-topic. For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read it first, including its calibration examples: they are the site owner's own decisions. Mental health is read broadly there (care, AI and technology, the legal system, and people's safety, rights, belonging and basic security). When unsure, include and rate Low.
 
 For every `include`, add a full bill entry to data.json, or verify/update the existing entry without duplicating it (all fields in the schema; status/stage as given below; `updatedAt` today; sources must include the official page) and add it to today's readout. Bills not yet heard can have short impact text; say what is known.
 
 Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "...", "version": "exact version below", "measure": "AB 1", "decision": "include"|"exclude", "reason": "short"}]. Anything you don't decide stays queued for the next run.
+
+### AB 236 — Crimes: sexual exploitation: clergy.
+- leginfoId: `202720280AB236` · suggested id: `ab236` · session: 2027–28
+- version: `20270AB23699INT`
+- lead author: Asm. Ward
+- status: Introduced (stage 1) · matcher score 26.5 (high) · suggested topics: board of psychology, confidentiality, consent, schools, substance use
+- why flagged: 'psycholog(?:ist|ists|y|ical)' in body; 'psychotherap' in digest; 'substance use disorder|alcohol (?:and|or' in digest; 'psychotherapist|therapist' in digest; 'pupil|school' in digest
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB236
+
+> Existing law prohibits the touching of an intimate part, as defined, of another person if the touching is against the will of the person touched and is for the specific purpose of sexual arousal, sexual gratification, or sexual abuse. Existing law makes a physician and surgeon, psychotherapist, or alcohol and drug abuse counselor who engages in specified sexual acts or sexual contact with a patient or client guilty of sexual exploitation and makes a violation of those provisions a crime, except as specified, punishable as a misdemeanor or a felony.This bill would make a member of the clergy or a religious counselor, as defined, or a person holding themselves out to be a member of the clergy or a religious counselor, who provides therapeutic counseling services, as defined, and who engages in specified sexual acts or contact with an individual receiving counseling services from that provider guilty of sexual exploitation in a therapeutic counseling relationship. The bill would make a provider of counseling services described above who engages in the above-described acts with a former recipient of counseling services within 2 years following the termination of the counseling relationship guilty of sexual exploitation in a therapeutic counseling relationship if the relationship was terminated primarily for the purpose of engaging in any of those acts. The bill would specify that consent is not a defense to a violation of those provisions and would make the crime punishable as a misdemeanor or a felony. By creating a new crime, this bill would impose a state-mandated local program.The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.This bill would provide that no reimbursement is required by this act for a specified reason.
 
 ### AB 91 — Health care coverage: utilization review. 
 - leginfoId: `202720280AB91` · suggested id: `ab91` · session: 2027–28
@@ -1439,6 +1449,56 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB233
 
 > Existing law, as amended by the Public Safety and Rehabilitation Act of 2016, enacted by Proposition 57 at the November 8, 2016, statewide general election, authorizes the district attorney or other prosecuting officer to make a motion to transfer a minor from juvenile court to a court of criminal jurisdiction in a case in which a minor is alleged to have committed a felony when the minor was 16 years of age or older, or in a case in which a specified serious offense is alleged to have been committed by a minor when the minor was 14 or 15 years of age, but the minor either was not apprehended prior to the end of juvenile court jurisdiction and jeopardy has not yet attached, or was previously convicted in a court of criminal jurisdiction and is now subject to resentencing in juvenile court pursuant to specified law. Under existing law, in order to find that the minor should be transferred to a court of criminal jurisdiction, the court is required to find by clear and convincing evidence that the minor is not amenable to rehabilitation while under the jurisdiction of the juvenile court. This bill would instead require that the court find by a preponderance of the evidence that the minor is not amenable to rehabilitation while under the jurisdiction of the juvenile court.
+
+### AB 234 — GO-Biz: California Nuclear Energy Task Force.
+- leginfoId: `202720280AB234` · suggested id: `ab234` · session: 2027–28
+- version: `20270AB23499INT`
+- lead author: Asm. Calderon
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB234
+
+> Existing law establishes the Governor’s Office of Business and Economic Development (GO-Biz) to serve the Governor as the lead entity for economic strategy and the marketing of California on issues relating to business development, private sector investment, and economic growth. Existing law authorizes GO-Biz to make recommendations to the Governor and the Legislature on new state policies and to provide data, information, and assistance, as specified.Existing law requires the Energy Commission, on or before January 1, 2028, to prepare a comprehensive assessment of the potential role for advanced nuclear technologies in California. Existing law also requires the Energy Commission to develop a strategic plan for the development of fusion energy in California, as specified, and submit that plan to the Legislature by December 31, 2029.This bill would enact the California Nuclear Energy Task Force Act, which would establish the California Nuclear Energy Task Force within GO-Biz, comprised of 18 voting members and 2 nonvoting members, as specified, and would set forth its powers and duties, including preparing and maintaining an inventory of the nuclear energy industry in California and conducting an economic scenario analysis, as specified.This bill would require the task force to submit various reports to the Governor and the Legislature at specified deadlines and intervals. The bill would also require the Director of GO-Biz to designate an employee of GO-Biz to serve as nuclear energy industry liaison. The bill would established the California Nuclear Energy Task Force Fund, to be administered by GO-Biz, for the purposes of its provisions, would authorize GO-Biz to apply for and accept federal funds, and to accept grants and contributions from other public or private sources, for deposit within that fund. The bill would make implementation of its provisions contingent upon appropriation by the Legislature, as specified.The bill would repeal its provisions on January 1, 2033.
+
+### AB 235 — Firearms: retail sales.
+- leginfoId: `202720280AB235` · suggested id: `ab235` · session: 2027–28
+- version: `20270AB23599INT`
+- lead author: Asm. Hart
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB235
+
+> Existing law authorizes the licensing authority of a city, county, or city and county to issue licenses to sell firearms at retail if certain criteria are met, and generally regulates the sale, lease, or transfer of firearms by persons so licensed. Existing law requires the Department of Justice to conduct inspections of certain firearm dealers every 3 years. Existing law defines “dealer,” “licensee,” or “person licensed” as a person who meets specified criteria.This bill would prohibit a dealer from establishing or operating a location to sell firearms within 1,000 feet of a daycare center or school building, but would authorize a city, county, or city and county to adopt an ordinance establishing a greater minimum distance. The bill would make these provisions inapplicable to locations established to sell firearms at retail prior to January 1, 2028, or locations established to sell firearms at retail on or after January 1, 2028, that, at the time they were established, were in compliance with these provisions.
+
+### AB 237 — Data centers.
+- leginfoId: `202720280AB237` · suggested id: `ab237` · session: 2027–28
+- version: `20270AB23799INT`
+- lead author: Asm. Calderon
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB237
+
+> Existing law requires the State Energy Resources Conservation and Development Commission to establish a process for the owner or operator of a data center, as defined, to submit specified information to the commission, including, among other information, the data center’s location and size, the data center’s power usage effectiveness, as defined, and the quantity of fuel consumed by onsite generators or other fuel-based energy systems, as specified.This bill would state the intent of the Legislature to enact subsequent legislation to require regulatory and planning agencies operating in all 58 California counties to oversee the development and construction of data centers in California.
+
+### AB 238 — Public corruption.
+- leginfoId: `202720280AB238` · suggested id: `ab238` · session: 2027–28
+- version: `20270AB23899INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB238
+
+> Existing law makes it a crime for an executive or ministerial officer, employee, or appointee of the State of California, a county or city therein, or a political subdivision thereof, to seek or receive a bribe in exchange for influence over their official action.This bill would state the intent of the Legislature to enact legislation to strengthen anticorruption laws to cover unlawful conduct involving federal officials.
+
+### AB 239 — Public officials: stock trading.
+- leginfoId: `202720280AB239` · suggested id: `ab239` · session: 2027–28
+- version: `20270AB23999INT`
+- lead author: Asm. Gabriel
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB239
+
+> Existing law establishes various prohibitions on the actions of public officials, including that a public official shall not make, participate in, or attempt to influence a governmental decision in which the official knows or has reason to know the official has a financial interest.This bill would declare the intent of the Legislature to enact legislation to regulate the trading of stocks by public officials in order to prevent conflicts of interest and strengthen public trust in state government.
 
 ### AB 61 — Mobilehome parks.
 - leginfoId: `202720280AB61` · suggested id: `ab61` · session: 2027–28
