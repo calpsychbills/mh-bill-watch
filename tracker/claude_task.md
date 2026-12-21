@@ -1,4 +1,4 @@
-# Bill Watch tasks for 2026-12-20
+# Bill Watch tasks for 2026-12-21
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
