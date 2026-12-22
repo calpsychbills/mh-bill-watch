@@ -1,0 +1,21 @@
+name: Editorial handoff
+on:
+  schedule:
+    - cron: '0 8 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: editorial-handoff
+  cancel-in-progress: false
+jobs:
+  request:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Request today's review at 8 AM Pacific
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/editorial_handoff.py request
