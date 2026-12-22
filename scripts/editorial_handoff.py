@@ -94,6 +94,4 @@ def receipt():
 
 if __name__ == "__main__":
     action = sys.argv[1]
-    hour, function = {"request": (8, request), "receipt": (10, receipt)}[action]
-    if not os.environ.get("SCHEDULE") or now.hour == hour:
-        function()
+    {"request": request, "receipt": receipt}[action]()
