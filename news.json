@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 05:51 PT",
+ "updated": "2026-12-22 05:50 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -105,7 +105,14 @@
   "ab48": [],
   "ab50": [],
   "ab51": [],
-  "ab6": [],
+  "ab6": [
+   {
+    "title": "California AB 6 Rent Subsidy Bill Includes Undocumented Immigrants",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlVKdEdySGhVNGpNV1VIYU9jSU9McjlENk93Y3ZPMTZuRmxzbDBJbFl0VUpzYmVPN3hCMUE0S19oOXhRbkItcmRKV3FXa0ZiYmVCRG4yUU43cnhJdUNmMkFOamVGNkRnOVlkVGNsS0RaSTRFMGN0cjVzcXBCRkltSC02MUFmVEVrVjI2b3VaVQ?oc=5",
+    "source": "Hoodline",
+    "date": "2026-12-21"
+   }
+  ],
   "ab8": [],
   "sb15": [],
   "sb18": [],
@@ -371,7 +378,7 @@
    "failed": 0
   },
   "ab6": {
-   "articles": 0,
+   "articles": 1,
    "searches": 2,
    "failed": 0
   },
