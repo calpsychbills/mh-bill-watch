@@ -1,7 +1,8 @@
 name: Editorial handoff
 on:
   schedule:
-    - cron: '0 15,16 * * *'
+    - cron: '0 8 * * *'
+      timezone: America/Los_Angeles
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,5 +18,4 @@ jobs:
       - name: Request today's review at 8 AM Pacific
         env:
           GH_TOKEN: ${{ github.token }}
-          SCHEDULE: ${{ github.event.schedule }}
         run: python3 scripts/editorial_handoff.py request
