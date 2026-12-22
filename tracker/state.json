@@ -2709,6 +2709,13 @@
    "since": "2026-12-18",
    "version": "20270SB4499INT"
   },
+  "202720280SB45": {
+   "decision": "pending",
+   "measure": "SB 45",
+   "score": 0.0,
+   "since": "2026-12-22",
+   "version": "20270SB4599INT"
+  },
   "202720280SB5": {
    "decision": "include",
    "measure": "SB 5",

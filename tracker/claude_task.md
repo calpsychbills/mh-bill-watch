@@ -1,8 +1,8 @@
-# Bill Watch tasks for 2026-12-21
+# Bill Watch tasks for 2026-12-22
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
-## B. Candidate bills to triage (184 of 184 pending, highest-scoring first)
+## B. Candidate bills to triage (185 of 185 pending, highest-scoring first)
 
 Every new bill is listed here, so many will be off-topic. For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read it first, including its calibration examples: they are the site owner's own decisions. Mental health is read broadly there (care, AI and technology, the legal system, and people's safety, rights, belonging and basic security). When unsure, include and rate Low.
 
@@ -1849,4 +1849,14 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB44
 
 > The California Constitution requires county charters to provide for, among other things, an elected sheriff, an elected district attorney, an elected assessor, other officers, their election or appointment, compensation, terms, and removal. Existing law authorizes the board of supervisors of any general law or charter county to adopt, or the residents of the county to propose, by initiative, a proposal to limit to no fewer than two terms or repeal a limit on the number of terms a member of the board of supervisors may serve on the board of supervisors, as specified. Existing law authorizes a city council of a general law or charter city to adopt, or the residents of the city to propose, by initiative, a proposal to limit or repeal a limit on the number of terms a member of the city council may serve on the city council, or the number of terms an elected mayor may serve, as specified.This bill would authorize the board of supervisors of a charter county to submit to the electors of the county, or the residents of the county to propose by initiative, a proposal to limit the number of terms a person may serve in an elective county office that is not any of certain offices, as specified.The bill would include findings that changes proposed by this bill address a matter of statewide concern and, therefore, apply to all counties, including charter counties.
+
+### SB 45 — California Space Commission.
+- leginfoId: `202720280SB45` · suggested id: `sb45` · session: 2027–28
+- version: `20270SB4599INT`
+- lead author: Sen. Gonzalez
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB45
+
+> Existing law, the State Aeronautics Act, governs various matters relative to aviation in the state, and authorizes the Department of Transportation to adopt, administer, and enforce rules and regulations for the administration of the act.This bill would state the intent of the Legislature to enact future legislation to establish the California Space Commission to cultivate this growing industry and serve as a central point of contact for businesses engaging in the space industry in California.
 
