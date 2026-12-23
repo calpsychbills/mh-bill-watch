@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 05:50 PT",
+ "updated": "2026-12-23 05:50 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -26,7 +26,7 @@
     "title": "Asm Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmlJamUyeU9fNTFsUTh0U0Q5amhCRGFQaGd3QWRpbXNINEN5NFJiSzhZTFVncnhxMldFVGxHVWtjQTlnRS1TZU9KcDlwVnNXZzE1bEhGdVZzU1RtSzRndWxRSWVjN2RjbUEyUjdGaS1EWkNmZFJPRUd3UUxfSnhhZEtKYXRmT3VCVVc5SEpkaC1ON0s5ZEFpTGtINHJzd01UNW0xUnJwd1U1SENhWVlzMXU0d2NQMnZOSnJIY3F3aVlVU0Q0Sm9vVmR4YUV1MFU?oc=5",
     "source": "Contra Costa News",
-    "date": "2026-12-08"
+    "date": "2026-12-07"
    }
   ],
   "ab13": [],
@@ -470,6 +470,24 @@
  },
  "context": [
   {
+   "title": "Newsom's California Mental Health Reforms: Where Things Stand",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXlDdk10MGo4OVktTTNkS2R3SG5sMVRQelczTjk1dS1CeXlESHRQOEs2RGNUeEc0YjhxZXJUaGNvbFo1SGEtWnBrWHBLRVFvWThhbF9BRVNBbk4zQ0xzdlNDelNJVDhzQ0h4RDN4a1FPaDZVN3R6X0o2TzFSOVRFZEUzMGdyZWFaWHhhY3YtU1owWlRMWUtFUTI1RzlEbG1oZFZEVk01R2tqZlViUmc?oc=5",
+   "source": "Hoodline",
+   "date": "2026-12-23",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Opinion: As Medi-Cal cuts loom, California must protect students with disabilities",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT2dQTGQ2Zm9YR1lqWk4zenZOa3pMbDZRc3l5LUhGM2lrQjUtYjg5RXFMUlV5LUN2bkV6YUtJN0lyU1RsZlMyb1pjZFZYM2xyVzZlN1ZOSmlzYmdUNjVMcWxfd0N1ZVVBeHhqY0NlekFUWEVTMmFTM3AtX25IU0hBWVZibm9rUjF5Wm5MUHYybG1wbTc1OF9uUXdKYkhIY04zUzlWTHlvN0pwWjJPcEp0U1hYdjhCUG1wWTMxNUxhNFFEZXFGOWVSNlRyOUd0emVJbkFCRk1zbDNuODhOa2xN?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-22",
+   "category": "access",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "On-the-ground mental health services lose funding in fallout from Newsom's ballot measure",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnBXSG1CU2I2UFNHYkVvSFQtajVhTktxRUF0ZmFOMGhNdmZXeVJOem1wN0I0N1EtTjhOY3BVejBaNnZMdWRLWjZFcktPNTRIWDJONnREeHhPSGxjclFMSGljT0JDcHR5ZXB5WGx2Tng4QTd2cjN0UDkxYjBuYy1RWA?oc=5",
    "source": "CalMatters",
@@ -508,6 +526,15 @@
   {
    "title": "AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcF9OYnJ1dldHaFZpZnc4dlN6dnY3MDhhTVVLX2pEOVVqNGpoYzJFeEs3bmp0QVFPRHFxMzdEbWhYaHZ0QlhDRXUyZlJkaTZqVmUyc05fbDU3QVQ0aWY5QWdOMUNhNEtlcU0xU3dVWkNjS2lVVDctaDEtLWdKVTNKYkpVcXNGOGx3eEtrLWJHM19adzFhbGpuN1JOUzdySzBTQ1gzeGgtb2pSaEJSNWotTmZjUzVIckFoWWEwX014eFpvQy11eXZMSV9OTFNycjFTSlpNdkdvNVpVSlIydG0zcFlZc2pBUFRFejk2eVMxNnM2SW8xUnhJ?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-17",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California Privacy Update, Part II",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbWtlV1Q2dEQwc2twcEhoVU40OUlsUngzNzA1QW5mYVJnQmN2dGszRk0wZUN3VUdpY0czWG9KS0JuaWNEQkl4YzlKZWFPelRBRl9Cd2hFeFNVUkRhZFVkTmp0Y2R3clVjWXEzcGQxS2hiWGpHXy1YN1RfYkNtQUJmbVZXYl9qM0hFZ1BZeVRvVl9IWFU1X0VHQw?oc=5",
    "source": "Legal 500",
    "date": "2026-12-17",
    "category": "technology",
@@ -573,15 +600,6 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2ZDMmFwVjQ2YVo4eUtDekRfN2hGRjZjZGdyc21RSy1iNHpHanBhcEx3X3lfc3V1amlkWC14dUsyd1IxbUd1ZERMdC1qS0Z6aVhLeTY4MWN0bkt4LVM4b055eGVRMVMzbjhicnFQVWV3SU13Xzl3MlNoX29odG51LXVxY2V0NWxNODNyWg?oc=5",
    "source": "JournalArta",
    "date": "2026-12-14",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "Proposed California bills target licence plate reader data misuse and surveillance deployment",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFRBdEtIQ3Vmdkhvb1lDa0ZDRnBMVS1ObTV1bUxkcTZ5SHJ4WTNmT1E1eUt0bXRpUlFIaVhyakpTd1VSU0xDbURTWklXVXRvMURRSG4tOWhGT1paZ1loQTRieHlPNldtYmlXS0trNktqWU1wWUJ1czNGckpyRExyWQ?oc=5",
-   "source": "Digital Watch Observatory",
-   "date": "2026-12-13",
    "category": "technology",
    "kind": "context",
    "verification": "headline"
@@ -659,15 +677,6 @@
    "verification": "headline"
   },
   {
-   "title": "5 ways California’s mental health workforce is growing because of innovation",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kRFk5TElKN2p1MmxPcmVHVERMRDFYczFWUFhUT3RJLXFpTDZQZnhjTFNLU1FRNnJVX3Y2aUtzbVRSNlNEUUJickxTVm8wcTVWc3NacDBDVExWSnlOaVBLOXBzVEp3QTlxTDNhNGZoaW9xUHVoalE?oc=5",
-   "source": "CalMatters",
-   "date": "2026-12-08",
-   "category": "care",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
    "title": "Gavin Newsom took on homelessness. As he exits, California’s crisis remains.",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXV6cDFSTnJmV3hSQjFiQTRkR0lOZlkzdnFTQXZBX05qak5ON1lkR3hxZ0xaTkVZMWlxRWcxbnRjdFBJRERFaGl5ckNuRjJKMWYtbjZvckNyRW9OdnNMUWdFdjAzTmRQUUw2ZzlpYVU2ZUlsOUZaQkVieWlIR1BpeE5XQXFCcU9fU3JFRHV4UUlFQkpfaFhXUzVuUUJTb2RyR2NFeEk2d0E0M0VtQm1HWUYxTDdaRUdMZmduM0VNdk1vWkxjTk03a1NUNmhNVFVYcnJlWU5OOA?oc=5",
    "source": "Daily Kos",
@@ -689,6 +698,6 @@
  "context_log": {
   "searches": 7,
   "failed": [],
-  "articles": 24
+  "articles": 25
  }
 }
