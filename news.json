@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 05:48 PT",
+ "updated": "2026-12-25 05:42 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -34,6 +34,12 @@
   "sb6": [],
   "sb27": [
    {
+    "title": "California SB 27 Tracker: AI Compute Caps",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXlxTnFFdXQtcTBYQVJJdnJLTWhhQy1vOVB6a3JSVklZcVNMZTNPTU5kRC01RlJZZ0V0LWdxTW5LZTNvMzdyM3NsVlU0aGVLdnFXWkQwSlFCTy1fYXJqM2ZwY0lmaDVZeHZHU1UySzIzVko4LTNkRTRBeHhPQnhaYg?oc=5",
+    "source": "Reclaim The Net",
+    "date": "2026-12-24"
+   },
+   {
     "title": "California AI Bill SB 27: What It Would Require",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDdKZHVlZHIteWlvcU5DV1BiUW9QckJPeC0yNzYxb1JkM0dIM0JjNXhqd2hZUzA3dlA1cXh3aXQxOGk3YWNFN1Y3Nm41R2Z2cXZLem1YMG8ySzJDVk5udm50YTFFYkVWNGtPYnotSGgtdnRYaU1LT3g3SmxjdVNzS0QzNGVCR3RIN1c2am83SUU2eVZzTEE?oc=5",
     "source": "NeoTeo",
@@ -54,7 +60,14 @@
   ],
   "ab21": [],
   "ab24": [],
-  "sb11": [],
+  "sb11": [
+   {
+    "title": "California SB 11 Tracker: Self-Improving AI Moratorium",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YWGh0Tkk5Y3JYY05RX0lmb3NXb05taGQ0TWpRdzN5Und3WVRKZURUQ2VfcmowajBBMEI3bENGQllqbmRjOU9SRERoUHFJUUxOMEZaNThBbVhFcnRucG13TUI4ckhiT1MwbTNfb1VjUQ?oc=5",
+    "source": "Reclaim The Net",
+    "date": "2026-12-24"
+   }
+  ],
   "sb21": [],
   "sb28": [],
   "sb29": [],
@@ -243,7 +256,7 @@
    "failed": 0
   },
   "sb27": {
-   "articles": 3,
+   "articles": 4,
    "searches": 2,
    "failed": 0
   },
@@ -258,7 +271,7 @@
    "failed": 0
   },
   "sb11": {
-   "articles": 0,
+   "articles": 1,
    "searches": 2,
    "failed": 0
   },
@@ -470,6 +483,15 @@
  },
  "context": [
   {
+   "title": "California Expands Medi-Cal Help Ahead of January 1 Changes: Where LA Families Can Turn",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94NkJNdGF5R2VXdXgwNnBnM01veFlTRHk5SHhCdGMyaFVRSXhMYS0yd1NqMWZfUDJVa2JGNl8tVUtfakdnQWE5clBZSEJDMndPTzhFSi10d3I0ZUNHV2dsR2d1WjBkRFh1eEE?oc=5",
+   "source": "Parriva",
+   "date": "2026-12-24",
+   "category": "access",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "Newsom's California Mental Health Reforms: Where Things Stand",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXlDdk10MGo4OVktTTNkS2R3SG5sMVRQelczTjk1dS1CeXlESHRQOEs2RGNUeEc0YjhxZXJUaGNvbFo1SGEtWnBrWHBLRVFvWThhbF9BRVNBbk4zQ0xzdlNDelNJVDhzQ0h4RDN4a1FPaDZVN3R6X0o2TzFSOVRFZEUzMGdyZWFaWHhhY3YtU1owWlRMWUtFUTI1RzlEbG1oZFZEVk01R2tqZlViUmc?oc=5",
    "source": "Hoodline",
@@ -596,6 +618,15 @@
    "verification": "headline"
   },
   {
+   "title": "California Attorney General Announces Privacy Recommendations For Mobile Apps And The Mobile Industry",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1RoN2hNelFIdVc2TWF1LVpieFNwdmt5UDFQTHFtQ3VrQnBOMkRWWFRXM3Zqb2NpTUZMMUx0NXBFQUYycDJ2bWtvQjd2LXEtY1FiVVdzNHRtajVtZ1ZZQlFxWUUyem5UeW1sT0RJNW5OVGI5RGtVd0wxMGM0cmVGRDZWN3g0Qlg4em5tYWxkMVNKOUxPQmlsbUlBNTE2a2J6TFoyVWhIMmpJVjdrUFZnd25ZRTJwLXlFUDM4ZDQ1QUw5MzlWeVFWRmVhbHdsWDdPSzFkZ0dkZFJGSXZ5VVhwUXRpRmNKaEZBaWpzWVBjRjh1ZDdNRUkySERhZm9tQUFINkNwSzVRcEV4QWd4dDhZQnFpcw?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-16",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "Evaluating California's Behavioral Health Integrated Plans for Older Adults",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT1pvWmIwQlhRZEVSUVR3NHFrc1Z0WF9TalNsWFVkM1V6NGtyMk1hektKRm5Ia2d3Wks0bUFCTDh6WlRBbjFyeG4teWlSNnRPRmxfNWN4Wi1kYjRlOF9jVDZrWERaNjhwR1c2LWpza1pmbG1ObVVNWFM3RWNYUF9PVE1fbw?oc=5",
    "source": "Justice in Aging",
@@ -610,15 +641,6 @@
    "source": "openclassactions.com",
    "date": "2026-12-14",
    "category": "access",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "New California 2027 laws take aim at social media addiction, AI use, ticket sales and workers' bathroom use",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVmUVFOVENieTRMMUZETlQ3aElJN1VXUWxiVFlSS3V2MlNoMjN0WV93Q1BueXhndnZoN3ZaQVp4TVZ0ZW9qQXBFQzNWU1JUek5ZbVE0VUZab2l0bVJtb0RBYjJmYkFmMzRvSUd0M1NmQUlOUVMwR0lDbVA5MThkTVVOQXRkSmozMUFMaUNkNXc5dDVyR2t3ZUQ5SkdNX2dsTVRQQXNSeTM2eHBtVFoydjIwRG5tc05rT2NfTdIBwgFBVV95cUxPZ0x4TnJhZ05BYW0wYll4bzRydXhmLVUwekUzN3B5Z1dRQk1SMnFpYWhiQXhLZERKQ2xlekdDa2F5eVNCczY5YnExSFpUYTJaeVJaYmxfOTZkYzFLbVlwc2dWZXhISlprM2h4RDhuTV9zaUo2NF9GTTZXdlZHQmdXckh1VGFMZFR6dmZrVVYzWTVnZnQycVpxc1lWckpNX0tnUm0xQWJwbnltTmJYbzlQOERPMHJxOTVUX0V1MElDMzN5QQ?oc=5",
-   "source": "ABC7 Los Angeles",
-   "date": "2026-12-14",
-   "category": "technology",
    "kind": "context",
    "verification": "headline"
   },
@@ -716,6 +738,6 @@
  "context_log": {
   "searches": 7,
   "failed": [],
-  "articles": 27
+  "articles": 28
  }
 }
