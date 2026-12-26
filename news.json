@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 05:42 PT",
+ "updated": "2026-12-26 05:35 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -724,20 +724,11 @@
    "category": "social",
    "kind": "context",
    "verification": "headline"
-  },
-  {
-   "title": "California Medical Transportation Association announces Medi-Cal changes",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMy1pU2N6aG9OVDdMMHpNVnJDUkgtQlkyS1M3aE9JTE14bFlZOWF2ODVRVDJ2M0h6Xy01c2xEYUxLQTZ6TzAtVlJNeTZ2NVFteThOS1BGZGd5Yy1vVE1IUkRpZjlBVXpqX0pGSC12dHdJWW1ZZS1KZ2FXM3lBT0tJQ2lSQTJKUk9wN3RHM2dfZm5rQ0V2SWF1dEkyYUJadXlj?oc=5",
-   "source": "Lassen County News",
-   "date": "2026-11-26",
-   "category": "access",
-   "kind": "context",
-   "verification": "headline"
   }
  ],
  "context_log": {
   "searches": 7,
   "failed": [],
-  "articles": 28
+  "articles": 27
  }
 }
