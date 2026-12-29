@@ -1,8 +1,8 @@
-# Bill Watch tasks for 2026-12-28
+# Bill Watch tasks for 2026-12-29
 
 Python has already applied every status, stage, hearing and final-action change from official records, and written today's readout skeleton. Your job is only the judgment work below.
 
-## B. Candidate bills to triage (185 of 185 pending, highest-scoring first)
+## B. Candidate bills to triage (186 of 186 pending, highest-scoring first)
 
 Every new bill is listed here, so many will be off-topic. For each, decide `include` or `exclude` by following tracker/inclusion_rules.md exactly. Read it first, including its calibration examples: they are the site owner's own decisions. Mental health is read broadly there (care, AI and technology, the legal system, and people's safety, rights, belonging and basic security). When unsure, include and rate Low.
 
@@ -1859,4 +1859,14 @@ Record EVERY decision in tracker/decisions.json as a JSON list: [{"leginfoId": "
 - official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB45
 
 > Existing law, the State Aeronautics Act, governs various matters relative to aviation in the state, and authorizes the Department of Transportation to adopt, administer, and enforce rules and regulations for the administration of the act.This bill would state the intent of the Legislature to enact future legislation to establish the California Space Commission to cultivate this growing industry and serve as a central point of contact for businesses engaging in the space industry in California.
+
+### SB 46 — Energy efficiency: buildings.
+- leginfoId: `202720280SB46` · suggested id: `sb46` · session: 2027–28
+- version: `20270SB4699INT`
+- lead author: Sen. Becker
+- status: Introduced (stage 1) · matcher score 0.0 (medium) · suggested topics: -
+- why flagged: 
+- official page: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB46
+
+> Existing law requires each utility to maintain records of the energy usage data of all buildings to which they provide service for at least the most recent 12 complete calendar months, and to deliver or otherwise provide that aggregated energy usage data for each covered building, as defined, to the owner, as specified. Existing law requires the State Energy Resources Conservation and Development Commission (Energy Commission) to adopt regulations providing for the delivery to the Energy Commission and public disclosure of benchmarking of energy use for covered buildings, as specified. Existing law requires the Energy Commission to prescribe, by regulation, lighting, insulation, climate control system, and other building design and construction standards, and energy and water conservation design standards, for new residential and new nonresidential buildings to reduce the wasteful, uneconomic, inefficient, or unnecessary consumption of energy, as specified.This bill would state the intent of the Legislature to enact legislation to establish building performance standards for large buildings in order to achieve improvements in energy efficiency and reductions of the emissions of greenhouse gases, including measures to ensure that making the necessary investments to improve these buildings will also improve equity and avoid displacement or increased utility burdens, especially in under-resourced communities.
 
