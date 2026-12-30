@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 05:51 PT",
+ "updated": "2026-12-30 05:47 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -483,6 +483,24 @@
  },
  "context": [
   {
+   "title": "California Laws Set New Limits On AI And Device Use In K-12 Schools",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlJKNVVScm1iSHVySzU5VjFWRExFaFpYTDRjWkk3VDlzNTByVFNEMUExVlkzdmw4RDBXem55Y0RwaGFuT3NuQy0zTE1rR1NVRktncWEtcXNyT2p5VVVWZkZJSktPZEw4a3JhUDdORUZuOGZVLVFkbXowT01zTmc3c2xQTjJ6OHNKejdYWkpyTVR4RXFMT0lHemE2VGxrVHR4cUFJ?oc=5",
+   "source": "About Chromebooks",
+   "date": "2026-12-30",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Attorneys General Get Privacy and AI Safety Protections in Character.AI Bankruptcy Sale",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3JlTXFVSDVpc2lVc3k0STB2QXZqLWRXVDBNbmk0SnhhVVRRVEozbFZlangxNGlOemxBSUk0T2tZZVFJaHhZZm54WExZeEdmQUdIRjVoa3BGNXpvWEhLUDhsYkk4RGRleW5oTjBsS3EyYkVjemFMTnJ2cDF6NElmS3NxM3JiOWs1MjhHRmlYRUJremdTckZvb0hxMmxXQWFNcHBDaDNEa2lBS0NRMmFZQWVYa25JYnBSSVJQdUE0bDc?oc=5",
+   "source": "San Jose Inside",
+   "date": "2026-12-29",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "California Expands Medi-Cal Help Ahead of January 1 Changes: Where LA Families Can Turn",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94NkJNdGF5R2VXdXgwNnBnM01veFlTRHk5SHhCdGMyaFVRSXhMYS0yd1NqMWZfUDJVa2JGNl8tVUtfakdnQWE5clBZSEJDMndPTzhFSi10d3I0ZUNHV2dsR2d1WjBkRFh1eEE?oc=5",
    "source": "Parriva",
@@ -546,6 +564,15 @@
    "verification": "headline"
   },
   {
+   "title": "Kaiser Nurses in 2-day Strike in CA over AI Concerns",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmxlZGtEX0pxR3kwWGlNenMzeUZiNEYtNWF1Z21Eb24tY2hyY2JoWFV0Z3A2cEo1M0owLU5vS3Z0b2dIaE1QSjRJNFcwcTdsN0hlckFXRWRjeFRRcnRDYWkxT0hJem9oNGlDR21BaGdRRGJwOWhqYWdtenZiVHV3TVkyYXZ1VmlhaGNRcnl2R0VXQzZzOXc?oc=5",
+   "source": "San Jose Inside",
+   "date": "2026-12-21",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "$100,000 in Grants Will Help North County Youth Stay in Their Homes",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclE2bm9iX2RXOFgyTlVzNldlR2J2b1RsVFcwa0sybzAxN3BfcnlIQTdoXzVzZU9jWE9Sa2xVa0RsdHJYek1ldmwtWng1dTFKTVhmQ29Zd1JHTG5CMl9ZVDJsOFh6OUVEcWp6elpmemdtR2E5SHVhY0xZT1BEeDRPOHkzZjMyb1ZTRFdaNF9BYklwc040bHVVZ1o5RGVTTXhsM1FlMkROOUU2eUFBSFRHUjAybU93b1U?oc=5",
    "source": "San Diego Foundation",
@@ -605,33 +632,6 @@
    "source": "Parriva",
    "date": "2026-12-16",
    "category": "access",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "Google scraps AI search requirement for schools in $1-billion FTC settlement",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzh6S0E3M0NVQ2NETkwxNDdwTF9qX1luM3V4ZVFneDlRWlNOMUFvUWt0QzZTTjI0LWxvV3pxV2VWTS02MWpDbWxzeDh1akFSNENULUlOSGhCZjVMelVqdjAtVDgxRUcwQnJKckZxaGJXb2JUVE5vbWZjWXBFN0NPbXpfS1E2YWpUem53?oc=5",
-   "source": "Los Angeles Times",
-   "date": "2026-12-16",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California's Adam's Law Takes Effect January 1, but Chatbot Crisis Referral and Parent Alert Rules Start in July",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXF6WjZOYnprVlFnLS1yTExRRkNfV3lFV2FmMndiVURrQ01YTUQzaVZ1VVk3QzlfUmQ3eVROc2xFS09FdEM1N0tNYVdreXZ1UW1sbTJzUnFrMkZmQ3VwVzdHZ2cxYkxrX3Z5anhUN3FGbV80ZkROYlFHemd1WEYzLXFsMU9zb0hxYkpiMjB3?oc=5",
-   "source": "Medical Daily",
-   "date": "2026-12-16",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California Attorney General Announces Privacy Recommendations For Mobile Apps And The Mobile Industry",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPR1RoN2hNelFIdVc2TWF1LVpieFNwdmt5UDFQTHFtQ3VrQnBOMkRWWFRXM3Zqb2NpTUZMMUx0NXBFQUYycDJ2bWtvQjd2LXEtY1FiVVdzNHRtajVtZ1ZZQlFxWUUyem5UeW1sT0RJNW5OVGI5RGtVd0wxMGM0cmVGRDZWN3g0Qlg4em5tYWxkMVNKOUxPQmlsbUlBNTE2a2J6TFoyVWhIMmpJVjdrUFZnd25ZRTJwLXlFUDM4ZDQ1QUw5MzlWeVFWRmVhbHdsWDdPSzFkZ0dkZFJGSXZ5VVhwUXRpRmNKaEZBaWpzWVBjRjh1ZDdNRUkySERhZm9tQUFINkNwSzVRcEV4QWd4dDhZQnFpcw?oc=5",
-   "source": "Legal 500",
-   "date": "2026-12-16",
-   "category": "technology",
    "kind": "context",
    "verification": "headline"
   },
