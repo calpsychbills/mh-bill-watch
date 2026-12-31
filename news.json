@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 05:47 PT",
+ "updated": "2026-12-31 05:49 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -483,9 +483,45 @@
  },
  "context": [
   {
+   "title": "California behavioral health leader says housing and care gaps worsen homelessness | CA Politics 360",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmdTTms1VmUwQmFvODIteXhlc3VhOC15ZktXRkxVY0pNWkptTTlqcDVKRjBpQ3FDYUwzSFdGZ3hnQmVFTDdDdzZta2FfWGFkMmVFQUJWUmtCbmhid3NzWDFTLWMzRWtvTHRJZ1ZzTjRYdVZBWXRfT01HanFuTzZXWjVWZ1pBdUpyd0hHMw?oc=5",
+   "source": "KCRA",
+   "date": "2026-12-31",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "Native Adults in California Twice as Likely to Report Serious Psychological Distress, Study Finds",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkpFblF1MjFLQjdvNkgwQjIzSFAzSFlyZ1ZPbVpCdm5kaUJDT0dBYjNiTnB6V3hQLXo1UmNtLTNlRUNMckFEeGxnbUtoM1FZYUNPS3d3cFBQdDU5bnphWXhPSDIzamZoUEN1ZzM2YXRPQVRkYk5aMHBvQzJvdm9mSUR2ak9idld5MFZtcEM1X2xpdlRVWlE?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-31",
+   "category": "care",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "From AI chatbot safety and ticket sales to workers' bathroom rights: What California's new laws mean for y",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNkpxMDRSeGdiRFQwT0JuMkVSckpNVHFWS1pRNEt2X2NadnUyQ0tEZUxUUGc4cE9IWnJxMWdpSnktWHpMM1Z5bjZ1aWltR2hBX3hwNkZENWltUmtRRGNSTGwtN2Rtek85VE5aZ1Y2VVl6NXpnemRFUE11SGRpRW5FMWlyTkdrYjRtSXVZRzQ3cEVIM3B4NXdabkRNek56elBscTQxVnRmaHdyRUw4UzdPNzdNT2dOeXZFampRbTUzOU96cDYtelRWbE9mcDRTWklZc2ZCQjJBSnUxbzJmak43V0JuV1NKVUhsbHFQSTRvT1JIdVN6ZmloZGp0d3lOTDRlb2xyMm90ONIBjAJBVV95cUxQNUxZX2JFOHFmOFJpX3JMWFpFLVRVNUdFMVdBZ2pzUi1Bdk85R0xKb3VyUVhpcmFycDBVVEVMNzNyem9pNEM3TFlmVzNWVE5SdFhzN3ROUUU1eW81WjAyWWZ4NnJiVmRXU2pQc2JyQk1JWEM2a1lpSmptWmFrY0FKVGRod1A1VWd3THlLNmRYV2ZtZnVMSVd4TUZDUk1fV05FaTZkU29LbmxrWi1naEVhMnBVbmxJODQxNGYwYzU3N0hGdWhUNFc5WHM5NnRVN2pQUXR3U3RiaWtQU1ZWMWVPZUZDZGlZMm02RUhybXY0X1NabnVLTV85R0Q2aF9aT2NPUUJBMUNwYzNRTG0x?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-31",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "California Laws Set New Limits On AI And Device Use In K-12 Schools",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlJKNVVScm1iSHVySzU5VjFWRExFaFpYTDRjWkk3VDlzNTByVFNEMUExVlkzdmw4RDBXem55Y0RwaGFuT3NuQy0zTE1rR1NVRktncWEtcXNyT2p5VVVWZkZJSktPZEw4a3JhUDdORUZuOGZVLVFkbXowT01zTmc3c2xQTjJ6OHNKejdYWkpyTVR4RXFMT0lHemE2VGxrVHR4cUFJ?oc=5",
    "source": "About Chromebooks",
+   "date": "2026-12-30",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "New California laws on booster seats for older kids, social media and AI",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVVlWkJKOEFEY29HUnEyS2RCa3dPbW9GTXVKVnFNNmtBRnp1Sy1RdjBhcUIzaUFWeFNueGdfV1hjRUhPdU8tRkhCNVJjdHB2Zi1LeUFUWFNoTE12NVNINW9OS05GTHRKMjBveWFrRjF5ekQtNUVGbzhKNVJfbzhOMldSNUtLV3JiUEV1bUUtZmEyTHNwYXEzYlBVRVY?oc=5",
+   "source": "Pasadena Star News",
    "date": "2026-12-30",
    "category": "technology",
    "kind": "context",
@@ -609,24 +645,6 @@
    "verification": "headline"
   },
   {
-   "title": "AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcF9OYnJ1dldHaFZpZnc4dlN6dnY3MDhhTVVLX2pEOVVqNGpoYzJFeEs3bmp0QVFPRHFxMzdEbWhYaHZ0QlhDRXUyZlJkaTZqVmUyc05fbDU3QVQ0aWY5QWdOMUNhNEtlcU0xU3dVWkNjS2lVVDctaDEtLWdKVTNKYkpVcXNGOGx3eEtrLWJHM19adzFhbGpuN1JOUzdySzBTQ1gzeGgtb2pSaEJSNWotTmZjUzVIckFoWWEwX014eFpvQy11eXZMSV9OTFNycjFTSlpNdkdvNVpVSlIydG0zcFlZc2pBUFRFejk2eVMxNnM2SW8xUnhJ?oc=5",
-   "source": "Legal 500",
-   "date": "2026-12-17",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California Privacy Update, Part II",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbWtlV1Q2dEQwc2twcEhoVU40OUlsUngzNzA1QW5mYVJnQmN2dGszRk0wZUN3VUdpY0czWG9KS0JuaWNEQkl4YzlKZWFPelRBRl9Cd2hFeFNVUkRhZFVkTmp0Y2R3clVjWXEzcGQxS2hiWGpHXy1YN1RfYkNtQUJmbVZXYl9qM0hFZ1BZeVRvVl9IWFU1X0VHQw?oc=5",
-   "source": "Legal 500",
-   "date": "2026-12-17",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
    "title": "California Extends CalAIM Through 2027, but Changes Housing Support for Medi-Cal Patients",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEc2dTc1h4cGNvMGlCWFZ3dXBIaGl3bTdhaEdQR3B2SDdGRzQ5ZU40UUFxY2dFX3dsdmtCRHpCWW1xZE5lS1pPNDZTNF9aMDVuTDdaWC1KLW1FTVJKbURfN3lNc05aRjQyVl9iZ2UwSmxkS3BfY09LNmd0bw?oc=5",
    "source": "Parriva",
@@ -650,24 +668,6 @@
    "source": "openclassactions.com",
    "date": "2026-12-14",
    "category": "access",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California gets first net-zero behavioral health campus",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkFteGNyMHVHcHJRUVA2V0JuSklkMjVBQjZIOVowcTVYSkxxMFVnOVhiYUhJQzlZLVlOTmdpYkNOM1N1bWZLeEpXVE81M3pmY1RRa0NUVGhiUUJzTnFNcGJ1ZlRVdEYzaGhNOEJVd1oyQ0V4VGlTVDlsWFlJeUg1VDU1RjFjajZuUlBEeTctRnZLekg3OEpwWDNR?oc=5",
-   "source": "The Construction Specifier",
-   "date": "2026-12-12",
-   "category": "care",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
-   "title": "California's Lake County Fills Mental Health Jobs by Training Peers in Recovery Amid a Severe Provider Shortage",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazJsNElpSEw1MWdGT2FYRHl5YmFSM3dYVmg2N3V6LVJJVVd4Mzl2SS1DWEtHMWxram15Tnh6TklMUVBvQkNBZDFDQXlqWGE0NTRSN29TM05BWVI1bE9XajZsLTlQTGZWaGdXVmFLd19JaGZpZENUZXRyZE5pUjVWR184Rkd2SkIzb0JWbk9LT2Z6elAwVTJJbTRnYzJ5S0VxQUprd2VHWHNKQmdPa0JVbC1hbGZrakdtcWZxQU5JZHZDV3RHNU5INDBtNk5GRGNvaEE?oc=5",
-   "source": "inkl",
-   "date": "2026-12-10",
-   "category": "care",
    "kind": "context",
    "verification": "headline"
   },
