@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 05:49 PT",
+ "updated": "2027-01-01 05:47 PT",
  "bills": {
   "sb1": [],
   "ab20": [],
@@ -483,6 +483,15 @@
  },
  "context": [
   {
+   "title": "California’s Ban on AI Companion Toys Takes Effect",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUJtUDE3YWZadklKTzJOckhRdEFvdWE0clNyVEpSMUZPQV9rTWZOeG5zOXZkeWc3ZFhicjVnY3hTb2EtRmdaeTh6bF9UTmV1UFdwWmlkQU5tUXJNR2toOHF5T192ejZ0T3k0OGMzQUFqSmJDaGFneXZqY09oUGlFQUhnaTZVeW0ybVBLSHdWZy12QjRoNjNZ?oc=5",
+   "source": "The Defiant",
+   "date": "2027-01-01",
+   "category": "technology",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
    "title": "California behavioral health leader says housing and care gaps worsen homelessness | CA Politics 360",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmdTTms1VmUwQmFvODIteXhlc3VhOC15ZktXRkxVY0pNWkptTTlqcDVKRjBpQ3FDYUwzSFdGZ3hnQmVFTDdDdzZta2FfWGFkMmVFQUJWUmtCbmhid3NzWDFTLWMzRWtvTHRJZ1ZzTjRYdVZBWXRfT01HanFuTzZXWjVWZ1pBdUpyd0hHMw?oc=5",
    "source": "KCRA",
@@ -636,15 +645,6 @@
    "verification": "headline"
   },
   {
-   "title": "Judge Approves Character.AI Sale After Bonta, AGs Resolve Privacy Concerns",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWFMaEtBTmFqcFlURGpNa3h6anYzOFR1TXdmQWNZOUZRN0FPRGtDWS1aUHNLTkVFQzVwLXV0d2dhSkRsVXBaMGZfeXpoTm42T080NWhubmgxVjM5eUJYeDlVZ2FSSmpUdzBLVy01NGp6UDFyV3M0cEp2akRtMHVyaTlTeE9JajlUS3YxSlBJUEE4MXQ0djh4bllWZDBiRG1MRHluMFp4NmdSZkRB?oc=5",
-   "source": "KQED",
-   "date": "2026-12-17",
-   "category": "technology",
-   "kind": "context",
-   "verification": "headline"
-  },
-  {
    "title": "California Extends CalAIM Through 2027, but Changes Housing Support for Medi-Cal Patients",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEc2dTc1h4cGNvMGlCWFZ3dXBIaGl3bTdhaEdQR3B2SDdGRzQ5ZU40UUFxY2dFX3dsdmtCRHpCWW1xZE5lS1pPNDZTNF9aMDVuTDdaWC1KLW1FTVJKbURfN3lNc05aRjQyVl9iZ2UwSmxkS3BfY09LNmd0bw?oc=5",
    "source": "Parriva",
@@ -675,6 +675,15 @@
    "title": "Counties Face Growing Demand as More Californians Lose Health Coverage",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTBDUkpyVXdHMjR4VHdXaENEblNzM3dPQXpMc0FNVlhnU2xtSlJFX3JwbGxCN0pqbUZWLTRIa0ZUd0prenAwQkxyRUVTUWlpdkduT1l3S3NBeHhpMWVYQzQ5akVKcjhMcEg0Wm1oYXRtNjRkSlpCYTJkRENaaVBFTzRtRXN4bzF3emdoak1OQ3RWcmRYR3N4NUtVOGdlVHYzeWtZVVpR?oc=5",
    "source": "California Health Care Foundation",
+   "date": "2026-12-10",
+   "category": "access",
+   "kind": "context",
+   "verification": "headline"
+  },
+  {
+   "title": "California ABA Telehealth Parity: AB 375 Starts Jan. 1",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSW1HMXk2T29nT2Jod0Z2U3JrUzhUaFFkTUdRWVlnbDlMOTdjU3NkbDNqWFViSjJxcmU5bHZsWVMzVEZFZWtKZFlubV9YYkFOc04xYzlTdVFNWnZRT3FwbzNkaTNhLUpxLVlVUXZIN1pvN2taTnpvUDItcGp6blhBVDVlemRoNFp5cDQtS2RPOThKSnhFR0E?oc=5",
+   "source": "Breaking News ABA",
    "date": "2026-12-10",
    "category": "access",
    "kind": "context",
@@ -729,6 +738,6 @@
  "context_log": {
   "searches": 7,
   "failed": [],
-  "articles": 27
+  "articles": 28
  }
 }
