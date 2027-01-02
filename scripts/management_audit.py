@@ -9,6 +9,7 @@ import collections
 import datetime
 import json
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 
 def audit(root):
@@ -24,6 +25,28 @@ def audit(root):
     counts = collections.Counter(t.get("decision", "missing") for t in triage.values())
     pending = sorted(k for k, t in triage.items() if t.get("decision") == "pending")
     warnings = []
+    today = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    def dates(values):
+        valid = []
+        for value in values:
+            try:
+                valid.append(datetime.date.fromisoformat(value))
+            except (TypeError, ValueError):
+                continue
+        return sorted(valid)
+    reviewed = dates(d.get("reviewedAt") for d in state.get("decision_history", []))
+    pending_dates = dates(triage[k].get("since") for k in pending)
+    last_review = reviewed[-1] if reviewed else None
+    oldest = pending_dates[0] if pending_dates else None
+    if pending and (not oldest or (today - oldest).days > 1):
+        warnings.append("Candidate backlog contains undated or more-than-one-day-old work.")
+    if not last_review or (today - last_review).days > 2:
+        warnings.append("Last recorded editorial decision is missing or older than two days; this is not a run-status check.")
+    coverage = run.get("coverage")
+    if coverage is None:
+        warnings.append("Source denominator reconciliation unavailable in this ingestion snapshot.")
+    elif coverage.get("eligible_unrepresented"):
+        warnings.append("Eligible official bills are not represented in tracked or triage records; inspect coverage reasons.")
     ids = collections.Counter(b.get("id") for b in bills)
     official_ids = collections.Counter(b.get("leginfoId") for b in bills if b.get("leginfoId"))
     if any(k is None or n > 1 for k, n in ids.items()):
@@ -44,10 +67,9 @@ def audit(root):
     if amendment_pending:
         warnings.append("Latest ingestion detected amendments; confirm editorial review completion separately.")
     try:
-        age = (datetime.datetime.now(datetime.timezone.utc).date() -
-               datetime.date.fromisoformat(run["date"])).days
+        age = (today - datetime.date.fromisoformat(run["date"])).days
         if age > 1:
-            warnings.append("Last ingestion date is more than one UTC calendar day old.")
+            warnings.append("Last ingestion date is more than one Pacific calendar day old.")
     except (KeyError, TypeError, ValueError):
         warnings.append("Invalid or missing ingestion date.")
     return {
@@ -55,6 +77,9 @@ def audit(root):
         "last_ingestion_date": run.get("date"),
         "published_updated_label": data.get("updated"),
         "measures_in_download": run.get("measures_in_file"),
+        "coverage": coverage,
+        "last_editorial_decision": last_review.isoformat() if last_review else None,
+        "oldest_pending_candidate": oldest.isoformat() if oldest else None,
         "sessions": run.get("sessions", []),
         "published_bills": len(bills),
         "tracked_fingerprints": len(state.get("tracked", {})),

@@ -341,6 +341,7 @@ w.addEventListener("click",done);setTimeout(done,900)})();
         <div>
         <h1>California Mental Health Bill Watch</h1>
         <p class="sub" id="updated">Bills that affect psychologists and mental health care in California</p>
+        <p class="sub" id="editorialFreshness" role="status">Editorial review status: checking…</p>
         </div>
       </div>
       <button class="btn" id="install" hidden>Install app</button>
@@ -803,7 +804,39 @@ function renderDigest(){
 }
 
 function renderMeta(){
-  if(state.meta&&state.meta.updated)$("#updated").textContent="Bills affecting psychologists and mental health care · Updated "+state.meta.updated;
+  if(state.meta&&state.meta.updated)$("#updated").textContent="Official bill data snapshot · "+state.meta.updated;
+}
+
+// Independent review freshness: the ingestion date is not an editorial review date.
+let reviewHealthRequest=0;
+async function loadReviewHealth(){
+  const request=++reviewHealthRequest;
+  const target=$("#editorialFreshness");
+  if(!target)return;
+  target.textContent="Editorial review status: checking…";
+  try{
+    const responses=await Promise.all(["tracker/state.json","tracker/last_run.json"].map(path=>fetch(path,{cache:"no-store"})));
+    if(responses.some(r=>!r.ok))throw new Error("Review status unavailable");
+    const [ledger,run]=await Promise.all(responses.map(r=>r.json()));
+    if(request!==reviewHealthRequest)return;
+    if(!ledger.triage||typeof ledger.triage!=="object"||!Array.isArray(ledger.decision_history)||!/^\d{4}-\d{2}-\d{2}$/.test(run.date||""))throw new Error("Invalid review status");
+    const validDate=value=>typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value);
+    const last=ledger.decision_history.map(d=>d.reviewedAt).filter(validDate).sort().pop();
+    const pending=Object.values(ledger.triage).filter(d=>d.decision==="pending");
+    const amendments=Object.keys(ledger.amendments_pending||{}).length;
+    const oldest=pending.map(d=>d.since).filter(validDate).sort()[0];
+    const parts=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(p=>[p.type,p.value]));
+    const now=parts.year+"-"+parts.month+"-"+parts.day;
+    const age=date=>validDate(date)?Math.floor((Date.parse(now)-Date.parse(date))/86400000):null;
+    const warnings=[];
+    if(age(run.date)>1)warnings.push("official snapshot stale");
+    if(!last||age(last)>2)warnings.push("editorial decision date "+(last?"older than 2 days":"unknown"));
+    if(oldest&&age(oldest)>1)warnings.push("candidate backlog older than 1 day");
+    if(navigator.onLine===false)warnings.push("offline; snapshot may be cached");
+    target.textContent="Editorial decisions: "+(last||"date not recorded")+" · "+pending.length+" candidates / "+amendments+" amendments awaiting review"+(oldest?" · oldest "+oldest:"")+" · ingestion snapshot "+run.date+(warnings.length?" · Attention: "+warnings.join("; "):"");
+  }catch(e){
+    if(request===reviewHealthRequest)target.textContent="Editorial review status unavailable — do not infer that review is current.";
+  }
 }
 
 /* tabs */
@@ -1177,7 +1210,8 @@ async function load(){
   }
 }
 load();
-document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
+loadReviewHealth();
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){load();loadReviewHealth()}});
 
 /* install as an app */
 let deferred=null;
