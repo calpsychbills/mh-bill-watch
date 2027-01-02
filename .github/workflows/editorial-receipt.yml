@@ -1,0 +1,23 @@
+name: Editorial receipt
+on:
+  schedule:
+    - cron: '0 10 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the review and email its outcome at 10 AM Pacific
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MANAGER_LOGIN: ${{ vars.EDITORIAL_MANAGER_LOGIN }}
+          SMTP_HOST: ${{ secrets.EDITORIAL_SMTP_HOST }}
+          SMTP_USER: ${{ secrets.EDITORIAL_SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.EDITORIAL_SMTP_PASSWORD }}
+          RECEIPT_TO: ${{ secrets.EDITORIAL_RECEIPT_TO }}
+        run: python3 scripts/editorial_handoff.py receipt
